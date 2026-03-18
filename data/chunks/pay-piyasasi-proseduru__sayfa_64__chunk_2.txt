@@ -1,0 +1,7 @@
+işlemler aşaması marjı dışında olsalar dahi kapanış fiyatından işlemler aşamasına aktarılır. 
+ 
+ 
+Kapanış Fiyatından İşlemler 
+Kapanış seansında belirlenmiş olan fiyat veya kapanış seansında gerçekleşen işlemin olmaması 
+hâlinde son işlem fiyatı ile sınırlı olmak üzere Sisteme yeni emirlerin girilebileceği ve girilen yeni 
+emirlerin Sistemde kapanış seansında işlem görmediği için bu aşamaya aktarılmış kapanış seansı/son

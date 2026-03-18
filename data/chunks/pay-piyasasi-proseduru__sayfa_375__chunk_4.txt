@@ -1,0 +1,9 @@
+gerçekleşmiş iptale konu olabilecek işlemlerin toplam değeri bulunarak 
+hesaplanır. 
+ 
+vi. 
+Hatalı İşlem İptal Talebi Başvuru Şekli ve Talebin Asgari Unsurları: 
+Hatalı işleme / işlemlere ilişkin iptal talebi, işlemlerin tarafı olan üyelerden 
+biri veya her ikisi aracılığıyla baş temsilci yetkili İşlem Terminalleri (TW, 
+Omnet API) ve/veya yazılı, elektronik iletişim kanalları vb. araçlar yoluyla 
+PPD’ye gönderilir. İşlem iptal taleplerinin işlem terminalleri üzerinden

@@ -1,0 +1,2 @@
+alınır ve ikincil piyasadaki ilk işlem seansında kullanılacak alt ve üst fiyat sınırları belirlenen bu baz 
+fiyat üzerinden hesaplanır.

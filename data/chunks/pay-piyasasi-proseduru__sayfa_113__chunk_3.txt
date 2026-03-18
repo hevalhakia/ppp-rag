@@ -1,0 +1,9 @@
+bir alım satım faaliyetidir. 
+ 
+Kotasyon (Piyasa Yapıcının Alım Satım Kotasyonu) 
+Piyasa yapıcının likiditeyi sağlamak için Sisteme girdiği, almaya ve satmaya razı olduğu fiyat ile 
+bu fiyat seviyesinden ne kadar alacağını/satacağını gösteren miktar bilgisini içeren çift yönlü emir 
+çeşididir.  
+ 
+Varant Tipi (Avrupa-Amerikan) 
+Avrupa tipi varantlar sadece vade tarihinde işleme konulabilirken Amerikan tipi varantlar vade

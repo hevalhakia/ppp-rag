@@ -1,0 +1,6 @@
+parametre olarak kullanılır. 
+Eş Yerleşim (Co-location): Veri yayın kuruluşlarına, servis sağlayıcılara, üyelere ve 
+müşterilerine ait sistem ve sunucuların, belirli standartlar dâhilinde BISTECH İşlem 
+Platformuna en yakın şekilde konuşlandırılarak, emir iletiminde ve veriye erişimde hız 
+kazandırmak üzere sunulan bir veri merkezi hizmetidir. 
+Mesaj Kopyalama (Drop Copy): Üyelerin farklı kullanıcıları tarafından Sisteme iletilen

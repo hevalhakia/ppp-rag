@@ -1,0 +1,5 @@
+• 
+Kapanış fiyatından işlemler aşamasında açılış ve kapanış seansı işlemlerinden farklı olarak emir iptali, fiyat kötüleştirme, miktar azaltımı için 
+cari fiyat seviyesinde farklı ücretlendirme uygulaması devam edecektir. 
+• 
+Dengeleyici emir, piyasa emri, piyasadan limite emir ve limit KİE emrinin işleme dönüşmeme nedeniyle sistem tarafından iptal edilmesi

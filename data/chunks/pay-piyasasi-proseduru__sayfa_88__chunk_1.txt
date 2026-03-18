@@ -1,0 +1,8 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 88 ) 
+c) Zaman Koşullu Emirler: Seansın önceden belirlenen bir bölümünde aktif hâle gelen veya 
+seansın bir bölümünde geçerli olmak üzere girilen emirlerdir (örneğin açılışta ve kapanışta geçerli 
+olan emirler – at open / at close). Devreye alınma zamanı ayrıca duyurulacaktır 
+ç) Kısmi Görünme Koşullu Emirler: Limit fiyatlı emirler, kısmen görünme koşulu ile girilebilir.

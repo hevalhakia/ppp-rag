@@ -1,0 +1,5 @@
+Ayrıca, yatırım fonları adına emir girişlerinde fon kodu girilmesi uygulaması ve ilgili tüm yöntem, 
+01/09/2003 tarihinden itibaren tüm yatırım ortaklıkları için de geçerlidir. 
+5.6.7 Yatırım Ortaklığı Adına Emir Girişi 
+Yatırım ortaklığı adına yapılan emir girişlerinde emrin müşteri, portföy ya da fon adına mı girilmekte 
+olduğuna ilişkin olarak ilgili alanda emrin yatırım ortaklığı adına girildiğini ifade eden “Fon”

@@ -1,0 +1,6 @@
+yapacaklardır. 
+• Yatırım kuruluşu, virman yoluyla küsurat portföy hesabına kıymet gönderen müşterisinin nakit 
+hesabına aktardığı sermaye piyasası aracının değerini transfer edecektir. 
+• Müşterinin hesabına transfer edilecek nakit, sermaye piyasası aracı virmanının üyenin küsurat 
+portföy hesabına geliş saatine göre hesaplanır. 
+• İşlem tutarı, sermaye piyasası aracının nominal değeri ile belirlenen fiyatın çarpımı sonucunda

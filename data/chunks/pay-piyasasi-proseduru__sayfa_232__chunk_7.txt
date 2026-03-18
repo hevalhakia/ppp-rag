@@ -1,0 +1,5 @@
+Toplam Borsa Payı İade Tutarı: Her bir üye için hesaplanacak olan toplam borsa payı iade tutarı yukarıda bahsi geçen iki farklı kriter sonucu 
+elde edilen borsa payı iade tutarlarından aylık dönemler itibarıyla büyük olanı kadar olur. 
+ 
+Sonuç olarak yukarıda belirtilen yeni iade modeli kapsamında: 
+• Büyüklük kriterine göre; aylık dönemler itibarıyla Pay Piyasasındaki toplam işlem hacminin en az %5’ini yapan ve ilgili döneme ilişkin işlem

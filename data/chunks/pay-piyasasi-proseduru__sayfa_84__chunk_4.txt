@@ -1,0 +1,8 @@
+boyunca geçici olarak durdurulur. EBDKS’nin devreye girme anında tek fiyat işlem yöntemi 
+kapsamında eşleştirme seansında olan sıralarda, emirlerin eşleştirilip işlemlerin gerçekleşmesinin 
+ardından durdurma olur. Bu aşamada emir iptali veya değişikliği yapılamaz. 
+ 
+• 10 dakikalık durdurmanın ardından; 
+a) Sürekli işlem yöntemiyle işlem gören sıralarda 5 dakika boyunca tek fiyat emir toplama 
+uygulanır ve sonraki 5 dakika içinde eşleştirme yapılarak işlem fiyatları belirlenerek  
+duyurulur.

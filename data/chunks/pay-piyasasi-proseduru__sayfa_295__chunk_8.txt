@@ -1,0 +1,2 @@
+iptal ücretleri gerçekleştirildikleri sürelere göre farklı hesaplanmaktadır. Üç kademede yapılan 
+hesaplamada emirlerin sisteme iletilmesini veya emir üzerinde yapılan en son değişikliği takiben;

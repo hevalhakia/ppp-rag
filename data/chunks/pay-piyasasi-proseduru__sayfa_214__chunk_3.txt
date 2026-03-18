@@ -1,0 +1,32 @@
+10 
+10 
+10,40 
+ 
+ 
+ 
+Örnek 3: İşlem Şartı 
+ 
+1. Adım: Bir payda girilmiş olan emirler şu şekildedir: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,70 
+11,00 
+10 
+10 
+10,40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Emir defteri yukarıdaki tablodaki gibi iken 10 lotluk 10,60 TL limit fiyatından alış emri, Son 
+İşlem ≤ 10,70 TL şartı ile giriliyor. Emrin bağlı olduğu şart gerçekleşene kadar (ilgili payda 
+10,70 TL fiyat seviyesinden işlem gerçekleşene kadar) girilen emir ilgili payın emir defterinde

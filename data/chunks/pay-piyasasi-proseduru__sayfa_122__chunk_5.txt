@@ -1,0 +1,10 @@
+uygulanır. 
+ 
+14) İşlem Kodu 
+Varantlarda kısa ve uzun olmak üzere iki tür kod kullanılır. Söz konusu kodlar Borsa tarafından 
+belirlenir ve duyurulur. 
+ 
+Kısa Kod-1 (Dayanağı Bir Pay Olan Varantlar İçin) 
+Kısa kod, alfasayısal6F67 yapıdadır ve 5 karakterden oluşur. Piyasa izleme ekranında bu kod yer alır. 
+İlk iki karakter harflerden oluşur ve dayanak payı ifade eder. Kısa kod PPD tarafından verilir ve 
+kodun belirlenmesinde aşağıdaki üç yöntemden uygun olan kullanılır.

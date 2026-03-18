@@ -1,0 +1,67 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 331 / 375 
+ 
+18.01.2024 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:41, Sürüm 3.21 ile yapılan değişiklikler 
+ 
+TANIMLAR VE KISALTMALAR 
+(…) 
+NYİP : 
+Nitelikli Yatırımcı İşlem Pazarı 
+(…) 
+TANIMLAR VE KISALTMALAR 
+(…) 
+GSP : 
+Girişim Sermayesi Pazarı 
+(…) 
+4.2 
+İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ 
+(…) 
+Ayrıca Borsa İstanbul A.Ş. Yönetim Kurulunun 08/04/2022 tarihli ve SPK’nın 
+22/04/2022 tarihli kararlarıyla Pay Piyasası altında Emtia Pazarı (EP) oluşturulmuştur. 
+Yeni yapılanmada; Yıldız Pazar, Ana Pazar, Alt Pazar, Yakın İzleme Pazarı (YİP), 
+Piyasa Öncesi İşlem Platformu (PÖİP), Yapılandırılmış Ürünler ve Fon Pazarı (YÜFP), 
+Nitelikli Yatırımcı İşlem Pazarı (NYİP) ve Emtia Pazarı yer almaktadır. 
+(…) 
+4.2 
+İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ 
+(…) 
+Ayrıca Borsa İstanbul A.Ş. Yönetim Kurulunun 08/04/2022 tarihli ve SPK’nın 
+22/04/2022 tarihli kararlarıyla Pay Piyasası altında Emtia Pazarı (EP) ve Borsa 
+İstanbul A.Ş. Yönetim Kurulunun 23/02/2023 tarihli kararı ve SPK’nın 
+18/05/2023 tarihli Resmi Gazetede yayımlanan II-16.3 sayılı Payları Girişim 
+Sermayesi Pazarında İşlem Görecek Ortaklıklara İlişkin Esaslar Tebliği ile 
+Girişim Sermayesi Pazarı (GSP) oluşturulmuştur. 
+Yeni yapılanmada; Yıldız Pazar, Ana Pazar, Alt Pazar, Yakın İzleme Pazarı (YİP), 
+Piyasa Öncesi İşlem Platformu (PÖİP), Yapılandırılmış Ürünler ve Fon Pazarı 
+(YÜFP), Girişim Sermayesi Pazarı (GSP) ve Emtia Pazarı yer almaktadır. 
+(…) 
+4.2.4.4 Sahipliğe Dayalı Kira Sertifikaları 
+(…) 
+Pay Piyasasında işlem görmesi uygun görülen sahipliğe dayalı kira sertifikaları halka 
+arz yoluyla ihraç ediliyor ise YÜFP’de, nitelikli yatırımcılara ihraç ediliyor ise 
+NYİP’te “S” özellik kodu ile işlem görür. 
+(…) 
+4.2.4.4 Sahipliğe Dayalı Kira Sertifikaları 
+(…) 
+Pay Piyasasında işlem görmesi uygun görülen sahipliğe dayalı kira sertifikaları 
+halka arz yoluyla ihraç ediliyor ise YÜFP’de, nitelikli yatırımcılara ihraç ediliyor 
+ise GSP’de “S” özellik kodu ile işlem görür. 
+(…) 
+4.2.4.5 Gayrimenkul Sertifikaları (GMS) 
+(…) 
+Borsada işlem görmesi uygun görülen gayrimenkul sertifikaları, Pay Piyasası 
+bünyesinde YÜFP’te, nitelikli yatırımcıya ihraç edilmesi durumunda ise NYİP’te “G” 
+özellik kodu ile işlem görür. 
+(…) 
+4.2.4.5 Gayrimenkul Sertifikaları (GMS) 
+(…) 
+Borsada işlem görmesi uygun görülen gayrimenkul sertifikaları, Pay Piyasası 
+bünyesinde YÜFP’te, nitelikli yatırımcıya ihraç edilmesi durumunda ise GSP’de 
+“G” özellik kodu ile işlem görür. 
+(…) 

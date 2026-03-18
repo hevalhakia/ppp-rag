@@ -1,0 +1,11 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 219 / 375 
+ 
+• 
+Gerek MPM gerekse de MPL emirler, eşleşme anında normal emir defterinde oluşan Orta 
+Nokta fiyattan işleme dönüşür. MPL emirlerinin MPM emirlerinden farkı limit fiyat 
+seviyesinin belirtilmesidir. İşlem MPL emirde belirten fiyatın Orta Nokta fiyatına eşit 
+veya daha iyi olması durumunda gerçekleşir. MPL emirler, oluşacak Orta Nokta fiyatın

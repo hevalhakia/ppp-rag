@@ -1,0 +1,5 @@
+Pay Piyasası pazarlarında uygulanan seans saatleri içerisinde gerçekleşir.  
+b) Platform’da işlemlerin başlayacağı ilk gün, ortaklık payları serbest marj ile işlem görmeye 
+başlar, işlem gerçekleşinceye kadar serbest marj uygulanır. İlk işlemin gerçekleşmesini izleyen 
+tek fiyat emir toplama bölümünde, bir önceki işlem fiyatı üzerinden baz fiyat tespit edilir ve 
+fiyat marjı uygulanarak fiyat değişim sınırları hesaplanır. Fiyat değişim sınırlarının

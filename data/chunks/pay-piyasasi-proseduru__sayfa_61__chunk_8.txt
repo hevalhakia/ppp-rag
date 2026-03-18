@@ -1,0 +1,2 @@
+değiştirilebilir (miktarı artırılamaz ancak azaltılabilir ve emrin önceliği korunur, fiyatı 
+kötüleştirilebilir) ve iptal edilebilir. Bu uygulamaya paralel olarak, açılış seansının (gün başında veya

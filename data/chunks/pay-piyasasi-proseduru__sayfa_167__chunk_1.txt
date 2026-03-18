@@ -1,0 +1,23 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 167 / 375 
+ 
+PAY (Tek Fiyat) 
+P_TF2_APY_YG 
+(Tek fiyat emir toplama süresi boyunca bilgi yayını kısıtlanan, açılış seansında 
+piyasa ve piyasadan limite emir kullanılmayan ve açılış seansının emir toplama 
+bölümünün son 5 dakikasında emir iptali, miktar azaltması ve fiyat kötüleştirmesi 
+yapılamayan işlem sıraları için) 
+SAAT 
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_ACS_EMR_TP2_PY 
+09:40:00 
+4

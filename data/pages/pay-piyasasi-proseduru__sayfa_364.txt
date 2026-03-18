@@ -1,0 +1,79 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 364 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+çıkarabilir. Genel Müdür gereken durumlarda resen fiyat değişme sınırlarını 
+ve/veya sapma eşiklerini kaldırabilir veya değiştirebilir. 
+•   Varant emir defterlerine seans içerisinde ilk alış kotasyonunun iletilmesi ile 
+fiyat değişme sınırları oluşuncaya kadar emir iletimi mümkün değildir.  
+•   İletilen alış kotasyonunun fiyatı, kotasyon işleme dönüşüp bekleyen emirler 
+arasında yer almasa veya işleme dönüşmeden iptal edilse dahi hareketli fiyat 
+değişme sınırlarının hesaplanmasına referans teşkil etmeye devam eder.  
+•   Seans içerisinde güncellenen fiyat değişme sınırlarının dışında kalan daha 
+önce girilmiş emirler emir defterinde kalmaya devam eder.  
+•   Piyasa yapıcı kotasyonları hareketli fiyat değişme sınırlarına tabi değildir.  
+Hareketli fiyat değişme sınırları ve sapma eşiklerine ilişkin örneklere aşağıda 
+yer verilmektedir: 
+ 
+Örnek 1: 
+Emir defterine iletilen ilk alış kotasyonunun 0,20 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı 0,08 TL olacağından ilk olarak fiyat değişme sınırları 
+0,12 TL ve 0,28 TL olarak belirlenir. Böylelikle 0,12 TL’den daha küçük ve 0,28 
+TL’den daha büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında 
+iletilen 0,18 TL, 0,19 TL, 0,20 TL, 0,21 TL ve 0,22 TL fiyatlı alış kotasyonları 
+0,20 TL fiyat seviyesi için 0,03 TL olarak belirlenmiş olan sapma eşiğine 
+ulaşmadığından fiyat değişme sınırlarını değiştirmeyecektir. 0,23 TL 
+seviyesinden alış kotasyonu iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 
+0,23 TL seviyesi üzerine uygulanacak 0,08 TL’lik fiyat marjıyla yeniden 
+hesaplanan fiyat değişme sınırları 0,15 TL ve 0,31 TL olacaktır. 
+ 
+Örnek 2: 
+Emir defterine iletilen ilk alış kotasyonunun 1 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı %10 olacağından fiyat değişme sınırları 0,90 TL ve 1,10 
+TL olarak belirlenir. Böylelikle 0,90 TL’den daha küçük ve 1,10 TL’den daha 
+büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında iletilen 0,98 TL, 
+0,99 TL, 1,00 TL, 1,01 TL ve 1,02 TL fiyatlı alış kotasyonları 1 TL fiyat seviyesi 
+için %3 olarak belirlenmiş olan sapma eşiğine ulaşmadığından fiyat değişme 
+sınırlarını değiştirmeyecektir. Fakat 0,97 TL seviyesinden alış kotasyonu 

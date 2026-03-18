@@ -1,0 +1,71 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 111 ) 
+(Özet çizelgenin devamı) 
+KONU 
+SFY (Sabit Fiyat Yöntemi) 
+DFY (Değişken Fiyat Yöntemi) 
+Veri Yayını (Gerçekleşen İşlemler) 
+Yayımlanır 
+Yayımlanır 
+Emir Türleri 
+Alıcılar için sadece Limit Fiyatlı emirler (İKG - İptale 
+Kadar Geçerli şeklinde). 
+Satış emri Borsa tarafından girilir. 
+Alıcılar için sadece Limit Fiyatlı emirler (İKG - İptale 
+Kadar Geçerli şeklinde). 
+Satış emri Borsa tarafından girilir. 
+Maksimum Emir Değeri (TL) 
+PPD tarafından belirlenir 
+PPD tarafından belirlenir 
+Müşteri/Portföy/Fon  
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Emrin Geçerlilik Süresi 
+(Normal Emirler + Tarihli Girilen 
+Emirler) 
+Son talep toplama seansının sonuna kadar geçerli (İKG 
+- İptale Kadar Geçerli şeklinde). 
+Son talep toplama seansının sonuna kadar geçerli 
+(İKG - İptale Kadar Geçerli şeklinde). 
+AFK Alanı 
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Hesap Numarası 
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Referans Alanı 
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Emir İptali 
+Emir Toplama Aşamasında serbest 
+Emir Toplama Aşamasında serbest 
+Emir Üzerinde Değişiklik 
+Emirlerin miktarları değiştirilebilir, geçerlilik süreleri 
+uzatılıp kısaltılamaz. Emir fiyatı değiştirilemez. 
+Emirlerin miktarları değiştirilebilir, geçerlilik süreleri 
+uzatılıp kısaltılamaz. Emrin fiyatı verilen aralık 
+dâhilinde değiştirilebilir. 
+Hesap Numarası Düzeltilmesi  
+Yok 
+Yok 
+Fiyat Marjı 
+Yok-sabit fiyat 
+İhraçcı tarafından belirlenen alt ve üst fiyat sınırları 
+geçerli 
+Fiyat Adımları 
+Sabit fiyata karşılık gelen fiyat adımı geçerli 
+Sisteme iletilen emrin fiyatına karşılık gelen fiyat 
+adımı geçerli 
+Özel İşlem Bildirimi 
+Yok 
+Yok 
+İşlemlerin KAP’ta ilanı 
+Yok 
+Yok 
+Belli Yatırımcı Grubuna Tahsis 
+Yok 
+Yok 
+ 
+ 

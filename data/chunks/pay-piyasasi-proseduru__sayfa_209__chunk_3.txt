@@ -1,0 +1,33 @@
+fiyat seviyesinden işleme dönüşürken kalan 70 adedi ise işlemin gerçekleştiği fiyat olan 11,00 
+TL’den alış tarafında pasife yazılırlar. Piyasadan limite emri işleme dönüştükten sonra 
+emirlerin durumu: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+70 
+11,00 
+11,05 
+90 
+100 
+10,50 
+11,10 
+100 
+90 
+10,45 
+ 
+ 
+80 
+10,40 
+ 
+ 
+ 
+3.3 Piyasadan Limite ve Piyasa Emirleri Arasındaki Farklar 
+Özellikler 
+Piyasa Emirleri 
+Piyasadan Limite Emirler 
+Eşleşme 
+Karşı taraftaki en iyi fiyattan

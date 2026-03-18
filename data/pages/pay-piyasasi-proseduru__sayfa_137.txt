@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 137 ) 
+e) İşlem (Eşleşme) Kuralları: Pay Piyasasındaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+f) İşlem Düzeltme: Pay Piyasasındaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+g) İşlem İptali: Varantlar için geçerli mevcut kurallar çerçevesinde gerçekleştirilir. 
+ğ) Emir Değişikliklerinde ve İptalinde Ücretlendirme: Varantlardaki mevcut kurallar 
+çerçevesinde gerçekleştirilir. 
+h) Kotasyon Giriş ve Değiştirme Kuralları: Varantlardaki mevcut kurallar çerçevesinde 
+gerçekleştirilir. 
+ 
+7) Piyasa Yapıcılık 
+Varantlarda olduğu gibi sertifikalar da piyasa yapıcılı işlem görür. Sertifikalara ilişkin piyasa 
+yapıcılık işleyiş esasları aksi belirtilmedikçe varantlardaki gibidir. 
+ 
+8) Sertifikaların Nakavt Olması 
+İçinde nakavt özelliği olan sertifikalarda, dayanak varlığın veya göstergenin ihraççı tarafından 
+önceden ilan edilen nakavt seviyesine ulaşması veya bu seviyeyi aşması hâlinde, söz konusu 
+sermaye piyasası aracı geçersiz olur ve herhangi bir ilave işleme tabi olmaksızın otomatik olarak 
+Borsa kotundan çıkartılır. Bu durumda piyasa yapıcı kuruluş Ek-4 sonunda yer alan 
+“Varant/Sertifika Sıra Kapatma Formu”nu ivedilikle doldurup, PPD'ye gönderir. Sıra kapatma 
+formunda yer alan işlem sıraları PPD tarafından durdurulur. 
+ 
+Nakavt durumunda ihraççı Kamuyu Aydınlatma Platformu’nda, nakavt olan sertifikaları, bariyer 
+seviyesine ulaşan dayanak varlıkları ve varsa eğer ödenecek artık değeri ilan eder. Söz konusu 
+sertifikalar otomatik olarak Borsa kotundan çıkarılır, ihraççı varsa artık değeri hesaplar ve bu değeri 
+beş iş gününü (T+5) geçmemek şartıyla yatırımcıya transfer eder. 
+ 
+Nakavt durumlarında dayanak varlığın bariyere ulaşması veya aşmasının takibi ile “Varant/Sertifika 
+Sıra Kapatma Formu”nda yer alan bilgilerin doğruluğu ihraççı kuruluşun sorumluluğundadır. PPD 
+ihraççı kuruluş veya sorumlu piyasa yapıcı tarafından bildirim olmadan ilgili sertifikaların sırasını 
+kapatmaz. 
+ 
+Dayanağın değerinin bariyer seviyesine ulaşması ancak daha sonra bariyer seviyesinden 
+uzaklaşması sertifikanın nakavt olmasını engellemez. Yatırımcıların, nakavt durumunun anlık fiyat 
+hareketlerinden kaynaklanabileceğini dikkate almaları gerekmektedir. Ayrıca, dayanak varlık 
+olarak BİAŞ dışında işlem gören bir kıymettin belirlenmiş olması durumunda nakavt durumu BİAŞ 
+işlem saatleri dışında da oluşabilir. Böyle bir durumda piyasa yapıcı veya ihraççı kuruluş nakavt 
+durumunu PPD’ye en hızlı şekilde bildirir. 
+ 
+9) Sermaye Artırımı, Temettü Ödemeleri, İşleme Koyma ve Bariyer Fiyatı Ayarlamaları 
+Sermaye artırımı, temettü ödemeleri, şirket devralma/birleşmelerinde işleme koyma fiyatı, nakavt, 
+bariyer fiyatı-seviyesi/dönüşüm oranını ayarlama görevi ihraççı kuruluşa/piyasa yapıcıya aittir. 
+İhraççı kuruluş/piyasa yapıcı hesapladığı yeni fiyat/dönüşüm oranını KAP’ta ve kendi internet 
+sitesinde ilan eder. İhraççı kuruluş/piyasa yapıcı işleme koyma ve bariyer fiyat seviyesinde bir 
+değişiklik yaptığında bu bilgiyi KAP’ta ve kendi internet sitesinde duyurur. Bu bilgilerin 
+güncellenmesi BISTECH Sisteminde yapılmaz. 
+ 
+ 
+ 

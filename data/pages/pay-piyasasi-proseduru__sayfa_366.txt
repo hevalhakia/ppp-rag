@@ -1,0 +1,80 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 366 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+•    Seansın açılış ve kapanış bölümlerinde varant sıralarına emir girilmez. 
+• Kotasyon girilmeyen varant sırasına emir iletilebilir. 
+•    Varant sıralarına piyasa ve piyasadan limite emir türleri iletilemez. 
+•    Varantlara iletilecek emirlerin fiyatı 50 TL fiyat seviyesi ile sınırlandırılmıştır. Bu 
+fiyat seviyesinin üstünde emir iletilemez. 
+• Varantlarda özel işlem bildirimi yapılabilir.  
+ 
+(…) 
+ 
+ 
+ 
+ 
+ 
+16) Veri Yayını 
+ 
+Mevcut durumda sürekli işlem yönteminde işlem gören sermaye piyasası araçları için 
+veri yayın kuruluşlarına gönderilen bilgiler ve veri yayın uygulaması, varantlar için 
+de geçerlidir. Varantların yüzeysel veri yayınında, sürekli işlem yönteminde piyasa 
+yapıcılı olarak işlem gören sermaye piyasası araçlarına benzer şekilde “Piyasa Yapıcı 
+ve Alış/Satış Kotasyon Fiyatları” bilgileri de gönderilir. 
+  
+EK 4 – SERTİFİKALARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL 
+VE ESASLAR 
+5) Genel Kurallar 
+ 
+(…) 
+ 
+İşlem Saatleri: Varantlar ile aynı saatlerde işlem görürler. 
+ 
+Fiyat Limitleri: Baz fiyat olmadığından emir girişinde alt ve üst fiyat limitleri 
+uygulanmaz. İşlemler varantlarda olduğu gibi piyasa yapıcının verdiği 
+kotasyonlar arasında/dışında veya bu kotasyon fiyatlarından gerçekleşebilir. 
+ 
+ 
+(…) 
+•     Seansın açılış ve kapanış bölümlerinde varant sıralarına emir girilmez. 
+•     Bir varant sırasına emir iletilebilmesi için daha önce piyasa yapıcı 
+tarafından alış kotasyonu girilmiş olması gereklidir. 
+•     Varant sıralarına piyasa ve piyasadan limite emir türleri iletilemez. 
+•     Varantlara iletilecek emirlerin fiyatı 100 TL fiyat seviyesi ile sınırlandırılmıştır. 
+Bu fiyat seviyesinin üstünde emir iletilemez. 
+•     Varant sıralarında emir iletim anında geçerli olan fiyat limitleri dışında bir 
+fiyattan emir iletilemez.  
+•     Varantlarda özel işlem bildirim yapılabilir. Özel işlem bildirimleri hareketli 
+fiyat değişme sınırları dışında gerçekleştirilemez.  
+ 
+(…) 
+ 
+16) Veri Yayını 
+ 
+Mevcut durumda sürekli işlem yönteminde işlem gören sermaye piyasası araçları için 
+veri yayın kuruluşlarına gönderilen bilgiler ve veri yayın uygulaması, varantlar için 
+de geçerlidir. Varantların yüzeysel veri yayınında, sürekli işlem yönteminde piyasa 
+yapıcılı olarak işlem gören sermaye piyasası araçlarına benzer şekilde “Piyasa Yapıcı 
+ve Alış/Satış Kotasyon Fiyatları” bilgileri de gönderilir. Hareketli fiyat değişme 
+sınırlarına ilişkin alt ve üst fiyat limitlerine veri yayınında yer verilir. 
+ 
+EK 4 – SERTİFİKALARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL 
+VE ESASLAR 
+5) Genel Kurallar 
+ 
+(…) 
+ 
+İşlem Saatleri: Varantlar ile aynı saatlerde işlem görürler. 
+ 
+Fiyat Limitleri: Sertifikalarda, varantlarda olduğu gibi piyasa yapıcının alış 
+kotasyonlarını referans alan, seans içinde geçerli hareketli fiyat değişme sınırları 
+uygulanır. Hareketli fiyat değişme sınırlarının hesaplanması, varantlar için 
+geçerli olan kurallar çerçevesinde gerçekleştirilir.  
+ 
+(…) 

@@ -1,0 +1,2 @@
+63 LSM, Likidite Sağlayıcı Müşteri hesabı; LSP ise Likidite Sağlayıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır.

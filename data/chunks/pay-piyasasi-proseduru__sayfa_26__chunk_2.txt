@@ -1,0 +1,34 @@
+Tek Fiyat Emir Toplama 
+Süresi 
+Boyunca 
+Bilgi 
+Yayınının Kısıtlanması12F13 
+YOK 
+YOK 
+VAR 
+VAR 
+VAR 
+Açılış 
+Seansında 
+Son 
+5 
+Dakikada Emir İptal, Emir 
+Kötüleştirme 
+ve 
+Miktar 
+Azaltım 
+YOK 
+YOK 
+YOK 
+YOK 
+YOK 
+Açılış Seansında Piyasa ve 
+Piyasadan Limite Emri13F14  
+VAR 
+VAR 
+YOK 
+YOK 
+YOK 
+ 
+T. İş Bankası A.Ş. (A), T. İş Bankası A.Ş. (B) ve T. İş Bankası A.Ş. (Kurucu) payları (ISATR, ISBTR, 
+ISKUR) tek fiyat işlem yöntemi ile (5 kez tek fiyat) işlem görmeye devam edecektir. Bu paylarda

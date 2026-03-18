@@ -1,0 +1,50 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 45 ) 
+ 
+ 
+Özel Durum Açıklamalarının, Finansal Raporların ve Diğer Bildirimlerin Süresi 
+İçinde Kamuya Duyurulmaması 
+Finansal tabloları, aylık bildirimler, yatırım ortaklıklarının haftalık raporları, genel kurul toplantı 
+sonuçları ilgili düzenlemelerde belirtilen son gönderme tarihine kadar KAP’ta duyurulmamış ise bu 
+durumun PPD’ye ilgili Borsa bölümü veya ilgili kurum tarafından iletilmesi hâlinde ilgili 
+ortaklığın/BYF’nin PP’de işlem gören sermaye piyasası araçlarının işlem sırası, söz konusu bildirim 
+KAP’ta duyuruluncaya kadar geçici olarak işleme kapatılır. Kapatılan işlem sırası, ilgili Borsa 
+bölümünün veya ilgili kurumun talebiyle PPD tarafından yeniden işleme açılır. 
+ 
+Diğer taraftan, olağan dışı fiyat ve miktar hareketlerine ilişkin olarak Borsamız tarafından talep edilen 
+açıklamalar ise talep edildiği günü izleyen iş günü seans öncesine kadar KAP’ta duyurulmamış ise 
+ilgili ortaklığın/BYF’nin PP’de işlem gören sermaye piyasası araçlarının işlem sırası, söz konusu 
+bildirim KAP’ta duyuruluncaya kadar PPD tarafından geçici olarak işleme kapatılır. 
+ 
+4.4 BORSA DIŞINDA YAPILAN PAY İŞLEMLERİ 
+4.4.1 Üye Müşteri Hesaplarındaki Küsurat (Lottan Küçük) Miktarların Nakde 
+Dönüştürülmesi 
+BİAŞ Yönetim Kurulu Ocak 2010 tarihli toplantısında, küsurat bakiyelerin işleme konu edilebilmesi 
+için yapılabilecek uygulamayı belirlemiştir. Konuya ilişkin olarak alınmış olan karar uyarınca; 
+ 
+• Hesaplarda atıl kalan küsurat miktarlarının değerlendirilebilmesi amacıyla isteyen üyeler, talepte 
+bulunacak müşterilerinin hesaplarında bulunan lottan daha küçük miktarları satın alabilir. 
+• Üyelerin bu düzenleme kapsamında işlem yapma zorunluluğu bulunmamaktadır. Müşteri ve/veya 
+kıymet bazında işlem yapılmasından imtina edilebilir. 
+Bu kapsamda, uygulamanın aşağıdaki şekilde yürütülmesine karar verilmiştir. 
+ 
+• 01/03/2010 tarihinden itibaren üyeler sadece müşterilerinden gelecek 1 lottan daha küçük miktarlı 
+sermaye piyasası araçları aktaracakları bir “küsurat portföy hesabı” oluşturacaklardır. 
+• Hesabında 1 lottan daha küçük miktarlı sermaye piyasası aracı bulunan yatırımcılar bu miktarları 
+(virgülden sonra 3 basamak olabilir) üyenin vereceği küsurat portföy hesabına virman 
+yapacaklardır. 
+• Yatırım kuruluşu, virman yoluyla küsurat portföy hesabına kıymet gönderen müşterisinin nakit 
+hesabına aktardığı sermaye piyasası aracının değerini transfer edecektir. 
+• Müşterinin hesabına transfer edilecek nakit, sermaye piyasası aracı virmanının üyenin küsurat 
+portföy hesabına geliş saatine göre hesaplanır. 
+• İşlem tutarı, sermaye piyasası aracının nominal değeri ile belirlenen fiyatın çarpımı sonucunda 
+oluşacak tutardır. Transfer edilecek nakit işlem tutarının belirlenmesinde; 
+ 
+Küsurat portföy hesabına seans içinde gelen virmanlarda; 
+ 
+• İlgili sermaye piyasası aracının o seans içinde belirlenmiş (ya da belirlenecek) olan açılış fiyatı, 
+• İlgili sermaye piyasası aracında belirlenmiş bir açılış fiyatı yoksa belirlenmiş en son kapanış fiyatı 
+üzerinden işlem yapılır. 
+ 

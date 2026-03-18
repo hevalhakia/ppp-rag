@@ -1,0 +1,14 @@
+(…) 
+ 
+FixAPI Emir İletimi bağlantısında olduğu gibi gruplama (partitioning) yapısı söz 
+konusu değildir. Bu nedenle tüm gruplarda yer alan enstrümanlar hakkındaki bilgileri 
+içermektedir. 
+ 
+•            FixAPI Drop-Copy:        
+ 
+(…) 
+ 
+FixAPI Drop-Copy: Dört grup (partition) için ayrı ayrı FixAPI oturumu açılması 
+zorunludur. Drop-Copy kullanıcı filtreleme özellliği 27/06/2016 tarihinden itibaren 
+devreye alınmıştır. 
+5.7.3 OUCH

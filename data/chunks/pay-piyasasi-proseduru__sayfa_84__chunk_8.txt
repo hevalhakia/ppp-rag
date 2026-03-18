@@ -1,0 +1,5 @@
+uygulamanın devreye girmesi halinde bu işlem sıralarında da işlemler 20 dakika boyunca 
+ 
+50 EBDKS seans akışları için bkz. Pay Piyasasında Pazarlar ve Seans Saatleri Çizelgeleri [Ek-9]. 
+51 Bu aşamada, .V, .C, .F sıralarında temsilci iş istasyonları, veri yayın ekranları ve ITCH üzerinden veri yayını kapatılacak, yapılacak 
+değişiklikler neticesinde alış ve satış fiyatları uyuşsa dahi .V, .C ve .F sıralarında işlem gerçekleşmez, sıraların açılması ile birlikte veri

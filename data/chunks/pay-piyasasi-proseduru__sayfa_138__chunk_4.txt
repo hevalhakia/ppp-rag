@@ -1,0 +1,45 @@
+Kısa Kod Formatı (II) 
+SERTİFİKA KODU  
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+0 
+1 
+ 
+C 
+- 
+ 
+Yukarıda ABCDE.E’ye ait bir sertifikanın kısa kodu görülmektedir. ABCDE.E’ye ait “A” ve “B” 
+harflerinin devamında 001-999 arası rakamlar yer alır.  
+ 
+Kısa Kod Formatı (III) 
+SERTİFİKA KODU  
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+1 
+X 
+ 
+C 
+- 
+ 
+ABCDE.E’ye ait “A” ve “B” harflerinin devamında 01-99 arası rakamlar yer alır. Sonrasında ise 
+ihraççı kurumu belirten bir harf yer alır.

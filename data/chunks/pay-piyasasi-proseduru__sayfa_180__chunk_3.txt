@@ -1,0 +1,9 @@
+anda başlar. 
+P_ESLESTIRME_B_O 
+Emir derinliği/fiyat derinliğinin açık olduğu Tek Taraflı Çağrının emir eşleştirme aşamasına ilişkin seans 
+durumudur (HE sıraları). 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_ESLESTIRME_I_H 
+Emir derinliği/fiyat derinliğinin gizli olduğu Halka Arz Birincil Piyasasının emir eşleştirme aşamasına 
+ilişkin seans durumudur (HE sıraları). 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz.

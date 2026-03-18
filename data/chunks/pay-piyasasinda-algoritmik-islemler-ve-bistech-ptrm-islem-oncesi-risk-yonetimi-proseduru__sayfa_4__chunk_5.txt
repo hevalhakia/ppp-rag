@@ -1,0 +1,3 @@
+duyuruyla OTR hesaplamasında dikkate 
+alınan emir işlem oranında ve emir işlem 
+oranı eşik değer aşım ücretinde yapılan

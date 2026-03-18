@@ -1,0 +1,6 @@
+olarak atanan üyeler duyurulur. Piyasa yapıcı üye, duyuruda belirtilen günden itibaren ilgili sermaye 
+piyasası aracında/araçlarında piyasa yapıcılık faaliyetine başlar. 
+ 
+Piyasa yapıcı üye, atanmak üzere başvurduğu her bir sermaye piyasası aracı için sadece kotasyon 
+girişinde kullanacağı portföy hesap numarası ile sadece kotasyon girişinde kullanacağı müşteri hesap 
+numarasını/numaralarını başvurusu sırasında, başvuru formu aracılığıyla Borsaya bildirir. Kotasyon

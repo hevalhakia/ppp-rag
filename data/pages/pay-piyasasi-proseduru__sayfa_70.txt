@@ -1,0 +1,57 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 70 ) 
+sermayesi yatırım fonları, bu işlem sıralarında piyasa yapıcı olması hâlinde piyasa yapıcılı olarak 
+sürekli işlem yöntemi ile işlem görür. 
+ 
+ 
+Piyasa Yapıcılığına Atanmada Genel Kurallar 
+Piyasa yapıcılığının uygulandığı sermaye piyasası araçlarında her bir sermaye piyasası aracına birden 
+fazla üye piyasa yapıcı olarak atanabilir. 
+ 
+Piyasa yapıcı olabilecek nitelikteki üyeler, birden fazla sermaye piyasası aracında piyasa yapıcı olarak 
+atanmak amacıyla başvuru yapabilir. Piyasa yapıcı olarak atanılabilecek sermaye piyasası aracı sayısı 
+Genel Müdür tarafından üye bazında sınırlandırılabilir. 
+ 
+Piyasa yapıcılığına atanmak üzere başvuruda bulunacak yetkili üyeler daha önce imzalamamışsa 
+“BİAŞ Pay Piyasası Piyasa Yapıcılık Taahhütnamesi”ni imzalar ve atanmak için başvuruda 
+bulunduğu her bir sermaye piyasası aracı için “Piyasa Yapıcı Atanma Başvuru Formu (başvuru 
+formu)”nu doldurup imzalayarak Borsa’ya iletir.42F43 
+ 
+Piyasa yapıcılığına atanmak üzere başvuruda bulunacak yetkili üyeler, piyasa yapıcılığı için gereken 
+yazılımlarını tamamlamış, piyasa yapıcılığı konusunda BİAŞ tarafından verilen eğitime katılmış, 
+gerektiğinde kotasyon vermek için Borsa terminallerini kullanabilecek, Sisteme giriş 
+yetkilendirmesinde “baş temsilci (şef broker)” olarak tanımlanmış en az bir üye temsilcisine sahip 
+olmalıdır. 
+ 
+Piyasa yapıcı olma temel kriterlerini taşıyan ve gerekliliklerini sağlayan üyelerin bir sermaye piyasası 
+aracında piyasa yapıcı olarak atanma talepleri PPD tarafından aşağıdaki öncelikler çerçevesinde 
+değerlendirilerek Genel Müdür onayına sunulur ve yapılan değerlendirme sonucunda piyasa yapıcı 
+olarak atanan üyeler duyurulur. Piyasa yapıcı üye, duyuruda belirtilen günden itibaren ilgili sermaye 
+piyasası aracında/araçlarında piyasa yapıcılık faaliyetine başlar. 
+ 
+Piyasa yapıcı üye, atanmak üzere başvurduğu her bir sermaye piyasası aracı için sadece kotasyon 
+girişinde kullanacağı portföy hesap numarası ile sadece kotasyon girişinde kullanacağı müşteri hesap 
+numarasını/numaralarını başvurusu sırasında, başvuru formu aracılığıyla Borsaya bildirir. Kotasyon 
+emir girişinde kullanılmak üzere yeni açılacak bu hesap/hesaplar yukarıda belirtilen amaç dışında 
+kullanılamaz. Piyasa yapıcı üye, kotasyon emri girişinde “hesap numarası” alanına sadece bildirmiş 
+olduğu, onaylanmış hesap numaralarından birini girebilir ve bu hesap numarası seans boyunca 
+değiştirilemez. 
+ 
+Başvuru formu ekinde, başvuru sahibi üye ile kotasyon verilmesinde portföy hesabı dışında 
+kullanılacak hesaplar için hesap sahibi müşteri tarafından da imzalanmış ve 
+ 
+• 
+Kotasyon girişine özel açılan hesabın numarası, 
+• 
+Kullanıma konu sermaye piyasası aracının unvanı, 
+• 
+Başlangıçta, kullanıma konu olan miktar, 
+• 
+Varsa söz konusu miktarın kullanım süresi 
+bilgilerinin yer aldığı matbu formun bir örneği yer alır. 
+ 
+43 BİAŞ Pay Piyasası Piyasa Yapıcılık Taahhütnamesi ve Piyasa Yapıcı Atanma Başvuru Formu, sadece üyelerimizin erişimine açık 
+olan Borsamız internet sitesinin “Üye Özel” sayfasının “Pay Piyasası Yazılım ve Dokümanları” başlığı altında 
+(http://www.borsaistanbul.com/uyeozel/SoftwareAndDocuments/pay-piyasalari adresinde) yer almaktadır. 

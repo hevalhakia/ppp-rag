@@ -1,0 +1,9 @@
+Toplam İşlem Sayısı İçerisindeki Hatalı İşlem Düzeltme Oranı 
+Disipline Sevk 
+%10’a kadar (%10 hariç) 
+HAYIR 
+%10 ve üzeri 
+EVET 
+Notlar: 
+• Yukarıdaki tabloda belirtilen “Hatalı İşlem Düzeltme Oranı”; bir üyenin bir takvim ayı süresince Pay Piyasasında düzelttiği işlemlerin toplam 
+adedinin Sistemde aynı ay süresince gerçekleştirdiği tüm işlemlerin toplam adedine bölünmesi suretiyle hesaplanacaktır.

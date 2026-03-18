@@ -1,0 +1,27 @@
+09:55:00 
+(…) 
+ 
+ 
+PAY (5 Kez Tek Fiyat) 
+P_TK_FY2_APY 
+(Tek fiyat emir toplama süresi boyunca bilgi yayını kısıtlanan, açılış seansında piyasa ve piyasadan limite 
+emir kullanılmayan ve açılış seansının emir toplama bölümünün son 5 dakikasında emir iptali, miktar 
+azaltması ve fiyat kötüleştirmesi yapılamayan işlem sıraları için) 
+ 
+EN 
+TR 
+SAAT 
+1 
+PRICE INFORMATION DISSEMINATION 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+BREAK 
+P_ARA 
+07:30:00 
+3 
+OPENING 
+AUCTION 
+ORDER 
+COLLECTION 
+P_ACS_EMR_TP2_PY

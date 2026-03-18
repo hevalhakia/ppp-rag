@@ -1,0 +1,5 @@
+bağlantısıdır. İlgili enstrümana ait gün başındaki referans bilgileri veren “Security Definition” 
+Mesajı, gün içindeki güncellemeler için gönderilen “Security Definition Update” Mesajı, Seans 
+değişikliklerinin takip edildiği “Security Status” Mesajı, fiyat bilgilerini içeren “Price Reference” 
+Mesajı, Sistem üzerindeki seansların bilgilerini içeren “Trading Session List” Mesajı 
+sağlanmaktadır. FixAPI Emir İletimi bağlantısında olduğu gibi gruplama (partitioning) yapısı

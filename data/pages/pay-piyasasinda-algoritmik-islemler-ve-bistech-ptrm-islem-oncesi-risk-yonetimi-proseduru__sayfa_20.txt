@@ -1,0 +1,42 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+20/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.5. 
+Risk Grubunun Bloke Olması 
+Risk grubu manuel veya otomatik olarak bloke olabilir. Bloke olma durumu aşağıdaki 
+durumlarda gerçekleşebilir: 
+• Risk grubu için belirlenen limitlere ulaşılması veya limitlerin aşılması durumunda risk 
+grubu Sistem tarafından otomatik olarak bloke edilir. 
+• Risk grubu üye veya gerekli görülmesi durumunda Borsa kullanıcısı tarafından manuel 
+olarak bloke edilebilir. 
+• Risk grubuna izlenen kullanıcı atanmış olduğu durumda, izlenen kullanıcının Sistemden 
+kopması veya çıkması hâlinde risk grubu otomatik olarak bloke edilir. 
+• Risk grubu için belirlenmiş olan emir iletim hızı limiti aşıldığı durumda Sistem ilgili 
+risk grubunu otomatik olarak bloke eder. 
+• Sıfır olarak belirlenmiş enstrüman tipi ya da enstrüman limitlerinin gün içerisinde 
+sıfırdan farklı bir değere çekilmesi durumunda, tanımlanan değer, tanımlamanın geçerli 
+hale getirildiği andaki mevcut tüketimden küçükse bloke meydana gelir. 
+Yukarıdaki durumlardan herhangi birisinin gerçekleşmesi durumunda risk grubu bloke olur. 
+Bloke olan risk grubuna bağlı kullanıcılar; 
+• Sisteme yeni emir giremezler. 
+• Sistemde bekleyen emirlerini düzeltemezler. 
+• Emir iptali gerçekleştirebilirler. 
+• Sisteme bağlı olmaya devam edebilirler. 
+• Piyasayı izlemeye devam edebilirler. (Yayın alma, emir/işlem takibi vs.) 
+Manuel olarak bloke edilen risk grubunun bloke durumu yine manuel olarak kaldırılabilir. 
+İzlenen kullanıcının Sistemden kopması/çıkması durumunda bloke olan risk grubunun bloke 
+durumu, kullanıcının Sisteme tekrar bağlanması durumunda dâhi devam eder, ortadan kalkmaz. 
+Kullanıcının risk grubunun bloke durumunu manuel olarak kaldırması gerekmektedir. 
+Risk grubunun limit aşımı dolayısı ile bloke olması durumunda, limit tüketiminin azalması 
+(mevcut limit kullanımının tanımlanmış olan limitin altına düşmesi) veya ilgili limitin 
+güncellenmesi (artırılması) durumunda risk grubunun bloke durumu otomatik olarak ortadan 
+kalkar. 
+Emir iletim hızı limiti aşımından dolayı meydana gelen risk grubu bloke durumu manuel olarak 
+kaldırılmalıdır, otomatik olarak ortadan kalkması durumu söz konusu değildir. 
+Bloke durumunun ortadan kaldırılmasına/kalkmasına ilişkin olarak herhangi bir şey 
+yapılmaması durumunda ertesi iş günü başlangıcında bloke durumu otomatik olarak ortadan 
+kalkar. 

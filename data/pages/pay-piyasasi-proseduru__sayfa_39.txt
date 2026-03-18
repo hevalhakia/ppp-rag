@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 39 ) 
+ 
+Borsa merkezinde seansın başlatılamaması veya kesintiye uğrayan seansın tekrar başlatılamayacak 
+olması durumlarında Genel Müdür kararı ile Borsa Olağanüstü Durum Merkezi (ODM) devreye 
+alınabilir. Olağan saatinde başlayamayan veya kesintiye uğrayan seanslar Genel Müdür kararı ile 
+piyasa, pazar, sistem, platform, sermaye piyasası aracı bazında kısmi olarak yeniden başlatılabilir. 
+ 
+Olağan dışı gelişmelerin meydana gelmesi hâlinde, Borsa bünyesinde faaliyette bulunan piyasaların, 
+pazarların, platformların veya sistemlerin beş işlem gününe kadar geçici olarak kapatılmasına 
+Yönetim Kurulu karar verebilir. Yönetim Kurulu bu yetkisini Genel Müdüre devredebilir. Beş işlem 
+gününü aşan durumlarda Yönetim Kurulu karar alır ve onaylanmak üzere Kurula iletir. Borsanın 
+piyasa, pazar, platform veya sistem bazında kapatılma nedenlerine, kapatılma sürelerine ve yeniden 
+açılış tarihlerinin kamuoyuna duyurulmasına ilişkin usul ve esaslar Yönetim Kurulunca belirlenir. 
+ 
+Ayrıca Yönetim Kurulu tarafından belirlenen olağan dışı durumlarda geçerli olmak üzere, seans 
+yapılacak günler ve seans saatleri piyasa, pazar, platform ve sistem bazında Genel Müdür tarafından 
+belirlenebilir ve KAP’ta duyurulur. 
+4.3.2 Bir Sermaye Piyasası Aracına İlişkin Seansın Geçici Olarak Durdurulması 
+Borsa Genel Müdürü, aşağıdaki durumlardan birinin varlığı hâlinde ilgili yatırım aracının ve/veya 
+ilgili yatırım aracına dayalı diğer yatırım araçlarının işlemlerini en fazla bir ay için geçici olarak 
+durdurabilir: 
+ 
+a) Bir sermaye piyasası aracına veya ihraççısına ilişkin olarak bir belirsizlik hâlinin veya 
+yatırımcıların kararlarını etkileyecek önemde bilgiler olduğunun öğrenilmesi ve Genel Müdürün 
+bu belirsizlik hâlinden veya önemli bilgilerden yatırımcıların haberdar edilmesini gerekli 
+görmesi, 
+b) Bir sermaye piyasası aracı için sağlıklı bir piyasa teşekkül etmesini önleyecek şekilde olağan dışı 
+fiyat ve/veya miktarlarda alım satım emirlerinin Sisteme kaydedilmesi, 
+c) Piyasa yapıcılı veya likidite sağlayıcılı olarak işlem gören sermaye piyasası aracında görevli 
+piyasa yapıcı veya likidite sağlayıcı hakkında görevini yapmasını etkileyebilecek önemde bilgiler 
+olduğunun öğrenilmesi ve Genel Müdürün bu bilgilerden yatırımcıların haberdar edilmesini 
+gerekli görmesi, 
+ç) Bir seansın sağlıklı bir biçimde yürütülmesini engelleyen sistemsel, iletişimsel, teknik ve benzeri 
+diğer unsurların ortaya çıkması. 
+ 
+Genel Müdür, işlemlerin yeniden başlamasına aynı seans süresi içinde izin vermiş ve yeterli süre 
+kalmışsa işlemler yeniden başlatılır. Genel Müdür, yukarıda belirtilen yetkilerini görevlendireceği 
+Genel Müdür Yardımcısına veya Genel Müdür Yardımcılarına devredebilir. Bir ayı aşan süreler için 
+Yönetim Kurulu kararı gereklidir. 
+ 
+Bir sermaye piyasası aracına ilişkin işlemlerin geçici olarak durdurulması hâlinde, bu durum KAP’ta 
+gerekçesiyle birlikte duyurulur. Söz konusu sermaye piyasası aracının işlemlerinin yeniden 
+başlatılmasına karar verilmesi durumunda, gereklilik hâlinde baz fiyat Genel Müdür tarafından 
+yeniden belirlenebilir ve bu durum KAP’ta ilan edilir. Genel Müdür daha önce iletilmiş emirleri 
+ve/veya gerçekleşmiş işlemleri kısmen veya tamamen iptal edebilir. 
+ 
+Bir sermaye piyasası aracındaki işlemlerin geçici olarak durdurulduğu süre seans süresini aşmışsa, 
+söz konusu sermaye piyasası aracına ilişkin işlemlerin yeniden başlatılacağı zaman ve gerektiğinde 
+uygulanacak baz fiyat Genel Müdür tarafından belirlenir ve KAP’ta ilan edilir. 

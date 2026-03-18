@@ -1,0 +1,6 @@
+getirilen emirler için yeni emir numarası verilmez. Emirlerin askıya alınması Sistem açısından iptal 
+edilmesi ile eşdeğerdir. Yalnızca bu emirler temsilci bilgisayarında tutulmakta, istenilirse tekrar 
+gönderilebilmektedir. 
+ 
+Üye temsilcisi işlem terminali (TW) kanalıyla askıya alınan ve daha sonra yeniden aktif hâle getirilen 
+emirler yeni bir emir numarası alır ve emir defterinde yeniden sıralanırlar. Bu imkân FixAPI’de

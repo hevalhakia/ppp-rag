@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 310 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:36, Sürüm 3.16 ile yapılan değişiklikler 
+kullanılabilir. Her üyenin iki gruba (Partition) bağlı tüm işlem sıralarına emir iletimi 
+sağlayabilmesi için en az iki OUCH oturumunun kurulması zorunludur. Ouch emir 
+iletim protokolü, 27/06/2016 tarihinde devreye alınmıştır. 
+değildir. Bu emir iletim protokolünde limit emirler ve kotasyon emirleri kullanılabilir.

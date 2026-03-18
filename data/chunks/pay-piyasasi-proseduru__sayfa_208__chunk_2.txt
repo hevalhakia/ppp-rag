@@ -1,0 +1,8 @@
+3. Piyasadan Limite (Gün): Karşı taraftaki sadece en iyi fiyat kademesindeki 
+emirlerle işleme dönüşürler. Karşılanmadan kalan kısım ise gün sonuna kadar geçerli 
+olmak üzere gerçekleşen işlem fiyatı üzerinden pasife yazılır.  
+4. Piyasadan Limite (Tarih): Karşı taraftaki sadece en iyi fiyat kademesindeki 
+emirlerle işleme dönüşürler. Karşılanmadan kalan kısım ise girilen tarih sonuna 
+kadar geçerli olmak üzere gerçekleşen işlem fiyatı üzerinden pasife yazılır. 
+ 
+•

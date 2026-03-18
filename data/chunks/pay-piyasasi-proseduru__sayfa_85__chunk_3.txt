@@ -1,0 +1,6 @@
+bazında, Pazar bazında veya piyasa genelinde devre kesiciyi tetikleyecek fiyat değişim oranlarını, 
+referans olarak kullanılan endeksi ve/veya devre kesiciyi tetikleyecek olan endeks değişim oranlarını 
+resen kaldırabilir veya değiştirebilir. 
+5.3.5 İşlem Öncesi Risk Yönetimi Uygulaması 
+Borsa, piyasa işleyişi üzerinde belirli kullanıcılara (özellikle sponsor olunan kullanıcılara) yönelik 
+olarak risk kontrolü sağlamak amacıyla; işlem yapılabilecek sermaye piyasası araçlarına, iletilen

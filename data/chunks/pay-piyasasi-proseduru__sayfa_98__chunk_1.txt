@@ -1,0 +1,9 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 98 ) 
+BIST 100 Endeksinin gün içerisinde önceki gün kapanış değerine oranla %2 veya üzerinde düşmesi 
+durumunda açığa satış yapılabilen işlem sıralarında yukarı adım kuralı seans sonuna kadar otomatik 
+olarak uygulanır. 
+5.8.3 Açığa Satış Emri Girişi 
+Açığa satış emri girmek isteyen üye, emir giriş penceresinde açığa satış seçeneğini işaretleyerek

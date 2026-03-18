@@ -1,0 +1,5 @@
+piyasa yapıcı üye olmaması ya da yedek piyasa yapıcı üyenin faaliyete başlayamaması gibi 
+durumlarda, düzenlemeler çerçevesinde ilgili sermaye piyasası aracı yapılacak duyuruda belirtilen 
+tarihten itibaren aynı pazarda, alternatif işlem yöntemi olan tek fiyat yöntemi ile işlem görmeye 
+başlar. Bu kapsamda tek fiyat yöntemi uygulanan sermaye piyasası araçlarında bir piyasa yapıcı 
+üyenin faaliyete başlayabileceğinin belirlenmesi hâlinde ilgili sermaye piyasası aracı, duyuruda

@@ -1,0 +1,18 @@
+edecek olan alış kotasyonu fiyatı sapma eşikleri aşağıdaki tabloda yer almaktadır. Hareketli 
+fiyat değişme sınırları hesaplanırken yuvarlama, işlem yapılabilecek fiyat aralığını daraltıcı 
+şekilde içeri doğru yapılır. Buna göre; üst fiyat limiti bulunurken aşağı adıma, alt fiyat limiti 
+bulunurken yukarı adıma yuvarlama yapılır. 
+ 
+Alış Kotasyonu Fiyatı 
+(TL) 
+Alt Fiyat Marjları 
+Üst Fiyat Marjları 
+Sapma Eşikleri 
+0,01 
+0,00 (TL) 
+0,03 (TL) 
+0,02 (TL) 
+0,02 
+0,01 (TL) 
+0,02 (TL) 
+0,01 (TL)

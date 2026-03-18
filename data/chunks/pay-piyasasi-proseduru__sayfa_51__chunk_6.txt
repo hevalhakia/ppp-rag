@@ -1,0 +1,6 @@
+paylar, yeni pay alma hakları ve BYF’ler için aşağıdaki tablolarda belirtilen yeni fiyat seviyeleri ve 
+fiyat adımları uygulanmaya başlanmıştır. 
+Varantlarda, sertifikalarda, emtia sertifikalarında ve Toptan Alış Satış (TAS) işlemlerinde her fiyat 
+seviyesi için fiyat adımı 1 kuruş olarak uygulanmaktadır. 
+ 
+Fiyat adımları baz fiyata bağlı olmaksızın ilgili fiyat seviyesine göre belirlenir. Fiyat adımı

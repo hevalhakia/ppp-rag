@@ -1,0 +1,4 @@
+iptal edilirse bunlar HFT kullanıcısının emir hareketi olarak kabul edilir ve hesaplamaya 
+dahil edilir. 
+• Kısmi görünme koşullu (Iceberg) emirlerde görünür hale gelen her emir yeni bir emir 
+girişi olarak hesaplamaya dahil edilir.

@@ -1,0 +1,2 @@
+terminallerinde her gruba (Partition) ayrı bağlantı yapılmasına gerek yoktur, bir 
+kullanıcı tek bağlantı ile dört gruba da bağlantı sağlayabilir.

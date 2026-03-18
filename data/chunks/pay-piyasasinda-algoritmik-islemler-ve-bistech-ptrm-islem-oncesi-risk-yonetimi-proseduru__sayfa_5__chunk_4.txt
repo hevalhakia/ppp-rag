@@ -1,0 +1,10 @@
+esasları belirlemektir. 
+2.2. 
+Dayanak 
+Bu düzenleme, Borsa İstanbul Anonim Şirketi Pay Piyasası Yönergesi’ne dayanılarak 
+çıkarılmıştır. 
+3. Tanımlar ve Kısaltmalar 
+Bu düzenlemede geçen tanımların ve kısaltmaların anlamları aşağıda yer almaktadır. 
+Algoritmik Emir İletim Sistemleri: Belirlenmiş stratejiler doğrultusunda insan müdahalesi 
+olmadan, bilgisayar yazılımları ile oluşturulan algoritmalar kullanılarak sermaye piyasası 
+araçlarına yönelik alım-satım emirleri üreten sistemlerdir.

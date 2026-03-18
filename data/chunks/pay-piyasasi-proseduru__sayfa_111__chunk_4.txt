@@ -1,0 +1,22 @@
+uzatılıp kısaltılamaz. Emrin fiyatı verilen aralık 
+dâhilinde değiştirilebilir. 
+Hesap Numarası Düzeltilmesi  
+Yok 
+Yok 
+Fiyat Marjı 
+Yok-sabit fiyat 
+İhraçcı tarafından belirlenen alt ve üst fiyat sınırları 
+geçerli 
+Fiyat Adımları 
+Sabit fiyata karşılık gelen fiyat adımı geçerli 
+Sisteme iletilen emrin fiyatına karşılık gelen fiyat 
+adımı geçerli 
+Özel İşlem Bildirimi 
+Yok 
+Yok 
+İşlemlerin KAP’ta ilanı 
+Yok 
+Yok 
+Belli Yatırımcı Grubuna Tahsis 
+Yok 
+Yok

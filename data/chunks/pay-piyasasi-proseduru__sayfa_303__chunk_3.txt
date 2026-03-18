@@ -1,0 +1,9 @@
+(…) 
+ 
+• İade tutarı, iadeye hak kazanılan dönemde kapsam dışı tutulan işlemler düşüldükten 
+sonra kalan işlemlerden alınan borsa payı tutarı üzerinden hesaplanır, ilgili çeyrek 
+dönemin son ayına ilişkin olarak tahakkuk ettirilen (Örneğin ilk olarak Mart ayı için 
+hesaplanacak olan) borsa payından mahsup edilir. 
+ 
+• Gelişim kriterine göre; bir takvim yılının üçer aylık çeyrek dönemleri itibarıyla her 
+üye için yapılacak değerlendirmede, o çeyreğin toplamında bir önceki çeyreğe

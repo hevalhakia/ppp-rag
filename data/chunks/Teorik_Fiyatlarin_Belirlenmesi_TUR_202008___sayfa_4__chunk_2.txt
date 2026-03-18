@@ -1,0 +1,23 @@
+yapılan sermaye artırımlarında sermayenin tescil ve ilanına kadar MKK’da oluşturulan 
+geçici paylar da dahil olmak üzere) pay fiyatı ile çarpılması suretiyle hesaplanır. 
+4.5. Formüllerde Kullanılan Semboller 
+Ft 
+= 
+Payların özsermaye hali sonrasında hesaplanan teorik fiyatı. 
+Fr 
+= 
+Rüçhan hakkının referans fiyatı. 
+Fk 
+= 
+Payların özsermaye hali öncesi son kapanış fiyatı. 
+n1 
+= 
+Bedelsiz pay alma oranı. 
+n2 
+= 
+Rüçhan hakkı kullanma oranı. 
+T 
+= 
+Brüt temettü. 
+R 
+=

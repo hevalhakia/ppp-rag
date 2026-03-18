@@ -1,0 +1,62 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 105 ) 
+İŞLEM MİKTARI 
+4 
+2 
+1 
+5 
+3 
+ 
+Gerçekleşen İşlemler: 
+MKK Sicil No (Alıcı) 
+İşlem Fiyatı 
+İşlem Miktarı 
+C 
+5,00 
+1 
+B 
+5,00 
+2 
+E 
+5,00 
+3 
+A 
+5,00 
+4 
+D 
+5,00 
+5 
+Toplam 
+15 
+ 
+ 
+Örnek 3:  
+Satılacak miktar  
+= 20 lot  
+Gelen toplam talep  = 26 lot 
+Fiyat 
+ 
+ 
+= 5,00 TL 
+Emir Sıra Numarası 
+(1) 
+(2) 
+(3) 
+(4) 
+(5) 
+Yatırımcı MKK Sicil Numarası 
+A 
+B 
+C 
+D 
+E 
+Lot Miktarı 
+6 
+4 
+2 
+6 
+8 
+ 
+Birinci Tur Sonunda Kalan

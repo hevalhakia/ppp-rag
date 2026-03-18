@@ -1,0 +1,47 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 140 ) 
+• Dayanağı birden fazla paydan, bir sepetten oluşan sertifikalarda söz konusu paylardan herhangi 
+birisinin sırası kapatıldığında sepet sertifika sırası da işleme kapatılır. 
+• Dayanağı endeks olan sertifikalarda endekse dâhil pay sıralarından işleme kapatılanlar olsa dahi 
+sertifika sırası işleme kapatılmaz. Endeks hesaplanmaya devam ettiği sürece sertifika sırası da 
+açık kalır. Ancak endeks hesaplamasında bir kesinti yaşanması durumunda sıra işleme 
+kapatılabilir. 
+• Yaşanan bir aksaklık neticesinde ya da yatırımcı çıkarlarının korunmasına yönelik olarak piyasa 
+yapıcı Borsa Genel Müdürlüğünden ilgili olduğu sertifika sıralarının geçici olarak işleme 
+kapatılmasını talep edebilir. Söz konusu talep Borsa Genel Müdürlüğünce değerlendirilir. 
+• Piyasa yapıcının faaliyetlerinin Kurul onayıyla geçici ya da sürekli olarak durdurulması ya da 
+piyasa yapıcı olmaya ilişkin şartları yitirdiğinin Kurulca tespiti veya Kurul tarafından 
+onaylanacak haklı gerekçeler nedeniyle piyasa yapıcısında değişiklik olması durumlarında Kurul 
+tarafından yeni bir piyasa yapıcısı atanıncaya kadar ilgili sertifikaların işlem sırası geçici olarak 
+durdurulur. İşlem sırası durdurulduktan sonra Tebliğde belirtilen süre içerisinde yeni bir piyasa 
+yapıcısı belirlenemezse (Kurul tarafından yeni piyasa yapıcısı atanmasına ilişkin yeni bir karar 
+alınmadığı sürece), sertifikanın işlem sırası vade sonuna kadar kapalı kalır. 
+• Sertifika ihraççısının herhangi bir sertifikada yükümlülüklerini yerine getirememesi, ihraççı ile 
+ilgili iflas, konkordato talebinde bulunulması durumunda, ihraççının tüm sertifikaları işleme 
+kapatılır. 
+• İhraççı tarafından izahname ve/veya sirkülerde belirtilmesi kaydıyla dayanak varlığın işlem 
+gördüğü piyasaların kapalı olması veya ihraççı kuruluşun faaliyetlerini sürdürdüğü ülkelerde 
+resmî tatil olması durumunda kotasyon verilmez ya da söz konusu sermaye piyasası araçlarının 
+Borsadaki işlem sıraları geçici olarak kapatılır. Söz konusu uygulama varantlar için de geçerlidir. 
+13) Kredili Alım 
+Sertifikalar kredili alım ve açığa satış işlemlerine konu edilemezler. 
+14) Teminat 
+Borsa Yönetim Kurulunun 23/11/2017 tarihli, 2017/39 sayılı kararı ve Sermaye Piyasası Kurulunun 
+26/01/2018 tarihli onayı doğrultusunda varant ve sertifika ihraçlarında ihraççıların  maktu teminat 
+yatırma zorunluluğu yürürlükten kaldırılmıştır.69F70 
+15) Bültenler 
+Sertifikalara ilişkin bilgiler, Günlük Bültende yayımlanır. PPD sertifika ve varantların Günlük 
+Bültende gösteriminde KAP’ta önceden duyurmak kaydıyla değişiklik yapabilir. 
+16) Diğer Konular 
+Bu düzenlemede değinilmeyen ya da aksi belirtilmeyen işlem kuralları ve diğer konularda 
+varantlara ilişkin Pay Piyasası düzenlemeleri kıyasen uygulanır. 
+ 
+Sertifika ihraç sirkülerinde ve izahnamade yer alan ve hakkında açık bir düzenleme bulunmayan 
+hususlar, Pay Piyasası ve Kotasyon Direktörlüğü’nün ilgili konulardaki düzenlemelerine aykırı 
+olmamak kaydıyla uygulanabilir. 
+ 
+70 Daha önceki uygulamada varant ve sertifikalarda piyasa yapıcısı olacak üyeler, piyasa yapıcılığını üstlendikleri her bir ihraççı 
+adına bir sefere mahsus 500.000 TL tutarında Sertifika Piyasa Yapıcılığı Teminatı adı altında maktu bir teminat yatırmak durumunda 
+idi. 

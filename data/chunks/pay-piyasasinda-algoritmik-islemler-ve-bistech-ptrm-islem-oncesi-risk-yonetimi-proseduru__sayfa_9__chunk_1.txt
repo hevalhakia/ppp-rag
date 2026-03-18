@@ -1,0 +1,11 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+9/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.1. 
+Emir Girişinde Hesap Doğrulama 
+Emir girişi/özel işlem bildirimi/piyasa yapıcı kotasyon girişi sırasında hesaplarla ilgili olarak 
+girilmesi gereken zorunlu alanların kontrolü ile birlikte girilen hesap alanlarının, Takasbank

@@ -1,0 +1,24 @@
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri)  
+… 
+2.2.1 Risk Limitleri 
+… 
+Emir sisteme kabul edildikten sonra risk 
+grubuna dâhil edilmiş kullanıcıların gün 
+başından itibaren gerçekleştirdikleri işlemleri 
+ve emir defterinde bulunan emirleri dikkate 
+alınarak kullanılan risk hesaplama yöntemine 
+göre dokuz farklı risk hesaplaması yapılır. 
+ 
+Hesaplanan 
+risklerin 
+aşağıda 
+belirtilen 
+limitler ile karşılaştırılmasıyla pozisyon risk 
+limiti kontrolleri yapılır: 
+A: 
+Açık Alış Emirleri  
+ 
+B:

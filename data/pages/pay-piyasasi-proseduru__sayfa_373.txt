@@ -1,0 +1,87 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 373 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+BİAŞ Yönetmeliğinin 33/1-(b) maddesi uyarınca işlem yapma yetkisi verilenlerden 
+en az biri tarafından alım satım sistemine iletilen hatalı emir veya emirler sonucunda 
+varant sıralarında gerçekleşen işlemler için iletilen iptal talepleri aşağıda yer alan 
+kriterler çerçevesinde PPD tarafından değerlendirilir. 
+ 
+ 
+ 
+ 
+ 
+Hatalı İşlem İptal Başvuru Süresi: İptali talep edilen işlem veya işlemlerin 
+gerçekleşme anından itibaren 30 dakika içerisinde hatalı işlem iptal başvurusu 
+yapılabilir. Seansın bitimine kalan sürenin 30 dakikadan az olduğu durumlarda iptali 
+talep edilen işlem veya işlemlerin gerçekleşme anından itibaren 10 dakika içerisinde 
+hatalı işlem iptal başvurusu yapılabilir. Seans tamamlandıktan sonra işlem iptali 
+yapılmaması esastır. Seansın bitimine kalan sürenin 30 dakikadan az olduğu ve bu 
+sürenin iptal talebinin sağlıklı bir şekilde değerlendirilebilmesi için yeterli olmadığı 
+durumlarda iptal talebi PPD tarafından reddedilebilir. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Hatalı İşlem İptal Talebinin Kabul Edileceği Fiyat Seviyeleri: İşlem iptal talebinin 
+değerlendirmeye alınması için işlem fiyatının referans fiyata göre minimum 
+uzaklıkları aşağıdaki gibi belirlenmiştir. Tabloda belirtilen oranlarla referans fiyat 
+üzerinden hesaplanacak fiyat aralıkları dışında kalan fiyatlardan gerçekleşmiş 
+işlemler, hatalı işlem iptali talebine konu olabilir. 
+ 
+ 
+Referans Fiyat (TL) 
+Sapma 
+13) Maddi Hata Nedeniyle İşlem İptali 
+BİAŞ Yönetmeliğinin 33/1-(b) maddesi uyarınca işlem yapma yetkisi verilenlerden 
+en az biri tarafından alım satım sistemine iletilen hatalı emir veya emirler sonucunda 
+varant sıralarında gerçekleşen işlemler için iletilen iptal talepleri aşağıda yer alan 
+kurallar çerçevesinde PPD tarafından değerlendirilir.  
+ 
+a) İptali talep edilen işlemlerin iptale konu olabilmeleri için aşağıda belirtilen 
+tüm kriterleri talep esnasında sağlamaları gerekir. 
+ 
+ 
+i. 
+Hatalı İşlem İptal Başvuru Süresi: İptali talep edilen işlem veya işlemlerin 
+gerçekleşme anından itibaren 30 dakika içerisinde hatalı işlem iptal 
+başvurusu yapılabilir. Seansın bitimine kalan sürenin 30 dakikadan az olduğu 
+durumlarda iptali talep edilen işlem veya işlemlerin gerçekleşme anından 
+itibaren 10 dakika içerisinde hatalı işlem iptal başvurusu yapılabilir. Seansın 
+bitimine kalan sürenin 30 dakikadan az olduğu veya seans bitimine kalan 
+sürenin iptal talebinin sağlıklı bir şekilde değerlendirilebilmesi için yeterli 
+olmadığı durumlarda iptal talebi PPD tarafından reddedilebilir. Seans 
+tamamlandıktan sonra işlem iptali başvurusu yapılamaz. 
+ 
+ 
+ii. 
+Hatalı İşlem İptal Talebi Başvurusunda Gerekli Bilgiler: Hatalı 
+işleme/işlemlere ilişkin olarak işlem sırası ve hesap numarası bilgilerinin 
+başvuru süresi içerisinde bildirilmesi gereklidir. İptale konu emir 
+numarası ve ilgili emre bağlı olarak gerçekleşen hatalı işlemlerin işlem 
+numaraları ile fiyat ve miktar bilgilerinin ise başvuruyla birlikte veya 
+başvuruyu takiben ivedilikle iletilmesi gerekir. 
+ 
+iii. 
+Hatalı İşlem İptal Talebinin Kabul Edileceği Fiyat Seviyeleri: İşlem iptal 
+talebinin değerlendirmeye alınması için işlem fiyatının referans fiyata göre 
+minimum uzaklıkları aşağıdaki gibi belirlenmiştir. Tabloda belirtilen 
+oranlarla referans fiyat üzerinden hesaplanacak fiyat aralıkları dışında kalan 
+fiyatlardan gerçekleşmiş işlemler, hatalı işlem iptali talebine konu olabilir. 
+ 
+ 
+Referans Fiyat  
+(TL) 
+Sapma 

@@ -1,0 +1,105 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 217 / 375 
+ 
+• Kısmi görünme koşullu emirler OUCH kullancıları tarafından iletilemez. 
+ 
+Örnek 1: Pasifte Bekleyen Kısmi Görünme Koşullu Emirler 
+ 
+Bir payda girilmiş olan emirler sonrasında bekleyen emirlerin durumu şu şekildedir: 
+ 
+(İlk sırada bekleyen emir 100 lotluk kısmi görünme koşullu emir olup bu emrin 20 lotu 
+görünecek şekilde sisteme gönderilmiştir.) 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli 
+Miktar 
+80 
+20 
+10,50 11,00 
+10 
+ 
+ 
+10 
+10,50 11,10 
+10 
+ 
+ 
+10 
+10,50 
+ 
+ 
+ 
+ 
+Sıraya 10,50 TL fiyatından 30 lot satış emri geldiğinde, alış tarafında 10,50 TL fiyatında 
+bekleyen Kısmi Görünme Koşullu emrin görünen 20 lotluk kısmı ve 10,50 TL fiyatında 
+bekleyen diğer 10 lotluk emir işleme dönüşürler. 
+ 
+Kısmi görünümlü emrin gizli olan 80 lotundan 20 lotluk kısmı yeni bir emir gibi açığa çıkarak 
+fiyat zaman önceliğine göre 10,50 TL fiyatından emir defterinde beklemeye başlar. Emir 
+defterinin yeni görünümü aşağıdaki gibi olur: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli 
+Miktar 
+ 
+10 
+10,50 11,00 
+10 
+ 
+60 
+20 
+10,50 11,10 
+10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Örnek 2: Aktif Olarak Girilen Kısmi Görünme Koşullu Emirler 
+ 
+Bir payda girilmiş olan emirler şu şekildedir: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli  
+Miktar 
+ 
+20 
+10,50 11,00 
+10 
+ 
+ 
+20 
+10,50 11,10 
+10 
+ 
+ 
+20 
+10,50 
+ 
+ 
+ 
+ 
+10 
+10,40 
+ 
+ 
+ 
+ 

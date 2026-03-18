@@ -1,0 +1,8 @@
+Yatırım Kuruluşu Varantı (Varant) 
+Elinde bulunduran kişiye, dayanak varlığı ya da göstergeyi önceden belirlenen bir fiyattan belirli bir 
+tarihte veya belirli bir tarihe kadar alma veya satma hakkı veren ve bu hakkın kaydi teslimat ya da 
+nakit uzlaşı ile kullanıldığı menkul kıymetleştirilmiş opsiyon niteliğindeki sermaye piyasası aracını 
+ifade eder. 
+ 
+Varant satın alan yatırımcı ödediği bedel karşılığında bir dayanak varlığı değil, o dayanak varlığı 
+alma ya da satma hakkını satın alır.

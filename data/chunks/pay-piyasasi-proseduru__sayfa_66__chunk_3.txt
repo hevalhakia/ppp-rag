@@ -1,0 +1,13 @@
+bekleyen üyedir. 
+ 
+ 
+ 
+Kotasyon 
+Piyasa yapıcı üye tarafından iletilen tek/çift taraflı (alış ve/veya satış emri şeklindeki) fiyat ve miktar 
+bildirimidir. 
+ 
+Minimum Kotasyon Yayılma Aralığı 
+Bir sermaye piyasası aracındaki alış ve satış kotasyon fiyatları arasında olabilecek minimum farktır. 
+ 
+Maksimum Kotasyon Yayılma Aralığı 
+Bir sermaye piyasası aracındaki alış ve satış kotasyon fiyatları arasında olabilecek maksimum farktır.

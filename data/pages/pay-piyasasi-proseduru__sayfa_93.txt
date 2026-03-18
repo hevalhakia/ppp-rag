@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 93 ) 
+ 
+Kalanı İptal Et (KİE) 
+Fiyat ve miktar belirtilerek girilen ve emrin girildiği anda karşılanmayan bölümünün otomatik olarak 
+iptal edildiği emir türüdür. 
+ 
+ 
+İptale Kadar Geçerli (İKG) 
+Borsa Birincil Piyasada Değişken ve Sabit Fiyatla Talep Toplama yöntemlerinde halka arz süresinin 
+sonuna kadar geçerli emir girişi mümkündür. Bu geçerlilik türü, talep toplama yöntemiyle halka 
+arzların gerçekleştirildiği birincil piyasada (.HE sıralarında) kullanılacaktır. 
+ 
+ 
+Tarihli 
+Fiyat adımı ve fiyat değişme sınırları çerçevesinde geçerli olacakları son tarih belirtilerek Sisteme 
+girilen, işlem görene veya iptal edilene kadar Sistemde geçerliliğini koruyan emirlerdir. Tarihli girilen 
+emirlerin geçerli olabileceği azami süre Yönetim Kurulu tarafından belirlenir. Tarihli girilen emirler 
+BISTECH Sisteminin başlangıç aşamasında devreye alınmamıştır. Devreye alınma zamanı ayrıca 
+duyurulacaktır. 
+ 
+BISTECH Sisteminde bir emrin süresinin değiştirilmesine izin verilmektedir. Bir emrin süresi 
+uzatıldığında bahse konu emir önceliğini kaybetmekte, süresi kısaltıldığında ise önceliğini 
+korumaktadır. 
+ 
+Gerçekleşmeyip süresi dolan emirler Sistem tarafından iptal edilir. Bunun yanı sıra emrin fiyatı 
+belirlenen zaman içinde marj dışına çıktığında veya fiyat adımlarına uymadığında da ilgili emir iptal 
+edilir. Ayrıca ilgili payın baz fiyatında sermaye artırımı ve/veya diğer nedenlerle bir değişme 
+olmuşsa, emrin sahibi olan üyenin kodu değişmişse bütün tarihli ve süreli emirler iptal edilir. 
+ 
+Geçici Kapatılan Üyelere Ait Tarihli Girilen Emirler 
+PP’de işlem yapma yetkileri geçici olarak kaldırılan veya kapatılan üyelere ait tarihli girilen emirler, 
+Borsa tarafından başka bir uyarıya gerek duymaksızın silinir. 
+ 
+ 
+Emirlerin Askıya Alınabilmesi 
+Üye temsilcisi emirlerini kendi isteği ile askıya alıp gün içerisinde istediği zaman tekrar aktif hâle 
+getirebilecektir. Ayrıca gerekli tanımlamanın yapılması durumunda bağlantının kopması gibi belirli 
+durumlarda, emirler Sistem tarafından otomatik olarak askıya alınabilecektir. Sistem tarafından 
+askıya alınan ve daha sonra üye temsilcisi işlem terminali (TW) kullanılarak yeniden aktif hâle 
+getirilen emirler için yeni emir numarası verilmez. Emirlerin askıya alınması Sistem açısından iptal 
+edilmesi ile eşdeğerdir. Yalnızca bu emirler temsilci bilgisayarında tutulmakta, istenilirse tekrar 
+gönderilebilmektedir. 
+ 
+Üye temsilcisi işlem terminali (TW) kanalıyla askıya alınan ve daha sonra yeniden aktif hâle getirilen 
+emirler yeni bir emir numarası alır ve emir defterinde yeniden sıralanırlar. Bu imkân FixAPI’de 
+mevcut olmayıp yalnızca temsilci iş istasyonlarında kullanılabilecektir. 
+5.6.6 Emirlerde Müşteri/Portföy/Fon Ayrımı 
+Borsa emirlerinin Sisteme “portföy”, “müşteri”, “fon” ayrımı gözetilerek girilmesi ve bu konuya 
+gerekli özenin gösterilmesi gerekmektedir. Klavye ile emir girişlerinde “portföy”, “müşteri” ve “fon” 

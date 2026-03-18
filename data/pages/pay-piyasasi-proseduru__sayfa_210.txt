@@ -1,0 +1,146 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 210 / 375 
+ 
+4- Dengeleyici (Imbalance/IMB) Emirler 
+Açılış ve kapanış seansları da dâhil olmak üzere tek fiyat yöntemi uygulanan seans 
+bölümlerinde, fiyat belirleme sürecinde hesaba katılmayan ancak belirlenen eşleşme fiyatı 
+seviyesindeki karşılanmadan kalan emirler ile işlem yapmak üzere girilen emirlerdir. 
+Eşleşmeden kalan dengeleyici emirler iptal edilirler. 
+ 
+4.1 Dengeleyici Emirlere İlişkin Örnek 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar Miktar Taraf 
+20 
+20 
+20,50 
+10 
+105 
+ 
+20 
+85 
+Satış 
+20 
+--- 
+20,40 
+10 
+95 
+ 
+20 
+75 
+Satış 
+50 
+30 
+20,30 
+15 
+85 
+ 
+50 
+35 
+Satış 
+65 
+15 
+20,20 
+15 
+70 
+ 
+65 
+5 
+Satış 
+70 
+5 
+20,10 
+5 
+55 
+ 
+55 
+15 
+Alış 
+90 
+20 
+20,00 
+20 
+50 
+ 
+50 
+40 
+Alış 
+105 
+15 
+19,90 
+30 
+30 
+ 
+30 
+75 
+Alış 
+115 
+10 
+19,80 
+ 
+ 
+ 
+ 
+115 
+Alış 
+120 
+5 
+19,70 
+ 
+ 
+ 
+ 
+120 
+Alış 
+ 
+50 
+IMB 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Yukarıdaki örnekte eşleştirme fiyat seviyesinde eşleşmeden kalan 5 lotluk satış emri 50 lotluk 
+dengeleyici (IMB) emirler ile eşleşir ve eşleşmeden kalan 45 lotluk dengeleyici emir ise iptal 
+edilir. 
+ 
+5- Koşullu emirler 
+Girilen emrin aktif hâle gelmesi veya işleme dönüşebilmesi için bazı koşulların 
+tanımlanabildiği emirlerdir. Yeni sistemin ilk etabında kullanılmayacak olan koşullu emirler 
+dört şekilde verilebilir: 
+ 
+5.1 Miktar Koşullu Emirler 
+Emrin içerdiği miktarın tamamı belirtilen fiyat seviyesinde karşılanmıyorsa işlem görmeyen 
+emirlerdir. Ancak emrin içerdiği miktarın tamamının karşılanması hâlinde işleme tabi olurlar 
+(BISTECH Sistemine geçişte devreye alınmamıştır, devreye alınma tarihi ayrıca 
+duyurulacaktır). 
+ 
+5.1.1 
+Hepsi ya da Hiçbiri (All or None) 
+• 
+Girilen emir miktarının tamamının tek seferde karşılanması esastır. 
+• 
+Emrin kısmen gerçekleşmesi söz konusu değildir. 
+• 
+Emrin tamamının tek seferde karşılanmadığı durumda emir pasife yazılır. 

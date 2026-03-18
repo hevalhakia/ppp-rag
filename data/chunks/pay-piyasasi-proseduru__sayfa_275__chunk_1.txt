@@ -1,0 +1,19 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 275 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:27, Sürüm 3.7 ile yapılan değişiklikler 
+Tablo-6: BISTECH Sisteminde Geçerli Özellik Kodları 
+(…) 
+ 
+Tablo-6: BISTECH Sisteminde Geçerli Özellik Kodları 
+(…) 
+.S1 
+Emtia sertifikası (EMS) 
+.BS1 Emtia sertifikalarında sürekli işlem yöntemi ile yapılan halka arzlar 
+.HS1 Emtia sertifikalarında talep toplama yöntemleri kullanılarak yapılan 
+halka arzlar

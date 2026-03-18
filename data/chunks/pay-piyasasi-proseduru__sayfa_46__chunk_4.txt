@@ -1,0 +1,7 @@
+küsurat virmanı gerçekleştirilemez. 
+• Fiyatı serbest bırakılan sermaye piyasası araçlarında fiyat tescili gerçekleşmeden küsurat virmanı 
+gerçekleştirilemez. 
+ 
+Bu uygulama, yukarıda yer alan ayrıntılardan da anlaşılacağı üzere “Borsa Dışı Lot Altı İşlemleri”26F27 
+kapsamında yetkili Borsa üyelerince gerçekleştirilen işlemlerden bağımsızdır. Dolayısıyla 
+üyelerimizin müşteri hesaplarında bulunan küsurat (lottan küçük) miktarların nakte dönüştürülmesi

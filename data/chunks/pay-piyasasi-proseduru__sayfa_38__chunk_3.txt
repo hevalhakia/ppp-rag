@@ -1,0 +1,7 @@
+farklı çizelge kullanılmaktadır. Söz konusu çizelgeler, düzenleme sonundaki ekler bölümünde yer 
+almaktadır. 
+ 
+1) Pazarlar ve Seans Saatleri Çizelgesi: Pazar bazında seansın aşamalarını, her bir aşamanın 
+başlangıç ve bitiş zamanlarını gösterir [Ek-9]. 
+2) Seans Akış Çizelgeleri: Yatırım araçları, işlem yöntemleri ve özellikli işlemler bazında 
+seansın akışına ilişkin detaylı zaman çizelgeleridir [Ek-10].

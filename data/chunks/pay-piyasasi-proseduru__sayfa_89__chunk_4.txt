@@ -1,0 +1,6 @@
+(Kesir) sırasında gerçekleşen 0,3 adetlik bir işlem ABCDE.E sırasında gerçekleşen son işlemin 
+fiyatını alacaktır. Devreye alınma zamanı ayrıca duyurulacaktır. 
+5.4.10 Açığa Satış Emirleri 
+Açığa satış emirleri, SPK ve Borsa düzenlemeleri uyarınca yapılan açığa satış işlemlerine ilişkin 
+emirlerdir. Bu emirlerde SPK ve Borsa düzenlemeleri ile belirlenen fiyat sınırlamalarına uyulur. 
+5.5 EMİRLERDE DEĞİŞTİRME ve İPTAL

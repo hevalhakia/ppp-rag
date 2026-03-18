@@ -1,0 +1,4 @@
+adresinde) yer almaktadır. 
+46 LSM, Likidite Sağlayıcı Müşteri hesabı; LSP ise Likidite Sağlayıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır. 
+47 Likidite Sağlayıcılık Amaçlı Menkul Kıymet Kullanım Bilgi Formu ve Likidite Sağlayıcılık İşlemlerini KAP’ta Açıklama Formatı,

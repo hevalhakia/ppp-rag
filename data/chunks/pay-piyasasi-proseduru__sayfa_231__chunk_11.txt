@@ -1,0 +1,4 @@
+oranın aşılmasına neden olan emir girme/düzeltme/iptal operasyonlarının her birinden 0,50 TL maktu ücret alınmaktadır.  
+• Hesaplamalar günlük bazda yapılır, ücretler ise aylık bazda Borsa payları ile birlikte tahakkuk ettirilir. 
+• Bu kullanıcılar için Borsa payı ücretlerinde herhangi bir değişiklik söz konusu değildir. 
+• OTR hesaplaması kullanıcı bazında yapılır. Bir üyeye ait birden fazla bu tip kullanıcı olması durumunda bu kullanıcılara ait detaylar üye

@@ -1,0 +1,9 @@
+ESASLAR 
+... 
+Varant Piyasa Yapıcılığı Genel Kuralları 
+... 
+• 
+Varantlar seansın açılış ve kapanış bölümlerinde işlem görmez. 
+• 
+Piyasa yapıcı üyenin FixAPI ile OUCH kullanıcıları ve baş temsilcileri 
+kotasyon girişi/değişikliği yapabilir.

@@ -1,0 +1,7 @@
+• 
+İşlem görecek yeni pay alma haklarında ilk gün sonuna kadar (ilk işlem günü dâhil) baz fiyat 
+uygulanmayacak ve işlem gördüğü ilk günün kapanış fiyatı ertesi günün baz fiyatını 
+oluşturacaktır. 
+Ayrıca, bir önceki günden baz fiyata sahip bir payda gün içerisinde herhangi bir işlem 
+gerçekleşmemişse bu baz fiyat, yine ertesi günün baz fiyatı olacaktır. Varant ve sertifika sıralarında 
+baz fiyat uygulaması bulunmamaktadır.

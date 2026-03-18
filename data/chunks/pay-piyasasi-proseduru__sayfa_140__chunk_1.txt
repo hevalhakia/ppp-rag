@@ -1,0 +1,8 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 140 ) 
+• Dayanağı birden fazla paydan, bir sepetten oluşan sertifikalarda söz konusu paylardan herhangi 
+birisinin sırası kapatıldığında sepet sertifika sırası da işleme kapatılır. 
+• Dayanağı endeks olan sertifikalarda endekse dâhil pay sıralarından işleme kapatılanlar olsa dahi 
+sertifika sırası işleme kapatılmaz. Endeks hesaplanmaya devam ettiği sürece sertifika sırası da

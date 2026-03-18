@@ -1,0 +1,5 @@
+Bunun sonucunda gerek piyasa işleyişine gerekse piyasa kurallarına ilişkin yeni uygulamalar 
+getirilmekle beraber BISTECH sistemi öncesindeki uygulamaların bir kısmına son verilmiştir. 
+ 
+62 PYM, Piyasa Yapıcı Müşteri hesabı; PYP ise Piyasa Yapıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır.

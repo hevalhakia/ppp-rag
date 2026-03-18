@@ -1,0 +1,28 @@
+(Series for which equilibrium price is disseminated) 
+  
+EN– only for information 
+TR 
+SAAT 
+1 
+TEMPORARILY HALT_ 
+MWCB 
+P_GECICI_DURDUR_EBDK 
+ 
+00:00:00 
+2 
+CALL AUCTION (Order 
+Collection)_MWCB 
+P_TF_EMIR_TPL_EBDK 
+00:20:00 
+3 
+trading continues in its regular 
+course 
+Seans kaldığı yerden devam 
+eder 
+00:30:00 
+ 
+ 
+TF ile işlem gören sıralar 
+(Denge bilgisi yayımlanmayan sıralar) 
+SI ile işlem gören  “.E”, “.F1”, “F2”, “.G” , “S1” sıraları 
+(Denge bilgisi yayımlanmayan sıralar)

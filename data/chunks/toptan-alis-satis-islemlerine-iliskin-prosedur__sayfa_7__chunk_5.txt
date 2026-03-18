@@ -1,0 +1,15 @@
+olup, Alıcı ve Satıcı taraflar söz konusu takas işleminde 
+Borsa’nın, Takasbank’ın ve MKK’nın herhangi bir sorumluluğu 
+bulunmadığını kabul ve beyan etmektedirler. 
+İşleme ilişkin olarak 
+[  ] Alıcı/Satıcı taraflarla aracılık sözleşmesi imzalanmıştır  
+[  ] Alım/Satım emirleri alınmıştır 
+(*) Birden fazla alıcı ve/veya satıcı üye olması durumunda her yatırımcı için alıcı üye/yatırım kuruluşu ayrı olarak belirtilmelidir. 
+ 
+ 
+Alıcı(*) 
+Satıcı(*) 
+Yatırım Kuruluşu Kodu  
+ 
+ 
+Temsilci

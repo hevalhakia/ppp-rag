@@ -1,0 +1,10 @@
+fiyat ve marjlar, ilgili seansın hem açılış sürecinde hem de bu süreci takip 
+eden tek fiyat sürecinde geçerlidir. 
+• Kapanışta fiyat marjı, gün içinde seansın tek fiyat bölümlerinde belirlenen 
+en son fiyat esas alınarak ±%3 olarak hesaplanır. Seansın tek fiyat 
+bölümlerinde hiç işlem olmaması hâlinde fiyat belirlenememiş olacağından 
+kapanışta ilgili payın sırasındaki marj, seansın tümünde geçerli olan günlük 
+marj olacaktır.35F36 
+Gerçekleşen 
+İşlemler ve İşlem 
+Defterleri

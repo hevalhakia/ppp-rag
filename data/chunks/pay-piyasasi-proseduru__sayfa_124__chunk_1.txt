@@ -1,0 +1,31 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 124 ) 
+YERİ 
+ALAN ADI 
+KARAKTER 
+SAYISI 
+AÇIKLAMA 
+20-22 
+İHRAÇCI 
+KURULUŞ 
+3 
+İhraçcı kuruluş. 
+23-29 
+DÖNÜŞÜM 
+ORANI 
+7 
+Dönüşüm oranı. 1 adet pay almak ya da satmak için ihtiyaç 
+duyulan varant sayısını verir (yukarıda 1 pay için 50 adet varant 
+olmalı). 
+30-32 
+REF 
+3 
+Referans alanı (kullanımı zorunlu değildir) 
+ 
+Örnek: 
+- ABCDE.E’ye ait, 
+- Alım hakkı veren, 
+- 30 Aralık 2015 tarihli, 
+- 30 TL işleme koyma fiyatlı,

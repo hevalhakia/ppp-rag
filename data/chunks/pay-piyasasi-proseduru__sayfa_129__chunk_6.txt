@@ -1,0 +1,5 @@
+bir gün olarak belirlenebilir. 
+ 
+69 Alım Hakkı Veren (call tipi) Varantlarda. İşleme koyma fiyatının/seviyesinin dayanak varlık fiyatından/seviyesinden düşük 
+olması dumu “Kârda”, yüksek olması durumu “Zararda”, eşit olması durumu ise “Başabaşta” olarak adlandırılmaktadır. 
+Satım Hakkı Veren (put tipi) Varantlarda. İşleme koyma fiyatının/seviyesinin dayanak varlık fiyatından/seviyesinden yüksek olması

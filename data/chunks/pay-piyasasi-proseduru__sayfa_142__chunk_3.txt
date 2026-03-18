@@ -1,0 +1,8 @@
+Baz/Referans Fiyat 
+Sertifikaların halka arz (nitelikli yatırımcıya ihraç) fiyatı Borsada ilk işlem gününde referans fiyat 
+olarak alınır. Sonraki günlerde baz fiyat hesaplanmaz ve Borsa tarafından referans fiyat ilan 
+edilmez. 
+Sertifikalarının referans değer olacak olan işlem fiyatları günlük olarak seans başlangıcı öncesinde 
+KAP’ta ihraççı Varlık Kiralama Şirketi (VKŞ) tarafından ilan edilir. 
+Fiyat Marjı 
+Sahipliğe dayali kira sertifikalarında serbest fiyat marjı uygulanır.

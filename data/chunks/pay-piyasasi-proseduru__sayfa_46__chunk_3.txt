@@ -1,0 +1,6 @@
+• Üyenin küsurat portföy hesabına sadece E özellik kodlu sermaye piyasası araçlarının virmanı 
+yapılabilir. 
+• Bu kapsamda yapılacak lottan daha küçük miktarlı küsurat sermaye piyasası aracı virmanları 
+üyenin alıcı taraf olacağı şekilde, sadece tek yönlü olarak yapılabilir. 
+• Sırası geçici ya da sürekli kapalı olan sermaye piyasası araçlarında kapalılık süresi boyunca 
+küsurat virmanı gerçekleştirilemez.

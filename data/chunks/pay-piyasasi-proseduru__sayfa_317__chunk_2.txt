@@ -1,0 +1,56 @@
+EK: 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+ 
+(2) Piyasa, piyasadan limite ve dengeleyici emirler yalnızca açığa satışa izin verilen 
+seans bölümlerinde “açığa satış” olarak girilebilir. 
+ 
+EK: 19 – SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+ 
+ 
+EK: 19 – SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+Seansın Bölümü 
+Emir Tipleri 
+A 
+B 
+C 
+D 
+E 
+F 
+G 
+H 
+I 
+J 
+K 
+L 
+M 
+N 
+O 
+P 
+(…) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+P_ACS_EMR_TP_EIY 
+1 
+1 
+1 
+1 
+0 
+1 
+1

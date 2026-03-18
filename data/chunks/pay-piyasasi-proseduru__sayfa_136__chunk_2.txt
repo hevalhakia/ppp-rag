@@ -1,0 +1,11 @@
+sorumluluğundadır. 
+ 
+5) Genel Kurallar 
+Sertifikaların İşlem Göreceği Pazar: Sertifikalar YÜFP’de veya GSP’de işlem görürler.  
+ 
+Özellik Kodu: “C”dir. Temerrüt sıraları için “TC”, müzayede için “MC” özellik kodları kullanılır. 
+Birincil piyasa için ayrı bir sıra açılmaz. 
+ 
+İşlem Saatleri: Varantlar ile aynı saatlerde işlem görürler. 
+ 
+Fiyat Limitleri: Sertifikalarda, varantlarda olduğu gibi piyasa yapıcının alış kotasyonlarını referans

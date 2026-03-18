@@ -1,0 +1,9 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 64 ) 
+Kapanış seansında gerçekleşen işlemler de açılış seansı ve sürekli işlem aşamasındaki işlemlerle 
+birlikte günlük ağırlıklı ortalama fiyat hesabında dikkate alınır. 
+ 
+Bu aşamanın sonunda, Sistem, kapanış fiyatından işlemler aşamasına hazır hâle gelir. Kapanış seansı 
+öncesinde ve kapanış seansında girilmiş ancak işlem görmemiş tüm emirler kapanış fiyatından

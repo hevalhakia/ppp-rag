@@ -1,0 +1,12 @@
+girme anında tek fiyat işlem yöntemi kapsamında eşleştirme seansında olan 
+sıralarda, emirlerin eşleştirilip işlemlerin gerçekleşmesinin ardından durdurma olur. 
+Bu aşamada emir iptali veya değişikliği yapılamaz. 
+ 
+(…) 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+ 
+Yeni Pay Alma Hakkı Kuponlarının (.R) maksimum emir değeri ilgili pay sırasının 
+maksimum emir değeri ile aynıdır. 
+ 
+Özel işlem bildiriminin, Orta nokta ve AOF emirlerinin sınırlarında herhangi bir

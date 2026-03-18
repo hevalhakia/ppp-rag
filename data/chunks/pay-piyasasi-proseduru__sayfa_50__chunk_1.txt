@@ -1,0 +1,15 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 50 ) 
+2) Emrin alış mı satış mı olduğu 
+3) Emir numarası 
+ 
+Bir kotasyon emrinin alış ve satış tarafı aynı anda girildiğinde Sistem her iki taraf için aynı emir 
+numarasını vermektedir (kotasyonun kendisine ayrı bir numara verilmez). 
+ 
+Örnek: 
+ 
+Emir Numarası : 5B6866C1:00002801 
+İşlem Numarası : 09240A4100000001 
+5.1.4 Fiyat Gösterimi

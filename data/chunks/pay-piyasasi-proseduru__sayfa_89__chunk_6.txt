@@ -1,0 +1,5 @@
+olarak değerlendirildiği için zaman önceliğini kaybeder); emrin fiyatı düşürülüp yükseltilebilir (fiyat 
+değiştirildiğinde de emir, Sisteme yeni girilmiş bir emir olarak değerlendirildiği için zaman önceliğini 
+kaybeder). Emir iyileştirilmesi, alış emri için fiyatı yükseltmek, satış emri için fiyatı düşürmek; emir 
+kötüleştirilmesi ise alış emri için fiyatı düşürmek, satış emri için fiyatı yükseltmek anlamındadır. 
+5.5.2 Emir İptali

@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 195 / 375 
+ 
+16 – AÇILIŞ FİYATI ÖRNEKLERİ 
+ 
+1- Açılış Fiyatı Hesaplaması Algoritması 
+ 
+1) En çok işlem miktarının gerçekleşmesini sağlayan fiyat açılış fiyatıdır. En fazla işlemi 
+gerçekleştirecek birden fazla fiyat seviyesi varsa; 
+2) İşlem sonrası açılış fiyatı seviyesinde arta kalan emir miktarının en az olmasını sağlayan fiyat

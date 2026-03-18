@@ -1,0 +1,17 @@
+bittikten sonra (her bir emrin ne kadar karşılandığı belli 
+olduktan sonra) kesinleşir.  
+İşlem Fiyatı 
+Tek Fiyat 
+Tek Fiyat 
+Fiyat / Zaman Önceliği 
+Zaman Önceliği Var 
+Fiyat ve Zaman Önceliği Var 
+Dağıtım Günü ve Saati 
+Dağıtım; halka arzın talep toplamanın sona erdiği gün 
+saat 18:15’ten sonra yapılır. 
+Dağıtım; halka arzın talep toplamanın sona erdiği gün 
+saat 18:15’ten sonra yapılır. 
+Emir Formatında Fiyat+Miktar 
+Bilgisi 
+Fiyat + miktar bulunmak zorunda 
+Fiyat + miktar bulunmak zorunda

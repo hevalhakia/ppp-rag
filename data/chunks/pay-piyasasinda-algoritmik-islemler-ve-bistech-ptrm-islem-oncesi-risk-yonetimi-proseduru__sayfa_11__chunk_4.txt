@@ -1,0 +1,4 @@
+kullanıcı birden fazla risk grubuna atanamaz. Her risk grubu için farklı limitler tanımlanabilir.  
+Pozisyon risk limitleri ve maksimum alış büyüklüğü ve maksimum satış büyüklüğü 
+kontrollerinde yapılan risk hesaplamasında aşağıdaki farklı risk hesaplama yöntemleri 
+kullanılabilir:

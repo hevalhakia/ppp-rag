@@ -1,0 +1,48 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 200 / 375 
+ 
+17 – ÖZEL İŞLEM BİLDİRİMİ  
+Borsa üyeleri, Pay Piyasasında işlem gören ve Borsa tarafından belirlenen sermaye piyasası 
+araçlarında, belirlenen fiyat ve miktar sınırları dâhilinde, aynı veya farklı müşterilerinden 
+miktar ve fiyatı uyuşan alım ve satım emirleri aldığında, bu emirleri emir defterine iletmeden 
+işleme dönüştürmek amacıyla Borsaya gönderebilir. Borsa Sisteminde gerekli kontrollerden 
+geçerek işleme dönüşen özel işlem bildirimlerine ilişkin istatistikler, emir defterinde 
+gerçekleşen işlemlerden ayrı olarak özel işlem bildirimi başlığı altında ayrıca duyurulur. Yeni 
+yapı iki tür özel işlem bildirimi yöntemini desteklemektedir: 
+1. Tek taraflı özel işlem bildirimi: İşlemin taraflarının farklı üyeler olması durumunda 
+kullanılır. Üyelerden biri sadece kendi tarafına (alış veya satış) ait miktar, fiyat, 
+müşteri bilgilerini ve karşı üyenin kim olduğunu sisteme iletmektedir. Karşı üye ise 
+kendisine gelen özel işlem bildirimini kendine ait müşteri bilgilerini girerek 
+eşlemektedir. 
+2. Çift taraflı özel işlem bildirimi: Aynı üyenin hem alıcı hem de satıcı olduğu 
+durumlarda işlemin alış ve satış tarafına ait miktar, fiyat, müşteri bilgilerinin girilerek 
+bildirilmesidir. 
+ 
+1.1. 
+Özel İşlem Bildirimi Esasları 
+a) Tüm pay, varant, sertifika, borsa yatırım fonu, sahipliğe dayalı kira sertifikası, 
+gayrimenkul sertifikası, gayrimenkul yatırım fonu, girişim sermayesi yatırım fonu ve yeni 
+pay alma hakkı sıralarında özel işlem bildirimi yapılabilir. Takası Borsa dışında olan 
+toptan alış satış işlemleri de “.NSE” özellik kodlu işlem sıralarında özel işlem bildirimi 
+ile gerçekleştirilir. 
+b) Özel işlem bildirimi yapılabilecek sermaye piyasası araçları, seansın zaman dilimleri ve 
+yetkili kullanıcılar Borsa tarafından belirlenir. Yeni yapıda baş temsilciler, FixAPI 
+kullanıcıları ve üye tarafından özel işlem bildirimi yapmaya yetkilendirilmek üzere 
+Borsa’ya bildirilmiş temsilciler bu yetkiye sahip olacaktır. 
+c) Toptan alış satış (TAS) işlemleri, işleme taraf olan ilgili Borsa kullanıcıları tarafından 
+özel işlem bildirimi yoluyla sisteme iletilir. TAS işlemi kapsamında takasın Takasbank’ta 
+veya dışarıda olmasına göre iki farklı tip işlem yapılabilir. Takası Takasbank’ta 
+gerçekleşecek işlemler normal sırada, takası Takasbank dışında gerçekleşecek işlemler 
+ayrı bir sırada bildirilir (Örneğin ABCDE paylarına ilişkin olarak takası Takasbank’ta 
+olacak bir işlem bildirilirse bu bildirim ABCDE.E sırasında, takası dışarıda olacak bir 
+işlem bildirilirse bu bildirim işlemi ABCDE.NSE sırasında yapılacaktır). 
+ç) Bildirilmek istenen işleme miktar ve işlem hacmi sınırı getirilebileceği gibi bildirilmek 
+istenen işlemin fiyatı da ilgili kıymetin son işlem fiyatı, bekleyen emirlerin en iyi alış-
+satış fiyatı gibi bazı kriterlere bağlanabilir.  
+d) İlk kademe tutarı (fiyat x miktar) minimum 10 milyon TL, maksimum 50 milyon TL olan 
+işlemleri kapsar ve bu kademede özel işlem bildirimi, ilgili sermaye piyasası aracının son 
+işlem fiyatının ±%6 limitleri dâhilinde (ilgili sıradaki günlük fiyat limitlerinin aşılmaması 
+koşuluyla) gerçekleştirilebilir. 

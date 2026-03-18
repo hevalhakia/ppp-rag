@@ -1,0 +1,59 @@
+“piyasa emri”ni ifade etmektedir 71F72. 
+ 
+ 
+Örnek 1: En Çok İşlemin Gerçekleşebileceği Tek Bir Fiyat Seviyesi Bulunması Durumu: 
+ 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar Miktar Taraf 
+10 
+10 
+MKT 
+  
+150 
+10 
+140 
+Satış 
+10 
+ 
+20,50 
+10 
+150 
+ 
+10 
+140 
+Satış 
+10 
+20,40 
+20 
+140 
+10 
+130 
+Satış 
+40 
+30 
+20,30 
+40 
+120 
+40 
+80 
+Satış 
+55 
+15 
+20,20

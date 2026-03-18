@@ -1,0 +1,7 @@
+• 
+Piyasa yapıcılı sermaye piyasası araçlarında, geçerli olan fiyat aralığı (tavan-taban) dâhilindeki 
+fiyatlardan pasif emir girilebilir. Arz ve talep koşullarına bağlı olarak kotasyon fiyatlarının 
+dışında kalan fiyat seviyelerinden de işlem gerçekleşebilir. 
+• 
+Alış-satış kotasyonlarının fiyatı, ayrı ayrı ya da birlikte, piyasa yapıcı üye tarafından serbestçe 
+yükseltilebilir ya da düşürülebilir. Ancak fiyatı değişen kotasyon emri önceliğini yitirir ve girilen

@@ -1,0 +1,10 @@
+Azaltım Sonrası Pay Fiyatı (Ft))
+Ft = (Azaltım Öncesi Pay Sayısı  X  Azaltım Öncesi Fk )
+Şirketin Azaltım Sonrası Pay Sayısı
+9.
+Devralma/Devrolma Suretiyle Birleşme İşlemlerinde Teorik/Referans Fiyatın
+Belirlenmesi
+9.1. Payları Borsa’da işlem gören bir şirketin, bir veya birden fazla şirketi devralması
+(Devrolan şirketlerden en az birinin paylarının Borsa’da işlem görmesi) 
+durumunda; 
+Devralma sonucunda referans fiyat, birbirlerine olan iştirak payları hariç, devralan

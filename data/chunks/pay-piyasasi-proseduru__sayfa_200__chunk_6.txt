@@ -1,0 +1,5 @@
+gerçekleşecek işlemler normal sırada, takası Takasbank dışında gerçekleşecek işlemler 
+ayrı bir sırada bildirilir (Örneğin ABCDE paylarına ilişkin olarak takası Takasbank’ta 
+olacak bir işlem bildirilirse bu bildirim ABCDE.E sırasında, takası dışarıda olacak bir 
+işlem bildirilirse bu bildirim işlemi ABCDE.NSE sırasında yapılacaktır). 
+ç) Bildirilmek istenen işleme miktar ve işlem hacmi sınırı getirilebileceği gibi bildirilmek

@@ -1,0 +1,11 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+19/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Emir İletim Hızı: Sisteme gönderilen emirler için emir/sn olarak risk grubu bazında 
+tanımlanan bir limittir. 
+E-posta Alıcı Adresleri: İhlal, uyarı ve bildirim mesajlarının gönderildiği e-posta adreslerini 
+ifade eder.

@@ -1,0 +1,10 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+17/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+• Risk grubu içindeki kullanıcıların limit aşımını önleyecek şekilde bekleyen emirleri 
+iptal etmesiyle ihlal sınırlaması otomatik olarak kalkar. Borsa ya da üye risk grubu 
+tarafından ihlal edilen limiti gün içinde arttırarak ihlal durumunu kaldırabilir.

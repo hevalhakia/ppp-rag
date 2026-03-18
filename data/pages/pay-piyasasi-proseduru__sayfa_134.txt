@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 134 ) 
+4 – SERTİFİKALARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL 
+VE ESASLAR 
+ 
+1) Dayanak 
+Bu düzenleme; 
+ 
+• 10/09/2013 tarih ve 28761 sayılı Resmî Gazete’de yayımlanan VII-128.3 “Varantlar ve 
+Yatırım Kuruluşu Sertifikaları Tebliği’ne, 
+• Kotasyon Yönergesi’ne ve 
+• Pay Piyasası Yönergesi’nin 11. maddesine 
+dayanılarak yapılmıştır. 
+ 
+2) Tanımlar 
+Sertifika 
+Yatırımcısına önceden belirlenmiş koşulların oluşması durumunda alacak hakkı veren menkul 
+kıymet niteliğindeki yapılandırılmış finansal ürünlerdir. 
+ 
+Nakavt (Knock-Out) 
+Bazı sertifika türlerinde dayanak varlığın fiyatının veya gösterge değerinin ihraççı tarafından 
+önceden belirlenmiş olan seviyeye (bariyer) ulaşması veya aşması hâlinde sertifikanın değerini 
+yitirip geçersiz olma durumudur. 
+ 
+Bariyer 
+Bazı sertifika türlerinin nakavt özelliği nedeniyle ihraççı tarafından dayanak varlık veya dayanak 
+gösterge için belirlenmiş olan fiyat veya değer seviyesidir. Dayanak varlığın fiyatının veya 
+göstergenin değerinin sertifikanın vadesi süresinde bu seviyeye ulaşması veya aşması durumunda 
+ilgili sertifika geçersiz olur. 
+ 
+Turbo Sertifika 
+Turbo Sertifika, dayanak varlık ya da dayanak göstergenin fiyatına bağlı olan ve sahibine vade 
+tarihinde dayanağın nihai değeri ile ilgili sirkülerde belirtilen vade tarihinde kullanım fiyatı 
+arasındaki farka denk tutarda bir geri ödeme talep etme hakkı sağlayan bir sermaye piyasası aracıdır. 
+Turbo Sertifikanın vadesi esnasında dayanak varlığın/göstergenin değeri bariyere ulaşır ya da bunu 
+aşarsa, ilgili Turbo Sertifika ihraççı tarafından sıfır veya sıfıra yakın değerde bir Artık Değer 
+ödemesi yapılarak sona erdirilir. 
+ 
+İskontolu Sertifika 
+Yatırımcıya belirli bir dayanak varlığa ya da göstergeye cari piyasa değeri üzerinden belirli bir 
+iskonto ile yatırım yapma imkânı sağlayan sermaye piyasası aracını ifade eder. Bu iskonto 
+karşılığında yatırımcı dayanak varlığın veya göstergenin yukarı yöndeki performansının önceden 
+tanımlanmış azami bir fiyatı/değeri aşan kısmından feragat eder. 
+ 
+Prim Ödeyen (Bonus) Sertifika 
+Primli sertifikalar dayanak varlığı almaktansa yatırımcıları sertifika almaya teşvik etmek amacıyla 
+çıkartılan ve dayanağın fiyatı, önceden belirlenmiş bir fiyatın altına düşmedikçe vade tarihinde 
+belirli bir fiyatı garanti eden sermaye piyasası aracıdır. 
+Endeks Sertifikası 

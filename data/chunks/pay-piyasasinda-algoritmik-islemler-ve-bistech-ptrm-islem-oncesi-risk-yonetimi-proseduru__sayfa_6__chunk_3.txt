@@ -1,0 +1,6 @@
+sürecidir. Bu süreçte Borsaya erişim sadece üyeye Borsa tarafından tahsis edilen emir iletim 
+kanalları ile mümkündür. Müşteri, üye sistemlerini kullanmadan doğrudan Borsaya emir 
+gönderemez. 
+Emir/İşlem Oranı (Order to Trade Ratio-OTR): Yüksek Frekanslı İşlemler (YFİ) kullanıcısı 
+tarafından girilen/düzeltilen/iptal edilen emirlerin kullanıcının gerçekleşen işlemlerine oranını 
+ifade etmektedir. YFİ kullanıcılarına fazla kullanım ücreti uygulanmasında eşik belirleyici

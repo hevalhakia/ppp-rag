@@ -1,0 +1,83 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 141 ) 
+VARANT/SERTİFİKA SIRA KAPATMA TALEP FORMU 
+I) 
+SIRA KAPATMA TALEBİNİN NEDENİ: 
+ 
+TEKNİK ARIZA 
+YANLIŞ FİYAT KOTASYONU 
+DİĞER NEDENLER: 
+ Tüm varantlar/sertifikalar işleme kapatılsın. 
+ 
+ Dayanak varlığı aşağıda belirtilen varantlar/sertifikalar işleme kapatılsın. 
+ 
+ Aşağıda kodları belirtilen varantlar/sertifikalar işleme kapatılsın. 
+ 
+ 
+Kısa Kod 
+Uzun Kod 
+1  
+ 
+2  
+ 
+3  
+ 
+4  
+ 
+5  
+ 
+6  
+ 
+7  
+ 
+ 
+II) 
+NAKAVT NEDENİYLE KAPATMA TALEBİ 
+Aşağıda kodları belirtilen varantlar/sertifikalar nakavt olması nedeniyle işleme kapatılsın. 
+ 
+Kısa Kod 
+Uzun Kod 
+1  
+ 
+2  
+ 
+3  
+ 
+4  
+ 
+5  
+ 
+6  
+ 
+7  
+ 
+ 
+Sıra kapatma talebinde bulunan yetkililerin: 
+ 
+Adı, Soyadı 
+: 
+Adı, Soyadı 
+: 
+Unvanı 
+: 
+Unvanı 
+: 
+İmzası 
+: 
+İmzası 
+: 
+ 
+Gönderilecek e-posta adresi 
+pay@borsaistanbul.com 
+İrtibat için telefon numaraları 
+• BIST Yardım Masası: (212) 298 24 27 [Pay Piyasası→4] 
+• Pay Piyasası Acil Hat: (212) 298 21 85 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

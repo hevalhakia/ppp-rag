@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 42 ) 
+ 
+Seansların ODM’de Yapılması 
+Yukarıda belirtilen nedenlerden dolayı BİAŞ merkezinde seansın başlatılamaması veya kesintiye 
+uğrayan seansın tekrar başlatılamayacak olması durumlarında seanslar ODM’de yapılır. 
+ 
+• Seansın ODM’de yapılması durumunda da olağan dışı durumlara ilişkin olarak yukarıda belirtilen 
+düzenlemeler (seans süreleri, oran, sayılar vb.) uygulanır. 
+• PP’de hizmet vermek üzere oluşturulan ODM’de alternatif bir işlem salonu bulunmaz, Sisteme 
+tüm bağlantılar uzak erişim ağı üzerinden gerçekleştirilir. 
+• BİAŞ Merkezinde yaşanan kesinti dolayısıyla ODM’ye geçilmesi söz konusu olduğunda; 
+ODM’de işlemler kaldığı yerden devam eder. Gün sonunda tüm raporlar, merkezde ve ODM’de 
+yapılan işlemleri kapsayacak şekilde verilir. İşlemlerin ODM’de devamı için yeterli zaman 
+kalmaması hâlinde girilen emirler için geçerli olan son emir numarası, gerçekleşen işlemler için 
+ise geçerli olan son işlem numarası zaman bilgileriyle duyurularak ODM’de işlem defteri ve 
+bültenler alınır, seans tamamlanır. Kesinti sırasında yaşanabilecek veri kaybı ve Sistemdeki 
+emirlerin/işlemlerin iptal edilmesi durumlarında yatırım kuruluşlarına ek bilgilendirme yapılır. 
+• Ayrıca, Borsamızın BISTECH uygulamaları kapsamında verdiği kritik hizmetlerin devamlılığını 
+sağlamak, tasarlanan iş sürekliliği sistemleri ile hizmet devam ettirme yeteneklerinin, geliştirme 
+çalıştırmalarının, yeni uygulama ve işlevlerin denenmesi ve muhtemel acil durumlara karşı alınan 
+önlemleri hayata geçirerek hazırlık seviyesini en üst düzeye çıkartabilmek amaçlarıyla önceden 
+duyurularak dönemsel veya münferit testler yapılabilir. Planlanan testler ODM’ye bağlantı 
+sağlanarak gerçekleştirilebilir. Testlere ilişkin ayrıntılar ve test planları önceden duyurulmakla 
+birlikte gerekli bilgilendirme ve yönlendirmeler Borsamızın internet tabanlı ve şifreli erişimle 
+mümkün olan üye özel (https://www.borsaistanbul.com/tr/memberlogin/1870) sayfalarından da 
+yapılabilmektedir. Genellikle testlerin sonrasında Pay Piyasası İşlem Sistemine (gerçek ortama) 
+geri dönüş bağlantı kontrolleri de gerçekleştirildiğinden testlerin öncesindeki ve sonrasındaki 
+bilgilendirmelere ve yönlendirmelere uyulması önem arz etmektedir. 
+ 
+Yukarıda belirtilen koşulların dışında ortaya çıkabilecek ve seansın sağlıklı olarak yapılmasını 
+engelleyebilecek olağan dışı durumlarda yapılacak uygulamayı ve seans saatlerini Borsa Genel 
+Müdürlüğünce oluşturulan Olağanüstü Durum Yönetim Grubunun Koordinatörü belirler. 
+ 
+Bu kapsamda düzenlenen veya Borsa Genel Müdürlüğü tarafından ayrıca belirlenen uygulamalar 
+PPD tarafından yürütülür. 
+4.3.4 Ortaklıkların İşlem Sırasını Geçici Durdurma Taleplerinin Borsaya İletilmesi 
+SPK’nın 23/01/2014 tarihinde yayınlanan II-15.1 sayılı “Özel Durumlar Tebliği”nde (Tebliğ) özel 
+durum açıklaması yapılmadan önce ilgili ihraççı tarafından Borsadan sermaye piyasası aracının 
+işlemlerinin geçici olarak durdurulması talep edilebileceği ve bu talebin bildirilmesine ilişkin usul ve 
+esasların ilgili borsaca belirleneceği ve ilan edileceği ifade edilmiştir. 
+ 
+Bu hüküm doğrultusunda, sermaye piyasası araçları Borsamızda işlem gören ortaklıklar 
+duyuracakları özel durum açıklamalarının içeriğini dikkate alarak yapacakları değerlendirme 
+sonucuna göre Borsadan geçici kapatma talebinde bulunabilirler. Ortaklıklar tarafından özel durum 
+açıklaması yapılmadan önce geçici kapatma talebinde bulunulabilecek, özellikle ortaklık 
+faaliyetlerinin devamını ve ortaklığın hukuki ve mali yapısı ile faaliyetlerini önemli şekilde 
+etkileyebilecek olan durumlar düzenlemenin bu bölümünde “Ortaklıkların Borsaya Sıra Kapatma 
+Talebinde Bulunabilecekleri Bazı Durumlar” başlığı altında sıralanmıştır. 
+ 

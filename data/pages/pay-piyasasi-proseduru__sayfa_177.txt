@@ -1,0 +1,36 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 177 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilebilir. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ACS_EMR_TP2_PY_EIY 
+Açılış emir toplama seans durumudur. 
+Limit emir, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir. Piyasa ve piyasadan limite emir 
+girilemez. 
+Kotasyon emirleri girilemez, üzerinde değişiklik yapılamaz ve iptal edilemez. 
+Emirler üzerinde fiyat kötüleştirme ve miktar azaltma yapılamaz. Fiyat iyileştirme ve miktar artırma 
+yapılabilir; emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilemez. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ARA 
+Hiçbir emir girişinin yapılamadığı ve işlemin gerçekleşmediği ara seans durumudur. 
+Emir girilemez. 
+Emirler iptal edilemez. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_BP_SUREKLI_ISLEM 
+Yeni alma haklarından arta kalan payların birincil piyasada satılması için oluşturulan sürekli işlem seans 
+durumudur (BE sıraları). 
+Limit emir, piyasa emri, piyasadan limite, KİE girilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 

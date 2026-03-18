@@ -1,0 +1,12 @@
+belirlenen saatinde başlar. 
+• Eşleştirme sonrası işlem fiyatları ve kalan emir bilgileri yayınlanır. Eşleştirme sonrası işlem 
+fiyatları ve kalan emir bilgileri, emir ve fiyat derinliği ekranında birer kademe olarak yayınlanır. 
+ 
+2) Tek Fiyata İlişkin Önemli Hususlar 
+Emir Toplama Aşamasında Ekranların Durumu 
+Emir Derinliği Ekranı 
+Kapalı 
+Fiyat Derinliği Ekranı 
+Kapalı 
+ 
+35 14/03/2019 tarihli “Borsa İstanbul A.Ş. Piyasalarında Uygulanacak Gözetim Tedbirleri Yönergesi”

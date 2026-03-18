@@ -1,0 +1,2 @@
+için %3 olarak belirlenmiş olan sapma eşiğine ulaşmadığından fiyat değişme 
+sınırlarını değiştirmeyecektir. Fakat 0,97 TL seviyesinden alış kotasyonu

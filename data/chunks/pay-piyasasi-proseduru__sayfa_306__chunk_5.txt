@@ -1,0 +1,11 @@
+limitleri dâhilinde (ilgili sıradaki günlük fiyat limitlerinin aşılmaması 
+koşuluyla) gerçekleştirilebilir. 
+ 
+(…) 
+ 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+ 
+Özel işlem bildiriminin, Orta nokta ve AOF emirlerinin sınırlarında herhangi bir 
+değişiklik yapılmamıştır. Buna göre ilk kademe özel işlem bildiriminde miktar 
+sınırlaması olmaksızın bir seferde gerçekleşebilecek işlem tutarı alt sınırı 3 milyon

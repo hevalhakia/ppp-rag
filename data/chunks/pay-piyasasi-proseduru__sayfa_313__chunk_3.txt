@@ -1,0 +1,14 @@
+limite emir türleri ile emir girilemez. 
+(…) 
+ 
+5.2.2.1 Tek Fiyat İşlem Yöntemi İşleyiş Esasları 
+ 
+(…) 
+• 
+Paylarda açılış seansının emir toplama aşamasının son 5 dakikalık 
+bölümünde emirler iptal edilemez, emirlerin fiyatı kötüleştirilemez ve miktarı 
+azaltılamaz. Emir toplamanın rastlantısal olarak kesildiği maksimum 30 saniyelik 
+süre söz konusu beş dakikalık süreye ilave edilir.  
+(…) 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve Dengeleyici emirler, emir

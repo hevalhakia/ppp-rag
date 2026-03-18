@@ -1,0 +1,6 @@
+Yukarıda adı geçen çizelgelerde belirtilen seansın bölümlerine ilişkin olarak hangi emirlerin 
+girilebileceği, girilen emirlerin ne zaman eşleştirileceği, emir iptal ve değişikliklerine izin verilip 
+verilmeyeceği, fiyat ve miktara ilişkin hangi bilgilerin yayımlanacağı vb. durumlara ilişkin detaylı 
+açıklamalar “Seansın Bölümleri ve Açıklamaları” adı altında ayrı bir çizelge olarak ekte yer 
+almaktadır [Ek-11]. 
+4.3 OLAĞAN DIŞI DURUMLAR

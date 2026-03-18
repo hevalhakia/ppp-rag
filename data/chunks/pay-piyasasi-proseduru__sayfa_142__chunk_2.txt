@@ -1,0 +1,12 @@
+GSP’de işlem görür. 
+ 
+İşlem Yöntemi 
+Sahipliğe dayalı kira sertifikaları sürekli işlem yöntemi ile işlem görür. Seansın açılış ve kapanış 
+bölümlerine dâhil edilir. İsteğe bağlı olarak piyasa yapıcılık veya likidite sağlayıcılık faaliyeti 
+yürütülebilir.  
+ 
+İşlem Birimi 
+Sahipliğe dayalı kira sertifikasının işlem birimi lottur. 1 lotun karşılığı olan sertifika sayısı halka 
+arzedilen tutar ve halka arz fiyatına göre PPD tarafından belirlenir ve ilan edilir. 
+  
+Baz/Referans Fiyat

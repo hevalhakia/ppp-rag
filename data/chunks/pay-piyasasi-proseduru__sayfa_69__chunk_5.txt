@@ -1,0 +1,6 @@
+başlayamaması gibi durumlarda, düzenlemeler çerçevesinde ilgili sermaye piyasası aracı yapılacak 
+duyuruda belirtilen tarihten itibaren, aynı pazarda, alternatif işlem yöntemi olan tek fiyat yöntemi ile 
+işlem görmeye başlar. Yatırım kuruluşu varantlarında ve sertifikalarda bu durumlarda işlem sırası 
+kapatılır, tek fiyat yöntemi uygulanmaz. 
+ 
+Bu kapsamda tek fiyat yöntemi uygulanan sermaye piyasası araçlarında (veya sırası kapatılmış

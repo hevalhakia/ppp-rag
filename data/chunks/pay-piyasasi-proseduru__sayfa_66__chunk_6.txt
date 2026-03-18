@@ -1,0 +1,4 @@
+süresince piyasa yapıcı olarak atanmış üye tarafından alış ve satış tarafında sürekli olarak 
+kotasyon (fiyat ve miktar) verilmesi esastır. 
+• 
+PP’de geçerli olan fiyat ve zaman önceliği kuralları kotasyon emirleri için de geçerlidir.

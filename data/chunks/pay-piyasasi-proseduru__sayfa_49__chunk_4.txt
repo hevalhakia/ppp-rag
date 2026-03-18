@@ -1,0 +1,16 @@
+GMF katılma payları için resmi müzayede 
+.MF2 
+GSF katılma payları için resmi müzayede 
+.MG 
+Gayrimenkul sertifikaları için resmi müzayede 
+.MC 
+Sertifika sırasında müzayede 
+.MS 
+Sahipliğe dayalı kira sertifikaları için resmi müzayede 
+.MS1 
+Emtia sertifikaları için resmi müzayede 
+.AOF 
+Ağrlıklı ortalama fiyattan işlem 
+.NSE 
+Takası Takasbank dışında olan TAS işlemi 
+5.1.3 BISTECH’te Emir ve İşlem (Sözleşme) Numaralarının Sistematiği

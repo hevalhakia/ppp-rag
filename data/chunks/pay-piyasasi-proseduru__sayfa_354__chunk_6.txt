@@ -1,0 +1,16 @@
+yöntemi ile yeniden işleme açılacak olan birincil piyasa seansı 15:00’te bitirilir. 
+ 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 30 
+dakika içerisinde (17:30-18:00 arasında) devreye girmesi halinde, işlemler kapanış 
+seansı başlangıcına kadar (mevcut durumda 18:00’e kadar) geçici olarak durdurulur. 
+ 
+(…) 
+ 
+EBDKS kapsamında belirlenen eşiğin (%6) gün içinde tekrar aşılması halinde devre 
+kesici ikinci kez çalışmaz. 
+ 
+ 
+ 
+(…) 
+ 
+5.8.2 Açığa Satışta Fiyat Sınırı

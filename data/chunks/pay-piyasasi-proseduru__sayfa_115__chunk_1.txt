@@ -1,0 +1,8 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 115 ) 
+• Fiyat değişme sınırları, emir defterlerine iletilen alış kotasyonları arasındaki fiyat farkı belirli 
+bir eşik seviyeye ulaşana kadar aynı kalır. Eşik seviyeye ulaşıldıktan sonra emirlerin 
+iletilebileceği alt ve üst fiyat sınırları son alış kotasyonu referans alınarak yeniden oluşturulur. 
+• Fiyat marjları ile hareketli fiyat değişme sınırlarının yeniden oluşturulmasına referans teşkil

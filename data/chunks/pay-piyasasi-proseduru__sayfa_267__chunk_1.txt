@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 267 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:22, Sürüm 3.2 ile yapılan değişiklikler 
+seansın sürekli işlem bölümünde girildikleri anda hiç işleme dönüşmemiş olmaları 
+hâlinde piyasadan limite emir iptal edilir. 
+ 
+seansın sürekli işlem bölümünde girildikleri anda hiç işleme dönüşmemiş olmaları 
+hâlinde piyasadan limite emir iptal edilir.

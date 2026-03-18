@@ -1,0 +1,12 @@
+X/X 
+: Değişiklik yapamaz ve iptal edemez 
+anlamındadır. 
+ 
+• 
+1A: İşlem Terminali 1 (Temsilci) kendi emirlerini değiştirebilir ve iptal edebilir. 
+• 
+1B: İşlem Terminali 1 (Temsilci) kendi kurumuna ait İşlem Terminali 1’in (Baş Temsilci) 
+emirlerini değiştiremez ve iptal edemez. 
+• 
+2A: İşlem Terminali 2 (Temsilci) kendi kurumundan İşlem Terminali 1’in (Temsilci) 
+emirlerini değiştiremez ve iptal edemez (normal bir temsilci kendi emirleri dışında hiçbir

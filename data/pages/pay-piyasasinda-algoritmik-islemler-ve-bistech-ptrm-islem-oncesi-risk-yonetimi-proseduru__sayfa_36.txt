@@ -1,0 +1,107 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+36/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+ 
+26/07/2023 tarihinde düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma 
+cetvelinde yer almaktadır: 
+D: 
+Satış İşlemleri 
+E: 
+Toplam Açığa Satış 
+ 
+F: 
+Net İşlem 
+F = |C-D| 
+G: 
+Toplam Açık Emirler 
+G = A+B 
+H: 
+Toplam Alış 
+H= A+C 
+I: 
+Toplam Satış 
+I = B+D 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+ 
+ 
+D: 
+Satış İşlemleri 
+E: 
+Net İşlem 
+E = |C-D| 
+F: 
+Toplam Açık Emirler 
+F = A+B 
+G: 
+Toplam Alış 
+G= A+C 
+H: 
+Toplam Satış 
+H = B+D 
+I: 
+Toplam Açığa Satış2 
+Açığa satış emirleri + 
+Açığa satış işlemleri 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+(2) Açığa satış (short sell) tiki konularak 
+gönderilmiş satış emirlerinin ve 
+bunlardan gerçekleşen işlemlerin 
+toplamıdır. 
+6.3. Uygulama Parametreleri 
+(…) 
+• Maksimum 
+Emir 
+Büyüklüğü: 
+Sisteme 
+gönderilebilecek 
+emrin 
+maksimum 
+büyüklüğüne 
+ilişkin 
+olarak tanımlanan bir limittir. 
+(…) 
+Kısıtlanmış Enstrüman: Risk grubuna ait 
+kısıtlanmış enstrüman kutucuğunun 
+işaretlenmesi durumunda, ilgili risk 
+grubuna bağlı kullanıcılar sadece bağlı 
+oldukları risk grubuna atanmış pazar 
+veya enstrüman için sisteme emir girip, 
+işlem gerçekleştirebilirler. 
+(…) 
+6.3. Uygulama Parametreleri 
+(…) 
+• Maksimum Alış ve Maksimum 
+Satış 
+Büyüklüğü: 
+Sisteme 
+gönderilebilecek emrin maksimum 
+büyüklüğüne 
+ilişkin 
+olarak 
+tanımlanan bir limittir. 
+(…) 
+Kısıtlanmış Enstrüman: “Seçili olanlar”, 
+“Seçili dışındakiler” veya “Kapalı” 
+olarak işaretlenebilen olan bu alan, ilgili 
+risk grubuna bağlı kullanıcıların hangi 
+enstrüman tipleri veya enstrümanlarda 
+emir girişi ve dolayısıyla işlem 
+yapabileceğinin kısıtlanabilmesini sağlar. 
+(…) 
+Yürürlükteki Mevzuat Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan 
+Değişiklik 

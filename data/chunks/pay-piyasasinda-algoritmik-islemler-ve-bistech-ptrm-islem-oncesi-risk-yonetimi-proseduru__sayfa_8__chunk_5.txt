@@ -1,0 +1,6 @@
+6. İşlem Öncesi Risk Yönetimi 
+Üyelerin kullanımına sunulan “İşlem öncesi risk yönetimi” aracı, BISTECH İşlem 
+Platformunda girilen emirler ve gerçekleştirilen işlemlerden dolayı karşılaşılabilecek olası 
+riskleri kontrol etmeye ve söz konusu riskleri izlemeye yönelik olarak BISTECH İşlem 
+Platformuna bütünleşik olarak geliştirilmiş bir risk yönetimi uygulamasıdır. 
+Bu uygulamada Pay Piyasası kapsamında; emir girişinde hesap doğrulama ve risk grubu

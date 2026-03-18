@@ -1,0 +1,36 @@
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+0 
+1 
+X 
+ 
+V 
+- 
+ 
+Yukarıda birden fazla paydan oluşturulan bir sepete ait bir varantın kısa kodu görülmektedir. 
+SEPET’ ait “S” ve “P” harflerinin devamında 1-99 arası rakamlar yer alır. Son karakter ise 
+ihraççıyı belirtir. 
+ 
+Uzun Kod-2 (Dayanağı Birden Fazla Pay Olan Varantlar İçin) 
+Uzun kod yine 32 karakterden oluşur ve pay sorgu ekranında yer alır. 
+Uzun Kod-2 Formatı 
+AİT OLDUĞU 
+KIYMET 
+CALL 
+VADE 
+İŞLEME KOYMA FİYATI 
+İK 
+DÖNÜŞÜM ORANI 
+Ref 
+PUT 
+1 
+2 
+3

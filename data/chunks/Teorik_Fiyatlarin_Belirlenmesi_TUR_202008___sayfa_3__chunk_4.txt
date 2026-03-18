@@ -1,0 +1,8 @@
+4.2. Referans Fiyat 
+Özsermaye halleri sonucunda, şirket paylarının veya rüçhan haklarının bu düzenleme 
+kapsamında belirtilen esaslara ve yöntemlere göre hesaplanan, ancak payların veya 
+rüçhan haklarının işlem görebileceği en üst ve en alt fiyat limitlerinin belirlenmesine 
+esas teşkil etmeyen fiyatını ifade eder. 
+4.3. Brüt Temettü 
+Borsa’da işlem gören 1 TL nominal değerli bir adet pay için, gelir vergisi tevkifatı 
+yapılmamış nakit temettü tutarını ifade eder.

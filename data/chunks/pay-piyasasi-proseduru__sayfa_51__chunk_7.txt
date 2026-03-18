@@ -1,0 +1,7 @@
+tablosundan örnek vermek gerekirse; kapanış fiyatı (baz fiyatı) 19,97 TL olan bir pay sırasında 20,00 
+TL’ye kadar fiyat adımı 1 kuruş, 20,00 TL’den sonra 2 kuruş olacaktır. Seans içinde girilen emrin 
+fiyatının 20,00 TL’yi geçmesi hâlinde bir sonraki fiyat eşiğine kadar fiyat adımı baz fiyata bağlı 
+olmaksızın 2 kuruş olarak değişecektir. 
+ 
+ 
+34 Konuyla ilgili en güncel düzenleme, “Özsermaye Hâllerinde Payların Teorik/Referans Fiyatlarının Belirlenmesi” hakkındaki

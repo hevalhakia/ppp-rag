@@ -1,0 +1,12 @@
+limiti 
+ihlalinden 
+kaynaklanan 
+engelleme 
+gün 
+içinde 
+otomatik olarak kaldırılmaz. Ancak üye 
+tarafından manuel olarak kaldırılabilir. 
+Limit ihlalinin gerçekleştiği gün manuel 
+olarak kaldırılmamış engellemeler ertesi 
+işlem gününün başında otomatik olarak 
+kalkar.

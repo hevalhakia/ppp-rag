@@ -1,0 +1,15 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 299 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:33, Sürüm 3.13 ile yapılan değişiklikler 
+1 ve üzeri 
+%20 
+ 
+İşlem İptali Referans Fiyatı: İptali talep edilen işlemlerin fiyat kriterini sağlayıp 
+sağlamadığının değerlendirilmesinde ve asgari işlem değeri hesaplamasında işlem 
+iptali referans fiyatı kullanılır. İptali talep edilen işlemlerin gerçekleşme anında

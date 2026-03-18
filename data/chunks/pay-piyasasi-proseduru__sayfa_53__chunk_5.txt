@@ -1,0 +1,7 @@
+5.1.15 Maddi Hata Nedeniyle İşlem İptali 
+BİAŞ Yönetmeliğinin 33/b maddesi uyarınca işlem yapma yetkisi verilenlerden en az biri tarafından 
+alım satım sistemine iletilen hatalı emir veya emirler sonucunda gerçekleşen işlemlerin iptal 
+taleplerinde aşağıda belirtilen yöntem izlenir. 
+ 
+Girilen hatalı emrin neden olduğu işlem veya işlemlerin taraflarından biri veya her iki taraf, işlem 
+iptal isteğini işlemin saatinden 15 dakika içinde baş temsilci yetkili İşlem Terminalleri (TW, Omnet

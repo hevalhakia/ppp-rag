@@ -1,0 +1,40 @@
+0,01 
+0,00 (TL) 
+0,03 (TL) 
+0,02 (TL) 
+ 
+0,02 
+0,01 (TL) 
+0,02 (TL) 
+0,01 (TL) 
+ 
+0,03 – 0,09 
+0,01 (TL) 
+0,03 (TL) 
+0,02 (TL) 
+ 
+0,10 – 0,29 
+0,02 (TL) 
+0,04 (TL) 
+0,02 (TL) 
+ 
+0,30 – 0,59 
+0,04 (TL) 
+0,06 (TL) 
+0,03 (TL) 
+ 
+0,60 – 0,99 
+0,06 (TL) 
+0,08 (TL) 
+0,04 (TL) 
+ 
+1 ve üzeri 
+%10 
+%10 
+%5 
+ 
+ 
+ 
+•   Sapma eşiğinin belirlenmesinde referans alınan fiyat seviyesi, 
+fiyat limitlerinin hesaplanmasında referans alınan son fiyat seviyesidir. 
+(…)

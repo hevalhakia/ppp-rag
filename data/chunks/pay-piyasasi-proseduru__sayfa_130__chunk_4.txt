@@ -1,0 +1,6 @@
+fiyatının varlığın piyasa fiyatından yüksek olması durumunda ise aradaki fark müşteri hesabına 
+aktarılır (varantın kârda olması durumu). 
+ 
+Vade sonunda varant dönüşümü MKS’de gerçekleştirilir. Müşteri hesaplarında bulunan varant 
+bakiyeleri V+2 gün sonunda otomatik olarak silinerek, ödemeler ihraççı tarafından ödenen nakdin, 
+MKK tarafından yatırım kuruluşlarının Takasbank nezdindeki serbest cari hesaplarına aktarımı ile

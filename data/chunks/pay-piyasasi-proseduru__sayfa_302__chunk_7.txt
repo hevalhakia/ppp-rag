@@ -1,0 +1,7 @@
+payında artış yok ise üyeye tahakkuk ettirilen Borsa payı tutarı) daha önceki 11 
+aylık dönemin tahakkuk ettirilen en yüksek aylık Borsa payı tutarından yüksek ise 
+(son 12 aylık dönem için en yüksek değer ise) üye ilgili ay için gelişim kriteri 
+kapsamında indirim hesaplanmasına hak kazanır. 
+ 
+•Gelişim kriteri kapsamında hesaplanan indirim tutarı, ilgili ayın indirgenmiş 
+Borsa payı tutarı ile önceki 11 aylık dönem için tahakkuk ettirilen en yüksek Borsa

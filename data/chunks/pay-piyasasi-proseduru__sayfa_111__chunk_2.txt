@@ -1,0 +1,16 @@
+Satış emri Borsa tarafından girilir. 
+Maksimum Emir Değeri (TL) 
+PPD tarafından belirlenir 
+PPD tarafından belirlenir 
+Müşteri/Portföy/Fon  
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Emrin Geçerlilik Süresi 
+(Normal Emirler + Tarihli Girilen 
+Emirler) 
+Son talep toplama seansının sonuna kadar geçerli (İKG 
+- İptale Kadar Geçerli şeklinde). 
+Son talep toplama seansının sonuna kadar geçerli 
+(İKG - İptale Kadar Geçerli şeklinde). 
+AFK Alanı 
+Mevcut uygulama geçerli

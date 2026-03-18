@@ -1,0 +1,7 @@
+Açık Satış Emirleri toplamını göstermektedir. 
+• Toplam Alış: Enstrüman tipi ve/veya enstrüman için Açık Alış Emirleri + Alım 
+İşlemleri toplamını göstermektedir. 
+• Toplam Satış: Enstrüman tipi ve/veya enstrüman için Açık Satış Emirleri + Satım 
+İşlemleri toplamını göstermektedir. 
+• Toplam Açığa Satış: Enstrüman tipi ve/veya enstrüman için açığa satış emirleri ile 
+açığa satış işlemlerinin toplamını gerçek zamanlı gösteren risk limitidir.

@@ -1,0 +1,9 @@
+• 
+Aynı özelliklerde farklı kurumlar tarafından varant ihracı: Aynı pay, aynı sepet ya da aynı 
+BIST endeksi için birden fazla varant ihraççısı olabilir. 
+• 
+İhraçcısı, dayanak varlığı, vadesi, işleme koyma fiyatı, türü (call/put) aynı olan varantlar aynı 
+sırada işlem görür. Belirtilen hususların birindeki farklılık ayrı sıra açılmasını gerektirir (Her 
+bir ISIN kodu ayrı bir sıra açılmasını gerektirir). 
+ 
+7) Varant Piyasa Yapıcısının Belirlenmesi ve Piyasa Yapıcılık Taahhütnamesi

@@ -1,0 +1,7 @@
+tespit edilen her bir emre, fiyat ve zaman önceliği kuralına göre sırayla birer lot dağıtım yapılır.  
+ 
+Gerçekleşen İşlemler: 
+MKK Sicil No 
+(Alıcı) 
+İşlem Fiyatı 
+İşlem Miktarı

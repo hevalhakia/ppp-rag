@@ -1,0 +1,36 @@
+sermaye piyasası aracının son işlem fiyatının ±%10 limitleri dâhilinde (ilgili 
+sıradaki günlük fiyat limitlerinin aşılmaması koşuluyla) gerçekleştirilebilir. 
+(…) 
+EK-18- EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+ 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+ 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa 
+Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum 
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+(…) 
+ 
+ 
+ 
+ 
+Özel İşlem Bildirimi

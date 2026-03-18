@@ -1,0 +1,27 @@
+4,80 
+1.000 
+5.500 
+F 
+4,80 
+1.500 
+7.000 
+ 
+- 
+Fiyat ve zaman önceliğine göre sıralanan emirlerde arzın tamamının karşılandığı fiyat seviyesi, 
+satış fiyatı olarak belirlenir. 
+- 
+Örnekte emirlerin tamamı fiyat aralığının üst sınırından (ve dolayısıyla tek bir fiyattan) girildiği 
+için satış fiyatı 4,80 TL’dir. 
+- 
+Fiyatın belirlenmesinin ardından dağıtım SFY’de olduğu gibi yapılır. 
+ 
+Dağıtım Tablosu: 
+MKK SİCİL NO FİYAT (ALIŞ) MİKTAR 
+(ALIŞ) 
+İŞLEM 
+(1. TUR) KALAN 
+A 
+4,80 
+1.000 
+1.000 
+0

@@ -1,0 +1,14 @@
+kendisinin ya da diğer bir üyenin girdiği normal bir emirle eşleşerek işlem görür. 
+• Varantlar seansın açılış ve kapanış bölümlerinde işlem görmez. 
+• Piyasa yapıcı üyenin FixAPI ile OUCH kullanıcıları ve baş temsilcileri kotasyon 
+girişi/değişikliği yapabilir.64F65 
+• Piyasa yapıcı üye, her bir ihraççı için ayrı ve sadece bu ihraççının ihraç ettiği varant ve bu 
+varantlara 
+bağlı 
+tüm 
+işlemlerinde 
+kullanılmak 
+üzere 
+belirlenmiş 
+olan 
+hesap

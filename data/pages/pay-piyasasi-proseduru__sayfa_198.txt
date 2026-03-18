@@ -1,0 +1,110 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 198 / 375 
+ 
+En fazla işlem ve en az arta kalan miktar şartlarını sağlayan iki fiyat seviyesi bulunduğundan denge 
+fiyat belirlenirken piyasanın yönüne (alış veya satış tarafının ağırlığına) bakılmaktadır. Piyasada satış 
+tarafında ağırlık olduğundan düşük olan 19,90 fiyatı denge fiyatı olarak belirlenir ve 800 lot işlem 
+gerçekleşir. 
+ 
+Örnek 3-B (Fiyat adımı 0,10 TL olarak kabul edilmiştir): 
+ 
+En Fazla İşlem ve En Az Arta kalan Miktar Şartlarını Sağlayan Birden Fazla Fiyat Seviyesinin ve 
+Alış veya Satış Tarafında Sadece Piyasa Emirlerinin Bulunması Durumu (Bir taraftaki piyasa 
+emirlerinin toplam miktarı karşı tarafındaki tüm emirlerin toplam miktarından fazla olduğunda): 
+ 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar 
+Miktar 
+Taraf 
+30 
+30 
+MKT 
+20 
+20 
+10 
+Alış 
+30 
+20,30 
+20 
+20 
+10 
+Alış 
+30 
+20,20 
+20 
+20 
+10 
+Alış 
+30 
+20,10 
+20 
+20 
+10 
+Alış 
+30 
+20,00 
+10 
+20 
+20 
+10 
+Alış 
+30 
+ 
+19,90 
+ 
+10 
+ 
+10 
+20 
+Alış 
+30 
+19,80 
+10 
+10 
+20 
+Alış 
+30 
+19,70 
+10 
+10 
+20 
+Alış 
+30 
+Mkt 
+10 
+10 
+10 
+20 
+Alış 
+ 
+En fazla işlem ve en az arta kalan miktar şartlarını sağlayan birden fazla fiyat seviyesi bulunduğundan 
+ve alış tarafındaki piyasa emirlerinin toplam miktarı satış tarafındaki tüm emirlerin toplam 
+miktarından fazla olduğundan; algoritma piyasa emirleri lehine çalışacak ve aynı koşulları sağlayan 
+en iyi limit fiyatlı satış emrinin (20,00) bir kademe üzerindeki 20,10 TL fiyatı açılış fiyatı olarak 
+belirlenecek ve 20 lot işlem gerçekleşecektir. Bu kuralın devrede olmadığı durumda piyasa yönüne 
+bakılarak hareket edilseydi; piyasa yönü alış taraflı olduğundan en yüksek fiyat olan 20,30 fiyat 
+seviyesi açılış fiyatı olarak belirlenecekti, ancak bu kural sayesinde piyasa emri korunarak işlemler 
+20,10 fiyat seviyesinden gerçekleşecektir. 
+ 
+ 
+ 

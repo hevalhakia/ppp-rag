@@ -1,0 +1,13 @@
+limitlerdir. 
+Emir Sisteme kabul edildikten sonra risk grubuna dâhil edilmiş kullanıcıların gün başından 
+itibaren gerçekleştirdikleri işlemleri ve emir defterinde bulunan emirleri dikkate alınarak 
+kullanılan risk hesaplama yöntemine göre 11 farklı risk hesaplaması yapılır. 
+Hesaplanan risklerin aşağıda belirtilen limitler ile karşılaştırılmasıyla pozisyon risk limiti 
+kontrolleri yapılır: 
+Tablo 5: Pozisyon risk limitleri 
+A: 
+Açık Alış Emirleri  
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri

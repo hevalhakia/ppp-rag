@@ -1,0 +1,6 @@
+durumu, kullanıcının Sisteme tekrar bağlanması durumunda dâhi devam eder, ortadan kalkmaz. 
+Kullanıcının risk grubunun bloke durumunu manuel olarak kaldırması gerekmektedir. 
+Risk grubunun limit aşımı dolayısı ile bloke olması durumunda, limit tüketiminin azalması 
+(mevcut limit kullanımının tanımlanmış olan limitin altına düşmesi) veya ilgili limitin 
+güncellenmesi (artırılması) durumunda risk grubunun bloke durumu otomatik olarak ortadan 
+kalkar.

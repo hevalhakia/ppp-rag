@@ -1,0 +1,4 @@
+durdurulduğu esnada kullanılan seans durumudur. 
+Emir ve kotasyon girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz.

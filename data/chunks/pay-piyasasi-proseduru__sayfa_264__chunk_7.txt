@@ -1,0 +1,13 @@
+iletimi sağlayabilmesi için en az iki OUCH oturumunun kurulması zorunludur. Ouch 
+emir iletim protokolü, 27/06/2016 tarihinde devreye alınmıştır. 
+3-VARANTLARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL VE 
+ESASLAR 
+... 
+Varant Piyasa Yapıcılığı Genel Kuralları 
+... 
+• 
+Varantlar seansın açılış ve kapanış bölümlerinde işlem görmez. 
+• 
+Piyasa yapıcı üyenin FixAPI kullanıcıları ve baş temsilcileri kotasyon 
+girişi/değişikliği yapabilir.  
+3-VARANTLARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL VE

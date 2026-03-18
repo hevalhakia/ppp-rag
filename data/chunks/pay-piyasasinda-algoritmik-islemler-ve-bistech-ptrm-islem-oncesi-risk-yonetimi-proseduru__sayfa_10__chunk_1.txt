@@ -1,0 +1,43 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+10/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+P 
+123 
+- 
+✓ 
+P 
+123 
+P 
+✓ 
+P 
+123 
+M 
+x 
+P 
+123 
+F 
+x 
+P 
+123 
+789 
+x 
+P 
+123 
+ABC 
+x 
+P 
+123 
+PYP 
+✓ 
+P 
+123 
+PYM 
+x 
+x: Emir reddedilir.          ✓: Emir kabul edilir. 
+Hesap Tipi “P” ise AFK alanına: 
+• “P” veya “PYP” yazılabilir. 
+• Boş bırakılabilir.

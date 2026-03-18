@@ -1,0 +1,50 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 224 / 375 
+ 
+Kullanıcı 1: GARAN.E 100.000@8,533 alır. 
+Kullanıcı 2: GARAN.E 100.000@8,533 satar. 
+ 
+AOF işlemi, GARAN.E işlem sırasında gerçekleşen miktar ve hacme dâhil edilmez, ayrıca 
+duyurulur. 
+ 
+Örnek 2: 
+ 
+BISTECH sisteminde aynı anda bir paya ait iki farklı işlem sırası bulunmaktadır. 
+➢ İlgili pay işlem sırası 
+: ISCTR.E – Fiyat adımı: 0,50 
+➢ AOF işlem sırası 
+ 
+: ISCTR.AOF – Fiyat adımı: 0,10 
+ 
+• 
+Kullanıcı-1, AOF +1 adım ile alış girmiştir. En iyi alıcı konumundadır. 
+• 
+Kullanıcı-2, AOF -1 adım ile alış girmiştir. İkinci en iyi alıcı konumundadır. 
+• 
+Kullanıcı-3, Piyasa Fiyatlı satış girmiştir. 
+ 
+İşlem 
+Sırası 
+Emir 
+İşlem 
+ISCTR.AOF 
+Alış 100 @  0,10  (Kullanıcı-1) 
+- 
+ISCTR.AOF 
+Alış 100 @ -0,10 (Kullanıcı-2) 
+- 
+ISCTR.AOF 
+Satış 150@ Mkt   (Kullanıcı-3) 
+100@0,10 - 50@-0,10 
+Gün sonunda ISCTR.E’de oluşan AOF = 59,78 
+Kullanıcı-1, 59,88 fiyattan 100 lot ISCTR.E alır. 
+Kullanıcı-2, 59,68 fiyattan 50 lot ISCTR.E alır. 
+Kullanıcı-3, 59,88 fiyattan 100 lot ve 59,68 fiyattan 50 lot satar. 
+Not: İşlem fiyatları payın normal işlem sırasında (.E) oluşan AOF üzerine AOF 
+işlem sırasında (.AOF) geçerli olan fiyat adımlarının uygulanması ile 
+oluşmaktadır.  
+ 
+ 

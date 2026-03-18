@@ -1,0 +1,6 @@
+Borsada işlem görmesi uygun görülen BYF katılma belgelerinin alım satımı (F) özellik kodu ile 
+yapılır. İşlemler, ilgili pazarın işlem saatleri içerisinde gerçekleştirilir. 
+ 
+Baz fiyat, paylarda olduğu gibi tespit edilir. İlk işlem seansında ve Borsada fiyat oluşmayan seansı 
+takip eden seansta kurucu ve/veya yetkilendirilmiş katılımcı tarafından ilgili seans öncesinde ilan 
+edilen fon birim pay değeri üzerinden baz fiyat ilan edilir ve bu fiyat Borsaya bildirilir.

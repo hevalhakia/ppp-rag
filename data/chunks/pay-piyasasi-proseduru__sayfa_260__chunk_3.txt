@@ -1,0 +1,11 @@
+yarım iş gününe denk gelmesi durumunda 12:45’ten sonra 
+dağıtım gerçekleştirilir. 
+ 
+ 
+4.1 BİRİNCİL PİYASA İŞLEMLERİ 
+PP Sistemi aracılığıyla Borsada talep toplama yöntemleri 
+kullanılarak halka arz edilecek paylar “HE”, sürekli işlem 
+yöntemiyle halka arz edilecek paylar ve Borsada payları 
+işlem gören şirketlerin sermaye artırım sürecinde yeni pay 
+alma hakkı kullanımından sonra arta kalan paylar ise “BE” 
+özellik koduyla birincil piyasada işlem görür. Bu pazarda,

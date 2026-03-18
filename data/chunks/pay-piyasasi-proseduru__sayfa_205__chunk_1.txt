@@ -1,0 +1,57 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 205 / 375 
+ 
+ 
+A 
+B 
+C 
+D 
+E 
+F 
+İşlem 
+Terminali 1 
+(Temsilci) 
+İşlem 
+Terminali 1 
+(Baş 
+Temsilci) 
+İşlem 
+Terminali 1 
+(Piyasa 
+Yapıcı) 
+FixAPI 1 
+FixAPI 1 
+(Piyasa 
+Yapıcı) 
+OUCH 1 
+1 
+İşlem Terminali 1 
+(Temsilci) 
+D / İ 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+2 
+İşlem Terminali 2 
+(Temsilci) 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+3 
+İşlem Terminali 1 
+(Baş Temsilci) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+4

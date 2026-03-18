@@ -1,0 +1,47 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 347 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:46, Sürüm 3.26 ile yapılan değişiklikler 
+VARANT/SERTIFIKA 
+P_SI_KOT 
+SAAT 
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_SALTKOTASYON 
+10:00:00 
+4 
+P_SUREKLI_ISLEM 
+10:02:00 
+5 
+P_ARA 
+18:00:00 
+6 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+7 
+P_GUNSONU_ISTATISTIK 
+18:13:00 
+8 
+P_MARJ_YAYIN 
+18:15:00 
+9 
+P_GUNSONU 
+18:19:00 
+ 
+(…) 
+ 
+YARIM GÜNLER 
+ 
+(…) 
+ 
+VARANT/SERTIFIKA

@@ -1,0 +1,31 @@
+Yatırım Kuruluşu Kodu  
+ 
+ 
+Temsilci  
+  
+  
+Hesap Numarası  
+  
+  
+Hesap Tipi (Müşteri/Portföy/Fon)  
+  
+  
+Acenta Fon Kodu (AFK)  
+  
+  
+Yatırım Kuruluşunda İletişim Kurulacak Kişi  
+  
+  
+İletişim Bilgisi (Telefon)  
+  
+  
+İletişim Bilgisi (e-posta)  
+  
+  
+İşlem Fiyatı (TL) 
+ 
+ 
+İşleme Konu Payların Nominal Tutarı (İşlem Miktarı (lot)) 
+ 
+ 
+(*) Birden fazla alıcı ve/veya satıcı olması durumunda her bir alıcı-satıcı için karşı taraf bilgileri olacak şekilde ayrı ayrı tablo oluşturularak

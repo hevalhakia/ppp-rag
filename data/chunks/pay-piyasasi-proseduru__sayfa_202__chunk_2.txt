@@ -1,0 +1,10 @@
+BISTECH sistemi üzerinde parametrik olup önceden duyurularak Borsa tarafından 
+değiştirilebilir. Hâlihazırda devrede olmayan uygulamalar bu nedenle paylaşılmıştır. 
+ 
+Bu bölümde ikinci olarak ise çeşitli kullanıcı tiplerinin emirler üzerinde yapacakları değişiklik 
+ve iptal bilgilerine yer verilmiştir. 
+ 
+Sonrasında sistemde mevcut olan (başlangıçta kullanılacak olan ve ilerleyen aşamalarda 
+kullanılma potansiyeli bulunan) emir türleri ve işleyişleri örneklerle anlatılmıştır. 
+ 
+1.1

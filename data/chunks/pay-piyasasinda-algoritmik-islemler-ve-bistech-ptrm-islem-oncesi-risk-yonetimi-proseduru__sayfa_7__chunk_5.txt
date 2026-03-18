@@ -1,0 +1,5 @@
+gerekli durumlarda en kısa sürede yazılımların üzerinde çalıştığı sunucuları durdurarak emir 
+iletimini sonlandırmak üyelerin sorumluluğundadır.  
+Üye, piyasaların işletildiği Sisteme algoritmik emir iletim sistemleri aracılığıyla emir 
+göndermeye başlamadan önce bu sistemlerin performans ve fonksiyon açısından Borsa test 
+ortamında test edildiğini, yapılan testler sonucunda Sisteme gönderilecek emirlerin piyasaların

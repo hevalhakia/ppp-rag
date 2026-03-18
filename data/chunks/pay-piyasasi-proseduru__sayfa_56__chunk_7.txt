@@ -1,0 +1,3 @@
+• 
+Girilmiş olan emirlerin fiyatları iyileştirilebilir, kötüleştirilebilir, miktarları azaltılabilir, 
+artırılabilir (fiyat değiştirildiğinde ve/veya miktar arttırıldığında emrin önceliği değişir).

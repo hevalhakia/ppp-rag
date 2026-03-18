@@ -1,0 +1,9 @@
+Emir defterinde görünen kısmın tamamı işlem gördüğünde, gizli bölümden, tamamı işlem 
+görmüş olan miktar kadar kısmın emir defterine yeni bir emir olarak yazıldığı emirlerdir 
+(BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 tarihinde 
+uygulanmaya başlanmıştır). 
+ 
+• 
+Limit fiyatlı emirler, kısmen görünme koşulu ile girilebilir. 
+• 
+Emrin görünen kısmının tamamı işlem gördüğünde gizli bölümden tamamı işlem gören

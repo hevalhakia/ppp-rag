@@ -1,0 +1,7 @@
+edemez. OUCH kullanıcıları sadece kendi emirlerini değiştirebilir ve iptal edebilir. 
+ 
+Gölgeli hücreler (mavi boyalı) kullanıcıların kendi emirleri üzerindeki yetkilerini 
+göstermektedir (tüm kullanıcı tipleri kendi emirlerini değiştirip iptal edebilirler). 
+ 
+Bir OUCH kullanıcısının girdiği emirin aynı kuruma ait bir baş temsilci tarafından işlem 
+terminali kullanılarak değiştirilmesi hâlinde emri giren OUCH kullanıcısının bu emir üzerinde

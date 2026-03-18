@@ -1,0 +1,13 @@
+seviyesinde toplam 200 lotluk emirler bulunmaktadır) emir (AON) pasife yazılır. 
+ 
+2. Adım: Sıraya 100 lot, alış, piyasa (Kalanı İptal Et) emri gönderildiğinde girilen piyasa emir 
+miktarı pasifte bekleyen 400 lotluk Hepsi ya da Hiçbiri koşullu emrin tamamını karşılayacak 
+miktarda olmadığı için ilgili Piyasa emri, emir defterinde 2. kademede bekleyen 11,00 TL 
+fiyatlı 100 lotluk emirle eşleşir ve emir defteri aşağıdaki gibi olur: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat

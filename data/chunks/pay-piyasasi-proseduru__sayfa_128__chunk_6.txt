@@ -1,0 +1,7 @@
+yüzeysel veri yayınında, sürekli işlem yönteminde piyasa yapıcılı olarak işlem gören sermaye 
+piyasası araçlarına benzer şekilde “Piyasa Yapıcı ve Alış/Satış Kotasyon Fiyatları” bilgileri de 
+gönderilir. Hareketli fiyat değişme sınırlarına ilişkin alt ve üst fiyat limitlerine veri yayınında yer 
+verilir. 
+ 
+17) Varantların Takası, Dönüşümü ve Temerrüt İşlemleri 
+Piyasada işlem gören varantların takası ile vade sonunda hak kullanımından dolayı gerçekleşecek

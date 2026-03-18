@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 41 ) 
+ 
+Seans Saatlerinin ve Süresinin Belirlenmesi 
+Yukarıda belirtilen nedenlerden dolayı seansların olağan saatinde başlayamaması veya kesintiye 
+uğraması durumunda seans süreleri aşağıdaki kurallar çerçevesinde belirlenir. 
+ 
+4.3.3.2.1 
+Açılış Seansı 
+Açılış seansının başlayamamasının ya da kesintiye uğramasının nedeni açılış seansı uygulaması ise 
+ve açılış seansı en geç saat 11:30’a kadar başlatılamazsa, bu bölüm gerçekleştirilmeden doğrudan 
+sürekli işlem aşaması ile seans başlatılır. 
+ 
+Açılış seansının başlayamamasının ya da kesintiye uğramasının açılış seansı uygulamasıyla ilgili 
+olmadığı durumda, saat 17:45’e kadar Sistem işleme hazır hâle getirilebilirse kalan süreye ve teknik 
+imkânlara göre sadece açılış seansı yapılarak veya hem açılış seansı hem de sürekli işlem bölümü ve 
+kapanış seansı yapılarak seans gerçekleştirilir ve gün bitirilir. 
+ 
+4.3.3.2.2 
+Seansın Sürekli İşlem Bölümleri 
+Seansın sürekli işlem bölümünün zamanında başlamaması veya başlamışsa kesintiye uğraması ve, 
+17:45’e kadar başlatılamaması durumlarında artık sürekli işlem yapılmaz. Kalan süreye ve teknik 
+imkânlara göre sadece kapanış seansı gerçekleştirilir. 
+ 
+Seans başlamış ve daha sonra yukarıda belirtilen durumlardan herhangi biri nedeniyle kesilmişse, 
+seansın yeniden başlatılamaması hâlinde, işlem yapılabilen kısımda gerçekleştirilen tüm işlemler ve 
+girilen tüm emirler geçerlidir ve takas tarafında pozisyonlar, gerçekleşen işlemlere göre oluşturulur. 
+ 
+Yarım işlem günlerinde sadece öğlen 12:40’a kadar seans yapılacaktır.  
+Teknik veya diğer olağanüstü durumlar nedeniyle öğleden önce seansın zamanında yapılamaması 
+durumunda Birincil Piyasa, Resmî Müzayede ve Toptan Alış Satış işlemleri, açılış seansının ardından 
+14:00–16:00 saatleri arasında gerçekleştirilir. Seansın zamanında başlayamaması durumunda ise 
+Birincil Piyasa, Resmî Müzayede ve Toptan Alış Satış işlemleri, seans saati dikkate alınarak en fazla 
+2 saat olmak üzere gerçekleştirilirler. Bu işlemlerin kapanış saati, sürekli işlem bölümünün sona erme 
+saatinden daha sonra olamaz. 
+ 
+4.3.3.2.3 
+Kapanış Seansı, Kapanış Fiyatından veya Tek Fiyattan İşlemler Aşaması 
+Kapanış seansının başlayamaması ya da kesintiye uğraması durumunda, kapanış seansı en geç saat 
+18:10’a kadar başlatılamazsa seans, kapanış seansı ve kapanış fiyatından/tek fiyattan işlemler 
+gerçekleştirilmeden bitirilir. 
+ 
+Kapanış fiyatından/tek fiyattan işlemler aşamasının başlayamaması ya da kesintiye uğraması 
+durumunda, işlemler yeniden saat 18:10’a kadar başlatılabilirse, kapanış fiyatından/tek fiyattan 
+işlemler aşaması yapılarak seans bitirilir. 
+ 
+Yarım iş günü olması nedeniyle PP’de öğlen 12:40’a kadar seans yapılacak olması durumunda 
+kapanış seansı ve kapanış fiyatından/tek fiyattan işlemler yapılacağından, kapanış seansının veya 
+kapanış fiyatından/tek fiyattan işlemler aşamasının zamanında başlayamaması ya da kesintiye 
+uğraması hâlinde işlemler yeniden saat 12:40’a kadar başlatılabilirse, kapanış fiyatından/tek fiyattan 
+işlemler aşaması yapılarak seans bitirilir. 
+ 

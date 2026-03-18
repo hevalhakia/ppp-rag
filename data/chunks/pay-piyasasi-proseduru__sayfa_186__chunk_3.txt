@@ -1,0 +1,9 @@
+Alış kotasyonu girilmeden önce emir girilemez. 
+Limit emir ve KİE emirler girilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Emirler iptal edilebilir. 
+Özel işlem bildirimi yapılabilir. 
+P_BP_SUR_ISL_EBDK 
+BE uzantılı Birincil Piyasa sıralarında EBDKS’nin ardından geçilen, emirlerin girildiği anda sürekli işlem 
+yöntemiyle eşleşerek işleme dönüştüğü seans durumudur. 
+Emir girişi yapılabilir.

@@ -1,0 +1,9 @@
+2500,000 
+- 
+üzeri 
+2,500 
+ 
+İşlem Kodu 
+Aynı VKŞ’nin her bir tertip kira sertifikası ihracına ilişkin farklı işlem sırası açılır ve farklı işlem 
+kodu verilir. İşlem kodu toplamda 5 karakterden oluşur. İlk üç harf VKŞ şirketini, sonraki iki sayı 
+ise ihraç sırasını ifade eder.

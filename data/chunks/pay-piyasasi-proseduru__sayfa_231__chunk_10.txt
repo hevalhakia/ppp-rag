@@ -1,0 +1,4 @@
+edilmez, OTR ile ücretlendirilirler. 
+• OTR; YFİ kullanıcısı tarafından girilen/değiştirilen/iptal edilen emirlerin gerçekleşen işlemlere oranını ifade etmektedir. YFİ kullanıcılarına 
+fazla kullanım ücreti uygulanmasında eşik belirleyici parametre olarak kullanılır. 
+• Sisteme girilen, düzeltilen ve iptal edilen toplam emir sayısının gerçekleştirilen toplam işlem sayısına oranının [5:1]’i aşması durumunda; bu

@@ -1,0 +1,8 @@
+limite emirleri, eşleştirme başlayana kadar emir defterinde bekletilir, eşleştirme 
+başladığında ise işleme dönüşür. İşleme dönüşmeyen piyasadan limite emirleri sürekli 
+işlem aşamasına geçerken gerçekleştiği son işlem fiyatını alarak limit fiyatlı emre 
+dönüşür ve emir defterinde pasif olarak yazılır (ancak KİE olarak girilirse pasife 
+yazılmaz). İlgili açılış, kapanış ve tek fiyat bölümünde fiyat oluşmaması hâlinde veya 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.3 Piyasadan Limite Emirler

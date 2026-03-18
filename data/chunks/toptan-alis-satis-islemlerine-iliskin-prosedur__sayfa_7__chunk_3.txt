@@ -1,0 +1,20 @@
+İşleme Konu Payların Nominal Tutarı 
+…. TL 
+Payların Grup Bilgisi 
+ 
+İşlem Öncesi Sermaye 
+…. TL  
+İşlem Sonrası Sermaye 
+…. TL 
+İhraççıya/Satıcıya İlişkin Bilgiler (*) 
+- Ad Soyad/Unvan / Satacağı Nominal Tutar TL 
+Alıcıya İlişkin Bilgiler (*) 
+- Ad Soyad/Unvan /  Alacağı Nominal Tutar TL 
+Talep Edilen İşlem Tarihi 
+ 
+ 
+Öngörülen Satış Fiyatı  
+…. TL 
+Payların Niteliği 
+[  ] Borsada işlem gören nitelikte                
+[  ] Borsada işlem görmeyen nitelikte

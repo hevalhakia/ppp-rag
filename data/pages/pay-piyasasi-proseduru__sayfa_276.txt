@@ -1,0 +1,75 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 276 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:27, Sürüm 3.7 ile yapılan değişiklikler 
+• Ana Pazar 
+• Alt Pazar 
+• YÜFP 
+• NYİP 
+ 
+(…) 
+Geçerli Pazarlar: 
+• 
+Ana Pazar 
+• 
+Alt Pazar 
+• 
+YÜFP 
+• 
+NYİP 
+• 
+EP 
+(…) 
+5.3.1.5 Uygulanacak Pazarlar ve Sermaye Piyasası Araçları 
+(…) 
+ 
+YÜFP’de sürekli işlem yöntemi ile işlem gören sahipliğe dayalı kira sertifikalarında, 
+gayrimenkul sertifikalarında, gayrimenkul yatırım fonlarında, girişim sermayesi 
+yatırım fonlarında isteğe bağlı olarak piyasa yapıcılık faaliyeti yürütülebilir. 
+ 
+YİP ve PÖİP’te yer alan paylarda piyasa yapıcılık faaliyeti yürütülemez.  
+ 
+(…) 
+ 
+ 
+5.3.1.5 Uygulanacak Pazarlar ve Sermaye Piyasası Araçları 
+(…) 
+ 
+YÜFP’de sürekli işlem yöntemi ile işlem gören sahipliğe dayalı kira sertifikalarında, 
+gayrimenkul sertifikalarında, gayrimenkul yatırım fonlarında, girişim sermayesi 
+yatırım fonlarında isteğe bağlı olarak piyasa yapıcılık faaliyeti yürütülebilir. 
+ 
+Emtia sertifikalarında piyasa yapıcılık faaliyeti yürütülmesi esastır. Emtia 
+sertifikalarında bir piyasa yapıcının bulunmaması durumunda, Borsa Genel 
+Müdürü ilgili sermaye piyasası aracının likidite durumunu ve diğer piyasa 
+koşullarını dikkate alarak tek fiyat işlem yöntemi uygulanmasına karar 
+verebilir. 
+ 
+YİP ve PÖİP’te yer alan paylarda piyasa yapıcılık faaliyeti yürütülemez.  
+ 
+(…) 
+5.3.3. Özel İşlem Bildirimi 
+(…) 
+ 
+Tüm pay, varant, sertifika, borsa yatırım fonu, sahipliğe dayalı kira sertifikaları, 
+gayrimenkul sertifikaları, gayrimenkul yatırım fonu, girişim sermayesi yatırım fonu ve 
+yeni pay alma hakkı sıralarında özel işlem bildirimi yapılabilir. Takası Borsa dışında 
+olan toptan alış satış işlemleri de “.NSE” özellik kodlu işlem sıralarında özel işlem 
+bildirimi ile gerçekleştirilir. 
+ 
+(…) 
+5.3.3. Özel İşlem Bildirimi 
+(…) 
+ 
+Tüm pay, varant, sertifika, borsa yatırım fonu, sahipliğe dayalı kira sertifikaları, 
+gayrimenkul sertifikaları, gayrimenkul yatırım fonu, girişim sermayesi yatırım fonu, 
+emtia sertifikası ve yeni pay alma hakkı sıralarında özel işlem bildirimi yapılabilir. 
+Takası Borsa dışında olan toptan alış satış işlemleri de “.NSE” özellik kodlu işlem 
+sıralarında özel işlem bildirimi ile gerçekleştirilir. 
+ 
+(…) 

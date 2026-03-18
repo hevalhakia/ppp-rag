@@ -1,0 +1,73 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 21 ) 
+bu fiyat seviyesinden karşılanır. Söz konusu durumda dağıtım sırası da fiyat ve zaman 
+önceliğine göre belirlenir, fakat dağıtım tüm arz miktarı bitinceye kadar, dağıtım 
+yapılabileceği tespit edilen her bir emre, birer lot şeklinde yapılır. Dolayısıyla, belirlenen 
+halka arz fiyatı üzerinde veya aynı fiyat seviyesinde Sisteme girilmiş ve dağıtıma konu bir 
+alış emri, miktar olarak birer birer dağıtım yapıldığından zaman olarak ilk girilmiş emir bile 
+olsa tamamen karşılanmayabilir. 
+ 
+Dağıtım sırasında satış fiyatına eşit fiyatlı ve bu fiyattan daha yüksek fiyatlardaki dağıtıma konu 
+olduğu tespit edilen alış emirleri toplam miktarı, dağıtılacak miktarı geçse de dağıtıma satış fiyatı ve 
+üzerindeki alış emirlerinin tamamı (satış fiyatına eşit fiyatlı ve bu fiyattan daha yüksek fiyatlardaki 
+emirler) katılır. Ancak satış fiyatından daha düşük fiyat seviyelerindeki emirler dikkate alınmaz. 
+Dağıtım en iyi fiyatlı emirden başlanarak fiyat ve zaman önceliğine göre yapılır. 
+ 
+Sorgular ve Veri Yayın 
+Sistemde bulunan sorgular ve veri yayın için bu bölümde yer alan bilgiler her iki yöntem (SFY ve 
+DFY) için de geçerlidir. 
+Tablo-1: Talep Toplama Yöntemlerinde Ekran Sorgusu ve Veri Yayın Bilgileri  
+SORGU/YAYIN 
+EMİR TOPLAMA AŞAMASI 
+DAĞITIM 
+SONRASI 
+Emir Baz 
+Kapalı 
+Açık 
+Fiyat Baz 
+Kapalı 
+Açık 
+Gerçekleşen İşlemler 
+Kapalı 
+Açık 
+Emir Defteri 
+Açık 
+Açık 
+Emir Geçmişi 
+Açık 
+Açık 
+ 
+Emir toplama aşaması bir günden fazla sürebilir, bu durumda kapalı/açık olan ekranlar bu süre 
+boyunca durumlarını korur. 
+ 
+Takas 
+Takas, dağıtım işleminin yapıldığı günü (T) takip eden 2. iş günü içinde gerçekleşir (T+2). 
+ 
+Seans Saatleri 
+Tablo-2: Birincil Piyasada İşlem Yöntemleri ve Seans Saatleri 
+BİRİNCİL PİYASA 
+UYGULAMALARI 
+SATIŞ YÖNTEMİ 
+SEANS 
+SAATİ 
+Borsada İşlem Görmeyen Ortaklıkların Paylarının 
+Borsada Halka Arzı 
+Sabit Fiyat Yöntemi 
+10:30 – 13:00 
+Değişken Fiyat Yöntemi 
+Sürekli İşlem Yöntemi 
+Borsada 
+İşlem 
+Gören 
+Ortaklıkların 
+Sermaye 
+Artırımında Yeni Pay Alma Hakkı Kullanımı Sonrası 
+Kalan Payların Borsa Birincil Piyasada Halka Arzı  
+Sürekli İşlem Yöntemi 2F3 
+ 
+Sabit Fiyat Yöntemi ve Değişken Fiyat Yöntemi için: 
+ 
+3 Borsa Genel Müdürlüğü, pazar veya pay bazında sürekli işlem yöntemi yerine sabit fiyat yöntemini veya değişken fiyat yöntemini 
+belirleyebilir. 

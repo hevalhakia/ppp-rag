@@ -1,0 +1,23 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+13/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+▪ İlgili enstrümanda son işlem fiyatı olması hâlinde bu fiyat dikkate alınır 
+(Emir gerçekleştiğinde ise ilgili işlem fiyatı ile günceller). 
+▪ Gün içinde son işlem fiyatı yok ise önceki günün kapanış fiyatı kullanılır 
+(Emir gerçekleştiğinde ise hesaplamalar işlem fiyatı üzerinden 
+gerçekleştirilir). 
+▪ Önceki güne ait hesaplanmış bir kapanış fiyatı ya da uzlaşma fiyatı yok 
+ise emir reddedilir. 
+o Girilen/eşleşen emrin AOF serilerinde olması durumunda: 
+Risk hesaplama yönteminin “hacim” (value) olarak belirlenmesi hâlinde, “.AOF” sırasına 
+girilen limit emirler için hacim hesaplamasında ilgili fiyat “.E” pay sırasında oluşan son işlem 
+fiyatı üzerinden hesaplanır. Eğer “.AOF” sırasına girilen emirler fiyata belirli bir sayıda fiyat 
+adımı uzaklıkta girilmiş ise bu fiyat farkı dikkate alınarak hesaplama yapılır. “.AOF” sırasına 
+girilen piyasa emirleri emir defterine yazılmadığı için emir ile ilgili sayaçlar değişmez. Emir 
+gerçekleştiğinde ise hesaplamalar “.AOF” işleminin gerçekleştiği fiyat dikkate alınarak yapılır. 
+ 
+ 

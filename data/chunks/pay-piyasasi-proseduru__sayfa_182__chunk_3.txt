@@ -1,0 +1,10 @@
+Emir girilemez. 
+Emirler iptal edilebilir. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Kotasyonlar girilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+Kotasyonlar üzerinde her türlü değişiklik yapılabilir. 
+P_GECICI_DUR_EBDK_BP 
+EBDKS çalıştıktan sonra "sürekli işlem" aşamasında olan BE uzantılı birincil piyasa işlem sıraları

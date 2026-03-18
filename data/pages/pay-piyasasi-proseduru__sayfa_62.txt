@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 62 ) 
+gün içinde pay bazında) emir toplama sürecinde işlemleri durdurulmuş bir payda da emirler 
+değiştirilebilir (emrin miktarı artırılamaz ancak azaltılabilir ve emrin önceliği korunur, fiyatı 
+kötüleştirilebilir) ve iptal edilebilir. Bu işlevler geçici kapalılık hâli devam ettiği sürece kullanılabilir. 
+ 
+Açılış seansının (seans başında veya seans içinde pay bazında) emir toplama sürecinde işlemleri 
+durdurulan bir payda açılış seansı yapılmamasına karar verildiği takdirde, bu payda bekleyen emirler 
+ile açılış yapılarak doğrudan sürekli işlem bölümüne geçilebileceği gibi sırada bekleyen tüm emirler 
+Borsa tarafından iptal de edilebilir. Bu tür bir durumda pay açılış seansı yapılmaksızın doğrudan 
+sürekli işlem yönteminde işleme açılabilir. 
+ 
+6) Bültende Açılış İşlemleri 
+Paylara ilişkin olarak açılış seansında gerçekleşen fiyatlar, Günlük Bültende “Açılış Seansı Fiyatı” 
+sütununda; gün içinde gerçekleşen ilk işlemin fiyatı ise “Açılış Fiyatı” sütununda ilan edilir. Açılış 
+seansında gerçekleşen işlem miktarı, işlem hacmi, sözleşme sayısı bilgileri pay bazında ayrı olarak 
+yayımlanır. 
+ 
+ 
+Kapanış Seansı ve Kapanış Fiyatı 
+Kapanış seansı, bu seansın başladığı ana kadar gerçekleşmemiş emirler ile bu bölümde girilen yeni 
+emirlerin kapanış fiyatını belirlemeye yönelik olarak eşleştirildiği zaman dilimidir. Seans kapanış 
+fiyatı, o seansta Borsa kaydına alınan en son fiyattır. 
+ 
+5.2.2.3.1 
+Kapanış Seansı İşleyiş Esasları 
+Kapanış seansı, normal seans sürecinden kalan tüm emirlerin aktarılması suretiyle, belirlenmiş zaman 
+dilimi boyunca yeni emirlerin de herhangi bir eşleşme yapılmaksızın Sisteme kabul edildiği ve bu 
+süre sonunda en yüksek miktarda işlemin gerçekleşmesini sağlayan tek bir fiyat seviyesinin (Kapanış 
+Seansı Fiyatı) hesaplanarak, tüm işlemlerin bu fiyat seviyesinden gerçekleştirildiği, tek fiyat 
+yöntemiyle çalışan özel bir seans uygulamasıdır. 
+ 
+Pay Piyasası pazarlarında sürekli işlem ve tek fiyat yöntemi ile işlem görmekte olan E (Eski) ve F 
+(BYF) özellik kodlu sermaye piyasası araçlarında, sadece seansın son bölümünde uygulanmaktadır. 
+Varant, sertifika, temerrüt ve yeni pay alma hakkı işlem sıraları kapanış seansına dâhil değildir 
+39F40. 
+ 
+1) Kapanış Seansında Süreçler 
+Yukarıda tek fiyat yönteminde belirtilen Emir Toplama ve Fiyat Belirleme aşamaları, kapanış 
+seansında da geçerlidir. 
+ 
+Kapanış için belirlenen yeni fiyat marjlarının hesaplanması ve diğer teknik işlemler sonrasında 
+kapanış seansı başlamaktadır. 
+Emir Toplama Aşaması 
+Sürekli işlem ve tek fiyat yöntemiyle işlem gören E (Eski) özellik kodlu kıymetlerde bekleyen pasif 
+emirlere ilaveten, yeni alış ve satış emirlerinin Sisteme iletildiği aşamadır. Bu aşama süresince emirler 
+eşleştirilmez (işlem gerçekleşmez). Bu aşamada Sisteme iletilen emirlerin fiyatları sermaye piyasası 
+aracındaki normal emir dosyasında gerçekleşen son işlemin fiyatına göre belirlenmiş olan fiyat marjı 
+içinde olabilir. 
+ 
+40 26/03/2020 tarihli ve 2020/25 sayılı Duyuru ile beraber 30/03/2020 tarihi itibarıyla geçerli olmak üzere, Genel Müdürlük tarafından 
+alınan karar uyarınca BYF’ler kapanış seansına dahil edilmiştir. 

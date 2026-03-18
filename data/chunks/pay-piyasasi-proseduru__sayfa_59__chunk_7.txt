@@ -1,0 +1,6 @@
+(reserve orders, gösterilen ve gizli miktarları ile) ve kotasyonlar da hesaplamaya dâhil edilir. 
+9) Küsurat emirler, hepsi ya da hiçbiri (AON-All or None) emirleri, gerçekleşmezse iptal et (fill or 
+kill), dengeleyici emirleri (imbalance orders), tetiklenmemiş emirler (untriggered stop ve stop 
+limit orders) açılış fiyatının hesaplanmasında dikkate alınmaz. 
+ 
+Bu algoritma kapanış seansı da dâhil olmak üzere tüm tek fiyat yöntemi uygulamalarında geçerlidir.

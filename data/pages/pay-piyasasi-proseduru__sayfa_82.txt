@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 82 ) 
+doldurarak yeniden başvuru yapması gerekmektedir. Başvuru yapılmaması durumunda ilgili yatırım 
+kuruluşunun likidite sağlayıcılık faaliyeti otomatik olarak sona erer. 
+ 
+5.3.2.2.7 
+Diğer Hususlar 
+Likidite sağlayıcı yatırım kuruluşları piyasa işleyişi açısından diğer piyasa katılımcıları ile aynı 
+kurallara tabidir. Likidite sağlayıcının işlemleri diğer yatırımcı işlemleri gibi sürekli olarak gözetim 
+faaliyeti çerçevesinde izlenir. 
+ 
+Bu düzenlemede sayılan hâllerin dışında, piyasanın menfaatine yönelik olarak veya diğer sebeplerle, 
+yatırım kuruluşu ve/veya şirket bazında likidite sağlayıcılık işlemlerine Borsa tarafından resen son 
+verilebilir. 
+ 
+Likidite sağlayıcılık uygulama esasları kapsamında düzenlenmemiş bir konuda ve bu düzenleme 
+kapsamında yer almakla birlikte piyasanın menfaatine yönelik olarak Borsa Genel Müdürlüğü 
+tarafından durum bazında değerlendirme ve uygulama yapılabilir. 
+ 
+Borsamız Yönetim Kurulunun 27/11/2014 tarihli ve 2014/51 sayılı toplantısında; “Piyasa işleyişine 
+paralel olarak karar alma ve uygulama süreçlerinde süratli ve etkin bir akış oluşturmak amacıyla, 
+piyasa yapıcılık uygulamasında olduğu gibi, likidite sağlayıcılık uygulamasında da; 25/04/2014 
+tarihli ve 450 sayılı genelge ile düzenlenen ve Yönetim Kurulumuz yetkisinde olan tüm süreçlere 
+ilişkin karar alma ve uygulama yetkisinin Genel Müdürlüğe devredilmesine” karar verilmiştir. 
+5.3.3 Özel İşlem Bildirimi 
+Borsa üyeleri, Pay Piyasasında işlem gören ve Borsa tarafından belirlenen sermaye piyasası 
+araçlarında, belirlenen fiyat ve tutar (miktar da tanımlanabilir) sınırları dâhilinde, aynı veya farklı 
+müşterilerinden miktar ve fiyatı uyuşan karşılıklı alım ve satım emirleri aldığında, bu emirleri emir 
+defterine iletmeden işleme dönüştürmek amacıyla Borsaya bildirebileceklerdir. Borsa Sisteminde 
+gerekli kontrollerden geçerek işleme dönüştürülen bu bildirimler özel işlem bildirimi olarak ayrıca 
+duyurulur. Ancak Borsanın belirleyeceği limitler dâhilinde özel işlem bildirimi yapılabilecektir. 
+ 
+Özel işlem bildirimi fiyat limitleri 2 kademeli olarak belirlenmiştir. 
+ 
+a) İlk Kademe: Özel işlem bildirimi için aranan minimum tutar 10 milyon TL, maksimum tutar 
+ise 50 milyon TL’dir. Bu değerler parametrik olup önceden duyurularak kıymet bazında veya 
+tüm piyasa için değiştirilebilir. Bu tutar aralığında özel işlem bildirimi, ilgili sermaye piyasası 
+aracının son işlem fiyatı üzerinden ±%6 fiyat limitleri dâhilinde (ilgili sıradaki günlük fiyat 
+limitlerinin aşılmaması koşuluyla) gerçekleştirilebilir. 
+b) İkinci Kademe: Özel işlem bildirimi için aranan minimum tutar 50.000.001 TL, maksimum 
+tutar ise 250 milyon TL’dir. Bu tutar aralığında özel işlem bildirimi, ilgili sermaye piyasası 
+aracının son işlem fiyatı üzerinden ±%10 fiyat limitleri dâhilinde (ilgili sıradaki günlük fiyat 
+limitlerinin aşılmaması koşuluyla) gerçekleştirilebilir. 
+ 
+Tüm pay, varant, sertifika, borsa yatırım fonu, sahipliğe dayalı kira sertifikaları, gayrimenkul 
+sertifikaları, gayrimenkul yatırım fonu, girişim sermayesi yatırım fonu, emtia sertifikası ve yeni pay 
+alma hakkı sıralarında özel işlem bildirimi yapılabilir. Takası Borsa dışında olan toptan alış satış 
+işlemleri de “.NSE” özellik kodlu işlem sıralarında özel işlem bildirimi ile gerçekleştirilir. 
+ 
+Özel işlem bildirimine ilişkin detaylı bilgi Ek-17’de yer almaktadır. 
+ 

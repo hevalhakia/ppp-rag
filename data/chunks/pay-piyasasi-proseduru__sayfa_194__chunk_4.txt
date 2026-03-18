@@ -1,0 +1,6 @@
+bilgilerini, bir kereye mahsus olarak PPD’ye hitaben yazılı olarak iletmeleri gerekmektedir. 
+ 
+Bu düzenleme kapsamında gönderilecek e-postaların, bildirim yapmaya yetkili olduğu PPD’ye 
+iletilmiş kişi adına olması ve e-posta içeriği imzalama/şifreleme özelliği bulunan nitelikli 
+elektronik sertifika ile imzalanması yeterli olacaktır. Bu özelliğe sahip olmayan e-postalar 
+değerlendirmeye alınmayacaktır.

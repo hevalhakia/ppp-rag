@@ -1,0 +1,6 @@
+çerçevede belirlenmesi gerekmektedir. Ayrıca, paylarda işlem birimi olarak “1,00 TL (nominal) = 1 
+adet = 1 lot” uygulandığından işlem biriminden daha küçük miktarlı emir (küsurat emir) 
+verilememektedir. 
+7.1. Borsa’da İşlem Gören Ortaklıkların Payları İçin İşlem Fiyatı:  
+Payları Borsa’da işlem gören ortaklıkların paylarının; şirket yönetiminin el değiştirmesi sonucunu 
+verecek miktarda ve anılan ortaklığın dahil olduğu grup dışındaki önceden belirlenmiş kişilere işbu

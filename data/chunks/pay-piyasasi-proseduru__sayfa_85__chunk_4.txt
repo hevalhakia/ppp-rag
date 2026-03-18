@@ -1,0 +1,6 @@
+emirlere ve gerçekleştirilecek işlemlere kapasite, miktar ve/veya tutar olarak sınırlamalar getirebilir 
+veya bu sınırlamaları üye ve/veya kullanıcının belirleyip uygulamasını talep edebilir. 
+ 
+Kullanılacak risk ölçütleri ve uygulanacak sınırlar Borsa tarafından belirlenir. Piyasada olağandışı 
+durumların ortaya çıkması hâlinde Borsa üye, kullanıcı ve/veya sermaye piyasası aracı bazında risk 
+limitlerini resen değiştirebilir.

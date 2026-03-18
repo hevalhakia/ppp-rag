@@ -1,0 +1,6 @@
+Seansın hiçbir aşamasında işlem gerçekleşmemiş olan kıymetlerde kapanış/son işlem fiyatından 
+işlemler aşamasında emir girilemez, bekleyen emirler üzerinde değişiklik yapılamaz. 
+ 
+Bu aşamada gerçekleşen işlemler günlük AOF hesabında dikkate alınır. Bu aşama süresince 
+gerçekleşen işlemler ve bekleyen emirler seansın sürekli işlem aşamasında olduğu gibi hem temsilci 
+ekranlarından hem de veri yayın kuruluşu ekranlarından izlenebilir. Bu seans durumunda bekleyen

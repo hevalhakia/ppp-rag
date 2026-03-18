@@ -1,0 +1,8 @@
+maksimum 10 milyon lot olması gerekir. 
+ 
+AOF’den işlemlere ilişkin detaylı bilgi Ek-18’deki “Emir Tiplerine İlişkin Örnekler”de AOF (TAR) 
+Emri başlığı altında yer almaktadır. Bu emir türü, 30/09/2016 tarihinden itibaren devreye alınmıştır. 
+ 
+AOF’den (TAR) emirler yalnızca BIST 30 kapsamındaki paylarda kullanılır. 
+5.4.9 Küsurat Emirler 
+İşlem biriminin içerdiği miktardan daha az miktarda verilmiş emirlerdir. Küsurat emirlerde; sadece

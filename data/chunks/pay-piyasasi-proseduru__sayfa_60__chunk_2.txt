@@ -1,0 +1,13 @@
+2. Baz fiyat 
+3. Son işlem fiyatı 
+4. Borsa tarafından belirlenen referans fiyat 
+ 
+Borsa Yönetim Kurulu, önceden ilan etmek koşuluyla, ARF’nin yukarıda belirtilen yöntemlerden 
+farklı bir şekilde belirlenmesine karar verebilir. 
+ 
+2) Emirlerin İşlem Görme Sırası 38F39 
+1. Piyasa emirleri 
+2. Piyasadan limite emirler (*) 
+3. Limit fiyatlı emirler 
+4. Dengeleyici emirler 
+(*) Piyasa emirleri ile piyasadan limite emirler arasında zaman önceliğine bakılır.

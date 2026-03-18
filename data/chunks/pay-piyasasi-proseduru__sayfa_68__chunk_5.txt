@@ -1,0 +1,5 @@
+kurucu/ihraççı olan veya başvurduğu sermaye piyasası aracı üyenin ait olduğu bir grup şirketi 
+tarafından halka arz edilmiş olan ya da halka arzına aracılık etmiş olduğu bir sermaye piyasası aracı 
+için başvuran ve uhdesinde piyasa yapıcılık faaliyetinde kullanabileceği sermaye piyasası aracı 
+bulunan üyeler, BİAŞ Yönetim Kurulunun onaylaması hâlinde, sadece söz konusu sermaye piyasası 
+araçlarıyla sınırlı olmak üzere, piyasa yapıcılık faaliyetinde bulunmak için yeterli temel kriterlere

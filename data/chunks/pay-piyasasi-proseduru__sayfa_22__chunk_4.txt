@@ -1,0 +1,7 @@
+Yeni pay alma hakkı kullanımından kalan payların Borsa birincil piyasada halka arzında baz fiyat ve 
+fiyat marjı uygulanmaz. 
+ 
+Borsada işlem gören ortaklıkların sermaye artırımında kullanılmayan yeni pay alma haklarından 
+kalan payların Borsa birincil piyasada halka arzının başlayabilmesi için bu payların satış tarihinden 
+önce MKK nezdinde kayden oluşturulması ve bu bilgileri içeren formun Borsaya ulaştırılması 
+zorunludur.

@@ -1,0 +1,42 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 330 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:40, Sürüm 3.20 ile yapılan değişiklikler 
+Özel İşlem Bildirimi 
+(2. Kademe) 
+Hayır 
+Hayır 
+50.000.001 – 
+250 M 
+---  (4) 
+Kısmi 
+Görünme 
+Koşullu 
+Evet 
+Evet 
+0,010 – 4 M (5) 
+1 – 10 M (5) 
+Kotasyon 
+Hayır 
+Hayır 
+ 0,010 – 4 M 
+1 – 10 M 
+Orta Nokta  
+Hayır 
+Evet 
+100.000 – 30 
+M 
+--- 
+AOF (TAR) 
+Hayır 
+Evet 
+--- 
+100.000 – 
+10 M 
+(…) 
+18-EMİR TİPLERİNE İLİŞKİN ÖRNEKLER

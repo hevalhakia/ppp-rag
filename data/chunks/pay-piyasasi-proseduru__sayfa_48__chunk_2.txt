@@ -1,0 +1,5 @@
+yapılabilecek asgari miktarı veya değeri ifade eder. Tüm pay ve yeni pay alma hakkı işlemlerinde 
+işlem birimi olarak “1,00 TL (nominal) = 1 adet = 1 lot” eşitliği uygulanır. Küsurat sıraları (.KE 
+özellik kodlu sıralar) haricinde işlem biriminden daha küçük miktarlı emir (küsurat emir) verilemez. 
+Nominal değere sahip olmayan T. İş Bankası A.Ş. Kurucu tipi paylarda, emirler adet olarak 
+iletilmektedir. BYF katılma belgelerinin lot büyüklüğü ise 1 adet katılım payı olarak uygulanır.

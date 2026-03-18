@@ -1,0 +1,24 @@
+bir değişiklik söz konusu değildir. 
+ 
+Borsa eş yerleşim merkezinden OUCH emir iletim 
+protokolü ile emir ileten kullanıcılar YFİ kullanıcıları olarak 
+kabul edilirler ve YFİ kullanıcıları için geçerli olan ücret 
+tarifesine tabi olurlar. 
+ 
+YFİ 
+kullanıcılarının 
+OTR 
+yöntemi 
+ile 
+ücretlendirilmesine ilişkin hesaplama ekte (Ek-1) yer 
+alan esaslara göre yapılır. 
+ 
+EK-1: 
+YFİ 
+Kullanıcılarının 
+OTR 
+Yöntemi 
+ile 
+Ücretlendirilmesi 
+ 
+OTR hesaplaması kullanıcı bazında yapılır. Bir aracı

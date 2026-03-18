@@ -1,0 +1,10 @@
+P_ENDEKS_YAYIN 
+İşlem terminallerinde endeksin güncellendiği seans durumudur. 
+P_ENDEKS_YAYIN_YOK 
+İşlem terminallerinde endeks güncellenmesinin yapılmadığı seans durumunu gösterir. 
+P_ESLESTIRME 
+Emir toplama bölümünde toplanan emirlerin sistem tarafından eşleştirildiği seans durumudur. 
+Emir girilemez. 
+Emirler üzerinde değişiklik yapılamaz. 
+Emirler iptal edilemez. 
+Özel işlem bildirimi yapılamaz.

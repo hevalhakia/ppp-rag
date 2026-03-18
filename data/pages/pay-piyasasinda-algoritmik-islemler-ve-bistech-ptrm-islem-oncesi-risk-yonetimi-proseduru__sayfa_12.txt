@@ -1,0 +1,35 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+12/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Tablo 4: Risk hesaplama yöntemleri 
+Yöntem 
+Pay Piyasası için karşılığı 
+Adet (Quantity) 
+Emir/işlem miktarı 
+Miktar (Volume) 
+Emir/işlem miktarı*Lot büyüklüğü1 
+Hacim (Value) 
+Emir/işlem miktarı*Emir/işlem fiyatı*Lot büyüklüğü1 
+ 
+• Adet (Quantity): Emir/İşlem Miktarı 
+Tanımlanan risk limitinin hesaplama yönteminin adet olarak belirlendiği durumda girilen 
+emrin/gerçekleşen işlemin miktarı esas alınır. 
+• Miktar (Volume): Emir/İşlem Miktarı * Lot büyüklüğü 
+Tanımlanan risk limitinin hesaplama yönteminin miktar olarak belirlendiği durumda girilen 
+emrin/gerçekleşen işlemin miktarının lot büyüklüğü ile çarpılması sonucu ortaya çıkan değer 
+esas alınır. Pay Piyasası’nda lot büyüklüğü 1 olduğu için adet ve miktar yöntemlerinde yapılan 
+hesaplamalar aynı sonucu vermektedir. 
+• Hacim (Value): Emir/İşlem Miktarı * Emir/İşlem Fiyatı * Lot büyüklüğü 
+Tanımlanan risk limitinin hesaplama yöntemi hacim olarak belirlenmiş ise: 
+o Girilen/eşleşen emrin limit fiyatlı olması durumunda:  
+Hacim hesaplanırken girilen/eşleşen emrin (işlemin) limit fiyatı kullanılır. 
+o Girilen/eşleşen emrin piyasa/orta nokta piyasa emri olması durumunda:  
+Risk hesaplama yönteminin “hacim” (value) olarak belirlenmesi hâlinde fiyatsız olan bu emirler 
+için hacim hesaplamasında aşağıdaki fiyatlar dikkate alınır: 
+ 
+1 Pay Piyasasında lot büyüklüğü 1 adet olarak belirlendiği için adet ve miktar yöntemlerinde yapılan hesaplamalar 
+aynı sonucu vermektedir. 

@@ -1,0 +1,11 @@
+• 
+AOF’den emirler sadece kendi aralarında eşleşirler. 
+• 
+Bu emirlerin girişi ve miktarlarının değiştirilmesi sırasında minimum ve maksimum 
+miktar kontrolü yapılır. AOF’den emirlerin içereceği miktarın minimum 100.000 lot, 
+maksimum 10 milyon lot olması gerekir. 
+• 
+Bu emirlerde maksimum TL sınırı kontrolü yapılmaz. 
+• 
+Gün içerisinde işlem gerçekleşmesinin ardından piyasaya bilgi verilmez; AOF 
+işlemlerine ilişkin toplam işlem miktarı ve hacmi yayımlanmaz ancak işlem bilgileri

@@ -1,0 +1,10 @@
+39F40. 
+ 
+1) Kapanış Seansında Süreçler 
+Yukarıda tek fiyat yönteminde belirtilen Emir Toplama ve Fiyat Belirleme aşamaları, kapanış 
+seansında da geçerlidir. 
+ 
+Kapanış için belirlenen yeni fiyat marjlarının hesaplanması ve diğer teknik işlemler sonrasında 
+kapanış seansı başlamaktadır. 
+Emir Toplama Aşaması 
+Sürekli işlem ve tek fiyat yöntemiyle işlem gören E (Eski) özellik kodlu kıymetlerde bekleyen pasif

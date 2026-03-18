@@ -1,0 +1,12 @@
+yapıcı tarafından KAP’ta ilan edilir ve baz fiyat olarak alınır. Sonraki günlerde baz fiyat paylarda 
+geçerli yöntem ile belirlenir. 
+ 
+Fiyat Marjı 
+Emtia sertifikalarında fiyat marjı %5 olarak uygulanır. 
+ 
+Fiyat Adımı 
+Emtia sertifikalarında fiyat adımı her fiyat seviyesinde 1 kuruş olarak uygulanır. Emtia sertifikalarının 
+temerrüt, resmî müzayede ve toptan alış satış işlemleri için emir girişlerinde de 1 kuruşluk fiyat adımı 
+uygulanır. 
+ 
+İşlem Kodu

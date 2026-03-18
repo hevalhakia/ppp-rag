@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 53 ) 
+ 
+Fiyat değişim sınırları hesaplanırken yuvarlama, işlem yapılabilecek fiyat aralığını daraltıcı şekilde 
+içeri doğru yapılır. Buna göre; üst fiyat limiti bulunurken aşağı adıma, alt fiyat limiti bulunurken 
+yukarı adıma yuvarlama yapılır. 
+ 
+Kapanış seansında uygulanan ve sürekli işlem bölümünde gerçekleşen son işlem fiyatı üzerine ±%3 
+olarak uygulanır. 
+5.1.12 Fiyat Tescili

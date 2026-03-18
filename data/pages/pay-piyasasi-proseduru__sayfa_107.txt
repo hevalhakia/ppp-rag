@@ -1,0 +1,156 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 107 ) 
+A 
+5,00 
+3 
+B 
+5,00 
+6 
+C 
+5,00 
+6 
+D 
+5,00 
+5 
+Toplam 
+20 
+ 
+Değişken Fiyat Yöntemi: 
+ 
+Örnek 1:  
+Satılacak miktar  
+= 5.250 lot 
+Fiyat aralığı  
+= 4,00 – 4,80 TL 
+Gelen toplam talep  = 16.000 lot 
+Fiyat ve zaman önceliğine göre sıralanan alış emirlerine ait bilgiler: 
+MKK SİCİL 
+NO 
+FİYAT 
+(ALIŞ) 
+MİKTAR 
+(ALIŞ) 
+KÜMÜLATİF 
+MİKTAR 
+(ALIŞ) 
+A 
+4,80 
+500 
+500 
+B 
+4,70 
+500 
+1.000 
+C 
+4,60 
+1.000 
+2.000 
+D 
+4,50 
+1.000 
+3.000 
+E 
+4,40 
+1.000 
+4.000 
+F 
+4,30 
+2.000 
+6.000 
+G 
+4,20 
+5.000 
+11.000 
+H 
+4,10 
+5.000 
+16.000 
+ 
+- 
+Fiyat ve zaman önceliğine göre sıralanan emirlerde arzın tamamının karşılandığı fiyat seviyesi, 
+satış fiyatı olarak belirlenir. Belirlenen bu fiyat seviyesinde talep miktarı arz miktarından yüksek 
+olsa da bu fiyat seviyesi ve üzerindeki MKK sicil numarası kullanılarak yatırımcı bazında 
+tekleştirilmişalış emirleri dağıtıma dâhil edilir.  
+- 
+Örnekte satış fiyatı 4,30 TL’dir. 
+- 
+Fiyatın belirlenmesinin ardından 4,30 TL’den daha kötü fiyattaki emirler Sistemde kalır ancak 
+dağıtım sırasında dikkate alınmaz. 
+ 
+Dağıtım Tablosu: 
+ 
+MKK SİCİL NO FİYAT (ALIŞ) MİKTAR 
+(ALIŞ) 
+İŞLEM 
+(1. TUR) 
+İŞLEM 
+(2. TUR) 
+İŞLEM 
+(3. TUR) KALAN 
+A 
+4,80 
+500 
+500 
+0 
+0 
+0 
+B 
+4,70 
+500 
+500 
+0 
+0 
+0 
+C 
+4,60 
+1.000 
+500 
+500 
+0 
+0 
+D 
+4,50 
+1.000 
+500 
+500 
+0 
+0 
+E 
+4,40 
+1.000 
+500 
+500 
+0 
+0 
+F 
+4,30 
+2.000 
+500 
+500 
+250 
+750 
+G 
+4,20 
+5.000 
+0 
+0 
+0 
+5.000 
+H 
+4,10 
+5.000 
+0 
+0 
+0 
+5.000 
+Toplam 
+16.000 
+3000 
+2.000 
+250 
+10.750 
+ 
+Gerçekleşen İşlemler: 
+ 

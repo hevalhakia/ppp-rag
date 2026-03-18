@@ -1,0 +1,36 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 184 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Emirler iptal edilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Açığa satış yapılabilir. 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+P_KAPANIS_EMIR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_KAPANIS_EMIR_TPL seans bölümü ile aynıdır. 
+P_KAPANIS_FIY_ISLEM 
+Son işlem fiyatından işlemlerin yapıldığı seans durumudur. 
+Limit fiyatlı ve kısmi görünme koşullu emirlere izin verilir (Fill and Kill ve Açığa satış emirleri dâhil). 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Son işlem fiyatına eşit emirler üzerinde miktar artırma ve azaltma yapılabilir. 
+Son işlem fiyatından farklı fiyatta bekleyen emirlerde miktar artırmaya izin verilmez, azaltmaya izin 
+verilir. 
+Son işlem fiyatından farklı fiyatlarda bekleyen emirlerin fiyatı kapanış fiyatı dışındaki fiyatlara 
+değiştirilemezken, kapanış fiyatına çekilebilir. 
+Bu seans durumunda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaya devam eder. 
+Özel işlem bildirimi yapılabilir 
+Emirler son işlem fiyatından sürekli işlem esasına göre eşleşerek işleme dönüşür. 
+Emirler iptal edilebilir. 
+P_KESIR_KAPFIY_ISLEM 
+Son işlem fiyatından küsurat işlemleri yapılan seans durumudur. 
+Sadece piyasa emri girilebilir. 
+Emirler üzerinde miktar değişikliği yapılabilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler bağlı sıradaki son işlem fiyatından sürekli işlem esasına göre eşleşerek işleme dönüşür. 
+Açığa satış yapılamaz. 

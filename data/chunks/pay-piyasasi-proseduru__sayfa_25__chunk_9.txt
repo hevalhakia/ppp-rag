@@ -1,0 +1,3 @@
+olarak kabul edilebileceğini gösterir. Oran belirtilmediyse ilgili Kurul düzenlemelerindeki hükümler geçerlidir. 
+12 Belirli bir anda oluşabilecek açık takas pozisyonunun veya takas gerçekleşene kadar ilgili pay için asgari olarak hangi oranda 
+özkaynak bulundurulması gerektiğini gösterir. Oran belirtilmediyse ilgili Kurul düzenlemelerindeki hükümler geçerlidir.

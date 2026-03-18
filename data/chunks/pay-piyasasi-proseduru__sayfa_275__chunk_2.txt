@@ -1,0 +1,15 @@
+halka arzlar  
+.TS1 Emtia sertifikaları için temerrüt 
+.MS1 Emtia sertifikaları için resmi müzayede 
+(…) 
+ 
+5.1.9 Fiyat Adımları 
+(…) 
+Varantlarda, sertifikalarda, ve Toptan Alış Satış (TAS) işlemlerinde her fiyat seviyesi 
+için fiyat adımı 1 kuruş olarak uygulanmaktadır. 
+(…) 
+5.1.9 Fiyat Adımları 
+(…) 
+Varantlarda, sertifikalarda, emtia sertifikalarında ve Toptan Alış Satış (TAS) 
+işlemlerinde her fiyat seviyesi için fiyat adımı 1 kuruş olarak uygulanmaktadır. 
+(…)

@@ -1,0 +1,6 @@
+temerrüt işlem sırası Takasbank’ın talebiyle seans içinde serbest marj ile işlem görecek şekilde 
+dönüştürülebilir. 
+6.1.1 Brüt Takas (BT) 60F61 
+Pay Piyasasında gerçekleştirilen işlemlerin takasında Takasbank tarafından pay bazında ve toplam 
+TL olarak netleştirme yapılmaktadır. Bu çerçevede, aynı tarihli seans süresince bir payda hem satış 
+hem de alış işlemi yapan yatırım kuruluşu, satış toplamı alış toplamına mahsup edilerek çıkan net

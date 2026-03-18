@@ -1,0 +1,12 @@
+Bu fiyat seviyesinin üstünde emir iletilemez. 
+•     Varant sıralarında emir iletim anında geçerli olan fiyat limitleri dışında bir 
+fiyattan emir iletilemez.  
+•     Varantlarda özel işlem bildirim yapılabilir. Özel işlem bildirimleri hareketli 
+fiyat değişme sınırları dışında gerçekleştirilemez.  
+ 
+(…) 
+ 
+16) Veri Yayını 
+ 
+Mevcut durumda sürekli işlem yönteminde işlem gören sermaye piyasası araçları için 
+veri yayın kuruluşlarına gönderilen bilgiler ve veri yayın uygulaması, varantlar için

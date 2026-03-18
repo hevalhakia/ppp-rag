@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 55 ) 
+5.2.2 Tek Fiyat Yöntemi 
+Bir sermaye piyasası aracı için Sisteme iletilen emirlerin Borsa tarafından belirlenen zaman dilimleri 
+boyunca toplanarak gün içinde bir kere veya birden fazla kez tekrar edilmek suretiyle en çok işlem 
+miktarını gerçekleştirecek şekilde ve öncelik kurallarına uygun olarak belirlenen tek bir işlem 
+fiyatından eşleştirilmesi yöntemidir. 
+ 
+ 
+Tek Fiyat İşlem Yöntemi İşleyiş Esasları 
+Tek fiyat yöntemi, belirli bir zaman dilimi boyunca emirlerin eşleştirme yapılmaksızın Sisteme kabul 
+edilip, bu süre sonunda en yüksek miktarda işlemin gerçekleşmesini sağlayan fiyat seviyesinin 
+hesaplandığı, tüm işlemlerin bu fiyat seviyesinden gerçekleştiği işlem yöntemidir. 
+ 
+Tek fiyat yönteminde alım satım emirlerinin Sisteme girişi, eşleştirilmesi ile emir ve işlem bilgilerinin 
+gösterilmesine ilişkin uygulama aşağıdaki esaslar çerçevesinde yürütülür: 
+ 
+a) Alım satım emirleri belirlenmiş kurallar çerçevesinde Sisteme iletilir. 
+b) Emir girişlerinde, miktar veya tutar olarak Yönetim Kurulunca getirilen azami sınırlara uyulur. 
+c) Emir toplama süresi boyunca, işlem gerçekleşmez. 
+ç) Emir toplama süresi boyunca, Sisteme iletilen emirlerin iptal edilmesi ve değiştirilmesi 
+mümkündür. 
+d) Emir toplama sona erdikten sonra en çok işlem miktarının gerçekleşmesini sağlayan tek fiyat 
+belirlenir ve ilan edilir. İlgili emir toplama süresine tekabül eden tüm işlemler, bu fiyat üzerinden 
+öncelik kurallarına göre gerçekleştirilir. 
+ 
+Yapılandırılmış Ürünler ve Fon Pazarında (YÜFP) işlem gören BYF’ler, atanmış bir piyasa yapıcı 
+üye olmaması, piyasa yapıcının faaliyetinin herhangi bir sebeple sona ermesi, yerini alacak bir yedek 
+piyasa yapıcı üye olmaması ya da yedek piyasa yapıcı üyenin faaliyete başlayamaması gibi 
+durumlarda, düzenlemeler çerçevesinde ilgili sermaye piyasası aracı yapılacak duyuruda belirtilen 
+tarihten itibaren aynı pazarda, alternatif işlem yöntemi olan tek fiyat yöntemi ile işlem görmeye 
+başlar. Bu kapsamda tek fiyat yöntemi uygulanan sermaye piyasası araçlarında bir piyasa yapıcı 
+üyenin faaliyete başlayabileceğinin belirlenmesi hâlinde ilgili sermaye piyasası aracı, duyuruda 
+belirtilen tarihten itibaren yeniden piyasa yapıcılı olarak sürekli işlem yöntemi ile işlem görmeye 
+başlar. 
+Buna göre Tek Fiyat İşlem Yöntemi uygulanan sermaye piyasası araçları: 
+ 
+• Sürekli işlem yöntemiyle işlem görebilmesi için piyasa yapıcısı atanması zorunlu olan sermaye 
+piyasası araçlarından (varant ve sertifikalar hariç olmak üzere) piyasa yapıcısı bulunmayanlar 
+(mevcut durumda yalnızca BYF’ler), 
+• PÖİP ve YİP’te işlem gören paylar ile Borsa Genel Müdürlüğünce geçici veya sürekli olarak tek 
+fiyat yöntemiyle işlem görmesi kararlaştırılan sermaye piyasası araçları. 
+Tek fiyat işlem yönteminin uygulandığı sermaye piyasası araçlarında her seans açılış ve kapanış 
+seansları da dâhil olmak üzere günde 5 kez fiyat belirlenir ve işlemler belirlenen bu fiyatlar ile 
+gerçekleştirilir. 
+ 
+Seansın ilk emir toplama ve fiyat belirleme süreci açılış seansıdır. İkinci emir toplama ve fiyat 
+belirleme süreci ise sürekli işlem bölümünün başlangıcı ile başlar. 
+ 

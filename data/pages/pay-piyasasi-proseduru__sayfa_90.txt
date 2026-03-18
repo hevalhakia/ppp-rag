@@ -1,0 +1,58 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 90 ) 
+Söz konusu kademeli ücretlendirme modeline ilişkin detaylar “Borsa Payı ve Diğer Ücretlere İlişkin 
+Tarife”de yer almaktadır [Ek-20]. 
+ 
+Bahse konu süreler, cari fiyat kademesinde iletilen veya farklı bir kademeden iletilmekle birlikte 
+sonradan üzerinde herhangi bir değişiklik yapılmadan, piyasa şartlarında cari fiyat kademesine gelen 
+emirler için emrin Sisteme kabul edildiği andan itibaren başlatılmaktadır. 
+ 
+Sistemde bekleyen emirler üzerinde yapılan her değişiklikten sonra (miktar azaltma, miktar artırma, 
+fiyat iyileştirme, fiyat kötüleştirme) yeniden başlatılmaktadır. 
+ 
+Cari fiyat kademeleri dışında kalan fiyat kademelerinde emir iptali, miktar azaltımı ve fiyat 
+kötüleştirmesi gerçekleştirildiğinde ise bu değişiklikler farklı oranda ücretlendirilmektedir. 
+ 
+• 
+PP bünyesindeki varant ve sertifika pazarında, yapılan emir/kotasyon iptallerinden, 
+emir/kotasyon miktar azaltımları ve fiyat kötüleştirmelerinden herhangi bir ücret 
+alınmamaktadır. 
+• 
+Özel işlem bildirimine ilişkin emir iptallerinde herhangi bir ücretlendirme söz konusu değildir. 
+• 
+PP bünyesinde faaliyette bulunan piyasa yapıcıların piyasa yapıcılık işlemleri kapsamında 
+ilettikleri 
+kotasyon 
+emirlerinin 
+miktarlarının 
+azaltılmasından 
+ve 
+fiyatlarının 
+kötüleştirilmesinden ücret alınmamakta, kotasyon dışındakilerden ise alınmaktadır. 
+• 
+PP Alım Satım Sistemi tarafından otomatik olarak yapılan ya da Borsa tarafından 
+gerçekleştirilen emir iptallerinde herhangi bir ücret alınmamaktadır. 
+• 
+PP’de uygulanacak olan emir iptali, miktar azaltımı ve fiyat kötüleştirme ücretlerini ve 
+uygulama şeklini gösteren tablo “Borsa Payı ve Diğer Ücretlere İlişkin Tarife”de yer almaktadır 
+[Ek-20]. 
+Diğer taraftan, yüksek frekanslı işlem (YFİ) kullanıcıları emir iptaline, fiyat kötüleştirilmesine ve 
+miktar azaltımına ilişkin ücretlendirme tarifesinden muaftır. Bu tarife yerine YFİ kullanıcıları için 
+emir/işlem oranı (OTR) uygulaması geçerlidir. Bu uygulamaya ilişkin hususlar “BISTECH 
+PTRM/İşlem Öncesi Risk Yönetimi Prosedürü”nde düzenlenmiştir. 
+ 
+5.6 EMİR GİRİŞ KURALLARI ve SINIRLAMALAR 
+5.6.1 Öncelik Kuralları 
+Sisteme kaydedilen emirler karşılanırken, önceliklerin belirlenmesinde aşağıdaki kurallar sırasıyla 
+uygulanır. 
+1 ) Fiyat Önceliği: Daha düşük fiyatlı satım emirleri, daha yüksek fiyatlı satım emirlerinden; daha 
+yüksek fiyatlı alım emirleri, daha düşük fiyatlı alım emirlerinden önce karşılanır. 
+2 ) Zaman Önceliği: Fiyat eşitliği hâlinde, Sisteme zaman açısından daha önce kaydedilen emirler 
+öncelikle karşılanır. 
+5.6.2 Fiyat Değişme Sınırları 
+Fiyat değişme sınırları, baz fiyata sermaye piyasası aracında geçerli olan fiyat marjı uygulanarak  
+bulunur52F53. Bu fiyat aralığı, sermaye piyasası aracının gün boyunca işlem görebileceği fiyat değişme 
+ 
+53 Marjlar için bkz. “Pazarlarda Uygulanacak İşlem Esasları” [Tablo-4]. 

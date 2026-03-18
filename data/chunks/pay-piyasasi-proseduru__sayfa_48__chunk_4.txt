@@ -1,0 +1,6 @@
+toplama yöntemleri ile yapılan birincil piyasalarda “.HE” özellik kodu kullanılmaktadır. Yeni pay 
+alma (rüçhan) haklarının kullanımından sonra kalan payların sürekli işlem yöntemi ile birincil 
+piyasada satışında “.BE” özellik kodu kullanılmaya devam edilmiştir. 
+ 
+Örneğin; EREGL.E, GAIAA.V, ADANA.R, ADANA.TE, YKBNK.BE, ABCD.NSE, TEST.HE vb. 
+BISTECH işlem kodu alanında 32 karaktere kadar çıkılmasına izin vermektedir. İlerleyen aşamalarda

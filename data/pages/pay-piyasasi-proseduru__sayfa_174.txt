@@ -1,0 +1,46 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 174 / 375 
+ 
+“.BE” Sıraları (13:00 sonrası devreye girmez) 
+Series with suffix “.BE” (will not be activated after 13:00) 
+  
+EN– only for information 
+TR 
+SAAT 
+1 P_GECICI_DUR_EBDK_BP 
+P_GECICI_DUR_EBDK_BP 
+00:00:00 
+2 P_BP_SUR_ISL_EBDK 
+P_BP_SUR_ISL_EBDK 
+00:20:00 
+3 P_GUNSN_ISLM_EBDK_BP 
+P_GUNSN_ISLM_EBDK_BP 
+15:00:00 
+4 P_GUNSN_ISTK_EBDK_BP 
+P_GUNSN_ISTK_EBDK_BP 
+15:02:00 
+5 P_MARJ_YAYIN_EBDK_BP 
+P_MARJ_YAYIN_EBDK_BP 
+15:03:00 
+6 … 
+ … 
+15:04:00 
+ 
+III) 
+EBDKS’nin 17:30 – 18:00 arasında tetiklenmesi halinde 
+ 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 Trading continues with closing session  
+Seans kapanış seansı aşamaları ile devam 
+eder 
+18:00:10 
+ 

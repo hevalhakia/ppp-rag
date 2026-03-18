@@ -1,0 +1,5 @@
+birlikte gerekli bilgilendirme ve yönlendirmeler Borsamızın internet tabanlı ve şifreli erişimle 
+mümkün olan üye özel (https://www.borsaistanbul.com/tr/memberlogin/1870) sayfalarından da 
+yapılabilmektedir. Genellikle testlerin sonrasında Pay Piyasası İşlem Sistemine (gerçek ortama) 
+geri dönüş bağlantı kontrolleri de gerçekleştirildiğinden testlerin öncesindeki ve sonrasındaki 
+bilgilendirmelere ve yönlendirmelere uyulması önem arz etmektedir.

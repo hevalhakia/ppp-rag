@@ -1,0 +1,6 @@
+5.1.14 Gerçekleşen İşlemlerin Belirlenmesi (Üyelere Raporlanması) 
+Seansın bitiminde, yapılan tüm işlemlere ilişkin fiyatların, miktarların ve tutarların belirtildiği işlem 
+raporları elektronik ortamda üyelerin erişimine sunulur. Üyeler Borsa tarafından üretilen işlem 
+raporlarını kullanarak kendi yasal kayıtlarını oluştururlar. İşlem raporlarındaki bilgiler hakkında 
+herhangi bir uyuşmazlık oluşması durumunda Borsa kayıtları esas alınır. 
+5.1.15 Maddi Hata Nedeniyle İşlem İptali

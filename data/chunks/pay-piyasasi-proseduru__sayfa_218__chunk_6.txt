@@ -1,0 +1,3 @@
+• 
+Orta Nokta emirler kendi içerisinde Orta Nokta Piyasa (MPM) ve Orta Nokta Limit 
+(MPL) olmak üzere ikiye ayrılır.

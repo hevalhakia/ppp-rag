@@ -1,0 +1,9 @@
+çerçevesinde artırıp, azaltabilir. Bu değişikliklerde mevcut öncelik kuralları geçerlidir. 
+ 
+ Kotasyon Girme Yetkisi 
+Kotasyon girişleri piyasa yapıcı olarak atanmış üyelerin FixAPI ile OUCH terminallerinden ve/veya 
+Borsa terminallerinden yapılır. 
+ 
+FixAPI ve OUCH terminallerinden yapılan kotasyon girişleri, piyasa yapıcı üye tarafından edinilen 
+veya geliştirilen arayüz yazılımı ile gerçekleştirilir. Yazılım, BİAŞ’ın yayımladığı kurallar 
+doğrultusunda yapılır.

@@ -1,0 +1,56 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 99 ) 
+5.12 İŞLEM 
+TERMİNALİ 
+KULLANIMI 
+İÇİN 
+SERTİFİKA 
+ALMA 
+ZORUNLULUĞU 
+Pay Piyasası üyeleri işlem terminallerini (TW) kullanarak emir iletebilir, işlem gerçekleştirebilir. Pay 
+Piyasasında işlem yapan üyelere tahsis edilecek olan BISTECH işlem terminallerini sadece 
+BISTECH üye temsilci eğitimlerine katılmış ve başarılı olmuş üye temsilcileri kullanabilir. 
+6. 
+TAKAS-SAKLAMA ve TEMERRÜT İŞLEMLERİ 
+Pay Piyasası işlemlerinden kaynaklanan yükümlülüklerin yerine getirilmesinde, Pay Piyasası 
+işlemlerinin takasını gerçekleştiren takas kuruluşunun düzenlemeleri ve ilgili diğer mevzuat 
+hükümleri geçerlidir. 
+ 
+Bu kapsamda takas yöntemi, takas ilkeleri, takas süreleri, mahsup işlemleri, temerrüt işlemleri, 
+temerrüt cezaları ve tahsili, asgari temerrüt matrahı ve faiz tutarı, temerrüt komisyon tutarı, mağdur 
+üyelere yapılacak iade vb. hususlar Takasbank düzenlemelerinde yer almaktadır. 
+ 
+Diğer taraftan, önceki yapıda Takasbank tarafından T+3 sabahı Borsaya yapılan bildirim sonrasında 
+Borsa tarafından XCH özel üye kodu ile yürütülmekte olan temerrüt işlemleri, BISTECH Sistemiyle 
+birlikte temerrüde düşen üye adına (on behalf) doğrudan Takasbank tarafından gerçekleştirilmektedir. 
+ 
+Takasbank tarafından, temerrüt nedeniyle oluşan pozisyon açığını kapatmak ve aynı gün valörlü 
+(T+0) işlem yapmak üzere Pay Piyasasında temerrüt işlemi yapılmak istenmesi durumunda, bu talebin 
+Pay Piyasasına iletilmesini takiben ilgili sermaye piyasası aracının Pay Piyasasındaki işlem sırasının 
+işleme açık veya kapalı olmasına bağlı olmaksızın ayrı bir temerrüt sırası açılır. 
+ 
+Temerrüt işlem sırası Takasbank’ın talebi doğrultusunda, ilgili sermaye piyasası aracının cari baz 
+fiyatı ve fiyat marjları ile veya serbest marjlı olarak açılabilir. Baz fiyat ve fiyat marjları ile açılan 
+temerrüt işlem sırası Takasbank’ın talebiyle seans içinde serbest marj ile işlem görecek şekilde 
+dönüştürülebilir. 
+6.1.1 Brüt Takas (BT) 60F61 
+Pay Piyasasında gerçekleştirilen işlemlerin takasında Takasbank tarafından pay bazında ve toplam 
+TL olarak netleştirme yapılmaktadır. Bu çerçevede, aynı tarihli seans süresince bir payda hem satış 
+hem de alış işlemi yapan yatırım kuruluşu, satış toplamı alış toplamına mahsup edilerek çıkan net 
+bakiyeye göre söz konusu pay üzerinden takasa borçlandırılmakta veya alacaklandırılmaktadır. Diğer 
+yandan, tüm paylardaki alış veya satışlarının bedelleri ise genel olarak netleştirilmekte ve yatırım 
+kuruluşunun alış tutarları fazla ise yatırım kuruluşu takasa nakit borçlu, satış tutarları fazla ise 
+takastan nakit alacaklı olmaktadır. Netleştirme uygulaması sayesinde bir payda gün içerisinde alım 
+satım gerçekleştiren bir yatırımcı sadece gerçekleştirdiği alım veya satım sonucundaki net fark 
+miktarı kadar teslim yükümlülüğüne tabi olmaktadır. 
+ 
+Netleştirme uygulaması kaldırılan paylarda Takasbank tarafından BT uygulaması yapılmakta, üye ve 
+yatırımcı bazındaki takas alacakları Takasbank tarafından takas süresinden sonra dağıtılmaktadır. 
+Buna göre, söz konusu paylarda alım yapmak isteyen yatırımcıların takas tarihinde hesaplarında 
+alımlarını karşılayacak tutarda nakit, satım yapmak isteyen yatırımcıların takas tarihinde hesaplarında 
+satımlarını karşılayacak miktarda sermaye piyasası aracı bulundurması gerekmektedir. Bu uygulama 
+ 
+61 Kurulun internet sitesinde yer alan basın duyurusunda Kurulca yürütülen piyasa gözetim faaliyetleri kapsamında brüt takas ile ilgili 
+yapılan açıklamadan yararlanılmıştır (http://www.spk.gov.tr/duyurugoster.aspx?aid=2010330&subid=1&ct=c). 

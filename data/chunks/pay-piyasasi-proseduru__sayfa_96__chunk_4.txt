@@ -1,0 +1,6 @@
+gerçekleştirilebilmektedir. Bir üyenin tüm kullanıcılarının ilgili mesajlarının gönderilmesi ile üye 
+riskini ölçmek amacıyla kullanılabileceği gibi ayrıca sponsor olunan kullanıcılara ait emir ve 
+işlem akışının sponsor kullanıcılara gönderilmesi amacıyla da kullanılabilir. Dört grup (partition) 
+için ayrı ayrı FixAPI oturumu açılması zorunludur. Drop-Copy kullanıcı filtreleme özellliği 
+27/06/2016 tarihinden itibaren devreye alınmıştır. 
+5.7.3 OUCH

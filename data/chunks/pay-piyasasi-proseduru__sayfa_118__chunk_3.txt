@@ -1,0 +1,7 @@
+Kotasyon Giriş Kuralları 
+• Piyasa yapıcı normal piyasa koşulları altında, kotasyon vererek piyasa yapıcılık faaliyetini 
+yerine getirmek zorundadır. Kotasyon, sadece varantın piyasa yapıcısının baş temsilcileri ve 
+FixAPI ile OUCH kullanıcıları tarafından girilebilir. 
+• Bir varantta seans içinde belirli bir anda birden fazla kotasyon bulunabilir. 
+• Kotasyonlar Sisteme lot olarak girilir. KİE, açığa satış emri veya özel işlem bildirimi şeklinde 
+kotasyon verilemez.

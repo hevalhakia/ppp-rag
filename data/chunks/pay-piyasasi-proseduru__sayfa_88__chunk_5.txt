@@ -1,0 +1,6 @@
+Emirler sürekli olarak otomatik eşleşmeye tabidir ve normal emir defterinde bekleyen en iyi alış ve 
+en iyi satış emirlerinin fiyatlarının aritmetik ortalaması ile fiyatlanır, ayrı ve kapalı bir emir defterinde 
+işlem görür. 
+ 
+İşlem gerçekleşmesinin ardından miktar bilgisi piyasaya gönderilir; işlemin miktarı ve hacmi, ilgili 
+sıranın miktar ve hacmine dâhil edilir ancak fiyat istatistikleri piyasada yayımlanmaz. BISTECH

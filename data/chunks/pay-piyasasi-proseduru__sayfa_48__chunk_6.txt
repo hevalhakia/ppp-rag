@@ -1,0 +1,19 @@
+tarihte devreye alınacaktır. 
+ 
+BISTECH Sisteminde geçerli olan özellik kodlarını ve bunların açıklamalarını gösteren çizelge 
+aşağıda yer almaktadır. 
+ 
+ 
+ 
+Tablo-6: BISTECH Sisteminde Geçerli Özellik Kodları 
+ÖZELLİK 
+KODU 
+AÇIKLAMALAR 
+.E 
+Eski 
+.V 
+Varant 
+.C 
+Sertifika 
+.F 
+Byf

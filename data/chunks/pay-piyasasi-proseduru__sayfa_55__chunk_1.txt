@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 55 ) 
+5.2.2 Tek Fiyat Yöntemi 
+Bir sermaye piyasası aracı için Sisteme iletilen emirlerin Borsa tarafından belirlenen zaman dilimleri 
+boyunca toplanarak gün içinde bir kere veya birden fazla kez tekrar edilmek suretiyle en çok işlem 
+miktarını gerçekleştirecek şekilde ve öncelik kurallarına uygun olarak belirlenen tek bir işlem 
+fiyatından eşleştirilmesi yöntemidir. 
+ 
+ 
+Tek Fiyat İşlem Yöntemi İşleyiş Esasları

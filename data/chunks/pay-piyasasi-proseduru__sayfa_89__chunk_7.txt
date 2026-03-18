@@ -1,0 +1,5 @@
+5.5.2 Emir İptali 
+Emirlerin işlem görmeyen kısmı istenildiği an iptal edilebilir. 
+5.5.3 Emrin Değiştirilmesinde ve İptalinde Ücretlendirme 
+Cari fiyat kademesinde yer alan emirlerde emir iptali, emir miktarını azaltma ve emir fiyatını 
+kötüleştirme uygulamalarına süre esas alınarak üç aşamalı bir ücretlendirme modeli uygulanmaktadır.

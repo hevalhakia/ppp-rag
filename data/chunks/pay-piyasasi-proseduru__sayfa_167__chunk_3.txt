@@ -1,0 +1,34 @@
+12:49:00 
+ 
+ 
+PAY (Tek Fiyat) 
+P_TF_APY_YG 
+(Açılış seansında piyasa ve piyasadan limite emir kullanılmayan ve açılış seansında 
+emir iptali, miktar azaltması ve fiyat kötüleştirmesi yapılamayan işlem sıraları için) 
+SAAT 
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_ACILIS_EMIR_TPL 
+09:40:00 
+4 
+P_ACS_EMR_TP_EIY 
+09:50:00 
+5 
+P_ESLESTIRMETEKFIYAT 
+09:55:00 
+6 
+P_TEKFIYAT_EMIR_TPL 
+10:00:00 
+7 
+P_ESLESTIRMETEKFIYAT 
+12:25:00 
+8 
+P_MARJ_YAYIN_KAP_TF 
+12:30:00 
+9 
+P_KAPANIS_EMIR_TPL

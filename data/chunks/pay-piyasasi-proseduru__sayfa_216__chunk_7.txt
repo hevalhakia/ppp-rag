@@ -1,0 +1,8 @@
+girilebilirler ancak FIX’ten piyasa emri olarak girilemezler (Bilindiği üzere piyasa 
+emirleri KİE olarak girilmek zorundadır). 
+• 
+Kısmi görünme koşullu emirler temsilci iş istasyonundan (TW) piyasadan limite emir / 
+KİE olarak girilebilirler ancak FIX’ten bu şekilde girilemezler. 
+• 
+Kısmi görünme koşullu emirler temsilci iş istasyonundan (TW) ve FIX’ten piyasadan 
+limite emir / GÜN olarak girilebilirler.

@@ -1,0 +1,5 @@
+iletim sistemlerinden dolayı Borsaya karşı doğrudan sorumludur. Bu sistemlerin piyasada 
+yaratacağı etkiler ve sonuçları hakkında kullanan/aracılık eden üyenin devredilemez bir 
+sorumluluğu bulunmaktadır. Algoritmik emir iletim sistemleri ile Sisteme emir iletiminde 
+kullanılacak yazılımlar ile ilgili gerekli kontrolleri ve testleri yapmış olmak, devreye aldıktan 
+sonra ise oluşabilecek riskleri gerçek zamanlı olarak izleyip, bu riskleri sınırlandırmak ve

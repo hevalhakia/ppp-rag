@@ -1,0 +1,3 @@
+• 
+İşlem günü sonunda pay sırasında oluşacak “AOF ± Borsa tarafından belirlenecek sayıda fiyat 
+adımı” seviyesinden gün içinde işlem yapma imkânı sağlanır.

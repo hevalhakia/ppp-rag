@@ -1,0 +1,6 @@
+sunulması, gerekmektedir. 
+Bilgilendirme mesajı aşağıdaki şekildedir: “İşlem yapmak istediğiniz payın yer aldığı 
+Alt Pazar paylarında, derinliğin/likiditenin sınırlı olabileceği dolayısıyla aşağı/yukarı 
+yönlü sert fiyat hareketleri ihtimalinin daha yüksek olabileceğini dikkate alarak 
+piyasa risklerinin net bir şekilde farkında olunması, bu riskler değerlendirilerek işlem 
+yapılması ve fiyat riskinin sınırlandırılabilmesi için alım-satım emirlerinin mümkün

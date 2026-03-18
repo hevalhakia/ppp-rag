@@ -1,0 +1,5 @@
+temerrüt sırası açılarak kıymetleri temin etmek mümkün değildir. Böyle olunca hak sahipleri 
+açısından gerek alım (call) gerekse satım (put) varantlarında varantın kârda olması durumunda, 
+hakkın kullanılamaması nedeniyle bir mağduriyet oluşmaktadır. Bu nedenle söz konusu süre içinde 
+temerrüde düşen taraf, varant kârda ise hak sahibinin varanttan doğan haklarını karşılamak 
+durumundadır. Temerrüt matrahını nakit uzlaşı sonucu hak sahibinin alacak olduğu tutar oluşturur,

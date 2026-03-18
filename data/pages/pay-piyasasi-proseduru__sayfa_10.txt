@@ -1,0 +1,72 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+ 
+( x ) 
+ 
+TANIMLAR VE KISALTMALAR LİSTESİ 
+Bu düzenlemede geçen tanımların ve kısaltmaların anlamları aşağıda gösterilmiştir. 
+ 
+AFK 
+: Emir Aracısı/Fon Kodu (önceki yapıda “Acente/Fon Kodu”) 
+AOF 
+: Ağırlıklı Ortalama Fiyat 
+BAP 
+: Borçlanma Araçları Piyasası 
+BAPD 
+: Borçlanma Araçları Piyasası Direktörlüğü  
+BDDK 
+ 
+Bankacılık Düzenleme ve Denetleme Kurumu 
+BİAŞ Yönetmeliği 
+: Borsa İstanbul Anonim Şirketi Borsacılık Faaliyetlerine İlişkin Esaslar 
+Yönetmeliği 
+Bkz. 
+: Bakınız 
+Borsa / BİAŞ 
+: Borsa İstanbul Anonim Şirketi 
+Borsa Bülteni 
+: Pay Piyasası tarafından yayımlanan günlük bülten 
+Bps 
+: Baz Puan (basis points)  
+BT 
+: Bilişim Teknolojileri 
+BYF 
+: Borsa Yatırım Fonu 
+EBDKS 
+: Endekse Bağlı Devre Kesici Sistemi  
+EEİ 
+: Elektronik Emir İletimi 
+Emir Defteri 
+: Pay Piyasasında işlem gören her bir sermaye piyasası aracı için ayrı ayrı 
+olmak üzere Sisteme girilen alış ve satış emirlerinin toplandığı, 
+sıralandığı, gösterildiği ve işlemlerin gerçekleştirildiği Sistem üzerindeki 
+elektronik ortamlar 
+ED 
+: Endeks Direktörlüğü 
+EMS 
+: Emtia Sertifikası 
+EP 
+: Emtia Pazarı 
+Genel Müdür 
+: Borsa Genel Müdürü 
+Genel Müdürlük 
+: Genel Müdür veya ilgili Genel Müdür Yardımcısı 
+GİP 
+: Gelişen İşletmeler Pazarı 
+hk. 
+: Hakkında 
+GMF 
+: Gayrimenkul Yatırım Fonu 
+GMS 
+ 
+Gayrimenkul Sertifikası 
+GSF 
+: Girişim Sermayesi Yatırım Fonu 
+GSP 
+: Girişim Sermayesi Pazarı 
+İhraççı 
+: Sermaye piyasası araçlarını ihraç eden, ihraç etmek üzere Sermaye 
+Piyasası Kuruluna başvuruda bulunan veya sermaye piyasası araçları 
+halka arz edilen tüzel kişiler ve Kanuna tabi yatırım fonları 
+İşlem günü 
+: Piyasanın işlem yapılmak üzere açık olduğu günler 

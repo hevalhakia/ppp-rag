@@ -1,0 +1,99 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+25/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+EK-2: Karşılaştırma Cetveli 
+05/04/2021 tarihinde Revizyon No:2 ile düzenleme üzerinde yapılan değişiklikler aşağıdaki 
+karşılaştırma cetvelinde yer almaktadır: 
+Yürürlükteki Mevzuat Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan 
+Değişiklik 
+İşlem Öncesi Risk Yönetimi  
+ 2. Risk Grubu Kontrolleri (Kullanıcı 
+Limitleri) 
+… 
+• İşlem Öncesi Risk Kontrolleri 
+✓ … 
+ 
+• İşlem Sırasında Risk Kontrolleri 
+✓ … 
+ 
+Bu fonksiyonlara ek olarak risk grubu altında 
+bulunan 
+tüm 
+kullanıcıların 
+bekleyen 
+emirlerinin tek seferde iptal edilmesi de 
+mümkündür. 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+… 
+• İşlem Öncesi Risk Kontrolleri 
+✓ … 
+✓ Fiyat toleransı limiti 
+ 
+• İşlem Sırasında Risk Kontrolleri 
+✓ … 
+✓ Tekrar eden emir limiti 
+Bu fonksiyonlara ek olarak risk grubu altında 
+bulunan tüm kullanıcıların veya seçilen 
+kullanıcıların bekleyen emirlerinin tek 
+seferde iptal edilmesi de mümkündür. 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+… 
+2.1.2 Kısıtlanmış Enstrüman 
+Risk grubuna ait kısıtlanmış enstrüman 
+kutucuğunun 
+işaretlenmesi 
+durumunda, 
+ilgili risk grubuna bağlı kullanıcılar sadece 
+bağlı 
+oldukları 
+risk 
+grubuna 
+atanmış 
+pazar(lar)-enstrüman(lar) için sisteme emir 
+girip, 
+işlem 
+gerçekleştirebilirler. 
+Risk 
+grubuna atanmamış olan diğer Pazar ve/veya 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+… 
+2.1.2 Kısıtlanmış Enstrüman 
+Risk grubuna ait kısıtlanmış enstrüman 
+seçeneğinin 
+“seçili 
+olanlar” 
+olarak 
+işaretlenmesi durumunda, ilgili risk grubuna 
+bağlı kullanıcılar sadece bağlı oldukları risk 
+grubuna atanmış pazar(lar)-enstrüman(lar) 
+için 
+sisteme 
+emir 
+girip, 
+işlem 
+gerçekleştirebilirler. 
+Risk 
+grubuna 

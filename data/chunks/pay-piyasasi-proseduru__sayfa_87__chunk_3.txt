@@ -1,0 +1,6 @@
+emirlerdir. Karşı taraftaki sadece en iyi fiyat kademesinde bekleyen emirlerle eşleşerek işleme 
+dönüşürler. Ancak işleme dönüşmeyen kısım, gerçekleştiği son işlem fiyatını alarak limit fiyatlı emre 
+dönüşür ve emir defterinde pasif olarak yazılır (ancak KİE olarak girilirse pasife yazılmaz). 
+Maksimum emir değeri sınırına tabidir. Bu tutar piyasa emirlerinde olduğu gibi belirlenir. 
+ 
+Kapanış bölümü ve tek fiyat yönteminde emir toplama aşamasında girilen piyasadan limite emirleri,

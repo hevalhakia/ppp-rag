@@ -1,0 +1,48 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 87 ) 
+iptal edilir. Piyasa emirlerinde sabit maksimum emir değeri sınırı uygulanmamaktadır, her bir pay 
+sırası için ilgili sırada geçerli olan maksimum emir değeri sınırı kullanılır (detaylı bilgiye 5.6.4 
+Emirlerde Uygulanan Değer Sınırları bölümünden erişilebilir). Bu tutar en son işlem fiyatı üzerinden 
+hesaplanır. Son işlem fiyatı yoksa bir önceki kapanış fiyatına bakılır. Her ikisinin de olmadığı 
+durumda manuel olarak Borsa tarafından girilen bir fiyat varsa ona bakılır yoksa işlem olana kadar 
+sistem tarafından piyasa emri girilmesine izin verilmez. 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem sıralarında baz fiyatın 
+oluştuğu seansın sonuna kadar piyasa emri girilemez. 
+5.4.3 Piyasadan Limite Emirler 
+Piyasadan Limite Emirler (Market To Limit Order), piyasa emirleri gibi fiyatsız olarak girilen 
+emirlerdir. Karşı taraftaki sadece en iyi fiyat kademesinde bekleyen emirlerle eşleşerek işleme 
+dönüşürler. Ancak işleme dönüşmeyen kısım, gerçekleştiği son işlem fiyatını alarak limit fiyatlı emre 
+dönüşür ve emir defterinde pasif olarak yazılır (ancak KİE olarak girilirse pasife yazılmaz). 
+Maksimum emir değeri sınırına tabidir. Bu tutar piyasa emirlerinde olduğu gibi belirlenir. 
+ 
+Kapanış bölümü ve tek fiyat yönteminde emir toplama aşamasında girilen piyasadan limite emirleri, 
+eşleştirme başlayana kadar emir defterinde bekletilir, eşleştirme başladığında ise işleme dönüşür. 
+İşleme dönüşmeyen piyasadan limite emirleri sürekli işlem aşamasına geçerken gerçekleştiği son 
+işlem fiyatını alarak limit fiyatlı emre dönüşür ve emir defterinde pasif olarak yazılır (ancak KİE 
+olarak girilirse pasife yazılmaz). İlgili açılış, kapanış ve tek fiyat bölümünde fiyat oluşmaması hâlinde 
+veya seansın sürekli işlem bölümünde girildikleri anda hiç işleme dönüşmemiş olmaları hâlinde 
+piyasadan limite emir iptal edilir. 
+ 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem sıralarında baz fiyatın 
+oluştuğu seansın sonuna kadar piyasadan limite emri girilemez. 
+5.4.4 Dengeleyici Emirler 
+Dengeleyici Emirler (Imbalance Orders), açılış ve kapanış seansları da dâhil olmak üzere tek fiyat 
+yöntemi uygulanan tüm seans bölümlerinde, fiyat belirleme sürecinde hesaba katılmayan ancak 
+belirlenen eşleşme fiyatı seviyesinde karşılanmadan kalan emirler ile işlem yapmak üzere girilen 
+emirlerdir. Bu tip emirler, eşleşme fiyatından kalan emirler bittiğinde veya eşleşme fiyatından kalan 
+emir yoksa birbirleri ile de eşleşme fiyatından işleme dönüşebilirler. Eşleşmeden kalan dengeleyici 
+emirler iptal edilirler. 
+5.4.5 Koşullu Emirler 
+Koşullu Emirler, girilen emrin aktif hâle gelmesi veya işleme dönüşebilmesi için bazı koşulların 
+tanımlanabildiği emirlerdir. Dört şekilde verilebilir: 
+a) Miktar Koşullu Emirler: Belirtilen fiyat seviyesinde emrin içerdiği miktarın tamamı 
+karşılanmıyorsa, işlem görmeyen emirlerdir. Ancak emrin içerdiği miktarın tamamının 
+karşılanması hâlinde işleme tabi olurlar. Bu tür emirlere örnek olarak verilebilecek hepsi ya da 
+hiçbiri (AON - All or None), gerçekleşmezse iptal et (Fill or Kill) türü emirlerin devreye alınma 
+zamanı ayrıca duyurulacaktır. 
+b) Fiyat Koşullu Emirler: Bir sermaye piyasası aracının cari fiyatının veya emir defterindeki en iyi 
+alış veya satış fiyatının, koşul olarak belirtilen fiyat seviyesine ulaşması durumunda ilgili veya 
+tanımlanmış bir diğer sermaye piyasası aracının emir defterinde aktif hâle gelen veya işleme 
+dönüşen emirlerdir. Devreye alınma zamanı ayrıca duyurulacaktır. 

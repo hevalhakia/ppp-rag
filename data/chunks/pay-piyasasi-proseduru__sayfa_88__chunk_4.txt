@@ -1,0 +1,5 @@
+aralarında eşleşmesine imkân sağlayan ve piyasa katılımcılarına daha düşük işlem maliyeti sunan bir 
+emir türüdür. Bu emirlerin girişi ve miktarlarının değiştirilmesi sırasında minimum ve maksimum 
+tutar kontrolü yapılır. Orta Nokta emirlerinin değeri, asgari 100.000 TL, azami 30 milyon TL olabilir. 
+Ancak kısmi işlem görme durumunda, kalan kısım asgari sınırın altına düşse bile emrin kalan 
+miktarında değişiklik yapılmadığı sürece bu kısıt aranmaz.

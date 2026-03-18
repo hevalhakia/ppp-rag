@@ -1,0 +1,44 @@
+BORSA İSTANBUL A.Ş. 
+ÖZSERMAYE HALLERİNDE PAYLARIN TEORİK/REFERANS FİYATLARININ 
+BELİRLENMESİ PROSEDÜRÜ 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel sürümü Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+5 / 8 
+başlayacak şirketleri gösteren liste, her gün saat 16:30 itibarıyla kesinleştirilerek 
+KAP’ta ilan edilir. 
+d) Bir sonraki iş günü, yalnızca ilan edilen listede bulunan şirketlerin payları, ilgili hakları
+kullanılmış olarak işlem görür, bu listede yer almayan diğer tüm şirketlerin payları ilgili
+hakları üzerinde işlem görür.
+e) Borsa işlemleri açısından yarım iş günlerinde hak kullanımı gerçekleştirilmez. Yarım
+iş gününde herhangi bir hak kullanımına başlayacağını KAP'ta yayımlayan Şirketlerin
+payları söz konusu yarım iş gününde ilgili hakları üzerinde, yarım iş gününden sonraki
+iş gününde ilgili hakları üzerinden ayrılmış olarak işlem görür.
+6.
+Temettü Ödemelerinde Teorik Fiyatın Belirlenmesi
+6.1. Temettünün tamamının nakit olarak dağıtılması durumunda
+Teorik fiyat, payın son kapanış fiyatından brüt temettü tutarı çıkarılarak bulunur. 
+6.2. Temettünün tamamının pay olarak dağıtılması durumunda 
+Temettünün pay olarak dağıtılması, bedelsiz sermaye artırımı olarak değerlendirilir. 
+6.3. Temettünün kısmen nakit, kısmen pay olarak dağıtılması durumunda 
+Temettünün nakit olarak dağıtılan kısmı temettü ödemesi, pay olarak dağıtılan kısmı 
+da bedelsiz sermaye artırımı olarak dikkate alınır. 
+6.4. Temettünün taksitli olarak dağıtılması durumunda 
+Her bir taksit ödemesi ayrı bir temettü ödemesi olarak dikkate alınır. 
+6.5. Temettü avansı dağıtılması durumunda 
+Temettü avansı dağıtılması nakit temettü ödemesi olarak dikkate alınır. 
+7.
+Sermaye Artırımlarında Teorik Fiyatın Belirlenmesi
+7.1. Ortakların rüçhan haklarını tamamen veya kısmen kullanması durumunda;
+Ft = Fk + n2R −T
+1 + n1 + n2
+ Fr = [Ft −R] × n2 
+Payın “temettü, bedelli ve bedelsiz hakları üzerinde” olan son kapanış fiyatı rüçhan 
+hakkı kullanma fiyatının altındaysa veya temettü ve bedelsiz hakları kullanılmış olarak 
+hesaplanan teorik fiyatı rüçhan hakkı kullanma fiyatının altına düşüyorsa, teorik 
+fiyatın tespitinde, rüçhan hakkı kullanma oranı (n2) ve fiyatı (R) hesaplamaya dahil 
+edilmez. Teorik fiyat, yukarıdaki formüllerde n2=0 varsayılarak belirlenir. 
+7.2. Ortakların rüçhan hakları tamamen kısıtlanarak, payların, Birincil Piyasa’da 
+halka arz edilmesi veya Toptan Satış İşlemlerine (TSİ) konu edilmesi 
+durumunda; 
+a) Rüçhan hakları tamamen kısıtlanarak payların Birincil Piyasa’da halka arzına
+başlandığı veya TSİ’ne konu edildiği gün fiyatta bir düzeltme yapılmaz.

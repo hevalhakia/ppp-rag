@@ -1,0 +1,10 @@
+[  ] Borsada işlem görmeyen nitelikte  
+Payların Devir ve Tedavülüne İlişkin 
+Beyan 
+İşleme konu paylara ilişkin olarak payların devir veya 
+tedavülünü kısıtlayan bir husus (rehin, haciz, teminat vb) ya da 
+pay sahibinin haklarını kullanmasına engel olacak herhangi bir 
+hukuki kayıt bulunmamaktadır. 
+Takas Esasları  
+[  ] İşlemin takası, Pay Piyasası takas süreci içinde yapılacaktır.   
+[  ] İşlemin takası, Pay Piyasası takas süreci dışında yapılacak

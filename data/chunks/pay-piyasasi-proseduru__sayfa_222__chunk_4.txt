@@ -1,0 +1,10 @@
+Günlük Bültende yer alır. Ayrıca bu bilgiler, toplam piyasa işlem miktarı ve hacim 
+bilgilerine ilave edilir. 
+• 
+AOF’den emirler yalnızca BIST-30 kapsamındaki paylarda kullanılır. 
+• 
+Fiyatsız girilmesi durumunda işlemler gün sonunda oluşacak AOF ile fiyatlanır (ancak 
+fiyatsız ve piyasa olarak girilirse karşıda bekleyen emirlere göre farklı fiyatlardan işlem 
+gerçekleşmesi mümkündür). 
+• 
+AOF ± 1 veya 2 adım fiyatı ile girildiğinde (fiyat adımının 0,01 olması durumunda fiyat

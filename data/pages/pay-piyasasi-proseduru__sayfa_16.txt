@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 16 ) 
+Girişim Sermayesi Yatırım Fonu (GSF) 
+Girişim sermayesi yatırım fonu, Kanun hükümleri uyarınca nitelikli yatırımcılardan katılma payı 
+karşılığında toplanan para ya da iştirak paylarıyla, pay sahipleri hesabına, inançlı mülkiyet esaslarına 
+göre III-52.4 sayılı Tebliğ’in 4. maddesi 3. fıkrasında belirtilen varlık ve işlemlerden oluşan portföyü 
+işletmek amacıyla Kuruldan faaliyet izni alan portföy yönetim şirketleri ve girişim sermayesi portföy 
+yönetim şirketleri tarafından bir içtüzük ile süreli olarak kurulan ve tüzel kişiliği bulunmayan mal 
+varlığıdır. GSF katılma payları, tasarruflarını Borsada farklı sermaye piyasası araçlarında 
+değerlendirmek isteyen yatırımcılara alternatif bir yatırım aracı olarak işlem görebilen sermaye 
+piyasası araçlarıdır. 
+ 
+Emtia Sertifikaları (EMS) 
+Sermaye Piyasası Kurulu (SPK) tarafından belirlenen emtiayı temsilen ihraç edilen, sermaye piyasası 
+araçlarıdır. Emtia sertifikaları altın, gümüş gibi kıymetli madenler ile diğer emtia varlıklarına spot 
+piyasada yatırım yapmak isteyen yatırımcılar için alternatif bir yatırım aracıdır. 
+ 
+3. 
+PİYASADA İŞLEM YAPACAKLARDA ARANACAK ŞARTLAR 
+Pay Piyasasında Borsa İstanbul A.Ş.’de İşlem Yapma Yetkisi Verilmesine İlişkin Yönerge hükümleri 
+çerçevesinde faaliyet göstermek isteyen Borsa üyeleri, işlem yapmak için gereken teknik altyapı ve 
+donanımı Pay Piyasası düzenlemelerine uygun olarak kurmak ve kullanmak durumundadır. Bu 
+amaçla Borsa tarafından hazırlanan “Uzaktan Erişim Taahhütnamesi”nin imzalanması ve bu 
+taahhütname hükümlerine uyulması zorunludur 
+ 
+4. 
+PAZARLAR, OLAĞAN DIŞI DURUMLAR ve BORSA DIŞI İŞLEMLER 
+4.1 BİRİNCİL PİYASA İŞLEMLERİ 
+Payların ve Yönetim Kurulu tarafından uygun görülen sermaye piyasası araçlarının halka arzı 
+mevzuat çerçevesinde birincil piyasada gerçekleştirilir. 
+ 
+Borsada halka arz yoluyla satış yapmak isteyen pay veya sermaye piyasası aracı ihraççısının veya 
+ilgili yatırım kuruluşunun, SPK'nın kayda alma belgesi ile Borsa Genel Müdürlüğünce belirlenmiş 
+belge ve bilgiler ile birlikte Borsaya yapacağı başvurunun Borsaca uygun görülmesi hâlinde durum, 
+işlemin yapılacağı tarihten en az iki iş günü önce KAP’ta ilan edilir. 
+ 
+Borsada payları işlem gören şirketlerin sermaye artırım sürecinde, yeni pay alma hakkı kullanımından 
+sonra arta kalan payların Borsada satışında, satış duyurusu satış başlangıcından en az bir işlem günü 
+önce KAP’ta ilan edilir. 
+ 
+PP Sistemi aracılığıyla Borsada talep toplama yöntemleri kullanılarak halka arz edilecek paylar 
+“HE”, sürekli işlem yöntemiyle halka arz edilecek paylar ve Borsada payları işlem gören şirketlerin 
+sermaye artırım sürecinde yeni pay alma hakkı kullanımından sonra arta kalan paylar ise “BE” özellik 
+koduyla birincil piyasada işlem görür. Bu pazarda, emirler 10:30-13:00 saatleri arasında toplanır ve 
+“HE” özellik kodlu sıralarda  halka arzın sonuçlandırılacağı gün 18:15’ten sonra uygun görülen bir 
+süre içerisinde dağıtım yapılır. Yarım iş günlerinde ise emirler 10:30-12:00 saatleri arasında toplanır 
+ve dağıtımın yarım iş gününe denk gelmesi durumunda 12:45’ten sonra dağıtım gerçekleştirilir. 
+ 
+ 

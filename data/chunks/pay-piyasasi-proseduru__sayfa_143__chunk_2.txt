@@ -1,0 +1,17 @@
+Sahipliğe Dayalı Kira Sertifikaları İçin Kullanılacak Özellik Kodları 
+ÖZELLİK 
+KODU 
+AÇIKLAMA 
+.S 
+Sahipliğe Dayalı Kira Sertifikası 
+.HS 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar ve 
+Sahipliğe Dayalı Kira Sertifikaları Geri Alım Çağrıları  
+.BS 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TS 
+Sahipliğe Dayalı Kira Sertifikaları İçin Temerrüt 
+.MS 
+Sahipliğe Dayalı Kira Sertifikaları İçin Resmi Müzayede 
+ 
+Kredili Alım ve Açığa Satış

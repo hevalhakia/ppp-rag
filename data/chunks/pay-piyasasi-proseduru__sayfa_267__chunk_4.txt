@@ -1,0 +1,13 @@
+ilgili seanslar sonlandırılır. 
+... 
+EBDKS kapsamında belirlenen eşiklerin (%5 ve %7) gün içinde tekrar aşılması 
+halinde devre kesici aynı aşama için ikinci kez çalışmaz. 
+ 
+... 
+5.3- ÖZEL UYGULAMALAR 
+(…) 
+5.3.4.2   Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+... 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 60 
+dakika içerisinde (17:00-18:00 arasında) devreye girmesi halinde, işlemler kapanış 
+seansı başlangıcına kadar (mevcut durumda 18:00’e kadar) geçici olarak

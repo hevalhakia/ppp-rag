@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 176 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Limit emir, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir. Piyasa ve piyasadan limite emir 
+girilemez. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilebilir.

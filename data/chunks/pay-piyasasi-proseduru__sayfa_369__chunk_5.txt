@@ -1,0 +1,8 @@
+(…) 
+ 
+•    Fiyat marjları ile hareketli fiyat değişme sınırlarının yeniden oluşturulmasına 
+referans teşkil edecek olan alış kotasyonu fiyatı sapma eşikleri aşağıdaki tabloda 
+yer almaktadır. Hareketli fiyat değişme sınırları hesaplanırken yuvarlama, işlem 
+yapılabilecek fiyat aralığını daraltıcı şekilde içeri doğru yapılır. Buna göre; üst 
+fiyat limiti bulunurken aşağı adıma, alt fiyat limiti bulunurken yukarı adıma 
+yuvarlama yapılır.

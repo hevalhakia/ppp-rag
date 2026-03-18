@@ -1,0 +1,9 @@
+tarihi itibarıyla mevcut paylarının satışını bu Pazarda yapabilirler.  
+(…) 
+İşlem Görme Esasları 
+(…) 
+GSP’de işlemlerin başlayacağı ilk gün, ilgili pay serbest marj ile işlem görmeye 
+başlar, işlem gerçekleşinceye kadar serbest marj uygulanır. Gerçekleşen ilk işlem 
+fiyatı, baz fiyat olarak belirlenir ve fiyat değişim sınırları bu fiyata göre 
+hesaplanır.  
+GSP’de işlem gören sermaye piyasası araçlarında yapılacak toptan alış satış

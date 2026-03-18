@@ -1,0 +1,5 @@
+toplam arz miktarından düşük olması durumunda en düşük alış fiyat seviyesi halka arz fiyatı 
+olarak belirlenir ve tüm alış emirleri bu fiyat seviyesinden karşılanır. 
+• Fazla Talep: Dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talep 
+miktarının toplam arz miktarından fazla olması durumunda fiyat ve zaman önceliğine göre 
+arzın tamamının karşılandığı fiyat seviyesi halka arz fiyatı olarak belirlenir ve talebin tamamı

@@ -1,0 +1,9 @@
+Emirler iptal edilebilir. 
+P_TEKFIYAT_EMIR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_TEKFIYAT_EMIR_TPL seans bölümü ile aynıdır. 
+P_TEKTARAF_CAGRI_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Tek Taraflı Çağrının emir girme aşamasına ilişkin seans 
+durumudur (HE sıraları). 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı satış emirleri girilebilir. 
+Emirler iptal edilebilir.

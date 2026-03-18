@@ -1,0 +1,15 @@
+gerçekleştirilmesine imkân veren yeni bir emir/işlem türüdür. İşleme referans olarak AOF’nin 
+kullanılması 
+kararlaştırıldığından 
+bu tür 
+emir 
+ve 
+işlemler 
+AOF’den 
+işlemler 
+olarak 
+adlandırılmaktadır. Bir payın sırasında gün sonunda oluşacak AOF baz alınarak, ya bu fiyat üzerinden 
+ya da bu fiyata belirli bir sayıda fiyat adımı uzaklıkta fiyatlar ile gün içerisinde işlem yapılır. Bu yolla: 
+• 
+Gün sonu oluşacak AOF’den işlemlerin gerçekleşmesine imkân tanımanın yanı sıra, 
+•

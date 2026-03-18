@@ -1,0 +1,8 @@
+Emir defterinde görünen kısmın tamamı işlem gördüğünde, gizli bölümden, tamamı 
+işlem görmüş olan miktar kadar kısmın emir defterine yeni bir emir olarak yazıldığı 
+emirlerdir (BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 
+tarihinde uygulanmaya başlanmıştır). 
+(…) 
+• Seansın emir girilebilen tüm bölümlerinde girilebilirler. 
+• E (eski), F (borsa yatırım fonu) ve R (yeni pay alma hakkı) özellik kodlu sıralarda 
+girilebilirler.

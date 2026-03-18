@@ -1,0 +1,7 @@
+miktarının azaltılması durumlarında her bir emrin azaltılan kısmının ve iptal edilen/fiyatı 
+kötüleştirilen emrin tamamının TL hacmi üzerinden 0,125 bps ücret alınır. 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesindeki emirlerde fiyat kötüleştirme, miktar azaltma ve 
+iptal ücretleri gerçekleştirildikleri sürelere göre farklı hesaplanmaktadır. Üç kademede yapılan 
+hesaplamada emirlerin sisteme iletilmesini veya emir üzerinde yapılan en son değişikliği takiben; 
+Emir/Piyasa/Pazar/

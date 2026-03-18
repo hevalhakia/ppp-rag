@@ -1,0 +1,43 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+15/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Girilen emir büyüklüğü ≥ Maksimum alış veya satış büyüklüğü ise Sistem emir girişine izin 
+vermez. Maksimum alış veya satış büyüklüğü enstrüman tipi ve/veya enstrüman bazında 
+tanımlanabilir ve limit sistem tarafından emir girişi ve emir düzeltme sırasında kontrol edilir. 
+6.2.2.2. 
+Kısıtlanmış Enstrüman 
+Kısıtlanmış enstrümanlar sütununda “kapalı” seçeneği seçilmişse, risk grubu tüm 
+enstrümanlarda emir girişi ve işlem yapabilir ve bu durumda sadece risk limiti tanımlanmış 
+enstrümanlarda risk takibi yapılır ve ihlaller oluşur. 
+“Seçili olanlar” seçeneği seçilmişse, risk grubunda yer alan kullanıcılar sadece üye tarafından 
+risk limitleri tanımlanmış enstrümanlarda işlem yapabilir, bu kullanıcıların diğer 
+enstrümanlarda emir girişine izin verilmez. Üye tarafından herhangi bir risk limiti 
+tanımlanmamış enstrümanlarda Borsa tarafından risk limiti tanımlanmış olsa dahi bu seçeneğin 
+seçili olduğu durumlarda söz konusu enstrümanlara emir girilemez. 
+“Seçili dışındakiler” seçeneği seçilmişse, risk grubunda yer alan kullanıcılar üye tarafından risk 
+limiti tanımlanmış enstrümanlarda emir girişi yapamaz, diğer enstrümanlarda emir girişi ve 
+işlem serbesttir. Bu seçeneğin seçili olduğu durumlarda, Borsa limitinin tanımlı olduğu ve üye 
+limitinin tanımlı olmadığı, risk takibi yapılmayan enstrümanlar için de emir girişine izin verilir. 
+6.2.2.3. 
+Fiyat Toleransı Limiti 
+Fiyat Toleransı Limiti, kontrol fiyatından belirlenen yüzde değere eşit ya da yüzde değerden 
+yüksek oranda sapan fiyatlı emirlerin reddedilmesi için üyeler tarafından tanımlanabilir. Eğer 
+emir gönderilen enstrüman için fiyat tolerans limiti tanımlanmışsa, risk grubuna dahil 
+kullanıcıların gönderdiği bir emir Sisteme kabul edilmeden ya da emir düzeltme öncesinde, 
+aşağıda yer alan fiyat limiti kontrollerinden geçer:  
+• Emir Fiyatı ≤ Kontrol Fiyatı - (Fiyat Toleransı Limiti * Kontrol Fiyatı) → reddedilir  
+• Emir Fiyatı ≥Kontrol Fiyatı + (Fiyat Toleransı Limiti * Kontrol Fiyatı) → reddedilir  
+• Kontrol Fiyatı - (Fiyat Toleransı Limiti * Kontrol Fiyatı)< Emir Fiyatı < Kontrol Fiyatı 
++ (Fiyat Toleransı Limiti * Kontrol Fiyatı) → Kabul edilir. 
+Kontrol fiyatı olarak Sistemde var olmalarına göre sırasıyla aşağıdaki fiyatlar dikkate alınır: 
+• Son İşlem Fiyatı 
+• Baz Fiyat 
+• En İyi Emir Fiyatı 
+• Referans Fiyat 
+6.2.3. İşlem Sırasında Risk Kontrolleri 
+BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması, Sisteme gönderilen emirler emir 
+defterine yazıldıktan sonra aşağıdaki kontrolleri gerçekleştirir. 

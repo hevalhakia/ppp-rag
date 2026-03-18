@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 101 ) 
+7.1 OLFE VE OLDE TÜRÜ EMİRLER 
+Mevcut yapıda bu emir türlerinin çok az kullanılıyor olması ve BISTECH’te söz konusu emir 
+tiplerinin bulunmaması nedenleriyle Özel Limit Fiyatlı Emir (OLFE) ve Özel Limit Değerli Emir 
+(OLDE) kullanımdan kaldırılmıştır. 
+7.2 ÖZEL EMİRLER 
+Özel emirlerin piyasamızda çoğunlukla, aynı yatırım kuruluşunun müşterileri arasında anlaşması 
+Borsa dışında daha önce gerçekleştirilmiş işlemler olduğu bilinmektedir. Bu durum göz önünde 
+bulundurularak üyelerin bünyesinde anlaşma sağlanan alım satım taleplerinin, yeni yapıda yer alan 
+özel işlem bildirimi işlevi ile Borsamıza bildirilmesi ve işleme dönüştürülmesi söz konusu olmuştur. 
+ 
+Dolayısıyla BISTECH Sistemine geçişle birlikte daha önceki yapıda kullanılan özel emir uygulaması 
+sona ermiştir. 
+7.3 MAKSİMUM LOT MİKTARI 
+Emir girişlerinde miktar alanında uygulanan maksimum lot kontrolüne son verilmiştir. Emir 
+girişlerinde tutar olarak maksimum TL kontrolü devam edecektir.  
+ 
+Emir girişlerinde maksimum miktar sınırı ise 10 milyon adet olarak belirlenmiştir. Birincil Piyasa 
+emirlerinde ve özel işlem bildirimlerinde bu sınır uygulanmamaktadır. 
+7.4 KOTASYON EMİR NUMARASINA İLİŞKİN BİLGİ 
+Daha önceki sistemde kotasyonun alış tarafına, satış tarafına ve kotasyonun kendisine ayrı ayrı emir 
+numarası verilmekte idi. BISTECH sisteminde kotasyona ayrı bir numara verilmemektedir. 
+7.5 HATALI İŞLEM DÜZELTME BİLDİRİMLERİ 
+Borsa Yönetim Kurulunun 19/08/2015 tarihli ve 30 sayılı toplantısında alınan karar uyarınca Pay 
+Piyasasında BISTECH İşlem Platformu’na geçiş öncesinde üyeler tarafından Borsa bünyesinde (T+1) 
+günü gerçekleştirilen hatalı emir düzeltme bildirimlerine ilişkin süreç, BISTECH Sisteminin devreye 
+alınmasıyla birlikte getirilen bazı yeni esaslarla 30/11/2015 tarihinden itibaren farklılaştırılmış, 
+BISTECH Sisteminde Faz-2 geçişiyle birlikte devreye alınan son bir değişiklikle 06/03/2017 
+tarihinden itibaren geçerli olmak üzere aşağıdaki gibi yürütülmeye başlanmıştır: 
+ 
+• 
+Düzeltmeler, aynı gün (T+0) ve ertesi gün (T+1) gün sonuna kadar Takasbank sisteminde 
+yapılacaktır. 
+• 
+(T+0) ve (T+1) düzeltmeleri artık emir bazında değil, işlem bazında yapıldığından daha 
+öncesinde “hatalı emir düzeltme” olarak isimlendirilen bu süreç “hatalı işlem düzeltme” olarak 
+adlandırılmıştır. 
+• 
+Hatalı 
+işlem 
+düzeltmesi 
+Takasbank 
+tarafında 
+“Takas 
+Terminali” 
+kullanılarak 
+gerçekleştirilecektir. 
+• 
+Düzeltme yapılırken sadece Hesap (İşlem hesabı, BI AAA P, BI AAA M gibi), Müşteri kategorisi 
+(Müşteri/Portföy/Fon-M/P/F) ve Müşteri Hesabı (MKK müşteri numarası) alanlarında yer alan 
+bilgiler düzeltilebilecektir. 

@@ -1,0 +1,10 @@
+mesajında belirtilmelidir. 
+ 
+Bildirim Şekli 
+ 
+Bildirimler, PPD’ye e-posta ile yapılacaktır. 
+ 
+Bildirimde bulunması gereken kurumların BİAŞ’a resmî bildirim yapmaya yetkili kişi isimlerini 
+ve e-posta adreslerini, yurt içinde faaliyet gösteren ve Telekomünikasyon Kurumu tarafından yetki 
+verilmiş Elektronik Sertifika Hizmet Sağlayıcılardan alınmış, e-posta adresleri ile ilişkilendirilmiş 
+elektronik sertifika seri numarası ve elektronik sertifikanın “thumbprint” alanında bulunan sayısal

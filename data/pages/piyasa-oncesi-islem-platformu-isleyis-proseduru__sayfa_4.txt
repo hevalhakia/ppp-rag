@@ -1,0 +1,44 @@
+  
+PROSEDÜR  
+  
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet 
+sitesinde yer almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+4/8  
+4-İşlem Görme Esasları  
+Platform’da işlem görecek paylar aşağıdaki esaslara göre işlem görecektir.  
+a) Platform’da “tek fiyat yöntemi” uygulanır ve bir gün içerisinde 5 kez fiyat belirlenir. İşlemler 
+Pay Piyasası pazarlarında uygulanan seans saatleri içerisinde gerçekleşir.  
+b) Platform’da işlemlerin başlayacağı ilk gün, ortaklık payları serbest marj ile işlem görmeye 
+başlar, işlem gerçekleşinceye kadar serbest marj uygulanır. İlk işlemin gerçekleşmesini izleyen 
+tek fiyat emir toplama bölümünde, bir önceki işlem fiyatı üzerinden baz fiyat tespit edilir ve 
+fiyat marjı uygulanarak fiyat değişim sınırları hesaplanır. Fiyat değişim sınırlarının 
+hesaplanmasında kullanılacak fiyat marjı % 10’dur.  
+c) Pay Piyasası için uygulanan “Özsermaye Hâllerinde Payların Teorik/Referans Fiyatlarının 
+Belirlenmesi” hakkındaki düzenleme hükümleri Platform’da işlem görecek paylar için de 
+geçerlidir.  
+ç) Platform’daki paylar, brüt takas uygulamasına tabidir.  
+d) Platform’daki paylar açığa satışa ve kredili menkul kıymet işlemlerine konu edilmezler.  
+e) Payları Platform’da işlem gören ortaklıkların, sermaye artırımı, yeni pay alma hakkı 
+kullanımı ve temettü ödemesine (Ortaklık yönetim kurulunun teklifiyle ilgili kararı dâhil) 
+ilişkin bilgiler ile genel kurul sonuçlarını KAP’a zamanında, doğru ve eksiksiz olarak 
+göndermeleri durumunda, bu paylar için yeni pay alma hakkı sırası açılır. Bu ortaklıklara ait 
+yeni pay alma hakkı, birincil piyasa, resmî müzayede, temerrüt işlemlerinde sürekli işlem 
+yöntemi uygulanır.  
+f) Platform’da işlem gören paylarda yapılacak toptan alış satış işlemlerinde BİAŞ’ın bu 
+işlemlere ilişkin düzenlemeleri geçerlidir.  
+g) Platform’da gerçekleştirilen işlemlere ait veriler Borsa Bülteninde gösterilir.   
+ 
+5.Bilgilendirme Formu 
+Platform’da işlem yapacak yatırımcılara, işlem görecek paylara yatırım yapmanın riski ve 
+karşılaşılabilecek diğer riskler konusunda ”Bilgilendirme Formu”nun (Ek) imzalatılması 
+zorunludur.    
+  
+6.Kamuyu Aydınlatma Esasları 
+Payları Platform’da işlem gören ortaklıklar, Kurulun ve MKK’nın kamuyu aydınlatma 
+düzenlemelerine uymakla yükümlüdürler.   
+ 
+7.Ücretler 
+Payları Platform’da işlem görecek ortaklıklara kotasyon ücret tarifesi uygulanır.  
+Platform’da gerçekleştirilen işlemlerden Pay Piyasasında geçerli olan oranda borsa payı alınır.  
+Platform’a iletilen emirler üzerinde yapılan “Hatalı Emir Bilgisi Düzeltme Bildirimleri”nden, 
+yapılan emir iptallerinden ve bu kapsama giren miktar azaltma, fiyat kötüleştirme gibi 

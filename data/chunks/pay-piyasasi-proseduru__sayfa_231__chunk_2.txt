@@ -1,0 +1,6 @@
+üzerinden 0,120 bps ücret alınır. 
+• 
+Seansın tek fiyatlı bölümlerinde emrin tamamen iptal edilmesi, fiyatının kötüleştirilmesi veya emir miktarının azaltılması durumlarında her 
+bir emrin azaltılan kısmının ve iptal edilen/fiyatı kötüleştirilen emrin tamamının TL hacmi üzerinden 0,150 bps ücret alınır. 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesindeki emirlerde fiyat kötüleştirme, miktar azaltma ve iptal ücretleri gerçekleştirildikleri sürelere

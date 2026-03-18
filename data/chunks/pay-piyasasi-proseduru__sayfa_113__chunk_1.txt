@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 113 ) 
+İşleme Konulma63F64 Fiyatı 
+Varantın dayanak varlığının işleme koyma tarihindeki daha önceden belirlenmiş olan alım ya da 
+satım fiyatını ifade eder. 
+ 
+Dönüşüm Oranı 
+Bir adet varantın kaç adet dayanak varlığa denk geldiğini gösteren oranı ifade eder. 
+ 
+Piyasa Yapıcı Üye (Piyasa Yapıcı) 
+Piyasa yapıcı üye, sorumlu olduğu varantlarda piyasanın dürüst, düzenli ve etkin çalışmasını

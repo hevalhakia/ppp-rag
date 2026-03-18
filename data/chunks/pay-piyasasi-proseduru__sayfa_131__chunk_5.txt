@@ -1,0 +1,6 @@
+yatırmaması durumunda PP temerrüt işlemleri esasları çerçevesinde işlem yapılır. 
+ 
+Varant vadesinde ve vade sonundan önceki iki işlem gününde yapılan işlemlerden dolayı kıymet 
+temerrüdüne düşen taraf, oluşan kıymet açığı nedeniyle hak kaybına uğrayan tarafların temerrüde 
+konu varant ile ilgili kayıplarını karşılamak durumundadır çünkü vade gününde ve vade sonundan 
+önceki iki işlem gününde yapılan işlemlerden dolayı oluşan kıymet açıkları için vade tarihi içinde

@@ -1,0 +1,17 @@
+emir büyüklüğü ve maksimum satış emir 
+büyüklüğü şeklinde ikiye ayrılması ile 
+ilgili güncelleme yapılmıştır. 
+21/07/2022 tarihli ve 10147 sayılı 
+duyuruda belirtilen PTRM API özelliği 
+ile ilgili güncelleme yapılmıştır. 
+Ayrıca bazı grafik, tablo ve ifadelerde 
+güncellemeler yapılmıştır. 
+26/07/2023 
+5.3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen 
+Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+14/02/2023 tarihli ve 15151 sayılı 
+duyuruyla OTR hesaplamasında dikkate

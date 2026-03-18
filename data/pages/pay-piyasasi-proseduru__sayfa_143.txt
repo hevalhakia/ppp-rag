@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 143 ) 
+Örnek: XYZ şirketinin 1. tertip kira sertifikası ihracına ilişkin için işlem kodu aşağıdaki şekilde 
+belirlenir. 
+ 
+İşlem kodu: XYZ01, XYZ02 vb. olacaktır. 
+ 
+Uzun kodda ise ihraççı bilgisi, vade tarihi, dönemsel ödeme sayısı gibi açıklayıcı bilgiler yer alır. 
+ 
+Özellik Kodu 
+Sahipliğe dayalı kira sertifikaları için belirlenen özellik kodları aşağıdaki tabloda gösterilmektedir. 
+ 
+Sahipliğe Dayalı Kira Sertifikaları İçin Kullanılacak Özellik Kodları 
+ÖZELLİK 
+KODU 
+AÇIKLAMA 
+.S 
+Sahipliğe Dayalı Kira Sertifikası 
+.HS 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar ve 
+Sahipliğe Dayalı Kira Sertifikaları Geri Alım Çağrıları  
+.BS 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TS 
+Sahipliğe Dayalı Kira Sertifikaları İçin Temerrüt 
+.MS 
+Sahipliğe Dayalı Kira Sertifikaları İçin Resmi Müzayede 
+ 
+Kredili Alım ve Açığa Satış 
+Sertifikalar kredili alım ve açığa satış işlemlerine konu edilemez.  
+ 
+Takas İşlemlerine İlişkin Esaslar 
+Sahipliğe dayalı kira sertifikası işlemlerinin takası, işlem gününü izleyen ikinci iş günü (T+2)’de 
+gerçekleştirilir. 
+ 
+Borsa Payı 
+Sahipliğe dayalı kira sertifikalarında yapılan işlemlerden paylarda geçerli olan temel Borsa payı ve 
+diğer ücretler alınır. Sertifikalarda piyasa yapıcılık faaliyeti yürütülmesi durumunda da piyasa 
+yapıcı işlemleri için paylarda geçerli olan Borsa payı indirimleri uygulanır. 
+ 
+İşlem Sırasının Kapatılma Zamanı 
+Sertifikaların işlemleri, sertifikada vade bulunması durumunda vade bitiş tarihinden takas süresi 
+kadar (2 gün) önce durdurulur. 
+ 
+Sahipliğe Dayalı Kira Sertifikası (SDKS) Sahiplerine Yapılacak Dönemsel Ödemeler 
+SDKS sahiplerine yapılacak dönemsel ödemelerin, ilan edilmiş olan tarihlerde hesabında SDKS 
+bulunan veya ödeme başlangıç günününden önce satın almış fakat T+2’de hesabına SDKS geçecek 
+yatırımcılara yapılır. 
+ 
+Diğer Hükümler 
+Bu düzenlemede belirtilmeyen hususlarda Pay Piyasasında geçerli olan işlem esasları uygulanır. 
+ 

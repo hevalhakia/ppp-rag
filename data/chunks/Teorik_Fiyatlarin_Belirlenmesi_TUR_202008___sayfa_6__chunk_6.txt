@@ -1,0 +1,7 @@
+1 adet devrolan şirket payı karşılığında verilen 1 TL nominal değerli devralan şirketin 
+pay adedine bölünmesi suretiyle hesaplanır. 
+10. Kısmi Bölünmelerde Referans Fiyatın Belirlenmesi
+Kısmi bölünmelerde referans fiyat, değerleme raporunda kullanılan değerleme yöntemi
+dikkate alınarak Genel Müdür tarafından belirlenir.
+11. Referans Fiyat Hesaplanmaması Hali
+Genel Müdür, işlem sırasının uzun süre kapalı kalması veya hesaplamaya ilişkin yeterli

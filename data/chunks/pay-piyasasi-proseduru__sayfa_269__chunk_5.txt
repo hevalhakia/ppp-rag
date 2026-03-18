@@ -1,0 +1,6 @@
+• Huzurda (yüz yüze) ve telefon ile alınan her alış emrinde, metnin tamamını okumaya 
+gerek olmadan konunun yatırımcıya hatırlatılarak emrin girilmesi; internet üzerinden 
+alınan her alış emrinde ise, emir giriş aşamasında bu metnin yatırımcı bilgisine 
+sunulması, gerekmektedir. 
+Bilgilendirme mesajı aşağıdaki şekildedir: “İşlem yapmak istediğiniz payın yer aldığı 
+Alt Pazar paylarında, derinliğin/likiditenin sınırlı olabileceği dolayısıyla aşağı/yukarı

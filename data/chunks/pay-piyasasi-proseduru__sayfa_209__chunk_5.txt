@@ -1,0 +1,11 @@
+fiyatından emir defterinde 
+pasife yazılarak bir sonraki 
+seansa aktarılabilirler. 
+Seans Özelliğine 
+Bağlı Olarak 
+Birlikte Girilebilen 
+Koşullar 
+Kalanı İptal Et, Gerçekleşmezse İptal 
+Et, Gün 
+Kalanı İptal Et, Gerçekleşmezse 
+İptal Et, Gün, Tarih

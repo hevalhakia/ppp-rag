@@ -1,0 +1,8 @@
+belirlenir. Hak kullanım işlemleri en erken V+3'te başlar. 
+ 
+Nakit Uzlaşı ile Varant Dönüşümü 
+Nakit uzlaşı ile varant dönüşümünde işleme koyma fiyatı ve dayanağın piyasa fiyatı karşılaştırılır 
+(Dayanak varlığın piyasa fiyatı olarak, varantın sirkülerinde aksi belirtilmedikce, varantın vade 
+sonunda dayanak varlığın / gün sonu ağırlıklı ortalama fiyatı alınır). 
+ 
+Alım (Call) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit veya fazla olması

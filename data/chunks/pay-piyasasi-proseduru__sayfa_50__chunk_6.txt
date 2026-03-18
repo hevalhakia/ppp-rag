@@ -1,0 +1,6 @@
+Pay Piyasasında sermaye piyasası araçlarına ilişkin alım ve satım emirlerinin karşılaştırılması, esas 
+olarak sermaye piyasası araçlarının fiyat kademelerine göre belirlenen fiyat adımlarına uygun 
+fiyatlarla yapılır. 
+ 
+31 Baz puan (basis points) uluslararası finans piyasalarında çoğunlukla faiz hesaplamalarında oranların değişimini ifade etmek için 
+kullanılan bir ölçü birimidir, BPS kısaltmasıyla kullanılır. Baz puan, rakamın virgülden sonraki 4. hanesine (0,0001) karşılık gelir ve

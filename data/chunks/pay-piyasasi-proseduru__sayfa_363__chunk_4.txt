@@ -1,0 +1,15 @@
+ulaşıldıktan sonra emirlerin iletilebileceği alt ve üst fiyat sınırları son alış 
+kotasyonu referans alınarak yeniden oluşturulur.  
+•   Fiyat 
+marjları 
+ile 
+hareketli 
+fiyat 
+değişme 
+sınırlarının 
+yeniden 
+oluşturulmasına referans teşkil edecek olan alış kotasyonu fiyatı sapma eşikleri 
+aşağıdaki tabloda yer almaktadır. Hareketli 
+fiyat değişme 
+sınırları 
+hesaplanırken yuvarlama, işlem yapılabilecek fiyat aralığını daraltıcı şekilde

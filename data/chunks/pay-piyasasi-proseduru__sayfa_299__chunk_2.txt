@@ -1,0 +1,6 @@
+geçerli olan piyasa yapıcı kotasyonlarına ait fiyatların ortalaması veya kotasyonun 
+tek tarafının olması durumunda bu fiyat referans fiyat olarak alınır. İlgili anda 
+piyasa yapıcı kotasyonunun bulunmaması veya iptal talebinin kotasyon fiyatının 
+yanlışlığından kaynaklanması halinde girilmiş olan son doğru kotasyon veya iptali 
+talep edilen işlemlerden önceki son işlem fiyatı referans fiyat olarak alınır. İptali 
+talep edilen işlemden önce bir fiyatın bulunmadığı veya son fiyatın enstrümanın

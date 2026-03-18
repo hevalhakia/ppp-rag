@@ -1,0 +1,9 @@
+• Kontrol Fiyatı - (Fiyat Toleransı Limiti * Kontrol Fiyatı)< Emir Fiyatı < Kontrol Fiyatı 
++ (Fiyat Toleransı Limiti * Kontrol Fiyatı) → Kabul edilir. 
+Kontrol fiyatı olarak Sistemde var olmalarına göre sırasıyla aşağıdaki fiyatlar dikkate alınır: 
+• Son İşlem Fiyatı 
+• Baz Fiyat 
+• En İyi Emir Fiyatı 
+• Referans Fiyat 
+6.2.3. İşlem Sırasında Risk Kontrolleri 
+BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması, Sisteme gönderilen emirler emir

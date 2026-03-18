@@ -1,0 +1,12 @@
+gerekir. 
+• 
+AOF emirleri, fiyatsız veya Borsa tarafından belirlenecek en düşük veya en yüksek fiyat 
+adımları belirtilerek alım satım sistemine gönderilir (Örneğin AOF ± 2 adım). Gün sonu 
+işlem fiyatı pay sırasında oluşan AOF’ye söz konusu fiyat adımlarının eklenmesiyle 
+hesaplanır. 
+• 
+AOF işlemlerinde oluşacak fiyat, pay ve AOF işlem sıralarında uygulanan fiyat adımı 
+kurallarına tabi değildir. Fiyat adımına göre yuvarlama yapılmaz. 
+• 
+Emirler sadece seanslık emir olarak girilebilir. 
+•

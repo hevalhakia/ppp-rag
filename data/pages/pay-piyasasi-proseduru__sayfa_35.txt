@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 35 ) 
+ 
+Toptan alış satış işlemleri, ilgili sermaye piyasası aracının takasının Borsa’da olması durumunda 
+mevcut işlem sıralarında, takasın Borsa dışında olması durumunda ise (.NSE) özellik kodu ile ayrı 
+bir işlem sırasında gerçekleştirilir. 
+ 
+Amaç 
+Önceden alıcıları belirli olan veya olmayan, belirli bir miktarın üzerindeki pay işlemlerinin, Borsada 
+güven ve şeffaflık ortamında, organize bir piyasada gerçekleştirilmesini sağlamaktır. 
+ 
+Asgari İşlem Tutarı 
+Payları Borsada işlem gören şirketlerin paylarının asgari tutarı, borsada işlem gören ortaklıkların 
+tahsisli satış ve nitelikli yatırımcıya satış olarak gerçekleştirilecek bedelli sermaye artırımlarında 
+yapılacak pay satışları hariç olmak üzere 100.000.000 TL’den az olamaz. 
+ 
+Toptan alış satış işlemlerine ilişkin Borsamız düzenlemesinin ilgili maddesi kapsamında payları 
+Borsada işlem görmeyen ancak satış işlemleri Özelleştirme İdaresi Başkanlığı (ÖİB) tarafından 
+yürütülen ortaklık paylarının veya bunları temsil eden belgelerin toptan alış satışında asgari işlem 
+tutarı Borsa Genel Müdürlüğünce belirlenir. 
+ 
+İşlem Esasları 
+Toptan alış satış işlemlerinde fiyat adımı 1 (bir) kuruştur. Yapılacak alım satım işlemlerinin diğer 
+esasları Borsa Genel Müdürlüğünce belirlenerek KAP’ta duyurulur. Toptan alış satış işlemlerine 
+ilişkin ayrıntılı düzenlemeler 30/12/2015 tarihli ve 04.PRO.03 sayılı “Toptan Alış Satış İşlemleri 
+Prosedürü”nde yer almaktadır. 
+ 
+ Yeni Pay Alma Hakları  
+Payları Borsada işlem gören ortaklıkların nakdi sermaye artışı yapmak üzere belirledikleri yeni pay 
+alma hakkı kullanım süresi içinde, söz konusu payların üzerinde bulunan yeni pay alma haklarının 
+alınıp satılması için, Borsaca belirlenecek süre içinde "R" özellik koduyla yeni pay alma hakkı sıraları 
+işleme açılır. 
+ 
+Yeni pay alma hakları, Pay Piyasasında geçerli olan kurallarla işlem görür. Emir ve işlem esaslarını 
+düzenlemeye Yönetim Kurulu yetkilidir. 
+ 
+Yeni pay alma hakkı işlemlerindeki işleyiş esasları şöyledir. 
+a) Sıranın açılış günü, yeni pay alma hakkı kullanımının başlangıç günüdür. 
+b) İşlemler, ilgili payın yer aldığı pazarda gerçekleştirilir. 
+c) İşlem birimi "lot" olarak uygulanır. Bir lot, toplam 1 TL nominal değerli payın sahip olduğu yeni 
+pay alma hakkıdır. 
+ç) Sıranın açılış gününden ilk tescilli işlemin gerçekleşeceği seansın sonuna kadar uygulanacak 
+referans fiyat, ilgili payın yeni pay alma hakkı kullanımından önceki son kapanış fiyatı ile yeni 
+pay alma hakkı kullanımının başladığı günkü pay baz fiyatı esas alınarak, Borsa Genel 
+Müdürlüğünce belirlenir. 
+d) Yeni pay alma hakkı sırasında işlem gerçekleşen günün sonuna kadar geçerli olmak üzere referans 
+fiyat belirlenerek ilan edilir. 

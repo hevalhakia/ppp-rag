@@ -1,0 +1,28 @@
+5 
+Dayandığı endeksin kodu. 
+6 
+VARANT TÜRÜ 
+(CALL – PUT) 
+1 
+Varant Türü. Alım ya da satım varantı olduğunu 
+belirtmeye yönelik “C” (call) ya da “P” (put) harfi 
+kullanılır. 
+7-12 
+VADE 
+6 
+Vade. GGAAYY şeklinde ve rakamla yer alır. 
+13-19 
+İŞLEME KOYMA 
+SEVİYESİ 
+7 
+Endeksin hangi seviyesinde işleme konulacağını gösterir. 
+Örneğin 56.890,25 için 0056890 (küsurat yer almaz, 0,50 
+ve sonrası tam sayıya yuvarlanır). 
+20-22 
+İK 
+3 
+İhraçcı kuruluş. 
+23-29 
+ENDEKS ÇARPANI67F68 
+7 
+Endeks çarpanı

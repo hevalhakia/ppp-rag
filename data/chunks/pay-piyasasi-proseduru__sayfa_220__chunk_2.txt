@@ -1,0 +1,12 @@
+zaman önceliğini kaybettirir. 
+• 
+Orta Nokta Limit (MPL) emrin fiyatı fiyat adım kuralına uygun olmalıdır. 
+• 
+KİE olarak girilebilirler ancak günlük ya da tarihli gönderilen bir Orta Nokta limit emir 
+KİE’ye dönüştürülemez. 
+• 
+Kısmi görünme koşullu olarak girilemezler. 
+• 
+Minimum ve maksimum tutar hesaplanırken: 
+- MPL Alış Emri: Girilen limit fiyat, “E” sırasındaki mevcut Orta Nokta fiyatından 
+düşükse tutar hesaplamasında limit fiyat kullanılır. Girilen limit fiyat, “E” sırasındaki

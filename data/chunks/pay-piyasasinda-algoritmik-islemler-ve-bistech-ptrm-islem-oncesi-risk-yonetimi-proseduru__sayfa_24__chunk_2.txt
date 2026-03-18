@@ -1,0 +1,7 @@
+İşleme İlişkin Kurallar: 
+• Hacmi 500 TL’nin altındaki işlemler hesaplamaya dahil edilmez (emir/işlem 
+oranındaki “işlem” sayısına katılmaz). Örneğin bir emirden hacimleri 400, 490, 
+500, 510, 2000 ve 2500 TL olmak üzere 6 işlem oluştu ise 500 TL ve üzerindeki 
+4 tane işlem, işlem sayısı olarak kabul edilir. 
+• YFİ kullanıcısı emir girip değişiklik yapmasına karşın hiç işlem yapmazsa (oran 
+X/0 olursa) oranın sağlanamadığı kabul edilir. Bunun sonucunda tüm emir

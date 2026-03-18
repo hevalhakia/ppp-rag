@@ -1,0 +1,9 @@
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TF_EMIR_TPL_EBDK 
+EBDKS çalıştıktan sonra durdurmanın ardından yapılacak emir toplama aşamasında aktif olan seans 
+durumudur. 
+Emir girilebilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+Emirler iptal edilebilir. 
+Özel işlem bildirimi yapılamaz.

@@ -1,0 +1,22 @@
+Sıra 
+Alan Adı 
+Uzunluk 
+Açıklama 
+1 
+DAYANAK 
+5 
+Dayanak varlık gösterilir. Örneğin BIST 30 Endeksi için “XU030”. Beş 
+karakterden kısa olması durumunda tamamlamak için boşluk kullanılır.  
+2 
+TİP 
+1 
+Sertifikalarda Uzun (Long) için “L” ve Kısa (Short) için “S” diğerleri için ise “X” 
+harfleri yer alır. 
+3 
+VADE 
+6 
+Sertifikanın vadesini gösterir. GGAAYY şeklinde yazılır. Şayet vade yoksa ya da 
+belli değilse bu alanda “ACIKUC” ibaresi yer alır. 
+4 
+İHRAÇÇI 
+3

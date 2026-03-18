@@ -1,0 +1,2 @@
+koşulları ile kullanılabilmekle beraber tek fiyat yöntemi ile gerçekleştirilen seanslarda 
+Gerçekleşmezse İptal Et koşulu ile birlikte kullanılamazlar.

@@ -1,0 +1,6 @@
+edilmez. Teorik fiyat, yukarıdaki formüllerde n2=0 varsayılarak belirlenir. 
+7.2. Ortakların rüçhan hakları tamamen kısıtlanarak, payların, Birincil Piyasa’da 
+halka arz edilmesi veya Toptan Satış İşlemlerine (TSİ) konu edilmesi 
+durumunda; 
+a) Rüçhan hakları tamamen kısıtlanarak payların Birincil Piyasa’da halka arzına
+başlandığı veya TSİ’ne konu edildiği gün fiyatta bir düzeltme yapılmaz.

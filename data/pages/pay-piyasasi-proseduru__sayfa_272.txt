@@ -1,0 +1,61 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 272 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:25, Sürüm 3.5 ile yapılan değişiklikler 
+satım emirlerinin mümkün olduğu kadar limit fiyatlı emir şeklinde iletilmesi 
+hususları önemle dikkatlerinize sunulur.” 
+ 
+5.1.15 Maddi Hata Nedeniyle İşlem İptali 
+(…)Girilen hatalı emrin neden olduğu işlem veya işlemlerin taraflarından biri veya 
+her iki taraf, işlem iptal isteğini işlemin saatinden 15 dakika içinde yazılı, elektronik 
+iletişim kanalları vb. araçlar yoluyla PPOD’ye gönderir. (…) 
+5.1.15 Maddi Hata Nedeniyle İşlem İptali 
+(…) 
+Girilen hatalı emrin neden olduğu işlem veya işlemlerin taraflarından biri veya her iki 
+taraf, işlem iptal isteğini işlemin saatinden 15 dakika içinde baş temsilci yetkili İşlem 
+Terminalleri (TW, Omnet API) ve/veya yazılı, elektronik iletişim kanalları vb. 
+araçlar yoluyla PPOD’ye gönderir. (…) 
+ 
+18.10.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:26, Sürüm 3.6 ile yapılan değişiklikler 
+ 4.2.9.1 Toptan Alış Satış İşlemleri 
+Asgari İşlem Miktarı 
+Payları Borsada işlem gören şirketlerin paylarının asgari tutarı, borsada işlem gören 
+ortaklıkların tahsisli satış ve nitelikli yatırımcıya satış olarak gerçekleştirilecek 
+bedelli sermaye artırımlarında yapılacak pay satışları hariç olmak üzere ilgili pay için 
+geçerli 1. kademe minimum özel işlem bildirimi tutarından az olamaz.(25) 
+(…) 
+ 4.2.9.1 Toptan Alış Satış İşlemleri 
+Asgari İşlem Tutarı 
+Payları Borsada işlem gören şirketlerin paylarının asgari tutarı, borsada işlem gören 
+ortaklıkların tahsisli satış ve nitelikli yatırımcıya satış olarak gerçekleştirilecek 
+bedelli sermaye artırımlarında yapılacak pay satışları hariç olmak üzere 30.000.000 
+TL’den az olamaz. 
+(…) 
+ 5.6.6 Emirlerde Müşteri/Portföy/Fon Ayrımı 
+(…) 
+Yatırım fonunun yeni kurulması halinde fon kurucusunun PPOD’ye kod talep 
+edilen bir dilekçe ve ekinde SPK’nın Kuruluş İzni Belgesi örneği ile başvuru 
+yapması gerekmektedir. Bu tür fonlara PPOD tarafından kod verilmekte ve 
+KAP’ta duyurusu yapılmaktadır. 
+ 
+Fonun yeni kurulması, mevcut bir kodunun bulunmaması veya kodunun 
+değişmesinin gerektiği hâllerde fon için kod talebi fon kurucusu, fon yöneticisi 
+ya da fonun Borsa işlemlerine aracılık edecek üye tarafından yapılablilir. 
+PPOD’ye iletilecek başvuruda kod talep edildiği belirtilen bir dilekçe ile ekinde 
+SPK’nın kuruluş izin belgesi örneğinin yer alması gereklidir. 
+(…) 
+ 5.6.6 Emirlerde Müşteri/Portföy/Fon Ayrımı 
+(…) 
+Yatırım fonunun yeni kurulması, mevcut bir kodunun bulunmaması veya 
+kodunun değişmesinin gerektiği hâllerde, fon kurucusunun Takasbank’a 
+başvurarak kod alması gerekmektedir. 
+(…) 
+ 

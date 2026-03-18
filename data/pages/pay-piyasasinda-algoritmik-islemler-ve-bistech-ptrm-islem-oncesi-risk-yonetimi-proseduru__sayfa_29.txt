@@ -1,0 +1,90 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+29/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+ 
+03/12/2021 tarihinde Revizyon No:3 ile düzenleme üzerinde yapılan değişiklikler aşağıdaki 
+karşılaştırma cetvelinde yer almaktadır: 
+ 
+3. Uygulama Parametreleri 
+… 
+ 
+ 
+ 
+• 
+Net İşlem: Pazar veya enstrüman için 
+Alış İşlemleri - Satış İşlemleri mutlak 
+değerini gösterir. 
+ 
+ 
+• 
+Toplam Alış: Pazar veya enstrüman 
+için Açık Alış Emirleri + Alım 
+İşlemleri toplamını göstermektedir. 
+3. Uygulama Parametreleri 
+… 
+• 
+Toplam Açığa Satış: Pazar veya 
+enstrüman için açığa satış emirleri 
+ile açığa satış işlemlerinin toplamını 
+gerçek 
+zamanlı 
+gösteren 
+risk 
+limitidir. 
+• 
+Net İşlem: Pazar veya enstrüman için 
+Alış İşlemleri - Satış İşlemleri mutlak 
+değerini gösterir. 
+• 
+Toplam Açık Emirler: Pazar veya 
+enstrüman için Açık Alış Emirleri + 
+Açık 
+Satış 
+Emirleri 
+toplamını 
+göstermektedir. 
+• 
+Toplam Alış: Pazar veya enstrüman 
+için Açık Alış Emirleri + Alım 
+İşlemleri toplamını göstermektedir. 
+Yürürlükteki Mevzuat 
+Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan Değişiklik 
+3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen Emir/İşlem Oranı 
+(OTR) Bazlı Fazla Kullanım 
+Ücreti 
+ 
+… 
+Borsa 
+eş 
+yerleşim 
+merkezinden 
+OUCH 
+emir 
+iletim protokolü ile emir ileten 
+kullanıcılar YFİ kullanıcıları 
+olarak kabul edilirler ve YFİ 
+3.YFİ Kullanıcıları İçin Getirilen Emir/İşlem Oranı (OTR) 
+Bazlı Fazla Kullanım Ücreti 
+ 
+YFİ kullanıcıları emir iptali, fiyat kötüleştirme ve miktar 
+azaltma ücretlendirmesinden muaftır. Bu tarifenin yerine 
+emir/işlem oranını baz alan, fazla kullanımı ücretlendirmeyi 
+hedefleyen bir uygulamaya tabidirler. Sisteme girilen, 
+düzeltilen 
+ve 
+iptal 
+edilen 
+toplam 
+emir 
+sayısının 
+gerçekleştirilen toplam işlem sayısına oranının 15:1 aşması 
+durumunda; bu oranın aşılmasına neden olan emir 
+girme/düzeltme/iptal operasyonlarının her birinden 0,03 TL 

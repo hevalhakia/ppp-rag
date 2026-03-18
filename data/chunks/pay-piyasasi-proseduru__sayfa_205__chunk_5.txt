@@ -1,0 +1,3 @@
+kullanılmasına izin verilmiştir). 
+1. Piyasa (Kalanı İptal Et): Karşı taraftaki en iyi fiyatlı emirlerden işleme dönüşmekle 
+birlikte karşılanmadan kalan kısım iptal edilir.

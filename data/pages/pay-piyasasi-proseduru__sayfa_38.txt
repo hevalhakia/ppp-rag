@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 38 ) 
+ 
+Resmî müzayede satış işlemlerini düzenleyen bu değişiklik 01/06/2011 tarihi itibarıyla yürürlüğe 
+girmiştir. 
+4.2.11 Seans Saatleri 
+Seans 
+Pay Piyasası bünyesinde yer alan sermaye piyasası araçlarının alım satım işlemlerinin 
+gerçekleştirilmesi için belirlenen zaman dilimi seans olarak adlandırılır. Yönetim Kurulu sermaye 
+piyasası aracı, işlem türü veya işlem yöntemi bazında farklı sürelerde farklı seanslar yapılmasına 
+karar verebilir. 
+ 
+Bir İşlem Gününde Tek Seans Uygulaması 
+BISTECH geçişi ile birlikte tüm güne yayılan tek bir seans yapılmaktadır. Resmî/idari tatil veya 
+yarım iş günü olması nedeniyle yarım seans yapılacak günlerde işlemler, kapanış bölümü ile 
+bitirilecektir. 
+ 
+Tam gün ve yarım günler için seansın işleyişine ait detaylı bilgileri içeren ve aşağıda belirtilen iki 
+farklı çizelge kullanılmaktadır. Söz konusu çizelgeler, düzenleme sonundaki ekler bölümünde yer 
+almaktadır. 
+ 
+1) Pazarlar ve Seans Saatleri Çizelgesi: Pazar bazında seansın aşamalarını, her bir aşamanın 
+başlangıç ve bitiş zamanlarını gösterir [Ek-9]. 
+2) Seans Akış Çizelgeleri: Yatırım araçları, işlem yöntemleri ve özellikli işlemler bazında 
+seansın akışına ilişkin detaylı zaman çizelgeleridir [Ek-10]. 
+Yukarıda adı geçen çizelgelerde belirtilen seansın bölümlerine ilişkin olarak hangi emirlerin 
+girilebileceği, girilen emirlerin ne zaman eşleştirileceği, emir iptal ve değişikliklerine izin verilip 
+verilmeyeceği, fiyat ve miktara ilişkin hangi bilgilerin yayımlanacağı vb. durumlara ilişkin detaylı 
+açıklamalar “Seansın Bölümleri ve Açıklamaları” adı altında ayrı bir çizelge olarak ekte yer 
+almaktadır [Ek-11]. 
+4.3 OLAĞAN DIŞI DURUMLAR 
+4.3.1 Piyasaların, Pazarların, Platformların ve Sistemlerin Geçici Olarak Kapatılması 
+Borsa bünyesinde faaliyette bulunan piyasaların, pazarların, platformların ve sistemlerin şartlarından 
+veya altyapıdan kaynaklanan ve işlemlerin düzenli, güvenilir bir şekilde gerçekleşmesini engelleyen 
+veya engelleyebilecek unsurlar, gelişmeler ve beklenmedik olaylar gibi olağanüstü durumların ortaya 
+çıkması hâlinde Genel Müdür, işlemlerin sürdürülmesi amacıyla ilgili piyasaların, pazarların, 
+platformların ve sistemlerin emir, işlem ve işleyiş esaslarında, olağanüstü durum devam ettiği sürece, 
+seansın açılış ve kapanış saatlerini değiştirmek, işlemleri durdurmak veya kısıtlamak, günlük fiyat 
+değişim limitlerini değiştirmek gibi geçici değişiklikler yapmaya ve bu değişiklikleri uygulamaya 
+yetkilidir. 
+ 
+Sistemde ve ona bağlı çalışan uygulamalarda seans öncesi ya da seans sırasında ortaya çıkabilecek 
+olağan dışı durumlar, bu durumlara yönelik uygulama esasları ve seans sürelerine ilişkin 
+düzenlemeler Genel Müdür tarafından belirlenir. Olağan dışı durumların ortaya çıkması hâlinde 
+seanslar Genel Müdür kararıyla başlatılmayabilir veya başlamış ise durdurulabilir. Seansların olağan 
+saatinde başlayamaması veya kesintiye uğraması durumunda seans süreleri Genel Müdür tarafından 
+belirlenir. 

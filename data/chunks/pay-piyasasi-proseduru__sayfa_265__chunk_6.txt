@@ -1,0 +1,11 @@
+yapıcılık faaliyetini yerine getirmek zorundadır. Kotasyon, sadece varantın piyasa 
+yapıcısının baş temsilcileri ve FixAPI ile OUCH kullanıcıları tarafından girilebilir. 
+• 
+Bir varantta seans içinde belirli bir anda birden fazla kotasyon bulunabilir. 
+• 
+Kotasyonlar Sisteme lot olarak girilir. KİE, açığa satış emri veya özel işlem 
+bildirimi şeklinde kotasyon verilemez. 
+• 
+Kotasyon, normal emirlerle birlikte fiyat ve zaman önceliği kuralına uygun 
+olarak emir defterinde yer alır. 
+•

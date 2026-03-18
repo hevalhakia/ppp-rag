@@ -1,0 +1,4 @@
+5.2. 
+Yüksek Frekanslı İşlem Kullanıcıları 
+Kendileri ya da müşterilerine tahsis edilecek YFİ kullanıcıları ile işlem yapmak isteyen üyeler 
+Borsa tarafından belirlenecek uygulama ve esaslara tabi olacaktır.

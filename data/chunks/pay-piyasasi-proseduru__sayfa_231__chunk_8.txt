@@ -1,0 +1,8 @@
+• 
+Kısmi görünme koşullu (Iceberg) emirlerde toplam miktarda yapılan değişiklikler ve iptallerden ücret alınmaz. Görünen miktarda yapılan 
+her bir değişiklikten (normal emir değişikliği gibi – iptal, fiyat kötüleştirme, miktar azaltma, cari fiyat seviyesine ve süreye göre değişken) 
+ücret alınır. 
+ 
+ 
+J) YÜKSEK FREKANSLI İŞLEMLER (YFİ) KULLANICILARININ EMİR/İŞLEM ORANI (OTR–ORDER TO 
+TRADE RATIO) YÖNTEMİ İLE ÜCRETLENDİRİLMESİ

@@ -1,0 +1,6 @@
+Algoritmik Emirler: Algoritmik Emir İletim Sistemleri tarafından kullanılan stratejiler 
+çerçevesinde oluşturulan kâr amaçlı emirleri, piyasa yapıcı kotasyonlarını ve sisteme 
+gönderilecek büyük emirlerin piyasa şartlarına göre belirli stratejiler doğrultusunda küçük 
+parçalara bölünmesi ile oluşturulan emirleri kapsamaktadır. 
+Algoritmik İşlemler: Algoritmik Emir İletim Sistemleri tarafından üretilen emirler ile 
+gerçekleştirilen tüm işlemlerdir.

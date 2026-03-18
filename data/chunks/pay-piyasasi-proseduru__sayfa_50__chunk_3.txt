@@ -1,0 +1,7 @@
+bir değer oluşmamaktadır. 
+5.1.5 Fiyat İlanı 
+Borsamız tarafından ilan edilen fiyat, 1 TL nominal değerli payın veya 1 TL nominal değerdeki pay 
+üzerinde yer alan yeni pay alma hakkının piyasa fiyatıdır. Hesaplanan ve ilan edilen tüm fiyatlarda 
+virgülden sonra üç karakter Kuruş (Kr) hanesi bulunur.32F33 
+ 
+BYF katılma belgelerinin fiyatları TL olarak, bir adet katılma belgesinin fiyatını ifade etmektedir.

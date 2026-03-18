@@ -1,0 +1,5 @@
+Bu tarifenin yerine emir/işlem oranını baz alan, fazla kullanımı ücretlendirmeyi hedefleyen bir 
+uygulamaya tabidirler. Sisteme girilen, düzeltilen ve iptal edilen toplam emir sayısının 
+gerçekleştirilen toplam işlem sayısına oranının 5:1’i aşması durumunda; bu oranın aşılmasına 
+neden olan emir girme/düzeltme/iptal operasyonlarının her birinden 0,50 TL maktu ücret alınır. 
+Hesaplamalar günlük bazda yapılır, ücretler ise aylık bazda Borsa payları ile birlikte tahakkuk

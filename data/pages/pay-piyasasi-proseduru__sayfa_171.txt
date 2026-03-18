@@ -1,0 +1,76 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 171 / 375 
+ 
+ENDEKSE BAĞLI DEVRE KESİCİ SİSTEMİ (EBDKS) SEANS AKIŞLARI: 
+ 
+I) 
+EBDKS’nin 09:55 – 10:00 arasında tetiklenmesi halinde 
+ 
+SI ile işlem gören  “.E”, “.F1”, “F2”, “.G”, “S1” sıraları 
+(Denge bilgisi yayımlanan sıralar) 
+“.E”, “.F1”, “F2”, “.G” , “S1” series trading with Continuous Trading Method (SI) 
+(Series for which equilibrium price is disseminated) 
+  
+EN – only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 CALL AUCTION (Order 
+Collection)_MWCB 
+P_TF_EMIR_TPL_EBDK 
+10:10:00 
+3 UNCROSSING_MWCB 
+P_ESLESTIRME_EBDK 
+10:15:00 
+4 trading continues in its regular course 
+Seans kaldığı yerden devam eder 
+10:20:00 
+ 
+SI ile işlem gören  “.E”, “.F1”, “F2”, “.G” , “S1” sıraları  
+(Denge bilgisi yayımlanmayan sıralar) 
+“.E”, “.F1”, “F2”, “.G” , “S1” series trading with Continuous Trading Method (SI)    
+(Series for which equilibrium price is not disseminated)  
+  
+EN – only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 CALL AUCTION (Order 
+Collection)_MWCB 
+P_TF_EMIR_TPL2_EBDK 
+10:10:00 
+3 UNCROSSING_MWCB 
+P_ESLESTIRME_EBDK 
+10:15:00 
+4 trading continues in its regular course 
+Seans kaldığı yerden devam eder 
+10:20:00 
+ 
+TF ile işlem gören sıralar 
+(Denge bilgisi yayımlanan sıralar) 
+Series Traded with Single Price Trading Method 
+(Series for which equilibrium price is disseminated) 
+  
+EN – only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 CALL AUCTION (Order 
+Collection)_MWCB 
+P_TF_EMIR_TPL_EBDK 
+10:10:00 
+3 trading continues in its regular course 
+Seans kaldığı yerden devam eder 
+10:20:00 
+ 
+ 
+ 

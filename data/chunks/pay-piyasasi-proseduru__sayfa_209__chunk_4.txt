@@ -1,0 +1,19 @@
+Eşleşme 
+Karşı taraftaki en iyi fiyattan 
+başlayarak emir tamamen işlem 
+görene kadar tüm fiyat seviyelerinden 
+emirlerle eşleşerek işleme dönüşürler. 
+Karşı tarafta bekleyen sadece en 
+iyi fiyat kademesindeki emirler 
+ile eşleşirler. 
+Eşleşmeden kalan 
+kısım 
+İptal edilir. 
+İşlem gerçekleşen fiyattan 
+pasife yazılır. 
+Tek Fiyat 
+Yönteminde 
+Eşleşmeden kalan kısım iptal edilir, 
+bir sonraki seansa aktarılmaz. 
+Eşleşmeden kalan kısım eşleşme 
+fiyatından emir defterinde

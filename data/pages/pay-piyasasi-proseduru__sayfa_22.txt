@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 22 ) 
+• Talep Toplama Aşaması 
+: 10:30 – 13:00 
+• Dağıtım Aşaması 
+ 
+: 18:15 (+) 3F4 
+4.1.2 Payları Borsada İşlem Görmekte Olan Ortaklıkların Birincil Piyasası 
+Kullanılmayan yeni pay alma hakları sonrasında kalan paylar ile ortakların yeni pay alma haklarının 
+kısıtlanması sonucunda artırılan sermayeyi temsil eden paylar, SPK kaydına alınmak suretiyle 
+Borsada halka arz edilebilir. 
+ 
+Borsada payları işlem gören ortaklıkların sermaye artırım sürecinde, yeni pay alma hakkı 
+kullanımından sonra kalan payların Borsada satışında, satış duyurusu satış başlangıcından en az bir 
+işlem günü önce KAP’ta ilan edilir. 
+ 
+Birincil piyasada, yalnız halka arza aracılık eden üye, satışa konu paylar için satış emri verebilir.  
+Buradan satın alınan paylar, birincil piyasada yeniden satışa sunulamaz. 
+ 
+BISTECH ile birlikte özel emir uygulamasının sona ermesi nedeniyle yeni pay alma haklarının 
+kullanımından kalan payların birincil piyasada satışında özel emre ilişkin kurallar kaldırılmıştır. 
+Ayrıca bu sıralarda özel işlem bildirimi de kullanılmayacaktır. 
+ 
+Birincil piyasa seansı başladıktan en geç 5 dakika sonra satışa aracılık eden üye, varsa uygun fiyatlı 
+emirleri gerçekleştirdikten sonra satış fiyatını bildirmek zorundadır. 
+ 
+Yeni pay alma hakkı kullanımından kalan payların Borsa birincil piyasada halka arzında baz fiyat ve 
+fiyat marjı uygulanmaz. 
+ 
+Borsada işlem gören ortaklıkların sermaye artırımında kullanılmayan yeni pay alma haklarından 
+kalan payların Borsa birincil piyasada halka arzının başlayabilmesi için bu payların satış tarihinden 
+önce MKK nezdinde kayden oluşturulması ve bu bilgileri içeren formun Borsaya ulaştırılması 
+zorunludur. 
+ 
+GSP’de işlem gören ortaklıkların nakit sermaye artırımında yeni pay alma haklarının 
+kullanılmasından sonra kalan paylar sadece nitelikli yatırımcılar tarafından satın alınabilir. 
+ 
+4.1.3 Halka Arz Sonrası Paylarda Fiyat İstikrarını Sağlayıcı İşlemler 
+Halka arz sonrası fiyat istikrarını sağlayıcı işlemler, ilgili SPK Tebliği [SPK’nın 22/06/2013 tarihli 
+ve 28685 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren “Pay Tebliği (VII-128.1)” içerisinde, 
+“Halka Açılma Sonrasında Uyulacak Esaslar” başlıklı üçüncü bölüm, 11. madde] düzenlemelerine 
+uygun olarak Pay Piyasasında geçerli olan emir ve işlem kuralları çerçevesinde gerçekleştirilir. 
+ 
+Tebliğde belirtildiği üzere fiyat istikrarını sağlayıcı işlemlerde halka arz fiyatının üzerinde alım emri 
+verilemez. Belirlenen işlem süresi içerisinde, borsa fiyatı halka arz fiyatının altına düştüğünde, halka 
+arzda satışa aracılık eden üye tarafından alımda bulunulabilir. 
+ 
+ 
+4 Dağıtım aşaması, Pay Piyasası seansının tamamlanmasının ardından  gerçekleşir. Mevcut durumda saat 18:15’te başlayan dağıtım, 
+gelen emirlerin sayısı, emir büyüklüğü, hesap sayısı, halka arz edilen payların miktarı gibi faktörlerin etkilerine göre belirlenen 
+sürelerde gerçekleşerek sonlanır.  

@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 117 ) 
+• Varantlar için seans açılışında yalnızca piyasa yapıcı kotasyonlarının girilebileceği bir seans 
+bölümü bulunur. 
+• Bir varant sırasına piyasa yapıcı tarafından alış kotasyonu iletilmeden emir kabulüne 
+başlanamaz. 
+• Sisteme iletilen emirler, belirlenmiş kurallar çerçevesinde, Sistem tarafından fiyat ve zaman 
+önceliği kuralları çerçevesinde kotasyonlarla ya da kotasyon harici emirlerle eşleşir. 
+• Piyasa yapıcılar, girmiş oldukları kotasyonlar üzerinde kotasyon değişiklik kuralları 
+çerçevesinde değişiklik yapabilirler. 
+• PP’de geçerli olan emir ve işlem kuralları aksi belirtilmedikçe varant işlemleri için de geçerlidir. 
+ 
+Seans Saatleri ve Seans Aşamaları 
+Pazar 
+Varantlar, Yapılandırılmış Ürünler ve Fon Pazarı (YÜFP) altında, işlem görürler. 
+ 
+Seans Saatleri 
+Varant işlemleri, PP seansının sürekli işlem bölümü saatleri dâhilinde gerçekleştirilir. 
+ 
+Süreli İşlem Sıralarındaki İşlem Yöntemleri 
+Piyasa yapıcılı işlem gören sermaye piyasası araçları için açılan süreli işlem sıralarında 
+uygulanacak işlem yöntemi aşağıdaki tabloda belirtilmiştir. 
+ 
+SÜRELİ İŞLEM SIRALARI 
+İŞLEM YÖNTEMİ 
+Temerrüt 
+Sürekli İşlem 
+Resmî Müzayede 
+Sürekli İşlem 
+Toptan Alış Satış İşlemleri 
+Kontrol tarafından özel işlem 
+bildirimi 
+ 
+9) Teminat 
+Borsa Yönetim Kurulunun 23/11/2017 tarihli, 2017/39 sayılı kararı ve Sermaye Piyasası 
+Kurulunun 26/01/2018 tarihli onayı doğrultusunda varant ve sertifika ihraçlarında ihraççıların 
+maktu teminat yatırma zorunluluğu yürürlükten kaldırılmıştır.65F66 
+ 
+10) Fiyat Oluşumu 
+• Varant sıralarında işlemler, 10:00 ila 10:02 arasında yalnızca piyasa yapıcı kotasyonlarının 
+iletilebildiği seans bölümünün ardından başlar. 
+• İşlemler piyasa yapıcının verdiği kotasyon fiyatları arasında veya bu kotasyon fiyatları dışında 
+da gerçekleşebilir. Ancak hareketli fiyat değişme sınırları dışında emir kabul edilmez. 
+ 
+66 Daha önceki uygulamada varantlarda ve sertifikalarda piyasa yapıcısı olacak üyeler, piyasa yapıcılığını üstlendikleri her bir 
+ihraççı adına bir sefere mahsus 500.000 TL tutarında Varant Piyasa Yapıcılığı Teminatı adı altında maktu bir teminat yatırmak 
+durumunda idi. 

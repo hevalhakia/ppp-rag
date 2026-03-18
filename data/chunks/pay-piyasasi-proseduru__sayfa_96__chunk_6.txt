@@ -1,0 +1,5 @@
+5.7.4 ITCH 
+Emir defteri içinde oluşan tüm kademelerde meydana gelen tüm değişiklikleri yansıtmaya yönelik 
+olarak geliştirilmiş, hızlı ve yoğun veri akışı sağlayan bir veri yayın protokolüdür. Emir defterine 
+ilişkin verilere çok düşük gecikme (latency) değerleri ile ulaşma imkânı sağlamaktadır. Yaygın 
+kullanım alanı yüksek frekanslı işlemler olmakla beraber, özellikle emir defterine ait tüm emir, işlem,

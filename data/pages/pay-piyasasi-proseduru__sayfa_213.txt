@@ -1,0 +1,90 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 213 / 375 
+ 
+5.2.1 
+Durdurma Emirleri (Stop Orders) 
+• 
+Belli bir fiyat şartına bağlı olarak girilirler. 
+• 
+Durdurma emrinin girildiği payda belirlenen fiyat şartından emir girilmesi veya 
+işlem gerçekleşmesi durumunda durdurma emri aktif hâle gelir. (Belirtilen şart 
+gerçekleştiğinde emir tetiklenir ) 
+• 
+Emir aktif hâle gelene kadar emir defterinde yer almaz. 
+ 
+Örnek 1: Alış Şartı 
+ 
+1. Adım: Bir payda girilmiş olan emirler şu şekildedir (Durdurma emri girilmeden önce): 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,50 
+11,00 
+10 
+10 
+10,40 
+11,10 
+10 
+ 
+ 
+ 
+ 
+ 
+Emir defteri yukarıdaki tabloda görüldüğü gibi iken alış tarafına 10 lotluk Piyasa Emri, Alış 
+≥ 10,60 TL şartı ile giriliyor. Emrin bağlı olduğu şart gerçekleşene kadar (ilgili payın sırasına 
+10,60 TL’den veya daha yüksek bir fiyattan alış emri gelene kadar) girilen emir ilgili payın 
+emir defterine yazılmaz. 
+ 
+2. Adım: İlgili payın sırasına 10 lot ve 10,70 TL Limit fiyatlı alış emri geldiğinde, bir önceki 
+adımda girilmiş olan Durdurma emrinin şartı tetikleneceği için (Alış ≥ 10,60 TL), emir 
+(Piyasa) satış tarafında 11,00 TL fiyattan bekleyen 10 lotluk emir ile eşleşerek işleme 
+dönüşür. İşlem sonrasında emir defteri: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,70 
+11,10 
+10 
+10 
+10,50 
+ 
+ 
+10 
+10,40 
+ 
+ 
+ 
+Örnek 2: Satış Şartı 
+ 
+1. Adım: Bir payda girilmiş olan emirler şu şekildedir (Durdurma emri girilmeden önce): 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,50 
+11,00 
+10 
+10 
+10,40 
+ 
+ 
+ 
+ 
+ 
+ 

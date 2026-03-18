@@ -1,0 +1,6 @@
+kapalılık hâlinin 5 iş gününden fazla sürmesi durumunda “Kredili Menkul Kıymet İşlemleri ile Açığa 
+Satış İşlemlerine Konu Olan Menkul Kıymetler Listesi”nden çıkartılır. 
+ 
+Listeden çıkarılan paylar, takip eden üç aylık dönemin sonuna kadar Geçici Listede yer alır, söz 
+konusu paylar bu dönem boyunca gerçekleştirilecek yeni Kredili Menkul Kıymet İşlemleri ve Açığa 
+Satış İşlemlerine konu edilemez ancak, kredili işlemlerden doğan hesaplardaki pozisyonlar, krediyi

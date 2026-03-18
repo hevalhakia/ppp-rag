@@ -1,0 +1,8 @@
+TOPLANAN 
+PAYLARIN 
+BORSAYA BİLDİRİMİ 
+0,00 
+ 
+(*)   Borsa Payı, Sermaye Piyasası Kurulunun 03/04/2015 tarihinde yapılan 9 sayılı toplantısında; diğer ücretler ise Kurulun 10/04/2014 tarihinde yapılan 11 sayılı toplantısında 
+onaylanmıştır. 
+(**) Baz puan (basis points) uluslararası finans piyasalarında çoğunlukla faiz hesaplamalarında oranların değişimini ifade etmek için kullanılan bir ölçü birimidir, BPS kısaltmasıyla

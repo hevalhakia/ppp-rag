@@ -1,0 +1,94 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 341 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:44, Sürüm 3.24 ile yapılan değişiklikler 
+4.2 İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ 
+ 
+Tablo-3: Pazarları Belirleme Kriterleri 
+Pazarlarda İşlem Görme 
+Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt 
+Pazar 
+(…) 
+ 
+ 
+ 
+(*) 
+FDO > %5; 
+FDPD > 1,5 milyar 
+TL ve Likidite < 0,5 
+FDO>%5; 
+Temettü > % 10 ve 
+ FDPD > 180 milyon 
+TL veya FDPD > 250 
+milyon TL ve 
+Likidite < 1 
+ 
+ 
+ 
+(...) 
+• 
+Alt Pazar’da yer alan FDPD’si 180 milyon TL’nin üstünde ve Ek Kriter - 
+Temettü Getirisi %10’dan büyük olanlar diğer kriterlere bakılmaksızın Ana 
+Pazar’a alınır. 
+• 
+Alt Pazar’da yer alan FDPD’si 250 milyon TL’nin üstünde ve likiditesi 1’den 
+küçük olanlar diğer kriterlere bakılmaksızın Ana Pazar’a alınır. 
+(…) 
+4.2 İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ  
+ 
+Tablo-3: Pazarları Belirleme Kriterleri 
+Pazarlarda İşlem Görme 
+Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt 
+Pazar 
+(…) 
+ 
+ 
+ 
+(*) 
+FDO > %5; 
+FDPD > 1,5 milyar 
+TL ve Likidite < 0,5 
+FDO>%5; 
+Temettü > % 10 ve 
+ FDPD 
+> 
+450 
+milyon TL veya 
+FDPD > 750 milyon 
+TL ve 
+Likidite < 1 
+ 
+ 
+ 
+(…) 
+• 
+Alt Pazar’da yer alan FDPD’si 450 milyon TL’nin üstünde ve Ek Kriter - 
+Temettü Getirisi %10’dan büyük olanlar diğer kriterlere bakılmaksızın Ana 
+Pazar’a alınır. 
+• 
+Alt Pazar’da yer alan FDPD’si 750 milyon TL’nin üstünde ve likiditesi 1’den 
+küçük olanlar diğer kriterlere bakılmaksızın Ana Pazar’a alınır. 
+(…) 
+4.2.7 Girişim Sermayesi Pazarı (GSP) 
+GSP, halka arz edilmeksizin nitelikli yatırımcılara satılmak üzere ihraç edilen ortaklık 
+paylarının ve Yönetim Kurulu’nca uygun görülen diğer sermaye piyasası araçlarının 
+yalnızca nitelikli yatırımcılar arasında işlem görebilmesini sağlamak amacıyla 
+oluşturulmuştur. 
+(…) 
+4.2.7 Girişim Sermayesi Pazarı (GSP) 
+GSP, halka arz edilmeksizin nitelikli yatırımcılara satılmak üzere halka açık olmayan 
+ortaklıkların sermaye artırımı yoluyla ihraç edilen paylarının ve Yönetim 
+Kurulu’nca uygun görülen diğer sermaye piyasası araçlarının yalnızca nitelikli 
+yatırımcılar arasında işlem gördüğü pazardır. 
+(…) 

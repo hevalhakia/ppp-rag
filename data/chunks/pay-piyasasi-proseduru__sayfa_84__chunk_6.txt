@@ -1,0 +1,5 @@
+• “.V”, “.C”, “F”, “.R” sıraları (varantlar, yatırım kuruluşu sertifikaları, borsa yatırım fonları ve 
+yeni pay alma hakkı kuponları) 20 dakika boyunca geçici olarak durdurulur. Bu aşamada emir 
+iptali yapılabilir, emirlerin fiyatı kötüleştirilebilir ve miktarı azaltılabilir. Bu süre sonrasında 
+seansın bitimine yeterli süre kalması halinde söz konusu işlem sıraları sürekli işlem yöntemi ile 
+yeniden işleme açılacaktır.

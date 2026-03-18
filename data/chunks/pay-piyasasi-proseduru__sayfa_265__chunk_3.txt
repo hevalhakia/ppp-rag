@@ -1,0 +1,11 @@
+bildirimi şeklinde kotasyon verilemez. 
+• 
+Kotasyon, normal emirlerle birlikte fiyat ve zaman önceliği kuralına uygun 
+olarak emir defterinde yer alır. 
+• 
+Kotasyon girişlerinde bir seferde girilebilecek en fazla kotasyon miktarı 
+sınırına (maksimum kotasyon miktarı) uyulur. 
+... 
+Kotasyon Verme Zorunluluğunun Bulunmadığı Hâller 
+Yapılan düzenlemeler kapsamında piyasa yapıcının kotasyon vererek piyasa yapıcılık 
+faaliyetini sürdürmesi zorunludur. Ancak aşağıdaki durumların varlığı hâlinde

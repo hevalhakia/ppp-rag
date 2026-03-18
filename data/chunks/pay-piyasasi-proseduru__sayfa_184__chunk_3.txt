@@ -1,0 +1,7 @@
+Son işlem fiyatına eşit emirler üzerinde miktar artırma ve azaltma yapılabilir. 
+Son işlem fiyatından farklı fiyatta bekleyen emirlerde miktar artırmaya izin verilmez, azaltmaya izin 
+verilir. 
+Son işlem fiyatından farklı fiyatlarda bekleyen emirlerin fiyatı kapanış fiyatı dışındaki fiyatlara 
+değiştirilemezken, kapanış fiyatına çekilebilir. 
+Bu seans durumunda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaya devam eder. 
+Özel işlem bildirimi yapılabilir

@@ -1,0 +1,9 @@
+alan, seans içinde geçerli hareketli fiyat değişme sınırları uygulanır. Hareketli fiyat değişme 
+sınırlarının hesaplanması, varantlar için geçerli olan kurallar çerçevesinde gerçekleştirilir.  
+ 
+Fiyat Adımı: Varantlarda olduğu gibi her fiyat kademesinde 1 kuruştur. 
+ 
+Lot: Lot büyüklüğü 1 adettir. 
+ 
+Maksimum TL: Bir seferde Sisteme girilebilecek maksimum emir tutarı, Pay Piyasasında geçerli 
+olan tutardır.

@@ -1,0 +1,6 @@
+bulunmakla yükümlüdür. Varantlarda Sisteme girilen tüm alım satım emirleri öncelik 
+kurallarına uygun olarak kendi aralarında ve/veya piyasa yapıcı kotasyonları ile eşleşerek 
+kısmen veya tamamen işleme dönüşebilir. 
+• Her varantta en az bir piyasa yapıcı olması zorunludur ve bir piyasa yapıcı üye birden fazla 
+varantta piyasa yapıcılık yapabilir. 
+• Bir üyenin girdiği normal bir emir, öncelik kurallarına uygun olarak, ya bir kotasyonla ya da

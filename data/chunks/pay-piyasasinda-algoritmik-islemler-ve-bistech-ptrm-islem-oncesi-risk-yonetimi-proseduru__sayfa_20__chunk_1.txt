@@ -1,0 +1,12 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+20/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.5. 
+Risk Grubunun Bloke Olması 
+Risk grubu manuel veya otomatik olarak bloke olabilir. Bloke olma durumu aşağıdaki 
+durumlarda gerçekleşebilir: 
+• Risk grubu için belirlenen limitlere ulaşılması veya limitlerin aşılması durumunda risk

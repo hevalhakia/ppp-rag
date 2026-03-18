@@ -1,0 +1,5 @@
+enstrümanlarda emir girişine izin verilmez. Üye tarafından herhangi bir risk limiti 
+tanımlanmamış enstrümanlarda Borsa tarafından risk limiti tanımlanmış olsa dahi bu seçeneğin 
+seçili olduğu durumlarda söz konusu enstrümanlara emir girilemez. 
+“Seçili dışındakiler” seçeneği seçilmişse, risk grubunda yer alan kullanıcılar üye tarafından risk 
+limiti tanımlanmış enstrümanlarda emir girişi yapamaz, diğer enstrümanlarda emir girişi ve

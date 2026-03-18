@@ -1,0 +1,21 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 280 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:27, Sürüm 3.7 ile yapılan değişiklikler 
+ 
+ENDEKSE BAĞLI DEVRE KESİCİ SİSTEMİ (EBDKS) SEANS AKIŞLARI 
+çizelgelerinde ilgili yerlere “.S1” eklenmiştir. 
+ 
+ 
+ 
+ 
+ 
+01.12.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:28, Sürüm 3.8 ile yapılan değişiklikler

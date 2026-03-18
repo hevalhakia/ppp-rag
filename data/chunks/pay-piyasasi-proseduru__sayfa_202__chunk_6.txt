@@ -1,0 +1,2 @@
+(3) Sadece KİE olabilir. 
+(4) Sınır tanımlanmamıştır ancak sistemde mevcuttur, önceden duyurularak tanımlanabilir.

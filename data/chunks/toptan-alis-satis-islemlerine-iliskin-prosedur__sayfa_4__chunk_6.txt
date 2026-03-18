@@ -1,0 +1,5 @@
+geçmiş 10 iş günü boyunca oluşmuş ağırlıklı ortalama fiyatların ortalaması alınıp en yakın fiyat 
+adımına yuvarlanması suretiyle tespit edilir. İşlem fiyatı, baz fiyata +/- %20 uygulanarak bulunan 
+fiyat aralığında serbestçe belirlenir. 
+Başvuru tarihini izleyen 10 iş günü içinde işlem gerçekleştirilemediği için yeniden başvuru yapılması 
+halinde, işlem fiyatı yeni başvuru tarihi esas alınarak yeniden hesaplanır. İşbu Prosedürde belirtilen

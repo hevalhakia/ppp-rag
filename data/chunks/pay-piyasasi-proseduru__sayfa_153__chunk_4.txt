@@ -1,0 +1,4 @@
+seans başlangıç saati 10:00:10’dur. 
+** : (+) İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+***  : ME, MR, MF, MV, MF1, MF2, MG, MC, MS, MS1 koduyla yapılan resmî müzayede işlemleri için 
+geçerli olan seans saatlerini ifade eder.

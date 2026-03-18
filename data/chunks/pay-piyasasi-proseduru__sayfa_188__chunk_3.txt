@@ -1,0 +1,5 @@
+girişinin olmadığı Borsa tarafından satış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TEKTRF_IPMO_HLA_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Halka Arz Birincil Piyasasının üyeler tarafından emir 
+girişinin olmadığı Borsa Tarafından satış emrinin girildiği seans durumudur (HE sıraları).

@@ -1,0 +1,9 @@
+girilebilir. Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir 
+miktarları yayımlanır34F35.  
+• 
+Seansın başladığına dair mesaj gönderilir. 
+• 
+Seansın Açılış ve Kapanış bölümleri hariç olmak üzere özel işlem bildirimi gerçekleştirilebilir. 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve Dengeleyici emirler, emir toplama 
+aşamasında girilebilecek emir türleridir. Yıldız Pazar ve Ana Pazar’da yer almayan paylarda

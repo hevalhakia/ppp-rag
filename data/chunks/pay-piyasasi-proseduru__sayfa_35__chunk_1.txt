@@ -1,0 +1,11 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 35 ) 
+ 
+Toptan alış satış işlemleri, ilgili sermaye piyasası aracının takasının Borsa’da olması durumunda 
+mevcut işlem sıralarında, takasın Borsa dışında olması durumunda ise (.NSE) özellik kodu ile ayrı 
+bir işlem sırasında gerçekleştirilir. 
+ 
+Amaç 
+Önceden alıcıları belirli olan veya olmayan, belirli bir miktarın üzerindeki pay işlemlerinin, Borsada

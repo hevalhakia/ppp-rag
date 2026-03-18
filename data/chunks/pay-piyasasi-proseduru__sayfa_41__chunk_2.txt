@@ -1,0 +1,6 @@
+ve açılış seansı en geç saat 11:30’a kadar başlatılamazsa, bu bölüm gerçekleştirilmeden doğrudan 
+sürekli işlem aşaması ile seans başlatılır. 
+ 
+Açılış seansının başlayamamasının ya da kesintiye uğramasının açılış seansı uygulamasıyla ilgili 
+olmadığı durumda, saat 17:45’e kadar Sistem işleme hazır hâle getirilebilirse kalan süreye ve teknik 
+imkânlara göre sadece açılış seansı yapılarak veya hem açılış seansı hem de sürekli işlem bölümü ve

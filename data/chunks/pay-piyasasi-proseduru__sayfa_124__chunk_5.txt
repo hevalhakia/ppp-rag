@@ -1,0 +1,9 @@
+Alım varantları için son iki harf. AA ile başlar ve OZ ile biter. AB, AC, AD,..., BA, BB, BC, ..., 
+OA, OB, OC ... OZ. 
+ 
+Satım varantları için son iki harf. PA ile başlar ve ZZ ile biter. PA, PB, PC, ..., ZA, ZB, ZC ... ZZ. 
+ 
+Kısa Kod-2 Formatı (II) 
+VARANT KODU 
+ 
+ÖZELLİK

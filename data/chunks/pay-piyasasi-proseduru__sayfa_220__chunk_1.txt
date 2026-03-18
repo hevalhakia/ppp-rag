@@ -1,0 +1,15 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 220 / 375 
+ 
+(“spread”) hiçbir zaman için fiyat limitleri dışında oluşamayacağı için fiyat limitleri 
+dışında işlem gerçekleşmez. 
+• 
+Orta Nokta Limit (MPL) emirlerinde her türlü fiyat değişikliği emrin zaman önceliğini 
+kaybettirir. 
+• 
+Orta Nokta Piyasa (MPM) ve Orta Nokta Limit (MPL) emirlerde miktar artırma emrin 
+zaman önceliğini kaybettirir. 
+•

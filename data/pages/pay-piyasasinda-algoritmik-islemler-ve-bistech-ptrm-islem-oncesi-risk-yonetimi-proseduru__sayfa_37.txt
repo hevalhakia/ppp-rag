@@ -1,0 +1,180 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+37/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+5.3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen 
+Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+(…) 
+Sisteme girilen, düzeltilen ve iptal edilen 
+toplam emir sayısının gerçekleştirilen toplam 
+işlem sayısına oranının 15:1  aşması 
+durumunda; bu oranın aşılmasına neden olan 
+emir girme/düzeltme/iptal operasyonlarının 
+her birinden 0,03 TL maktu ücret alınır. 
+(…) 
+5.3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen 
+Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+(…) 
+Sisteme girilen, düzeltilen ve iptal edilen 
+toplam emir sayısının gerçekleştirilen 
+toplam işlem sayısına oranının 5:1’i aşması 
+durumunda; bu oranın aşılmasına neden olan 
+emir girme/düzeltme/iptal operasyonlarının 
+her birinden 0,25 TL maktu ücret alınır. 
+(…) 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi 
+ile Ücretlendirilmesi 
+İşleme İlişkin Kurallar: 
+(…) 
+• YFİ kullanıcısı emir girip 
+değişiklik yapmasına karşın 
+hiç işlem yapmazsa (oran X/0 
+olursa) oranın sağlanamadığı 
+kabul 
+edilir. 
+Bunun 
+sonucunda 
+tüm 
+emir 
+hareketleri 
+0,03 
+TL 
+ile 
+ücretlendirilir. 
+(…) 
+ 
+ 
+Hesaplama Örnekleri: 
+Günlük 
+Emir 
+Sayısı 
+50 TL ve 
+Üzeri 
+Tutarlı 
+İşlem 
+Sayısı 
+OTR 
+Ücret 
+Sınırındaki 
+Emir Sayısı 
+Fazla 
+Emir 
+Sayısı 
+(A-C) 
+Günlük 
+OTR 
+Ücreti - 
+TL 
+(A) 
+(B) 
+( 15 x B ) 
+ 
+( D x 
+0,03TL ) 
+ 
+ 
+(C) 
+(D) 
+ 
+10.000 
+1.000 
+10 
+15.000 
+- 
+- 
+20.000 
+2.500 
+8 
+37.500 
+- 
+- 
+50.000 
+3.000 
+16,67 
+45.000 
+5.000 
+150,00 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi 
+ile Ücretlendirilmesi 
+İşleme İlişkin Kurallar: 
+(…) 
+• YFİ kullanıcısı emir girip 
+değişiklik yapmasına karşın 
+hiç işlem yapmazsa (oran X/0 
+olursa) oranın sağlanamadığı 
+kabul 
+edilir. 
+Bunun 
+sonucunda 
+tüm 
+emir 
+hareketleri 
+0,25 
+TL 
+ile 
+ücretlendirilir. 
+(…) 
+ 
+ 
+Hesaplama Örnekleri: 
+Günlük 
+Emir 
+Sayısı 
+50 TL ve 
+Üzeri 
+Tutarlı 
+İşlem 
+Sayısı 
+OTR 
+(A/B
+) 
+Ücret 
+Sınırındaki 
+Emir Sayısı 
+Fazla 
+Emir 
+Sayısı 
+(A-C) 
+Günlük 
+OTR 
+Ücreti - TL 
+(A) 
+(B) 
+(5 x B) 
+ 
+(D x 0,25 
+TL) 
+ 
+ 
+(C) 
+(D) 
+ 
+10.000 
+2.500 
+4 
+12.500 
+- 
+- 
+20.000 
+8.000 
+2,50 
+40.000 
+- 
+- 
+50.000 
+9.000 
+5,56 
+45.000 
+5.000 
+1.250,00 

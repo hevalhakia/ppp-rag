@@ -1,0 +1,9 @@
+Seansı Fiyatı) hesaplanarak, tüm işlemlerin bu fiyat seviyesinden gerçekleştirildiği, tek fiyat 
+yöntemiyle çalışan özel bir seans uygulamasıdır. 
+ 
+Pay Piyasası pazarlarında sürekli işlem ve tek fiyat yöntemi ile işlem görmekte olan E (Eski) ve F 
+(BYF) özellik kodlu sermaye piyasası araçlarında, sadece seansın son bölümünde uygulanmaktadır. 
+Varant, sertifika, temerrüt ve yeni pay alma hakkı işlem sıraları kapanış seansına dâhil değildir 
+39F40. 
+ 
+1) Kapanış Seansında Süreçler

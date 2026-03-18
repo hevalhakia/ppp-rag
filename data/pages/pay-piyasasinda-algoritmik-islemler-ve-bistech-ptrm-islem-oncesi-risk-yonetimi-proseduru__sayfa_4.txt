@@ -1,0 +1,79 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+4/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+1. Revizyon Kayıtları 
+1.1. 
+Revizyon Tarihçesi 
+Revizyon Tarihi 
+Revizyon Maddeleri 
+Revizyon Açıklaması 
+05/04/2021 
+2. Risk Grubu Kontrolleri (Kullanıcı 
+Limitleri) 
+2.1.2 Kısıtlanmış Enstrüman 
+2.1.3 Fiyat Toleransı Limiti 
+2.2.1 Risk Limitleri 
+2.2.3 Tekrar Eden Emir Limiti 
+3. Uygulama Parametreleri 
+25/01/2021 tarihli ve 2021/02 sayılı 
+duyuru kapsamında BISTECH Servis 
+Güncellemeleri 
+ile 
+devreye 
+alınan 
+özelliklere ilişkin eklemeler yapılmıştır. 
+03/12/2021 
+3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen 
+Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+Ek-1: YFİ Kullanıcıların OTR Yöntemi 
+ile Ücretlendirilmesi 
+YFİ kullanıcılarının OTR hesaplamasına 
+ilişkin bilgiler eklenmiştir. 
+23/03/2023 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+İşlem Öncesi Risk Yönetimi Uygulama 
+Yapısı 
+İşlem Öncesi Risk Kontrolleri 
+Uygulama Parametreleri 
+25/10/2019 tarihli ve 2019/69 sayılı 
+duyuruda belirtilen kısıtlanmış enstrüman 
+özelliğinde yapılan değişiklikler ile ilgili 
+güncelleme yapılmıştır. 
+13/05/2022 
+tarihli 
+ve 
+8810 
+sayılı 
+duyuruda belirtilen maksimum emir 
+büyüklüğü kontrolünün maksimum alış 
+emir büyüklüğü ve maksimum satış emir 
+büyüklüğü şeklinde ikiye ayrılması ile 
+ilgili güncelleme yapılmıştır. 
+21/07/2022 tarihli ve 10147 sayılı 
+duyuruda belirtilen PTRM API özelliği 
+ile ilgili güncelleme yapılmıştır. 
+Ayrıca bazı grafik, tablo ve ifadelerde 
+güncellemeler yapılmıştır. 
+26/07/2023 
+5.3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen 
+Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+14/02/2023 tarihli ve 15151 sayılı 
+duyuruyla OTR hesaplamasında dikkate 
+alınan emir işlem oranında ve emir işlem 
+oranı eşik değer aşım ücretinde yapılan 

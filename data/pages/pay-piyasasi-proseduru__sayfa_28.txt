@@ -1,0 +1,76 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 28 ) 
+İşlem Görmeye Başlama Duyurusu 
+BYF’ye ilişkin bilgilerin ve Borsa Yönetim Kurulu kararının KAP’ta ilanını izleyen 2. iş günü katılma 
+belgeleri işlem görmeye başlar. 
+ 
+BYF Katılma Belgelerinin Saklanması 
+Fon portföyünü oluşturan tüm sermaye piyasası araçları Takasbank nezdinde açılacak bir saklama 
+hesabında tutulur. 
+ 
+4.2.4.1.1 
+BYF Katılma Belgelerinin Borsada Alım Satımı ve İşlem Kuralları 
+Borsada işlem görmesi uygun görülen BYF katılma belgelerinin alım satımı (F) özellik kodu ile 
+yapılır. İşlemler, ilgili pazarın işlem saatleri içerisinde gerçekleştirilir. 
+ 
+Baz fiyat, paylarda olduğu gibi tespit edilir. İlk işlem seansında ve Borsada fiyat oluşmayan seansı 
+takip eden seansta kurucu ve/veya yetkilendirilmiş katılımcı tarafından ilgili seans öncesinde ilan 
+edilen fon birim pay değeri üzerinden baz fiyat ilan edilir ve bu fiyat Borsaya bildirilir. 
+ 
+Lot büyüklüğü 1 adet katılma payı olarak belirlenmiştir. BYF’lerde %20 fiyat marjı uygulanır. 
+Küsurat emir iletilemez. Özel işlem bildirimleri PP’deki mevcut kurallar çerçevesinde gerçekleştirilir. 
+ 
+Fiyat adımları 
+BISTECH ile birlikte BYF katılma belgelerinde uygulanacak fiyat adımları aşağıdaki tabloda yer 
+almaktadır: 
+ 
+Tablo-5: BYF Katılma Belgelerinde Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat Adımı 
+(TL) 
+0,010 
+- 
+49,999 
+0,010 
+50,000 
+- 
+99,999 
+0,020 
+100,000 
+- 
+249,999 
+0,050 
+250,000 
+- 
+499,999 
+0,100 
+500,000 
+- 
+999,999 
+0,250 
+1000,000 
+- 
+2499,999 
+0,500 
+2500,000 
+- 
+üzeri 
+1,000 
+ 
+Fon işlemlerinin takası işlem gününü izleyen ikinci iş günü (T+2) gerçekleştirilir. Fon payı oluşturma 
+ve geri alma işlemleri Takasbank aracılığıyla gerçekleştirilir. Bu işlemlerin esasları Takasbank 
+tarafından düzenlenerek duyurulur. 
+ 
+Diğer bütün işlem ve temerrüt kuralları PP işlem kurallarıyla aynıdır. 
+ 
+Fon Birim Pay Değeri 
+Borsada işlem görecek BYF’nin birim pay değeri, en az 1 TL olacak şekilde belirlenir. 
+ 
+ 
+ 
+Fon Değerinin İlanı 
+PP işlem saatlerinde Kurucu, fon payının içinde yer alan varlıkların toplam değerini Tebliğde 
+belirtilen şekilde hesaplar ve gösterge niteliğindeki fon toplam değerinin ve birim pay değerinin kendi 

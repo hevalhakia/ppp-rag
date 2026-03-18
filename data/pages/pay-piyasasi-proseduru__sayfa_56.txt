@@ -1,0 +1,72 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 56 ) 
+Tablo-10: Tek Fiyat İşlem Yöntemi Süreçleri ve Zamanları 
+Tek Fiyat Süreçleri 
+Tek Fiyat 
+Bölümü 
+Emir 
+Toplama 
+Fiyat 
+Belirleme ve 
+İşlemler 
+1. Tek Fiyat (Açılış Seansı) 
+09:40 – 10:00 
+09:40 – 09:55 (+)* 
+09:55 (+)** 
+2. Tek Fiyat 
+10:00 – 13:00 
+10:00 – 12:55 
+12:55 (+)** 
+3. Tek Fiyat (Gün Ortası) 
+13:00 – 14:00 
+13:00 – 13:55 
+13:55 (+)** 
+4. Tek Fiyat  
+14:00 – 18:00 
+14:00 – 17:55 
+17:55 (+)** 
+5. Tek Fiyat (Kapanış Seansı) 
+18:01 – 18:07 
+18:01 – 18:05 
+18:05 (+)** 
+ 
+6. Kapanış Fiyatından/Tek Fiyattan İşlemler Bölümü 
+18:08 – 18:10 
+(+)*: Emir toplama aşamasını takip eden eşleştirme aşaması 30 saniye içinde herhangi bir anda 
+başlayacak ve bu süreye kadar emir girişi devam edecektir. 
+ (+)**: İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+ 
+Geçici olarak işleme kapalı olduğu için birinci tek fiyat sürecine (açılış seansı) katılamayan bir işlem 
+sırası, aynı gün içerisinde tekrar işleme açılırsa, açılışı itibarıyla ilgili saatte devrede olan tek fiyat 
+sürecine dâhil edilir ve işlemlere devam edilir. 
+ 
+Aynı gün içinde tek fiyat belirleme süreçlerinde işlem görmeyerek kalan ve geçerliliği devam eden 
+emirler bir sonraki tek fiyat sürecine aktarılır. 
+ 
+1) Tek Fiyat İşlem Yönteminde Süreçler 
+Temel olarak iki bölümden oluşur: Emir Toplama ve Fiyat Belirleme. 
+ 
+Emir Toplama Aşaması 
+Emir girişi, emir toplama aşaması olarak tanımlanan dönemde gerçekleştirilir. 
+ 
+Tek fiyat veya sürekli işlem bölümü ayrımı olmaksızın seansın bütün emir toplama aşamalarında 
+üyeler/temsilciler, kendi girdiği emirlere ilişkin bilgileri emir defteri ekranından; denge seviyesine 
+ilişkin fiyat, miktar ve kalan miktar değerlerini ise fiyat bilgisi ekranından dinamik şekilde 
+görebilirler. Bunlar haricinde fiyat ve emir derinliğine ilişkin herhangi bir bilgi gösterilmez. Baş 
+Temsilci yetkisi olan işlem terminali kullanıcıları, bağlı bulunduğu üyenin tüm kullanıcılarına ait 
+emir bilgilerini sorgulayabilir, üzerinde her türlü değişikliği gerçekleştirebilir. 
+ 
+Emir toplama aşaması seansın açılış, gün ortası (tek fiyat yöntemi ile işlem gören kıymetlerde), tek 
+fiyat ve kapanış bölümlerinde söz konusudur. Açılış, kapanış ve sürekli işlem içerisinde tekil olarak 
+tek fiyat yöntemi ile işlem gören sermaye piyasası araçlarında derinlik bilgileri gösterilmez ancak 
+teorik eşleşme fiyatı, bu fiyattan gerçekleşme olasılığı olan işlem miktarı ve varsa kalan emir miktarı 
+sürekli olarak gösterilir. 
+ 
+Emir toplama aşamasında; 
+• 
+Emirler Sisteme iletilir ve fiyat-zaman önceliği kurallarına göre sıralanır. Eşleştirme yapılmaz. 
+• 
+Girilmiş olan emirlerin fiyatları iyileştirilebilir, kötüleştirilebilir, miktarları azaltılabilir, 
+artırılabilir (fiyat değiştirildiğinde ve/veya miktar arttırıldığında emrin önceliği değişir). 

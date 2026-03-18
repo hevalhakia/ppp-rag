@@ -1,0 +1,6 @@
+gönderdiklerinde değil, işlem olduğunda gerçekleşir. Risk hesaplamalarında işlem olarak 
+değerlendirilen özel işlem bildirimleri, maksimum emir büyüklüğü kontrollerinde ya da risk 
+grubunun engellenmesi hâlinde reddedilmez. 
+Tarihli ve İptale Kadar Geçerli Emirler: Tarihli ve iptale kadar geçerli emirlerin 
+gerçekleşmemiş kısımları her günün başında Sisteme yeniden yüklenir ve yeni güne ait 
+hesaplamalar bu emirler dikkate alınarak yapılır. Bu aşamada emirlerin reddedilmesi ya da iptal

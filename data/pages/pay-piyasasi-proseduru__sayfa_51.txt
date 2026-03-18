@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 51 ) 
+5.1.8 Baz Fiyat 
+Bir sermaye piyasası aracı için baz fiyat, bir seans süresince o sermaye piyasası aracının işlem 
+görebileceği üst ve alt fiyat sınırlarının belirlenmesine esas teşkil eden fiyattır. 
+ 
+BISTECH Sistemi’nde önceki işlem gününün kapanış fiyatı, baz fiyat olarak belirlenmektedir. 
+ 
+Baz fiyat yoksa (önceki kapanış yoksa veya fiyat serbest bırakılmışsa): 
+ 
+• 
+Tek fiyat işlem yöntemi ile işlem gören sıralar için ilk fiyatın oluştuğu emir toplama aşaması 
+sonrasında belirlenen eşleşme fiyatı baz fiyat olacaktır. 
+• 
+Sürekli işlem yöntemi ile işlem gören sıralar için ilk işlemin fiyatı baz fiyat olarak alınacaktır 
+(Açılış seansında fiyat oluşmuşsa bu fiyat, oluşmamışsa sürekli işlem aşamasında gerçekleşen 
+ilk işlemin fiyatı baz fiyat olarak alınacaktır). 
+• 
+İşlem görecek yeni pay alma haklarında ilk gün sonuna kadar (ilk işlem günü dâhil) baz fiyat 
+uygulanmayacak ve işlem gördüğü ilk günün kapanış fiyatı ertesi günün baz fiyatını 
+oluşturacaktır. 
+Ayrıca, bir önceki günden baz fiyata sahip bir payda gün içerisinde herhangi bir işlem 
+gerçekleşmemişse bu baz fiyat, yine ertesi günün baz fiyatı olacaktır. Varant ve sertifika sıralarında 
+baz fiyat uygulaması bulunmamaktadır. 
+ 
+Temettü ödemeleri veya sermaye artırımları durumlarında Borsa tarafından hesaplanan teorik fiyatın 
+en yakın fiyat adımına yuvarlanması sonucu elde edilen baz fiyat belirlenerek Sisteme girilir. Temettü 
+ödemesi, sermaye artırımı, devralma/devrolma suretiyle birleşme, sermaye azaltımı, kısmi bölünme 
+ve diğer durumlara ilişkin işlemler sonrasında oluşacak teorik fiyat ile baz/referans fiyatların tespit 
+edilmesine ilişkin ayrıntılı düzenlemeler, Endeks Direktörlüğü tarafından çıkarılmış olan 
+düzenlemede yer almaktadır.3F34 
+5.1.9 Fiyat Adımları 
+Her payın fiyatı için bir defada gerçekleşebilecek en küçük fiyat değişimidir. Payların fiyat adımları, 
+fiyat seviyelerine göre belirlenir. Emir girilirken bu fiyat adımlarına uyulması zorunludur. 
+ 
+Pay Piyasası’nın BISTECH işlem platformu üzerinde devreye alınmasıyla birlikte PP’de işlem gören 
+paylar, yeni pay alma hakları ve BYF’ler için aşağıdaki tablolarda belirtilen yeni fiyat seviyeleri ve 
+fiyat adımları uygulanmaya başlanmıştır. 
+Varantlarda, sertifikalarda, emtia sertifikalarında ve Toptan Alış Satış (TAS) işlemlerinde her fiyat 
+seviyesi için fiyat adımı 1 kuruş olarak uygulanmaktadır. 
+ 
+Fiyat adımları baz fiyata bağlı olmaksızın ilgili fiyat seviyesine göre belirlenir. Fiyat adımı 
+tablosundan örnek vermek gerekirse; kapanış fiyatı (baz fiyatı) 19,97 TL olan bir pay sırasında 20,00 
+TL’ye kadar fiyat adımı 1 kuruş, 20,00 TL’den sonra 2 kuruş olacaktır. Seans içinde girilen emrin 
+fiyatının 20,00 TL’yi geçmesi hâlinde bir sonraki fiyat eşiğine kadar fiyat adımı baz fiyata bağlı 
+olmaksızın 2 kuruş olarak değişecektir. 
+ 
+ 
+34 Konuyla ilgili en güncel düzenleme, “Özsermaye Hâllerinde Payların Teorik/Referans Fiyatlarının Belirlenmesi” hakkındaki 
+24/11/2015 tarihli ve 2015/116 sayılı Borsamız Duyurusunda yer almaktadır. 

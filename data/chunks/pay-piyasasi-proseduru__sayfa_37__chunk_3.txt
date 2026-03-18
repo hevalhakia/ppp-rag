@@ -1,0 +1,6 @@
+yapılma şekli Borsa Genel Müdürlüğü tarafından belirlenir. 
+ 
+Satış bir üye aracılığı ile yapılmışsa, satış bilgileri ve varsa satışı tamamlanamayan/yapılamayan 
+sermaye piyasası araçlarına ait bilgiler satışı gerçekleştiren kurum tarafından, Borsaca belirlenen 
+şekilde, satışı talep eden resmî kuruma veya Borsaya iletilir. Borsa tarafından (XRM kodu 
+kullanılarak) yapılan satışlarda satışı talep eden resmî kurum Borsa tarafından bilgilendirilir.

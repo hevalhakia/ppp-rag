@@ -1,0 +1,17 @@
+yapılmaması esastır. Seansın bitimine kalan sürenin 30 dakikadan az olduğu ve bu 
+sürenin iptal talebinin sağlıklı bir şekilde değerlendirilebilmesi için yeterli olmadığı 
+durumlarda iptal talebi PPD tarafından reddedilebilir. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Hatalı İşlem İptal Talebinin Kabul Edileceği Fiyat Seviyeleri: İşlem iptal talebinin 
+değerlendirmeye alınması için işlem fiyatının referans fiyata göre minimum 
+uzaklıkları aşağıdaki gibi belirlenmiştir. Tabloda belirtilen oranlarla referans fiyat

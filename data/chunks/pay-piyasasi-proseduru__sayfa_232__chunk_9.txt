@@ -1,0 +1,4 @@
+(BP) işlemlerinden alınan borsa payları, emir/işlem (OTR, order to trade) oranından ve İAK’den (emir iptali, miktar azaltımı, emir 
+kötüleştirme) alınan ücretler dâhil edilir. 
+• İade tutarı, iadeye hak kazanılan ayda kapsam dışı tutulan işlemler düşüldükten sonra kalan işlemlerden alınan borsa payı tutarı üzerinden 
+hesaplanır, ilgili aya ilişkin olarak tahakkuk ettirilen borsa payından mahsup edilir.

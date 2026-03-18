@@ -1,0 +1,157 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 263 / 375 
+ 
+10.09.2021 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde  yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:20, Sürüm 3.0 ile yapılan değişiklikler 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-3: Pazarları Belirleme Kriterleri 
+Pazarlarda 
+İşlem 
+Görme Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt 
+Pazar 
+Piyasa Değeri (PD) 
+> 500 milyon TL  
+> 60 milyon TL 
+ 
+Fiili 
+Dolaşımdaki 
+Payların Piyasa Değeri 
+(FDPD) 
+> 100 milyon TL  
+> 30 milyon TL 
+ 
+Fiili 
+Dolaşım 
+Oranı 
+(FDO) 
+> %10 
+> %10 
+ 
+Yerli Bireysel Yatırımcı 
+Sayısı 
+> 1000 
+> 500 
+ 
+İmtiyaz 
+İmtiyaz 
+varsa 
+FDO<%90 
+İmtiyaz 
+varsa 
+FDO<%90 
+ 
+Yerli Fon 
+> 3 milyon TL  
+ 
+ 
+Likidite 
+< 2,5 
+< 7,5 
+ 
+(*) 
+ 
+FDPD>750 milyon 
+TL ve 
+Likidite <2,5 
+Temettü >%10 ve 
+ FDPD >30 milyon 
+TL 
+ 
+ 
+ 
+ 
+Her pay sınıflandırıldığı pazarın tüm kriterlerini sağlamak zorundadır. Bu şartın 
+istisnaları aşağıda sıralanmıştır:   
+• 
+Fiili dolaşımdaki payların değerinin 750.000.000 TL’den büyük ve 
+likiditesi 2,5’ten küçük olan paylar diğer kriterlere bakılmaksızın Yıldız 
+Pazar’a alınır.  
+• 
+Alt Pazar’da yer alan paylardan FDPD’si 30 milyon TL’den büyük ve Ek 
+Kriter - Temettü Getirisi %10’dan büyük olanlar diğer kriterlere 
+bakılmaksızın Ana Pazar’a alınır. 
+ 
+ 
+(…) 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-3: Pazarları Belirleme Kriterleri 
+Pazarlarda 
+İşlem 
+Görme Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt 
+Pazar 
+Piyasa Değeri (PD) 
+> 1 milyar TL  
+> 150 milyon TL 
+ 
+Fiili 
+Dolaşımdaki 
+Payların Piyasa Değeri 
+(FDPD) 
+> 150 milyon TL  
+> 60 milyon TL 
+ 
+Fiili 
+Dolaşım 
+Oranı 
+(FDO) 
+> %10 
+> %10 
+ 
+Yerli Bireysel Yatırımcı 
+Sayısı 
+> 1.500 
+> 750 
+ 
+İmtiyaz 
+İmtiyaz varsa FDO < 
+%90 
+İmtiyaz varsa FDO 
+< %90 
+ 
+Yerli Fon 
+> 5 milyon TL  
+ 
+ 
+Likidite 
+< 1,5 
+< 5 
+ 
+(*) 
+FDO > %5; 
+FDPD > 1,25 milyar 
+TL veLikidite < 1,5 
+FDO>%5; 
+Temettü > %10 ve 
+ FDPD > 60 milyon 
+TL veya FDPD > 
+250 milyon TL ve 
+Likidite < 1,5 
+ 
+ 
+ 
+Her pay sınıflandırıldığı pazarın tüm kriterlerini sağlamak zorundadır. Bu şartın 
+istisnaları aşağıda sıralanmıştır. 
+  FDO’su %5’ten büyük olan paylardan: 
+• 
+FDPD’si 1,25 milyar TL’nin üstünde ve likiditesi 1,5’ten küçük olan 
+paylar diğer kriterlere bakılmaksızın Yıldız Pazar’a alınır.  
+• 
+Alt Pazar’da yer alan FDPD’si 60 milyon TL’nin üstünde ve Ek Kriter - 
+Temettü Getirisi %10’dan büyük olanlar diğer kriterlere bakılmaksızın Ana 
+Pazar’a alınır. 
+• 
+Alt Pazar’da yer alan FDPD’si 250 milyon TL’nin üstünde ve likiditesi 
+1,5’ten küçük olanlar diğer kriterlere bakılmaksızın Ana Pazar’a alınır. 

@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 32 ) 
+GSP’de işlem gören sermaye piyasası araçlarında yapılacak toptan alış satış işlemlerinde mahiyetine 
+uygun düştüğü ölçüde Pay Piyasası’nın toptan alış satış işlemlerine ilişkin düzenlemeleri geçerlidir. 
+ 
+GSP’de işlem görebilecek diğer sermaye piyasası araçlarının işlem esasları bu düzenlemenin ilgili 
+sermaye piyasası aracına ilişkin bölümlerinde yer almaktadır. 
+4.2.8 Piyasa Öncesi İşlem Platformu (PÖİP) 
+Piyasa Öncesi İşlem Platformu (PÖİP), SPK’nın 03/06/2011 tarihli ve 17/519 sayılı kararı gereği, 
+Sermaye Piyasası Kanunu’nun 16. maddesinin ikinci fıkrasındaki hüküm çerçevesinde halka açık 
+ortaklık statüsünde bulunan ancak payları Borsada işlem görmeyen ortaklıkların paylarının BİAŞ 
+tarafından belirlenecek Platformda işlem görmesi için Kotasyon Yönergesi’nin 4. maddesinin birinci 
+fıkrasının (v) bendine dayanılarak oluşturulmuştur. Platforma ilişkin ayrıntılı düzenleme Borsamızın 
+08/09/2015 tarihli ve 04.PRO.02 sayılı “Piyasa Öncesi İşlem Platformu Prosedürü”nde yer 
+almaktadır. 
+ 
+İşlem Görme Esasları 
+Platformdaki paylar “Pazarlarda Uygulanacak İşlem Esasları” tablosunda ve aşağıda yer alan  esaslara 
+göre işlem görür. 
+ 
+a) 
+Platformda “tek fiyat yöntemi” uygulanır ve bir gün içerisinde 5 kez fiyat belirlenir. İşlemler Pay 
+Piyasası pazarlarında uygulanan seans saatleri içerisinde gerçekleşir. 
+b) Platformda işlemlerin başlayacağı ilk gün, ortaklık payları serbest marj ile işlem görmeye başlar, 
+işlem gerçekleşinceye kadar serbest marj uygulanır. İlk işlemin gerçekleşmesini izleyen tek fiyat 
+emir toplama bölümünde, bir önceki işlem fiyatı üzerinden baz fiyat tespit edilir ve fiyat marjı 
+uygulanarak fiyat değişim sınırları hesaplanır. Bununla birlikte, Pay Piyasası Yönergesinin ilgili 
+maddesi uyarınca fiili dolaşım oranı %5’in altında kalan ve diğer pazarlardan PÖİP’e alınan 
+paylar, varsa PÖİP’te işlem görmeye başlamadan önceki son işlem fiyatlarına göre oluşmuş baz 
+fiyat ve PÖİP fiyat marjlarına göre hesaplanacak fiyat limitleriyle işlem görmeye başlar. 
+c) Pay Piyasası için uygulanan “Özsermaye Hâllerinde Payların Teorik/Referans Fiyatlarının 
+Belirlenmesi” hakkındaki düzenleme21F22 hükümleri Platformda işlem görecek paylar için de 
+geçerlidir. 
+ç) Platformfaki paylar, brüt takas uygulamasına tabidir.  
+d) Platformdaki paylar açığa satışa ve kredili menkul kıymet işlemlerine konu edilmezler. 
+e) Payları Platformda işlem gören ortaklıkların, sermaye artırımı, yeni pay alma hakkı kullanımı ve 
+temettü ödemesine (Ortaklık yönetim kurulunun teklifiyle ilgili kararı dâhil) ilişkin bilgiler ile 
+genel kurul sonuçlarını KAP’a zamanında, doğru ve eksiksiz olarak göndermeleri durumunda, 
+bu paylar için yeni pay alma hakkı sırası açılır. Bu ortaklıklara ait yeni pay alma hakkı, birincil 
+piyasa, resmî müzayede, temerrüt işlemlerinde sürekli işlem yöntemi uygulanır. 
+f) 
+Platformda işlem gören paylarda yapılacak toptan alış satış işlemlerinde BİAŞ’ın bu işlemlere 
+ilişkin düzenlemeleri geçerlidir. 
+g) Platformda gerçekleştirilen işlemlere ait veriler Borsa Bülteninde gösterilir. 
+ 
+22 Bu konudaki son düzenleme, Özsermaye Hallerinde Paylarin Teorik/Referans Fiyatlarinin Belirlenmesi Prosedürü Borsa İnternet 
+sayfasında yer almaktadır. 

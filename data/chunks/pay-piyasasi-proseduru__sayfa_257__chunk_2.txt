@@ -1,0 +1,47 @@
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+ 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt 
+Pazar 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+Açılış Seansında Son 5 
+Dakikada Emir İptali 
+VAR 
+YOK 
+YOK 
+ 
+(…) 
+Açılış 
+Seansında 
+Piyasa Emri 
+VAR 
+YOK 
+YOK 
+ 
+(…) 
+ 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt 
+Pazar 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+(…)

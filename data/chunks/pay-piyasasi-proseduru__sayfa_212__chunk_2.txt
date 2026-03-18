@@ -1,0 +1,29 @@
+emirlerle eşleşir ve emir defteri şu şekilde oluşur: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,40 
+10,50 
+- 
+400 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5. Adım: Alışa 500 lot piyasa (Kalanı İptal Et) emri girilmesi durumunda ilgili piyasa emir 
+miktarı satışta bekleyen 400 lotluk Hepsi ya da Hiçbiri koşullu emrin tamamını karşılamaya 
+yettiği için bu iki emir eşleşir, (Piyasa KİE emrinin kalan 100 lotu iptal edilir) emir defteri 
+aşağıdaki duruma gelir:

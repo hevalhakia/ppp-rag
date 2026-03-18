@@ -1,0 +1,14 @@
+Hesap Tipi “M” ise AFK alanına:  
+• “M”, “PYM” veya üyenin varsa “saklama hesabı kodu” yazılabilir. 
+• Boş bırakılabilir. 
+Tablo 2: Portföy Hesap Tipi Örneği 
+Hesap 
+Tipi 
+Hesap No 
+AFK 
+Emir Girişi 
+Kabul / Red 
+P 
+- 
+- 
+x

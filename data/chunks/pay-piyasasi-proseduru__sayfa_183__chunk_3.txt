@@ -1,0 +1,7 @@
+Özel işlem bildirimi yapılamaz. 
+P_GUNSN_ISLM_EBDK_BP 
+EBDKS’nin çalışıp tamamlanmasının ardından BE uzantılı birincil piyasa sıralarında (alım satım işlemleri 
+bittikten sonra) uzlaşma (settlement) fiyatlarının hesaplandığı ve yayımlandığı seans aşamasıdır. 
+Bu aşamada, emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. Üyeler 
+tarafından herhangi bir işlem yapılamaz. 
+P_GUNSN_ISTK_EBDK_BP

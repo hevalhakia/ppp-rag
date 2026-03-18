@@ -1,0 +1,34 @@
+Toplama) 
+0,150 
+0,150 
+0,150 
+0,150 
+Birincil Piyasa (Sürekli 
+İşlem) 
+0,120 
+0,750 
+0,450 
+0,300 
+Seansın 
+Tek 
+Fiyatlı 
+Bölümleri 
+0,150 
+0,150 
+0,150 
+0,150 
+Kapanış 
+Fiyatından 
+İşlemler Aşaması 
+0,120 
+0,750 
+0,450 
+0,300 
+ 
+(…) 
+ 
+Notlar: 
+… 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesinin dışında kalan fiyat seviyelerinde emrin tamamen 
+iptal edilmesi, fiyatının kötüleştirilmesi veya emir miktarının azaltılması durumlarında her bir

@@ -1,0 +1,5 @@
+Toptan alış satış işlemlerinin bu Prosedür’de belirtilen marjlar dışında kalan bir fiyattan satılabilmesi, 
+ancak fiyatın SPK ve ÖİB veya yargı mercilerince belirlenmesi ya da onaylanması ve fiyatın tespiti 
+ile ilgili bilgilerin Kamuyu Aydınlatma Platformu’nda (KAP) yayımlanması şartıyla Borsa Genel 
+Müdürlüğünün onayı ile mümkündür. 
+Toptan alış satış işlemlerinde fiyat adımı 1 (bir) kuruş olarak uygulanmakta olup işlem fiyatının bu

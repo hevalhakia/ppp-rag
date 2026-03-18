@@ -1,0 +1,8 @@
+göre daha fazla borsa payı tahakkuk ettirilen üyeye ilgili çeyrek dönemin son 
+ayına ilişkin olarak yapılan borsa payı tahakkukunda aradaki farkın %30’u iade 
+edilir. 
+Dipnot 74: İndirgenmiş Borsa Payı Tutarı: Üyenin ilgili ay için hesaplanan Borsa 
+payı tutarından piyasanın o aydaki toplam Borsa payı artış oranı arındırılarak 
+hesaplanır.  
+ 
+Örnek: Ekim ayında Pay Piyasasının tamamı için hesaplanan Borsa payı tutarı

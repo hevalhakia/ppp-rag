@@ -1,0 +1,5 @@
+bariyer fiyatı-seviyesi/dönüşüm oranını ayarlama görevi ihraççı kuruluşa/piyasa yapıcıya aittir. 
+İhraççı kuruluş/piyasa yapıcı hesapladığı yeni fiyat/dönüşüm oranını KAP’ta ve kendi internet 
+sitesinde ilan eder. İhraççı kuruluş/piyasa yapıcı işleme koyma ve bariyer fiyat seviyesinde bir 
+değişiklik yaptığında bu bilgiyi KAP’ta ve kendi internet sitesinde duyurur. Bu bilgilerin 
+güncellenmesi BISTECH Sisteminde yapılmaz.

@@ -1,0 +1,8 @@
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilebilir. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ACILIS_EMIR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_ACILIS_EMIR_TPL seans bölümü ile aynıdır.

@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 94 ) 
+ayırımı yapılmasına ilişkin tarif edilen hususların FixAPI ile emir girişi sırasında da dikkate alınması 
+ve emirlerin “portföy”, “müşteri” ve “fon” ayrımı gözetilerek Sisteme iletilmesi üyelerin 
+sorumluluğundadır. 
+ 
+Yatırım fonunun yeni kurulması, mevcut bir kodunun bulunmaması veya kodunun değişmesinin 
+gerektiği hâllerde, fon kurucusunun Takasbank’a başvurarak kod alması gerekmektedir.

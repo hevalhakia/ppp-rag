@@ -1,0 +1,23 @@
+Fiyat Seviyesi  
+(TL) 
+Maksimum Yayılma Aralığı Adım 
+Sayısı / % Fiyat Aralığı 
+0,01 – 0,10 
+2 
+0,11 – 0,30 
+3 
+0,31 – 0,60 
+4 
+0,61 – 1,50 
+5 
+1,51 – 2,00 
+6 
+2,01 – 10,00 
+%5 
+10,01 ve üzeri 
+%2 
+ 
+ 
+Performans Değerlendirmesi  
+Piyasa yapıcı üyeler, minimum kotasyon miktarı ve maksimum yayılma aralığı kriterlerine göre 
+varant bazında ve günlük olarak değerlendirmeye tabi tutulur. Miktar ve fiyat kriterlerini sürekli

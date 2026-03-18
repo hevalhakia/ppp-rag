@@ -1,0 +1,12 @@
+(…) 
+ 
+4.2.7.3 İşlem Görme Esasları 
+(…) 
+ 
+GSP’de paylar için işlemlerin başlayacağı ilk gün baz fiyatın tespitinde ihraç fiyatı 
+esas alınır. 
+ 
+GSP’de işlem gören sermaye piyasası araçlarında yapılacak toptan alış satış 
+işlemlerinde mahiyetine uygun düştüğü ölçüde Pay Piyasası’nın toptan alış satış 
+işlemlerine ilişkin düzenlemeleri geçerlidir. 
+(…)

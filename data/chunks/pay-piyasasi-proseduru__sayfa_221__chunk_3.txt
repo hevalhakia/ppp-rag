@@ -1,0 +1,6 @@
+7- AOF (TAR) Emri 
+AOF (Ağırlıklı Ortalama Fiyat) emirleri, piyasa katılımcılarına işlem günü sonunda pay 
+sırasında oluşacak AOF veya “AOF ± Borsa tarafından belirlenecek en düşük veya en yüksek 
+fiyat adımı seviyesinden” gün içinde işlem yapma imkânı sağlayan bir emir türüdür. Bu tür 
+emirler AOF yerine kapanış fiyatından da işlem görme özelliğine sahip olmaları nedeniyle 
+BISTECH Sisteminde TAR (Trade At Reference) olarak adlandırılmaktadır.

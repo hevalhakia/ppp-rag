@@ -1,0 +1,6 @@
+işlemleri ayırt etmek amacıyla, alım satıma konu olan varantların el değiştirmesi işlemleri için 
+“takas” ifadesi, vade sonunda hak kullanımı sonucunda gerçekleşen işlemler için, “varant 
+dönüşümü” ifadesi kullanılmıştır. 
+ 
+Yatırım kuruluşu varantları ihraççıya sorumluluk yükleyen sermaye piyasası araçlarıdır. Borsanın 
+bu üründe herhangi bir yükümlülüğü ve sorumluluğu bulunmaz. Hak kullanımında ihraççının

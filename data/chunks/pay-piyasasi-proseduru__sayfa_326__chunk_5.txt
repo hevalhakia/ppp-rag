@@ -1,0 +1,16 @@
+DISSEMINATION 
+P_MARJ_YAYIN 
+18:13:00 
+14 END OF DAY 
+P_GUNSONU 
+18:19:00 
+ 
+(…) 
+ 
+YARIM GÜNLER 
+(…) 
+ 
+ 
+BYF (Sürekli İşlem) 
+(ETF– Continuous Trading) 
+P_SI_KAP_YG (ETF HALF DAY)

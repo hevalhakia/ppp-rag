@@ -1,0 +1,9 @@
+(…) 
+ 
+5.8.2 Açığa Satışta Fiyat Sınırı 
+ 
+(…) 
+ 
+BIST 100 Endeksinin gün içerisinde önceki gün kapanış değerine oranla %2 veya 
+üzerinde düşmesi durumunda açığa satış yapılabilen işlem sıralarında yukarı adım 
+kuralı seans sonuna kadar otomatik olarak uygulanır.

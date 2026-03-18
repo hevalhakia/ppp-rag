@@ -1,0 +1,4 @@
+TRADE RATIO) YÖNTEMİ İLE ÜCRETLENDİRİLMESİ 
+• Yüksek frekanslı işlemlerin normal müşteri emirlerinden farklılaştırılmasını ve takibini sağlamak amacıyla bu işlemler için üye başvurusu 
+ile farklı kullanıcılar tahsis edilmektedir. Bu kullanıcılar mevcut konvansiyonel kullanıcılara uygulanan emir iptal ücreti uygulamasına dâhil 
+edilmez, OTR ile ücretlendirilirler.

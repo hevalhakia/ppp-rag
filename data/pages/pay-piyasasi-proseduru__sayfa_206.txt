@@ -1,0 +1,129 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 206 / 375 
+ 
+2. Piyasa (Gerçekleşmezse İptal Et): Girilen emir miktarının tamamının karşılanması 
+esas olup, tamamının karşılanmaması durumunda emrin tümü iptal edilir. 
+3. Piyasa (Gün): Kesir Sürekli İşlem ve Kesir Kapanış Fiyatından İşlem seansında 
+kullanılabilecektir. Emir gün sonuna kadar geçerlidir. 
+ 
+• 
+Tek fiyat yönteminde emir toplama aşamasında72F73 girilen piyasa emirleri, eşleştirme 
+başlayana kadar emir defterinde bekletilir, eşleştirme başladığında ise belirlenen 
+eşleştirme fiyatından işleme dönüşür. İşleme dönüşmeyen piyasa emirleri seansın sürekli 
+işlem bölümüne aktarılmaz, iptal edilir. 
+• 
+Tek fiyat yönteminde girilen piyasa emirlerinin limit fiyatlı emirlere göre fiyat öncelikleri 
+bulunmakla beraber piyasa emirleri kendi aralarında zaman önceliğine göre 
+değerlendirilirler. 
+ 
+2.2 Piyasa Emirlerine İlişkin Örnekler 
+ 
+2.2.1 
+Tek Fiyat Yönteminde Piyasa Emirleri 
+ 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar Miktar 
+Taraf 
+10 
+10 
+MKT 
+105 
+10 
+95 
+Satış 
+10 
+20,50 
+10 
+105 
+10 
+95 
+Satış 
+10 
+20,40 
+10 
+95 
+10 
+85 
+Satış 
+40 
+30 
+20,30 
+15 
+85 
+40 
+45 
+Satış 
+55 
+15 
+20,20 
+15 
+70 
+55 
+15 
+Satış 
+60 
+5 
+20,10 
+5 
+55 
+55 
+5 
+Alış 
+80 
+20 
+20,00 
+20 
+50 
+50 
+30 
+Alış 
+95 
+15 
+19,90 
+30 
+30 
+30 
+65 
+Alış 
+105 
+10 
+19,80 
+105 
+Alış 
+110 
+5 
+19,70 
+110 
+Alış 
+ 
+Alış tarafında yer alan piyasa (MKT) emirleri fiyat önceliğine sahip olarak alış tarafının diğer 
+fiyat kademelerinde yer alan limit fiyatlı emirlerden önce eşleştirme sırasında eşleştirme fiyatı 
+olan 20,10 fiyatından işleme dönüşürler. 
+ 
+ 
+ 
+ 
+ 
+73 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, 
+Ana Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan 
+limite emir türleri ile emir girilebilir. 

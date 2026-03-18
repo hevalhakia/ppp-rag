@@ -1,0 +1,5 @@
+Risk hesaplama yönteminin “hacim” (value) olarak belirlenmesi hâlinde fiyatsız olan bu emirler 
+için hacim hesaplamasında aşağıdaki fiyatlar dikkate alınır: 
+ 
+1 Pay Piyasasında lot büyüklüğü 1 adet olarak belirlendiği için adet ve miktar yöntemlerinde yapılan hesaplamalar 
+aynı sonucu vermektedir.

@@ -1,0 +1,9 @@
+kötüleştirme ve/veya miktar azaltma işlemleri 
+hesaplamaya dahil edilir (emir / işlem oranındaki 
+emir sayısına katılır). 10 sn.’den sonra yapılan 
+değişiklikler ve iptaller emir hareketi olarak 
+sayılmaz. Kotasyon girişleri, değişiklik ve 
+iptalleri emir hareketi hesaplamasına dahil 
+edilmez.   
+• Emrin fiyatını iyileştiren ve/veya miktarını 
+artıran değişiklikler, orijinal emir Sistem’de 10

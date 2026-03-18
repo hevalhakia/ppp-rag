@@ -1,0 +1,9 @@
+Diğer tüm kurallar P_GECICI_DURDURMA_TF seans bölümü ile aynıdır. 
+P_GECICI_DURDURMA_KS 
+İşlem sırası durdurulduğu esnada "kapanış seansı emir toplama" aşamasında olan kıymetleri durdurmak 
+için kullanılan seans durumudur. 
+Emir girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Emirler iptal edilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz.

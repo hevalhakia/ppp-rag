@@ -1,0 +1,9 @@
+P_ESLESTIRME_I_O 
+Emir derinliği/fiyat derinliğinin açık olduğu Halka Arz Birincil Piyasasının emir eşleştirme aşamasıdır. 
+(HE sıraları) 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_GECICI_DURDURMA 
+Piyasa kapatıldığında kullanılan seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_GECICI_DURDURMA_SI 
+İşlem sırası durdurulduğu esnada "sürekli işlem" aşamasında olan kıymetleri durdurmak için kullanılan

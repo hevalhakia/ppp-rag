@@ -1,0 +1,8 @@
+Borsa tarafından başka bir uyarıya gerek duymaksızın silinir. 
+ 
+ 
+Emirlerin Askıya Alınabilmesi 
+Üye temsilcisi emirlerini kendi isteği ile askıya alıp gün içerisinde istediği zaman tekrar aktif hâle 
+getirebilecektir. Ayrıca gerekli tanımlamanın yapılması durumunda bağlantının kopması gibi belirli 
+durumlarda, emirler Sistem tarafından otomatik olarak askıya alınabilecektir. Sistem tarafından 
+askıya alınan ve daha sonra üye temsilcisi işlem terminali (TW) kullanılarak yeniden aktif hâle

@@ -1,0 +1,45 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 197 / 375 
+ 
+Örnek 2: En Fazla İşlem Şartını Sağlayan İki Fiyat Seviyesinin Bulunması Durumu (Fiyat adımı 0,10 
+TL olarak kabul edilmiştir): 
+ 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar Miktar Taraf 
+10 
+10 
+MKT 
+  
+115 
+10 
+105 
+Satış 
+10 
+  
+20,50 
+10 
+115 
+10 
+105 
+Satış 
+10

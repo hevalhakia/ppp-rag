@@ -1,0 +1,2 @@
+sınırları 0,54 TL ve 0,68 TL olacaktır. Bu örnekte fiyat değişme sınırlarına referans teşkil eden son 
+alış kotasyonu 0,60 TL olmuştur ve 0,60 TL fiyat seviyesi için sapma eşiği 0,04 TL’dir. Bu

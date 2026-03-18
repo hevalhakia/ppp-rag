@@ -1,0 +1,18 @@
+P_GECICI_DUR_EBDK_SI 
+00:00:00 
+2 trading continues in its regular course 
+Seans kaldığı yerden devam eder 
+10:20:00 
+ 
+II) 
+EBDKS’nin 10:00 – 17:30 arasında tetiklenmesi halinde (.BE sıraları için 10:10-17:30) 
+ 
+SI ile işlem gören  “.E”, “.F1”, “F2”, “.G” , “S1” sıraları 
+(Denge bilgisi yayımlanan sıralar) 
+“.E”, “.F1”, “F2”, “G” , “S1” Series Trading with SI 
+(Series for which equilibrium price is disseminated) 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ MWCB

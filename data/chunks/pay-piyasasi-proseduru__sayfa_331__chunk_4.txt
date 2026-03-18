@@ -1,0 +1,8 @@
+Girişim Sermayesi Pazarı (GSP) oluşturulmuştur. 
+Yeni yapılanmada; Yıldız Pazar, Ana Pazar, Alt Pazar, Yakın İzleme Pazarı (YİP), 
+Piyasa Öncesi İşlem Platformu (PÖİP), Yapılandırılmış Ürünler ve Fon Pazarı 
+(YÜFP), Girişim Sermayesi Pazarı (GSP) ve Emtia Pazarı yer almaktadır. 
+(…) 
+4.2.4.4 Sahipliğe Dayalı Kira Sertifikaları 
+(…) 
+Pay Piyasasında işlem görmesi uygun görülen sahipliğe dayalı kira sertifikaları halka

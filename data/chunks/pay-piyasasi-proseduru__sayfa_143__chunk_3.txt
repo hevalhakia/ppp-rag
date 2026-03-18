@@ -1,0 +1,10 @@
+Kredili Alım ve Açığa Satış 
+Sertifikalar kredili alım ve açığa satış işlemlerine konu edilemez.  
+ 
+Takas İşlemlerine İlişkin Esaslar 
+Sahipliğe dayalı kira sertifikası işlemlerinin takası, işlem gününü izleyen ikinci iş günü (T+2)’de 
+gerçekleştirilir. 
+ 
+Borsa Payı 
+Sahipliğe dayalı kira sertifikalarında yapılan işlemlerden paylarda geçerli olan temel Borsa payı ve 
+diğer ücretler alınır. Sertifikalarda piyasa yapıcılık faaliyeti yürütülmesi durumunda da piyasa

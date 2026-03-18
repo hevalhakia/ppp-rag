@@ -1,0 +1,29 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 56 ) 
+Tablo-10: Tek Fiyat İşlem Yöntemi Süreçleri ve Zamanları 
+Tek Fiyat Süreçleri 
+Tek Fiyat 
+Bölümü 
+Emir 
+Toplama 
+Fiyat 
+Belirleme ve 
+İşlemler 
+1. Tek Fiyat (Açılış Seansı) 
+09:40 – 10:00 
+09:40 – 09:55 (+)* 
+09:55 (+)** 
+2. Tek Fiyat 
+10:00 – 13:00 
+10:00 – 12:55 
+12:55 (+)** 
+3. Tek Fiyat (Gün Ortası) 
+13:00 – 14:00 
+13:00 – 13:55 
+13:55 (+)** 
+4. Tek Fiyat  
+14:00 – 18:00 
+14:00 – 17:55 
+17:55 (+)**

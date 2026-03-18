@@ -1,0 +1,30 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 138 ) 
+10) İşlem Kodu 
+Sertifikalarda kısa ve uzun olmak üzere iki tür kod kullanılır. Söz konusu kodlar BİAŞ tarafından 
+belirlenir ve duyurulur. 
+ 
+Kısa Kod Formatı (I) 
+Kısa kod, alfasayısal yapıdadır ve 5 karakterden oluşur. İlk karakter harftir ve ihraççıyı ifade eder. 
+Sonraki iki karakter de harflerden oluşur ve dayanağı ifade eder. 
+ 
+İŞLEM KODU 
+ ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+X 
+A 
+B 
+... 
+... 
+ 
+C 
+-

@@ -1,0 +1,21 @@
+(…) 
+ 
+•    Varantlar için seans açılışında yalnızca piyasa yapıcı kotasyonlarının 
+girilebileceği bir seans bölümü bulunur. 
+• Bir varantta piyasa yapıcı tarafından kotasyon verilmeden emir kabulü ve 
+işlemler başlayabilir. 
+ 
+(…) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Yatırım kuruluşu varant ve sertifikalarında piyasa yapıcının seans boyunca ilettiği 
+alış kotasyonlarını referans alan hareketli fiyat değişme sınırları uygulanır. 
+Hareketli fiyat değişme sınırları uygulama esasları EK-3’te yer almaktadır. 
+ 
+(…)

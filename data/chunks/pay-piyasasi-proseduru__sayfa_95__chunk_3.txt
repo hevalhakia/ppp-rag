@@ -1,0 +1,10 @@
+ç) Likidite sağlayıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“LSM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “LSP” girilmesi zorunludur. 56F57 
+5.7 PAY PİYASASINDA KULLANILAN PROTOKOLLER 
+BISTECH İşlem Platformu üzerinde çalışan PP Alım Satım Sistemi’ne erişim için aşağıdaki 
+protokoller kullanılmaktadır: 
+1) İşlem Terminalleri (TW-Trading Workstation, Omnet API) 
+2) FixAPI 
+3) OUCH 
+4) ITCH 
+5.7.1 İşlem Terminalleri (TW, Omnet API)

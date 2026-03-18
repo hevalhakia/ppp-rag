@@ -1,0 +1,15 @@
+Ouch emir iletim protokolü, 27/06/2016 tarihinde devreye alınmıştır. 
+5.7.4 ITCH 
+ 
+(…) 
+ 
+BISTECH sisteminde her üyenin iki gruba (Partition) bağlı işlem sıralarının piyasa 
+bilgilerine ITCH üzerinden erişim sağlayabilmeleri için en az iki ITCH oturumunun 
+kurulması zorunludur. 
+5.7.4 ITCH 
+ 
+(…) 
+ 
+BISTECH sisteminde her üyenin dört gruba (Partition) bağlı işlem sıralarının piyasa 
+bilgilerine ITCH üzerinden erişim sağlayabilmeleri için en az dört ITCH oturumunun 
+kurulması zorunludur.

@@ -1,0 +1,5 @@
+1) En çok işlem miktarının gerçekleşmesini sağlayan fiyat açılış fiyatıdır. 
+2) En fazla işlemi gerçekleştiren birden fazla fiyat seviyesi bulunması hâlinde bu fiyat seviyelerinde 
+arta kalan (işlem görmeyen) miktarın en az olmasını sağlayan fiyat seviyesi açılış fiyatı olarak 
+belirlenir (minimum surplus). 
+3) İlk iki koşulu sağlayan birden fazla fiyat bulunması hâlinde piyasanın yönüne (bekleyen

@@ -1,0 +1,40 @@
+fiyat zaman önceliğine göre 10,50 TL fiyatından emir defterinde beklemeye başlar. Emir 
+defterinin yeni görünümü aşağıdaki gibi olur: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli 
+Miktar 
+ 
+10 
+10,50 11,00 
+10 
+ 
+60 
+20 
+10,50 11,10 
+10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Örnek 2: Aktif Olarak Girilen Kısmi Görünme Koşullu Emirler 
+ 
+Bir payda girilmiş olan emirler şu şekildedir: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli  
+Miktar 
+ 
+20

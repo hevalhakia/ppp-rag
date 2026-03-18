@@ -1,0 +1,63 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 296 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:32, Sürüm 3.12 ile yapılan değişiklikler 
+➢ 5 saniyeye kadar gerçekleştirilenler için (beşinci saniye dâhil) 0,625 bps, 
+➢ 6 saniye ile 10 saniye arasında gerçekleştirilenler için (onuncu saniye dâhil) 0,375 bps, 
+➢ 11 saniye sonrasında gerçekleştirilenler için 0,250 bps 
+ücret tahakkuk ettirilir. 
+ 
+(…) 
+ 
+• 
+Birincil Piyasadaki halka arzlarda sabit ve değişken fiyattan talep toplama yöntemlerinde 
+gerçekleştirilen emir iptali, fiyat kötüleştirme, miktar azaltımı için ücret oranı 0,125 bps’dir. 
+ 
+(…) 
+ 
+J) 
+YÜKSEK 
+FREKANSLI 
+İŞLEMLER 
+(YFİ) 
+KULLANICILARININ 
+EMİR/İŞLEM ORANI (OTR–ORDER TO TRADE RATIO) YÖNTEMİ İLE 
+ÜCRETLENDİRİLMESİ 
+(…) 
+ 
+Sisteme girilen, düzeltilen ve iptal edilen toplam emir sayısının gerçekleştirilen toplam 
+işlem sayısına oranının [15:1]’i aşması durumunda; bu oranın aşılmasına neden olan emir 
+girme/düzeltme/iptal operasyonlarının her birinden 0,03 TL maktu ücret alınmaktadır 
+➢ 5 saniyeye kadar gerçekleştirilenler için (beşinci saniye dâhil) 0,750 bps, 
+➢ 6 saniye ile 10 saniye arasında gerçekleştirilenler için (onuncu saniye dâhil) 0,450 bps, 
+➢ 11 saniye sonrasında gerçekleştirilenler için 0,300 bps 
+ücret tahakkuk ettirilir. 
+ 
+(…) 
+ 
+• 
+Birincil Piyasadaki halka arzlarda sabit ve değişken fiyattan talep toplama yöntemlerinde 
+gerçekleştirilen emir iptali, fiyat kötüleştirme, miktar azaltımı için ücret oranı 0,150 bps’dir 
+ 
+(…) 
+ 
+J) 
+YÜKSEK 
+FREKANSLI 
+İŞLEMLER 
+(YFİ) 
+KULLANICILARININ 
+EMİR/İŞLEM ORANI (OTR–ORDER TO TRADE RATIO) YÖNTEMİ İLE 
+ÜCRETLENDİRİLMESİ 
+(…) 
+ 
+Sisteme girilen, düzeltilen ve iptal edilen toplam emir sayısının gerçekleştirilen toplam 
+işlem sayısına oranının [5:1]’i aşması durumunda; bu oranın aşılmasına neden olan emir 
+girme/düzeltme/iptal operasyonlarının her birinden 0,25 TL maktu ücret alınmaktadır. 
+ 
+ 

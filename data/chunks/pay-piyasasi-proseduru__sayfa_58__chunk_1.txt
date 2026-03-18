@@ -1,0 +1,20 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 58 ) 
+Gerçekleşen İşlemler 
+Kapalı 
+Emir Defteri Ekranı 
+Açık 
+Enstrüman Bilgisi Ekranı Açık 
+Piyasa Mesajları Ekranı 
+Açık 
+ 
+Emir toplama aşaması bittiğinde tüm ekranlar açık hâle gelir. 
+ 
+Seansın Tek Fiyat Bölümüyle İlgili Diğer Özellikli Konular 
+Baz 
+Fiyat 
+ve 
+Fiyat Marjı 
+• Bir önceki işlem gününün kapanış fiyatı, baz fiyat olarak belirlenir. Baz

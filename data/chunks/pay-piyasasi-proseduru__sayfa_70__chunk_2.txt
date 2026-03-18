@@ -1,0 +1,8 @@
+fazla üye piyasa yapıcı olarak atanabilir. 
+ 
+Piyasa yapıcı olabilecek nitelikteki üyeler, birden fazla sermaye piyasası aracında piyasa yapıcı olarak 
+atanmak amacıyla başvuru yapabilir. Piyasa yapıcı olarak atanılabilecek sermaye piyasası aracı sayısı 
+Genel Müdür tarafından üye bazında sınırlandırılabilir. 
+ 
+Piyasa yapıcılığına atanmak üzere başvuruda bulunacak yetkili üyeler daha önce imzalamamışsa 
+“BİAŞ Pay Piyasası Piyasa Yapıcılık Taahhütnamesi”ni imzalar ve atanmak için başvuruda

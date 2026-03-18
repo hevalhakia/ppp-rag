@@ -1,0 +1,8 @@
+hesaplanan fiyat değişme sınırları 0,15 TL ve 0,31 TL olacaktır. 
+ 
+Örnek 2: 
+Emir defterine iletilen ilk alış kotasyonunun 1 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı %10 olacağından fiyat değişme sınırları 0,90 TL ve 1,10 
+TL olarak belirlenir. Böylelikle 0,90 TL’den daha küçük ve 1,10 TL’den daha 
+büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında iletilen 0,98 TL, 
+0,99 TL, 1,00 TL, 1,01 TL ve 1,02 TL fiyatlı alış kotasyonları 1 TL fiyat seviyesi

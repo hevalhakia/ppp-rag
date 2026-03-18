@@ -1,0 +1,10 @@
+gibi Garanti Hesabı kullanılabilir. 
+ 
+Türkiye’de ihraç edilen varantlar için ISIN tahsisi Takasbank tarafından yapılır. Yurtdışında 
+yerleşik kurumlar tarafından ihraç edilecek varantlar için yurtdışında tahsis edilmiş ISIN kodu 
+ihraççı tarafından BİAŞ, Takasbank ve MKK’ya bildirilir. 
+ 
+İhraçcının Borsaya başvurusu ile birlikte MKK’ya da başvurması ve varant ile ilgili bilgilerin 
+MKK sisteminde tanımlanması gerekmektedir. 
+ 
+Takas İşlemleri

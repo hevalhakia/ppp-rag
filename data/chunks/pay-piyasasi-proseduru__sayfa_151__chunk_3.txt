@@ -1,0 +1,20 @@
+uygulanır. 
+ 
+İşlem Kodu 
+İhraç edilecek menkul kıymetler için Borsa tarafından 4 veya 5 karakterli kısa kod verilir ve ihraç 
+gününde KAP’ta ilan edilir. 
+ 
+Özellik Kodu 
+Emtia sertifikaları için belirlenen özellik kodları aşağıdaki tabloda gösterilmektedir. 
+ 
+ÖZELLİK KODU 
+AÇIKLAMA 
+.S1 
+Emtia Sertifikası 
+.HS1 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar  
+.BS1 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TS1 
+Emtia Sertifikaları için Temerrüt 
+.MS1

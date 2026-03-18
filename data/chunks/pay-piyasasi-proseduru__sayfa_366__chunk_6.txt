@@ -1,0 +1,12 @@
+de geçerlidir. Varantların yüzeysel veri yayınında, sürekli işlem yönteminde piyasa 
+yapıcılı olarak işlem gören sermaye piyasası araçlarına benzer şekilde “Piyasa Yapıcı 
+ve Alış/Satış Kotasyon Fiyatları” bilgileri de gönderilir. Hareketli fiyat değişme 
+sınırlarına ilişkin alt ve üst fiyat limitlerine veri yayınında yer verilir. 
+ 
+EK 4 – SERTİFİKALARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL 
+VE ESASLAR 
+5) Genel Kurallar 
+ 
+(…) 
+ 
+İşlem Saatleri: Varantlar ile aynı saatlerde işlem görürler.

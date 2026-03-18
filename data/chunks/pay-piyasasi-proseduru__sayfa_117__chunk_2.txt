@@ -1,0 +1,10 @@
+• Piyasa yapıcılar, girmiş oldukları kotasyonlar üzerinde kotasyon değişiklik kuralları 
+çerçevesinde değişiklik yapabilirler. 
+• PP’de geçerli olan emir ve işlem kuralları aksi belirtilmedikçe varant işlemleri için de geçerlidir. 
+ 
+Seans Saatleri ve Seans Aşamaları 
+Pazar 
+Varantlar, Yapılandırılmış Ürünler ve Fon Pazarı (YÜFP) altında, işlem görürler. 
+ 
+Seans Saatleri 
+Varant işlemleri, PP seansının sürekli işlem bölümü saatleri dâhilinde gerçekleştirilir.

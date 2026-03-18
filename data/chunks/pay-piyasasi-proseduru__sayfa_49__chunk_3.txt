@@ -1,0 +1,23 @@
+.TF2 
+GSF katılma payları için temerrüt 
+.TR 
+Yeni pay alma (rüçhan) hakları sırasında temerrüt 
+.TG 
+Gayrimenkul sertifikaları için temerrüt 
+.TS 
+Sahipliğe dayalı kira sertifikaları için temerrüt 
+.TS1 
+Emtia sertifikaları için temerrüt 
+.KE 
+Küsurat 
+.ME 
+Eski sırasında resmi müzayede 
+.MR 
+Yeni pay alma (rüçhan) hakları sırasında resmi müzayede 
+.MV 
+Varant sırasında resmi müzayede 
+.MF 
+Byf sırasında resmi müzayede 
+.MF1 
+GMF katılma payları için resmi müzayede 
+.MF2

@@ -1,0 +1,64 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 80 ) 
+arasında anlaşma yapılması gereklidir. Bu anlaşma ile taraflar işlemlerin ileri bir tarihte başlamasını 
+da kararlaştırabilirler. 
+ 
+Likidite sağlayıcı yatırım kuruluşu, ilgili sermaye piyasası araçlarında likidite sağlayıcılık işlemlerine 
+başlamak için Borsaya başvuru yapar. Bu başvuru sırasında her bir işlem sırası için Likidite 
+Sağlayıcılık Başvuru Dilekçesi’ni doldurur ve Likidite Sağlayıcılık Taahhütnamesini imzalar. Söz 
+konusu başvuru dilekçesi ilgili yatırım kuruluşu ve şirket/ihraçcı yetkililerince imzalanır. Bu dilekçe, 
+ekinde istenecek dokümanların gönderilme şekli (elektronik veya matbu) ve içeriği PPD tarafından 
+belirlenir. Taahhütname ıslak imzalı olarak PPD’ye iletilir.4F45 
+ 
+Söz konusu başvurunun incelenmesinin ardından, PPD tarafından KAP’ta, ilgili kurumun hangi işlem 
+sıralarında likidite sağlayıcılık işlemleri yapabileceğine ilişkin bir duyuru yapılır. Söz konusu 
+duyurunun yapılması ile birlikte (veya anlaşmadan kaynaklanıyorsa ileri bir tarihte) likidite 
+sağlayıcılık işlemleri başlar. 
+ 
+5.3.2.2.5 
+Likidite Sağlayıcılık İşlemlerinin Gerçekleştirilmesi 
+Likidite sağlayıcı yatırım kuruluşu sadece anlaşma yaptığı şirkete ait payın ve diğer sermaye piyasası 
+araçlarının işlem sırasında likidite sağlamaya yönelik işlemlerde kullanılmak üzere özel bir portföy 
+hesap numarası veya müşteri hesap numarası/numaraları belirleyip Borsaya bildirir ve işlemleri bu 
+hesap/hesaplar 
+ile 
+gerçekleştirir. 
+Likidite 
+sağlayıcı 
+yatırım 
+kuruluşu 
+bu 
+hesap 
+numarasını/numaralarını Borsanın izni olmadan değiştiremez ve bu hesabı/hesapları başka işlemlerde 
+kullanamaz. Likidite sağlayıcı yatırım kuruluşu, birden fazla işlem sırasında söz konusu işlemleri 
+yapacak ise her işlem sırası için ayrı bir portföy/müşteri hesabı belirler. 
+ 
+Likidite sağlayıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“LSM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “LSP” girilmesi zorunludur.45F46 
+ 
+Likidite sağlayıcılık faaliyeti emir ve/veya gerekli olması hâlinde kotasyonlarla yürütülür. İlgili işlem 
+sırasında brüt takas uygulamasının söz konusu olması hâlinde likidite sağlayıcı üyenin AFK alanına 
+“LSM” veya “LSP” ibaresi girdiği kotasyonlar ile gerçekleştirdiği işlemler brüt takas uygulamasında 
+piyasa yapıcılara ve likidite sağlayıcılara sağlanan muafiyet kapsamına alınır. Kotasyon haricindeki 
+emirler ile gerçekleştirilen işlemler bu muafiyet kapsamında değildir. 
+ 
+Likidite sağlayıcılık işlemlerinde portföy hesabı dışında bir hesap kullanılacak ise; likidite 
+sağlayıcılık başvuru dilekçesi ekinde, başvuru sahibi yatırım kuruluşu ile hesap sahibi müşteri 
+tarafından imzalanmış ve “likidite sağlayıcılık işlemleri için özel açılan hesap numarası” ve 
+“kullanıma konu sermaye piyasası aracının ait olduğu şirketin unvanı” bilgilerinin yer aldığı Likidite 
+Sağlayıcılık Amaçlı Menkul Kıymet Kullanım Bilgi Formu’nun bir örneği yer alır. 46F47 
+ 
+Likidite sağlayıcı yatırım kuruluşu, likidite sağlamaya yönelik olarak Pay Piyasası Alım Satım 
+Sistemine alış veya satış yönlü olarak kotasyon emri dâhil geçerli olan tüm emir tiplerini ve Sermaye 
+Piyasası Kurulu’nun Seri: V, No: 65 “Sermaye Piyasası Araçlarının Kredili Alım, Açığa Satış ve 
+ 
+45 Likidite Sağlayıcılık Başvuru Dilekçesi ve Likidite Sağlayıcılık Taahhütnamesi, sadece üyelerimizin erişimine açık olan Borsamız 
+internet sitesinin “Üye Özel” sayfasının “Pay Piyasası Yazılım ve Dokümanları” başlığı altında (http://www.borsaistanbul.com/uyeozel 
+adresinde) yer almaktadır. 
+46 LSM, Likidite Sağlayıcı Müşteri hesabı; LSP ise Likidite Sağlayıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır. 
+47 Likidite Sağlayıcılık Amaçlı Menkul Kıymet Kullanım Bilgi Formu ve Likidite Sağlayıcılık İşlemlerini KAP’ta Açıklama Formatı, 
+sadece üyelerimizin erişimine açık olan Borsamız internet sitesinin “Üye Özel” sayfasının “Pay Piyasası Yazılım ve Dokümanları” 
+başlığı altında (http://www.borsaistanbul.com/uyeozel adresinde) yer almaktadır. 

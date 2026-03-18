@@ -1,0 +1,14 @@
+dışında emir kabul edilmez. 
+• 
+Piyasa yapıcı alış kotasyonu varant sırasında o anda geçerli olan hareketli 
+fiyat değişme sınırlarının dışında bir fiyata çekilebilir. Bu durumda 
+işlemler, defterde bekleyen emirlerin fiyatından gerçekleşebilir. Bu 
+işlemlerin fiyatı yeni oluşan fiyat limitlerinin dışında kalabilir. 
+ 
+(…) 
+ 
+12) Emirler 
+ 
+Emir Girişi ve Emir Türleri 
+ 
+(…)

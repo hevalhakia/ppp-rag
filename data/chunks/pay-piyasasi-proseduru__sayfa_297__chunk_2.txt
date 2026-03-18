@@ -1,0 +1,11 @@
+5.1.15 Maddi Hata Nedeniyle İşlem İptali 
+(…) 
+bahse konu olan ve iptal isteği gönderilen işlem/işlemler, PPOD tarafından 
+değerlendirilir.  
+Varant (.V) ve sertifika (.C) işlemlerine ilişkin maddi hata nedeniyle işlem iptal 
+talebi değerlendirme kriterleri varant işlem esaslarının yer aldığı EK-3’te ayrıca 
+belirlenmiştir. 
+ 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+Varant ve sertifikalar için maksimum emir değeri 1 milyon TL olarak uygulanmaktadır.

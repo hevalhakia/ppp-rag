@@ -1,0 +1,8 @@
+• Emir Fiyatı ≥Kontrol Fiyatı + | 
+Fiyat Toleransı Limiti * Kontrol 
+Fiyatı| ---> reddedilir  
+• Kontrol Fiyatı - | Fiyat Toleransı 
+Limiti * Kontrol Fiyatı|< Emir 
+Fiyatı < Kontrol Fiyatı + | Fiyat 
+Toleransı Limiti * Kontrol Fiyatı| -
+--> Kabul edilir.

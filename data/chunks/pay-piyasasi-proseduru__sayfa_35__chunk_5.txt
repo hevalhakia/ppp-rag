@@ -1,0 +1,10 @@
+işleme açılır. 
+ 
+Yeni pay alma hakları, Pay Piyasasında geçerli olan kurallarla işlem görür. Emir ve işlem esaslarını 
+düzenlemeye Yönetim Kurulu yetkilidir. 
+ 
+Yeni pay alma hakkı işlemlerindeki işleyiş esasları şöyledir. 
+a) Sıranın açılış günü, yeni pay alma hakkı kullanımının başlangıç günüdür. 
+b) İşlemler, ilgili payın yer aldığı pazarda gerçekleştirilir. 
+c) İşlem birimi "lot" olarak uygulanır. Bir lot, toplam 1 TL nominal değerli payın sahip olduğu yeni 
+pay alma hakkıdır.

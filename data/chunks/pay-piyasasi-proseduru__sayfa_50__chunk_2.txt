@@ -1,0 +1,7 @@
+5.1.4 Fiyat Gösterimi 
+BISTECH ile kuruş altı hassasiyette (10 bps 30F31 veya diğer bir deyişle kuruş alanı 3 karakter olacak 
+şekilde) fiyat gösterimi mümkün hâle gelmiştir. Örneğin mevcut durumda 10,05 şeklinde gösterilen 
+fiyat, yeni yapıda 10,050 şeklinde gösterilmektedir.31F32 
+Başlangıçta kuruş altında fiyat adımı belirlenmediğinden, virgülden sonraki üçüncü hanede herhangi 
+bir değer oluşmamaktadır. 
+5.1.5 Fiyat İlanı

@@ -1,0 +1,2 @@
+67 İngilizce kökeni alphanumeric olan bu terim; harf ve rakamları içeren ancak noktalama işaretlerini, özel karakterleri ve boşluk 
+karakterini içermeyen durumları belirtmek için kullanılır.

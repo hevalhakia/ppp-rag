@@ -1,0 +1,79 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 144 ) 
+6 – GAYRİMENKUL SERTİFİKALARININ BORSA İSTANBUL PAY 
+PİYASASI’NDA İŞLEM GÖRME ESASLARI 
+ 
+Borsada Halka Arz 
+Sertifikaların ilk halka arzı Borsada yapılabilir. Bu durumda yürürlükte olan Borsada halka arz 
+esasları uygulanır.  
+ 
+İşlem Göreceği Pazar 
+Borsada işlem görmesi uygun görülen gayrimenkul sertifikaları Pay Piyasası bünyesinde 
+Yapılandırılmış Ürünler ve Fon Pazarı’nda (YÜFP) işlem görür. Nitelikli yatırımcıya ihraç edilmesi 
+durumunda ise sertifikalar GSP’de işlem görür. 
+ 
+İşlem Yöntemi 
+Gayrimenkul sertifikaları sürekli işlem yöntemi ile işlem görür. Seansın açılış ve kapanış 
+bölümlerine dâhil edilir. İsteğe bağlı olarak piyasa yapıcılık veya likidite sağlayıcılık faaliyeti 
+yürütülebilir. 
+ 
+İşlem Birimi 
+Gayrimenkul sertifikasının işlem birimi lottur. 1 lotun karşılığı olan sertifika sayısı ve/veya tutarı 
+izahnamede yer alan bilgiler dikkate alınarak PPD tarafından belirlenir ve ilan edilir. 
+ 
+Baz Fiyat 
+Sertifikaların halka arz (nitelikli yatırımcıya ihraç) fiyatı Borsa’da ilk işlem gününde baz fiyat olarak 
+alınır. Sonraki günlerde baz fiyat paylarda geçerli yöntem ile belirlenir. 
+ 
+Fiyat Marjı 
+Gayrimenkul sertifikalarında fiyat marjı %5 olarak uygulanır. 
+ 
+Fiyat Adımı 
+Paylarda uygulanan fiyat seviyeleri ve fiyat adımları gayrimenkul sertifikaları için de geçerlidir. 
+ 
+Sertifikalarda Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat 
+Adımı 
+(TL) 
+0,010 
+- 
+19,999 
+0,010 
+20,000 
+- 
+49,999 
+0,020 
+50,000 
+- 
+99,999 
+0,050 
+100,000 
+- 
+249,999 
+0,100 
+250,000 
+- 
+499,999 
+0,250 
+500,000 
+- 
+999,999 
+0,500 
+1000,000 
+- 
+2499,999 
+1,000 
+2500,000 
+- 
+üzeri 
+2,500 
+ 
+İşlem Kodu 
+Her bir ihraç için ihraççı ve proje bilgileri dikkate alınarak 5 karakterli kısa kod verilir. 
+ 
+Özellik Kodu 
+Gayrimenkul sertifikaları için belirlenen özellik kodları aşağıdaki tabloda gösterilmektedir. 

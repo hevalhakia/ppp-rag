@@ -1,0 +1,115 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 199 / 375 
+ 
+Örnek 4 (Fiyat adımı 0,50 TL olarak kabul edilmiştir): 
+ 
+En Fazla İşlem ve En Az Arta Kalan Miktar Şartlarını Sağlayan Birden Fazla Fiyat Seviyesinin 
+Bulunması ve Piyasa Yönünün Eşit Olması Durum: 
+ 
+Referans Fiyat: 55,00 TL 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar 
+Miktar 
+Taraf 
+100 
+100 
+MKT 
+600 
+100 
+500 
+Satış 
+100 
+60,50 
+500 
+600 
+100 
+500 
+Satış 
+100 
+60,00 
+100 
+100 
+0 
+Eşit 
+100 
+59,50 
+100 
+100 
+0 
+Eşit 
+100 
+59,00 
+100 
+100 
+0 
+Eşit 
+100 
+58,50 
+100 
+100 
+0 
+Eşit 
+100 
+58,00 
+100 
+100 
+0 
+Eşit 
+100 
+57,50 
+100 
+100 
+0 
+Eşit 
+300 
+200 
+57,00 
+ 
+100 
+ 
+100 
+200 
+Alış 
+600 
+300 
+56,50 
+ 
+100 
+ 
+100 
+500 
+Alış 
+600 
+ 
+MKT 
+100 
+100 
+ 
+100 
+500 
+Alış 
+ 
+Yukarıdaki örnekte 60,00 TL ve 57,50 TL fiyat seviyesindeki 6 farklı fiyat seviyesi; en fazla işlem, 
+en az arta kalan miktar ve piyasa yönü şartlarını sağlamaktadır. Bu durumda referans fiyata yakın 
+olan 57,50 TL fiyat seviyesi açılış fiyatı olarak belirlenecektir. 
+ 
+ 

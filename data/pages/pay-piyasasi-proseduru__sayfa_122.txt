@@ -1,0 +1,71 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 122 ) 
+v. 
+İşlem İptaline Konu Olan İşlem/İşlemler Dolayısıyla Karşılaşılan Minimum Zarar 
+Tutarı: İşlem iptali başvurusunun değerlendirmeye alınabilmesi için referans fiyat ile 
+işlem iptaline konu olan işlemin/işlemlerin fiyatları karşılaştırılarak hesaplanan zarar 
+tutarının en az 50.000 TL olması gerekmektedir. Toplam zarar tutarı; aynı yatırım kuruluşu 
+ve müşteri hesap numarasından aynı işlem sırasında gerçekleşmiş iptale konu olabilecek 
+işlemlerin toplam değeri bulunarak hesaplanır. 
+ 
+ 
+ 
+vi. 
+Hatalı İşlem İptal Talebi Başvuru Şekli ve Talebin Asgari Unsurları: Hatalı işleme / 
+işlemlere ilişkin iptal talebi, işlemlerin tarafı olan üyelerden biri veya her ikisi aracılığıyla 
+baş temsilci yetkili İşlem Terminalleri (TW, Omnet API) ve/veya yazılı, elektronik iletişim 
+kanalları vb. araçlar yoluyla PPD’ye gönderilir. İşlem iptal taleplerinin işlem terminalleri 
+üzerinden iletilmesi esastır. İptal talebi, iptali talep edilen işlemlere ait işlem zamanı, işlem 
+sırası, sözleşme numarası, işlem fiyatı, işlem miktarı, işlemi gerçekleştiren yanlış emrin 
+numarası, emri giren kullanıcı bilgisi ve müşteri hesap numarası unsurlarını içerecek 
+şekilde pay@borsaistanbul.com adresine gönderilir.  
+ 
+b) Hatalı işlem/işlemlerin iptale konu olabilmesi için piyasa eğiliminin hatalı işlem iptali 
+talebinde bulunulan fiyat/fiyatlar yönünde olup olmaması ayrıca dikkate alınabilir. 
+ 
+c) Hatalı işlem iptaline ilişkin olarak yukarıda belirtilen şartlar sağlanmış olsa dahi Borsanın 
+işlem iptali talebinin tamamını ya da bir kısmını yerine getirme/getirmeme hakkı saklıdır. 
+Yukarıda belirtilen şartların sağlanmadığı durumlarda BİAŞ Yönetmeliğinin 33 üncü maddesi 
+uygulanır. 
+ 
+14) İşlem Kodu 
+Varantlarda kısa ve uzun olmak üzere iki tür kod kullanılır. Söz konusu kodlar Borsa tarafından 
+belirlenir ve duyurulur. 
+ 
+Kısa Kod-1 (Dayanağı Bir Pay Olan Varantlar İçin) 
+Kısa kod, alfasayısal6F67 yapıdadır ve 5 karakterden oluşur. Piyasa izleme ekranında bu kod yer alır. 
+İlk iki karakter harflerden oluşur ve dayanak payı ifade eder. Kısa kod PPD tarafından verilir ve 
+kodun belirlenmesinde aşağıdaki üç yöntemden uygun olan kullanılır. 
+ 
+Kısa Kod-1 Formatı (I) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+X 
+... 
+... 
+ 
+V 
+- 
+ 
+Yukarıda ABCDE.E’ye ait bir varantın kısa kodu görülmektedir. ABCDE.E’ye ait “A” ve “B” 
+harflerinin devamında ihraççı kuruluşu temsil eden bir harf yer alır. Sonraki iki karakter A-Z arası 
+harflerden oluşur ve her varant için ayrı belirlenir.(Ç, İ, Ö, Ğ, Ş, Ü harfleri kullanılmaz). 
+ 
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir. 
+ 
+ 
+67 İngilizce kökeni alphanumeric olan bu terim; harf ve rakamları içeren ancak noktalama işaretlerini, özel karakterleri ve boşluk 
+karakterini içermeyen durumları belirtmek için kullanılır. 

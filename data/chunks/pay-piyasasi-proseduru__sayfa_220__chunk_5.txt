@@ -1,0 +1,8 @@
+ALIŞ 
+SATIŞ 
+ 
+200.000@MPM 
+ 
+100.000@12,00 bir MPL emrinin geldiği durumda; 
+ 
+➢ (10+12)/2=11,00 fiyat seviyesinden ve 100.000 lotluk bir Orta Nokta işlemi gerçekleşir.

@@ -1,0 +1,42 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 180 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+P_ESLESTIRME_B_H 
+Emir derinliği/fiyat derinliğinin gizli olduğu (emir ve fiyat derinliğinin kapalı olduğu) Tek Taraflı 
+Çağrının emir eşleştirme aşamasına ilişkin seans durumudur (HE sıraları). 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_ESLESTIRME_EBDK 
+EBDKS emir toplama bölümünde toplanan emirlerin sistem tarafından eşleştirildiği seans durumudur. 
+Emir ve kotasyon girilemez. 
+Emirler ve kotasyonlar üzerinde değişiklik yapılamaz. 
+Emirler ve kotasyonlar iptal edilemez. 
+Özel işlem bildirimi yapılamaz. 
+Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde rastgele bir 
+anda başlar. 
+P_ESLESTIRME_B_O 
+Emir derinliği/fiyat derinliğinin açık olduğu Tek Taraflı Çağrının emir eşleştirme aşamasına ilişkin seans 
+durumudur (HE sıraları). 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_ESLESTIRME_I_H 
+Emir derinliği/fiyat derinliğinin gizli olduğu Halka Arz Birincil Piyasasının emir eşleştirme aşamasına 
+ilişkin seans durumudur (HE sıraları). 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_ESLESTIRME_I_O 
+Emir derinliği/fiyat derinliğinin açık olduğu Halka Arz Birincil Piyasasının emir eşleştirme aşamasıdır. 
+(HE sıraları) 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_GECICI_DURDURMA 
+Piyasa kapatıldığında kullanılan seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_GECICI_DURDURMA_SI 
+İşlem sırası durdurulduğu esnada "sürekli işlem" aşamasında olan kıymetleri durdurmak için kullanılan 
+seans durumudur. 
+Emir girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Emirler iptal edilebilir. 

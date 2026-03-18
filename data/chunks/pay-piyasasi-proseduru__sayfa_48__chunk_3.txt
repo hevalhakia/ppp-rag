@@ -1,0 +1,6 @@
+Yönetim Kurulu sermaye piyasası aracının niteliklerini göz önünde bulundurarak, işlem birimini 
+miktar veya değer olarak belirler ve KAP’ta ilan eder. 
+5.1.2 İşlem ve Özellik Kodu 
+BISTECH İşlem Platformu’nda mevcut sermaye piyasası aracı kodları ile özellik kodları 
+korunmuştur. BISTECH’te ilave olarak takası Takasbank dışında gerçekleşecek toptan alış satış 
+işlemlerinde özellik kodu “.NSE” kullanılacaktır. Ayrıca sabit fiyatla ve değişken fiyatla talep

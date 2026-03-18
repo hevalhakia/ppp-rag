@@ -1,0 +1,22 @@
+15:02:00 
+5 P_MARJ_YAYIN_EBDK_BP 
+P_MARJ_YAYIN_EBDK_BP 
+15:03:00 
+6 … 
+ … 
+15:04:00 
+ 
+III) 
+EBDKS’nin 17:30 – 18:00 arasında tetiklenmesi halinde 
+ 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 Trading continues with closing session  
+Seans kapanış seansı aşamaları ile devam 
+eder 
+18:00:10

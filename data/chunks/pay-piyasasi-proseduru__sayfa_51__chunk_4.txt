@@ -1,0 +1,6 @@
+baz fiyat uygulaması bulunmamaktadır. 
+ 
+Temettü ödemeleri veya sermaye artırımları durumlarında Borsa tarafından hesaplanan teorik fiyatın 
+en yakın fiyat adımına yuvarlanması sonucu elde edilen baz fiyat belirlenerek Sisteme girilir. Temettü 
+ödemesi, sermaye artırımı, devralma/devrolma suretiyle birleşme, sermaye azaltımı, kısmi bölünme 
+ve diğer durumlara ilişkin işlemler sonrasında oluşacak teorik fiyat ile baz/referans fiyatların tespit

@@ -1,0 +1,62 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 58 ) 
+Gerçekleşen İşlemler 
+Kapalı 
+Emir Defteri Ekranı 
+Açık 
+Enstrüman Bilgisi Ekranı Açık 
+Piyasa Mesajları Ekranı 
+Açık 
+ 
+Emir toplama aşaması bittiğinde tüm ekranlar açık hâle gelir. 
+ 
+Seansın Tek Fiyat Bölümüyle İlgili Diğer Özellikli Konular 
+Baz 
+Fiyat 
+ve 
+Fiyat Marjı 
+• Bir önceki işlem gününün kapanış fiyatı, baz fiyat olarak belirlenir. Baz 
+fiyat ve marjlar, ilgili seansın hem açılış sürecinde hem de bu süreci takip 
+eden tek fiyat sürecinde geçerlidir. 
+• Kapanışta fiyat marjı, gün içinde seansın tek fiyat bölümlerinde belirlenen 
+en son fiyat esas alınarak ±%3 olarak hesaplanır. Seansın tek fiyat 
+bölümlerinde hiç işlem olmaması hâlinde fiyat belirlenememiş olacağından 
+kapanışta ilgili payın sırasındaki marj, seansın tümünde geçerli olan günlük 
+marj olacaktır.35F36 
+Gerçekleşen 
+İşlemler ve İşlem 
+Defterleri 
+• Üyeler, açılış ve tek fiyat sürecinde gerçekleştirdikleri işlemlere VERDA 
+(Veri Dağıtımı) dosya paylaşım uygulaması üzerinden ulaşabilirler. 
+Fiyat 
+Belirlenememesi 
+Durumu 
+• Açılış fiyatı / tek fiyat belirlenemediği takdirde girilmiş olan limit fiyatlı 
+emirler ve mevcut kurallar dâhilinde takip eden emir toplama sürecine 
+aktarılır. 
+• Tüm gün boyunca işlem görmeyen emirler bir sonraki güne aktarılmaz, 
+günün sonunda iptal edilir. 
+ 
+ 
+Açılış Seansı ve Açılış Fiyatı 
+Açılış seansı, Borsaya iletilen emirlerin seans başlangıcında eşleştirilerek açılış fiyatının tespit 
+edildiği zaman dilimidir. 
+ 
+5.2.2.2.1 
+Açılış Seansı İşleyiş Esasları 
+Açılış Seansı, belirli bir zaman dilimi boyunca emirlerin herhangi bir eşleşme yapılmaksızın Sisteme 
+kabul edildiği ve bu süre sonunda en yüksek miktarda işlemin gerçekleşmesini sağlayan tek bir fiyat 
+seviyesinin (Açılış Seansı Fiyatı) hesaplanarak, tüm işlemlerin bu fiyat seviyesinden 
+gerçekleştirildiği tek fiyat yöntemiyle çalışan özel bir seans uygulamasıdır. 
+ 
+Yukarıda tek fiyat yönteminde belirtilen Emir Toplama ve Fiyat Belirleme aşamaları, açılış seansında 
+da geçerlidir36F37. 
+ 
+Emir değiştirme ve iptal işlevlerine ilişkin olarak emir toplama aşamasında yer alan kural geçerlidir. 
+ 
+36 Marjlar için bkz. “Pazarlarda Uygulanacak İşlem Esasları” [Tablo-4]. 
+37 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir.. 

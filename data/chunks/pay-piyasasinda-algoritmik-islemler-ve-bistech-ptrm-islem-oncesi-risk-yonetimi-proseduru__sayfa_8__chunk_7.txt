@@ -1,0 +1,6 @@
+aşamalarda yapılabilir. Gerekli görülmesi durumunda Borsa da üyeler için genel veya 
+enstrüman bazında limitler belirleyebilir. 
+Üyenin Pay Piyasası BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması kapsamında 
+oluşturacağı her bir risk grubu için belirleyeceği risk limitlerinin hangi yöntem ve 
+hesaplamalarla oluşturulduğunu dokümante etmesi ve Borsa tarafından talep edilmesi 
+durumunda aynı gün içinde Borsaya bildirmesi zorunludur.

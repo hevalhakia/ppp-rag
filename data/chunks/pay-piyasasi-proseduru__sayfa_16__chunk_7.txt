@@ -1,0 +1,4 @@
+“HE”, sürekli işlem yöntemiyle halka arz edilecek paylar ve Borsada payları işlem gören şirketlerin 
+sermaye artırım sürecinde yeni pay alma hakkı kullanımından sonra arta kalan paylar ise “BE” özellik 
+koduyla birincil piyasada işlem görür. Bu pazarda, emirler 10:30-13:00 saatleri arasında toplanır ve 
+“HE” özellik kodlu sıralarda  halka arzın sonuçlandırılacağı gün 18:15’ten sonra uygun görülen bir

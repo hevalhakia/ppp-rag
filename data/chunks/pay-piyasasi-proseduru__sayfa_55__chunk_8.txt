@@ -1,0 +1,4 @@
+gerçekleştirilir. 
+ 
+Seansın ilk emir toplama ve fiyat belirleme süreci açılış seansıdır. İkinci emir toplama ve fiyat 
+belirleme süreci ise sürekli işlem bölümünün başlangıcı ile başlar.

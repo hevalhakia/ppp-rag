@@ -1,0 +1,55 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 280 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:27, Sürüm 3.7 ile yapılan değişiklikler 
+ 
+ENDEKSE BAĞLI DEVRE KESİCİ SİSTEMİ (EBDKS) SEANS AKIŞLARI 
+çizelgelerinde ilgili yerlere “.S1” eklenmiştir. 
+ 
+ 
+ 
+ 
+ 
+01.12.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:28, Sürüm 3.8 ile yapılan değişiklikler 
+5.3.1.1 Tanımlar 
+ 
+Kotasyon Miktarı Üst Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği maksimum emir değeri olan 3 milyon TL 
+sınırına karşılık gelen kotasyon miktarıdır. 
+ 
+5.3.1.1 Tanımlar 
+ 
+Kotasyon Miktarı Üst Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği maksimum emir değeri sınırına karşılık 
+gelen kotasyon miktarıdır. 
+5.3.1.10.1 Farklılaştırılmış Borsa Payı Oranları 
+Piyasa yapıcı üyenin, Sisteme girdiği kotasyon emirleri ile gerçekleştirdiği işlemlerine 
+tahakkuk edecek borsa payına piyasa yapıcının performansına göre %50 oranında 
+indirim uygulanır. Yatırım kuruluşu varantlarında ve sertifikalarda da herhangi 
+bir performans değerlendirmesi yapılmaksızın piyasa yapıcılık faaliyetlerine 
+ilişkin yukarıda belirtilen indirim oranı geçerlidir. Yedek piyasa yapıcısı olma 
+durumu indirim hakkı sağlamaz. 
+5.3.1.10.1 Farklılaştırılmış Borsa Payı Oranları 
+Piyasa yapıcı üyenin, Sisteme girdiği kotasyon emirleri ile gerçekleştirdiği 
+işlemlerine tahakkuk edecek borsa payına piyasa yapıcının performansına göre %50 
+oranında indirim uygulanır. Yedek piyasa yapıcısı olma durumu indirim hakkı 
+sağlamaz. 
+5.3.1.12 Kotasyon Fiyatı 
+… 
+• Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan 
+maksimum farkı (maksimum kotasyon yayılma aralığı) aşağıdaki tabloda yer alan fiyat 
+adımı sayısına göre belirlenir. Piyasa yapıcı üyelerin değerlendirilmesinde dikkate 
+5.3.1.12 Kotasyon Fiyatı 
+… 
+• Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan 
+maksimum farkı (maksimum kotasyon yayılma aralığı) aşağıdaki tabloda yer alan 
+fiyat adımı sayısına göre belirlenir. Piyasa yapıcı üyelerin değerlendirilmesinde 
+dikkate alınacak olan geçerli kotasyonların maksimum kotasyon yayılma aralığına 

@@ -1,0 +1,3 @@
+• 
+Sistem, Orta Nokta Limit (MPL) emirlerin fiyat limiti dışında girilmesine, ya da fiyat 
+limiti dışına değiştirilmesine engel olmaz. Ancak alış satış emirleri ve “fiyat aralığı”

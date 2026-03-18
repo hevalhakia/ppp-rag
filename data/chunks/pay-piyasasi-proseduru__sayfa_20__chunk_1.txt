@@ -1,0 +1,9 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 20 ) 
+• Fiyat: Emirler, payları halk arz edilen ortaklık tarafından belirlenen ve duyurulan tek bir fiyat 
+ile Sisteme gönderilir (fiyat alanı boş geçilmez). Bu tek fiyat Sistemde yer alır. Farklı bir 
+fiyattan gelen emirler Sistem tarafından reddedilir. Emrin fiyatı değiştirilemez. 
+• Emir Önceliği: SFY’de tek bir fiyat girilebileceği için “fiyat önceliği” söz konusu değildir. 
+“Zaman önceliği” kuralı geçerlidir.

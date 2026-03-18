@@ -1,0 +1,6 @@
+ortaklığın/BYF’nin PP’de işlem gören sermaye piyasası araçlarının işlem sırası, söz konusu bildirim 
+KAP’ta duyuruluncaya kadar geçici olarak işleme kapatılır. Kapatılan işlem sırası, ilgili Borsa 
+bölümünün veya ilgili kurumun talebiyle PPD tarafından yeniden işleme açılır. 
+ 
+Diğer taraftan, olağan dışı fiyat ve miktar hareketlerine ilişkin olarak Borsamız tarafından talep edilen 
+açıklamalar ise talep edildiği günü izleyen iş günü seans öncesine kadar KAP’ta duyurulmamış ise

@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 107 ) 
+A 
+5,00 
+3 
+B 
+5,00 
+6 
+C 
+5,00 
+6 
+D 
+5,00 
+5 
+Toplam 
+20 
+ 
+Değişken Fiyat Yöntemi: 
+ 
+Örnek 1:  
+Satılacak miktar  
+= 5.250 lot 
+Fiyat aralığı  
+= 4,00 – 4,80 TL 
+Gelen toplam talep  = 16.000 lot 
+Fiyat ve zaman önceliğine göre sıralanan alış emirlerine ait bilgiler: 
+MKK SİCİL 
+NO 
+FİYAT 
+(ALIŞ) 
+MİKTAR 
+(ALIŞ) 
+KÜMÜLATİF 
+MİKTAR 
+(ALIŞ) 
+A 
+4,80 
+500 
+500 
+B 
+4,70 
+500 
+1.000 
+C 
+4,60 
+1.000 
+2.000 
+D 
+4,50

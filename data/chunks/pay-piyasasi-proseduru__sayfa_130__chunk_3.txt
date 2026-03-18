@@ -1,0 +1,6 @@
+durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme koyma 
+fiyatının varlığın piyasa fiyatından düşük olması durumunda ise aradaki fark müşteri hesabına 
+aktarılır (varantın kârda olması durumu). 
+ 
+Satım (Put) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit veya az olması 
+durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme koyma

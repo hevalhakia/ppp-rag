@@ -1,0 +1,44 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 125 ) 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+0 
+0 
+1 
+ 
+V 
+- 
+ 
+Yukarıda birden fazla paydan oluşturulan bir sepete ait bir varantın kısa kodu görülmektedir. 
+SEPET kelimesine ait “S” ve “P” harflerinin devamında 001-999 arası rakamlar yer alır. 
+ 
+Kısa Kod-2 Formatı (III) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+0 
+1 
+X 
+ 
+V 
+-

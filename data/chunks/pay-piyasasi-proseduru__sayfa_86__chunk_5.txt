@@ -1,0 +1,5 @@
+pasif olarak geçerlilik süresi sonuna kadar (KİE olarak girilmediği sürece) bekletilir. 
+5.4.2 Piyasa Emirleri 
+Piyasa emirleri (market order), fiyat olmaksızın sadece miktar belirtilerek girilen emirlerdir. Karşı 
+taraftaki en iyi fiyatlı emirlerle eşleşerek işleme dönüşürler. Bu emir tipi, sadece KİE olarak 
+girilebildiğinden karşı tarafta eşleşecek hiçbir emir yoksa otomatik olarak iptal edilirler. Kapanış

@@ -1,0 +1,9 @@
+görmemesi hâlinde öncelik kuralları çerçevesinde pasif emir olarak bekler. 
+ 
+Bu aşamada girilen emirlerin fiyatları değiştirilemez ancak miktarları artırılıp azaltılabilir veya 
+emirler iptal edilebilir. 
+ 
+Kapanış fiyatından işlemler aşaması öncesinde girilerek bu aşamaya aktarılmış emirlerden; 
+ 
+• Kapanış seansı/son işlem fiyatına eşit olanların fiyatları değiştirilemez ancak miktarları azaltılıp 
+arttırılabilir veya iptal edilebilir,

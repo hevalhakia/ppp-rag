@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 135 ) 
+Bir dayanak varlığın fiyatı ya da göstergenin değeri ile birebir ilişkili şekilde fiyatlanan ve dayanak 
+göstergenin belirli bir dönüşüm oranı (1/100 gibi) ve/veya kur ile çarpılması sonucu bir geri ödeme 
+tutarı talep etme hakkı sağlayan yapılandırılmış sermaye piyasası aracıdır. 
+ 
+Yukarıda belirtilen sertifika türlerinin tanımı genel anlamda yapılmış olup uygulamada ihraç edilen 
+sertifikalar yukarıda belirtilen tanımlardan farklı tanımlamalara sahip olabilir ya da bu tanımlara 
+göre farklı özellikler taşıyabilir. Yatırımcıların söz konusu sertifikalara yatırım yaparken ihraççı 
+tarafından yayınlanan izahname ve sirkülerde ihracı yapılan sertifikalara ilişkin özellik ve risklere 
+dikkat etmesi önem arz etmektedir.  
+ 
+Dayanak Varlık 
+BIST 30 endeksinde yer alan payları ve/veya BIST 30 endeksi kapsamında yer alan birden fazla 
+paydan oluşan sepeti ifade eder. 
+ 
+Dayanak Gösterge 
+Borsa tarafından oluşturulmuş pay endekslerini ifade eder. 
+ 
+Diğer Dayanaklar 
+Kurulca uygun görülmesi durumunda, yukarıda sayılan dayanak varlık ve göstergeler dışında kalan 
+konvertibl döviz, kıymetli maden, emtia, geçerliliği uluslararası alanda genel kabul görmüş 
+endeksler gibi diğer varlık ve göstergeler de sertifikalara dayanak teşkil edebilir. 
+ 
+Artık Değer 
+Sertifikaların nakavt olması durumunda ve sirkülerde belirtilmesi kaydıyla, ihraççı tarafından 
+hesaplanan ve yatırımcılara ödenecek tutarı ifade eder. Bu tutarın ödenmesi her ihraçta söz konusu 
+olmayabilir. 
+ 
+Dönüşüm Oranı 
+Bir adet sertifikanın kaç adet dayanak varlığa denk geldiğini gösteren oranı ifade eder. 
+ 
+3) Borsaya Başvuru 
+Yatırım kuruluşu varantları için uygulanan Borsaya başvuru esasları sertifikalar için de geçerlidir. 
+İhraççı kuruluş/piyasa yapıcı, ihraç edilecek sertifikalara ilişkin bilgileri Borsa tarafından belirlenen 
+formata ve yönteme uygun olarak Borsaya iletir. 
+ 
+Sertifika ihraçları için yatırım kuruluşu veya ihraççı tarafından imzalanmış olan ve formatı Borsaca 
+belirlenen Ek-3 sonundaki “İhraç Başvuru Formu” manyetik ortamda Borsaya iletilir. 
+ 
+4) Sertifikaların İşlem Gördüğü Pazardan Çıkarılması 
+Borsada işlem gören sertifikalar, 
+a) Vadesinin dolması, 
+b) Sepet veya endekse dayalı sertifikalar hariç olmak üzere, sertifikanın dayanak varlığının 
+birleşme, devrolma veya diğer nedenlerle kottan çıkarılması 
+durumlarında pazardan sürekli olarak çıkarılır. 
+ 
+Vadesi dolduğu için itfa olan veya izahname ve sirkülerde belirtilmek kaydıyla, dayanak 
+şirketin/varlığın işlem sırasında oluşan likidite azalması neticesinde ihraççının riskten korunma 
+işlemlerinde zorluk yaşaması nedeniyle ihraççı tarafından yapılan erken itfa talebinin Borsa 

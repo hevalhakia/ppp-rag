@@ -1,0 +1,46 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+14/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.2.1. İşlem Öncesi Risk Yönetimi Uygulama Yapısı 
+Uygulama parametrelerinin hiyerarşik yapısına ilişkin genel tablo aşağıda yer almaktadır. 
+6.2.2. İşlem Öncesi Risk Kontrolleri 
+BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması, sisteme gönderilen emirler emir 
+defterine yazılmadan önce aşağıdaki kontrolleri gerçekleştirir. 
+6.2.2.1. 
+Maksimum Alış ve Maksimum Satış Büyüklüğü 
+Maksimum alış büyüklüğü sisteme bir seferde gönderilebilecek maksimum alış emri 
+büyüklüğünü, maksimum satış büyüklüğü ise sisteme bir seferde gönderilebilecek maksimum 
+satış emri büyüklüğünü ifade eder. Seçilmiş olan limit hesaplama yöntemine göre maksimum 
+büyüklük adet, miktar veya hacim cinsinden hesaplanır. 
+Borsa
+Üye
+Risk Grubu
+Risk 
+Parametreleri
+Enstrüman X
+Pozisyon Limitleri
+Maksimum Emir 
+Büyüklüğü
+Fiyat Tolerans Limiti
+Tekrarlanan Emir 
+Limiti
+Enstrüman Y
+Pozisyon Limitleri
+Maksimum Emir 
+Büyüklüğü
+Fiyat Tolerans Limiti
+Tekrarlanan Emir 
+Limiti
+Emir/Sn. Limiti
+Tekrarlayan
+Emir Süresi
+Bildirimler
+E-posta
+uyarıları
+Bildirimler (%)
+İkazlar (%)
+Kullanıcılar

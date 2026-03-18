@@ -1,0 +1,30 @@
+ile yürürlüğe girer. 
+ 
+Bildirim İçeriği 
+ 
+Bildirim, aşağıda yer alan örnekte görüldüğü şekilde, CSV formatında (alanlar arasında virgül (,) 
+kullanılarak), aşağıdaki sütun başlıkları ve tanımlamalar ile yapılacaktır (BYF’ler için de 
+paylardaki bildirim içeriği geçerlidir). 
+ 
+İşlem 
+Tarihi 
+Türev Ürün 
+Türü 
+Sermaye 
+Piyasası Aracı 
+ISIN Kodu 
+İşlem Para 
+Birimi 
+Miktar 
+Fiyat 
+Tutar 
+Müşteri 
+Tipi 
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h

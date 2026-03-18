@@ -1,0 +1,78 @@
+BORSA İSTANBUL A.Ş. 
+ÖZSERMAYE HALLERİNDE PAYLARIN TEORİK/REFERANS FİYATLARININ 
+BELİRLENMESİ PROSEDÜRÜ 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel sürümü Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+2 / 8 
+İçindekiler 
+1.
+Amaç ve Kapsam..................................................................................................................... 3 
+2.
+Dayanak ................................................................................................................................... 3 
+3.
+Kısaltmalar .............................................................................................................................. 3 
+4.
+Tanımlar ve Genel Kurallar ..................................................................................................... 3 
+4.1. 
+Teorik Fiyat ..................................................................................................................... 3 
+4.2. 
+Referans Fiyat .................................................................................................................. 3 
+4.3. 
+Brüt Temettü .................................................................................................................... 3 
+4.4. 
+Piyasa Değeri ................................................................................................................... 4 
+4.5. 
+Formüllerde Kullanılan Semboller .................................................................................. 4 
+4.6. 
+Veri Hassasiyetleri .......................................................................................................... 4 
+4.7. 
+Döviz Kuru ...................................................................................................................... 4 
+4.8. 
+Türk Lirasından Farklı Bir Para Birimi Cinsinden Gerçekleştirilen İşlemler ................. 4 
+5.
+İşlemlerin Başlama Tarihlerine İlişkin Uygulama Esasları ..................................................... 4 
+6.
+Temettü Ödemelerinde Teorik Fiyatın Belirlenmesi ............................................................... 5 
+6.1. 
+Temettünün tamamının nakit olarak dağıtılması durumunda .......................................... 5 
+6.2. 
+Temettünün tamamının pay olarak dağıtılması durumunda ............................................ 5 
+6.3. 
+Temettünün kısmen nakit, kısmen pay olarak dağıtılması durumunda ........................... 5 
+6.4. 
+Temettünün taksitli olarak dağıtılması durumunda ......................................................... 5 
+6.5. 
+Temettü avansı dağıtılması durumunda ........................................................................... 5 
+7.
+Sermaye Artırımlarında Teorik Fiyatın Belirlenmesi .............................................................. 5 
+7.1. 
+Ortakların rüçhan haklarını tamamen veya kısmen kullanması durumunda; .................. 5 
+7.2. 
+Ortakların rüçhan hakları tamamen kısıtlanarak, payların, Birincil Piyasa’da halka arz 
+edilmesi veya Toptan Satış İşlemlerine (TSİ) konu edilmesi durumunda;.......................................... 5 
+8.
+Sermaye Azaltımlarında Teorik Fiyatın Belirlenmesi ............................................................. 6 
+9.
+Devralma/Devrolma Suretiyle Birleşme İşlemlerinde Teorik/Referans Fiyatın Belirlenmesi 6
+9.1. 
+Payları Borsa’da işlem gören bir şirketin, bir veya birden fazla şirketi devralması 
+(Devrolan şirketlerden en az birinin paylarının Borsa’da işlem görmesi) durumunda; ...................... 6 
+9.2. 
+Payları Borsa’da işlem gören bir şirketin, payları Borsa’da işlem görmeyen 
+şirketi/şirketleri devralması durumunda; ............................................................................................. 6 
+9.3. 
+Payları Borsa’da işlem gören bir şirketin, payları Borsa’da işlem görmeyen bir başka 
+şirkete devrolması ve devir sonrası devralan şirket paylarının Borsa’da işlem görmeye başlayacak 
+olması durumunda; .............................................................................................................................. 6 
+10.
+Kısmi Bölünmelerde Referans Fiyatın Belirlenmesi ........................................................... 6 
+11.
+Diğer Durumlar ................................................................................................................... 7 
+12.
+Yürürlük .............................................................................................................................. 7 
+13.
+Yürürlükten Kaldırılan Düzenleme ..................................................................................... 7 
+14.
+Yürütme ............................................................................................................................... 7 
+15.
+Revizyon .............................................................................................................................. 7 

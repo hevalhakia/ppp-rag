@@ -1,0 +1,6 @@
+işlem serbesttir. Bu seçeneğin seçili olduğu durumlarda, Borsa limitinin tanımlı olduğu ve üye 
+limitinin tanımlı olmadığı, risk takibi yapılmayan enstrümanlar için de emir girişine izin verilir. 
+6.2.2.3. 
+Fiyat Toleransı Limiti 
+Fiyat Toleransı Limiti, kontrol fiyatından belirlenen yüzde değere eşit ya da yüzde değerden 
+yüksek oranda sapan fiyatlı emirlerin reddedilmesi için üyeler tarafından tanımlanabilir. Eğer

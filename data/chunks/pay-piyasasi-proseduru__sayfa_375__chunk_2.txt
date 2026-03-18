@@ -1,0 +1,15 @@
+kriterin 
+değerlendirilmesinde 
+iptali 
+talep 
+edilen 
+işlem 
+veya 
+işlemlerin 
+diğer 
+değerlendirme koşullarını sağlaması şartı aranacaktır. 
+  
+Hatalı İşlem İptal Talebi Başvuru Şekli ve Talebin Asgari Unsurları: Hatalı 
+işleme / işlemlere ilişkin iptal talebi, işlemlerin taraflarından biri veya her iki taraf 
+aracılığıyla baş temsilci yetkili İşlem Terminalleri (TW, Omnet API) ve/veya yazılı, 
+elektronik iletişim kanalları vb. araçlar yoluyla PPD’ye gönderilir. İşlem iptal

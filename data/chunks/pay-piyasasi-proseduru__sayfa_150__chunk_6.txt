@@ -1,0 +1,6 @@
+yapılabilir, emirlerin fiyatları kötüleştirilebilir, miktarları azaltılabilir. 
+ 
+Emtia sertifikalarında piyasa yapıcılık faaliyeti yürütülmesi esastır. Emtia sertifikalarında atanmış bir 
+piyasa yapıcı üye olmaması, piyasa yapıcının faaliyetinin herhangi bir sebeple sona ermesi, yerini 
+alacak bir yedek piyasa yapıcı üye olmaması ya da yedek piyasa yapıcının faaliyete başlayamaması 
+gibi durumlarda, Borsa Genel Müdürü ilgili sermaye piyasası aracının likidite durumunu ve diğer

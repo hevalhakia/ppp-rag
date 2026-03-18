@@ -1,0 +1,8 @@
+BISTECH Sisteminin başlangıç aşamasında devreye alınmamıştır. Devreye alınma zamanı ayrıca 
+duyurulacaktır. 
+ 
+BISTECH Sisteminde bir emrin süresinin değiştirilmesine izin verilmektedir. Bir emrin süresi 
+uzatıldığında bahse konu emir önceliğini kaybetmekte, süresi kısaltıldığında ise önceliğini 
+korumaktadır. 
+ 
+Gerçekleşmeyip süresi dolan emirler Sistem tarafından iptal edilir. Bunun yanı sıra emrin fiyatı

@@ -1,0 +1,9 @@
+fiyat ve kapanış bölümlerinde söz konusudur. Açılış, kapanış ve sürekli işlem içerisinde tekil olarak 
+tek fiyat yöntemi ile işlem gören sermaye piyasası araçlarında derinlik bilgileri gösterilmez ancak 
+teorik eşleşme fiyatı, bu fiyattan gerçekleşme olasılığı olan işlem miktarı ve varsa kalan emir miktarı 
+sürekli olarak gösterilir. 
+ 
+Emir toplama aşamasında; 
+• 
+Emirler Sisteme iletilir ve fiyat-zaman önceliği kurallarına göre sıralanır. Eşleştirme yapılmaz. 
+•

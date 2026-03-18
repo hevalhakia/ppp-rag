@@ -1,0 +1,9 @@
+seviyesinin üstünde emir iletilemez. 
+• Varant sıralarında emir iletim anında geçerli olan fiyat limitleri dışında bir fiyattan emir 
+iletilemez. 
+• Varantlarda özel işlem bildirimi yapılabilir. Özel işlem bildirimleri hareketli fiyat değişme 
+sınırları dışında gerçekleştirilemez. 
+• Varantlarda açığa satış yapılamaz. 
+ 
+13) Maddi Hata Nedeniyle İşlem İptali 
+BİAŞ Yönetmeliğinin 33/1-(b) maddesi uyarınca işlem yapma yetkisi verilenlerden en az biri

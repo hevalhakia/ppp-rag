@@ -1,0 +1,9 @@
+göre dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talebin satılacak 
+miktardan az olması. 
+• Fazla Talep 
+: MKK sicil numarası kullanılarak yatırımcı bazında tekleştirilme esasına 
+göre dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talebin satılacak 
+miktardan fazla olması. 
+ 
+• Denge ve az talep durumlarında dağıtıma konu her emir tam olarak karşılanır. Fazla talep 
+durumunda ise,  dağıtıma, dağıtıma konu olduğu tespit edilen emirlerden zaman önceliğine

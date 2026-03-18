@@ -1,0 +1,7 @@
+• Sisteme yeni emir giremezler. 
+• Sistemde bekleyen emirlerini düzeltemezler. 
+• Emir iptali gerçekleştirebilirler. 
+• Sisteme bağlı olmaya devam edebilirler. 
+• Piyasayı izlemeye devam edebilirler. (Yayın alma, emir/işlem takibi vs.) 
+Manuel olarak bloke edilen risk grubunun bloke durumu yine manuel olarak kaldırılabilir. 
+İzlenen kullanıcının Sistemden kopması/çıkması durumunda bloke olan risk grubunun bloke

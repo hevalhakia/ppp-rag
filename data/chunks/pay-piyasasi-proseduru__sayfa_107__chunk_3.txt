@@ -1,0 +1,52 @@
+tekleştirilmişalış emirleri dağıtıma dâhil edilir.  
+- 
+Örnekte satış fiyatı 4,30 TL’dir. 
+- 
+Fiyatın belirlenmesinin ardından 4,30 TL’den daha kötü fiyattaki emirler Sistemde kalır ancak 
+dağıtım sırasında dikkate alınmaz. 
+ 
+Dağıtım Tablosu: 
+ 
+MKK SİCİL NO FİYAT (ALIŞ) MİKTAR 
+(ALIŞ) 
+İŞLEM 
+(1. TUR) 
+İŞLEM 
+(2. TUR) 
+İŞLEM 
+(3. TUR) KALAN 
+A 
+4,80 
+500 
+500 
+0 
+0 
+0 
+B 
+4,70 
+500 
+500 
+0 
+0 
+0 
+C 
+4,60 
+1.000 
+500 
+500 
+0 
+0 
+D 
+4,50 
+1.000 
+500 
+500 
+0 
+0 
+E 
+4,40 
+1.000 
+500 
+500 
+0 
+0

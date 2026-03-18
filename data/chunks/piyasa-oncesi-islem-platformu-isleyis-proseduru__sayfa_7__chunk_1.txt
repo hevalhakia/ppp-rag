@@ -1,0 +1,18 @@
+PROSEDÜR  
+  
+ 
+ 
+7/8  
+4-İşlem Görme Esasları  
+  
+... işlem görecektir.  
+ 
+a) Platformda “tek fiyat işlem yöntemi” uygulanır. 
+İşlemler Pay Piyasası için belirlenen seans 
+saatleri içerisinde gerçekleşir.    
+b) .... Fiyat değişim sınırlarının hesaplanmasında 
+kullanılacak fiyat marjı % 20’dir.   
+c) Platformda paylar brüt takas uygulaması ile 
+işlem görürler ve ayrıca A-B-C-D gruplamasına 
+ilişkin SPK düzenlemesine tabidirler.    
+ç) Platformda  paylar açığa satış ve kredili   menkul

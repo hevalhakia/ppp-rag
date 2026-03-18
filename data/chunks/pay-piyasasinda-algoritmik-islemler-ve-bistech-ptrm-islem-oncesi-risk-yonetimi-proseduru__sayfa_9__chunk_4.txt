@@ -1,0 +1,46 @@
+ilişkin olarak çeşitli senaryolar yer almakta ve ilgili senaryoların sonucu olarak emirlerin sistem 
+tarafından kabul edilip edilmeyeceğine ilişkin sonuçlar gösterilmektedir: 
+Tablo 1: Müşteri Hesap Tipi Örneği 
+Hesap Tipi 
+Hesap No 
+AFK 
+Emir Girişi 
+Kabul / Red 
+M 
+- 
+- 
+x 
+M 
+123 
+- 
+✓ 
+M 
+123 
+M 
+✓ 
+M 
+123 
+P 
+x 
+M 
+123 
+F 
+x 
+M 
+123 
+789 
+x 
+M 
+123 
+ABC 
+x 
+M 
+123 
+PYP 
+x 
+M 
+123 
+PYM 
+✓ 
+×: Emir reddedilir.         ✓: Emir kabul edilir. 
+Hesap Tipi “M” ise AFK alanına:

@@ -1,0 +1,46 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 53 ) 
+ 
+Fiyat değişim sınırları hesaplanırken yuvarlama, işlem yapılabilecek fiyat aralığını daraltıcı şekilde 
+içeri doğru yapılır. Buna göre; üst fiyat limiti bulunurken aşağı adıma, alt fiyat limiti bulunurken 
+yukarı adıma yuvarlama yapılır. 
+ 
+Kapanış seansında uygulanan ve sürekli işlem bölümünde gerçekleşen son işlem fiyatı üzerine ±%3 
+olarak uygulanır. 
+5.1.12 Fiyat Tescili 
+Borsada alım satımı gerçekleştirilen bir sermaye piyasası aracının fiyatı; işlem gördüğü miktar bir lot 
+veya bunun üstünde ise Borsa kaydına alınır (tescil edilir). Borsa Genel Müdürlüğü işlem fiyatlarının 
+Borsa kaydına alınabilmesi için gereken asgari işlem miktarını önceden KAP’ta ilan ederek 
+değiştirebilir. Sadece normal emir defterine iletilen emirlerin karşılaştırılmasıyla gerçekleşen 
+işlemlere ilişkin tescilli fiyatlar ilgili payın en düşük, en yüksek, ağırlıklı ortalama fiyat ve kapanış 
+fiyatları olarak Borsa Bültenleri’nde ilan edilir. 
+5.1.13 Halka Açıklık Oranları 
+BISTECH üzerinde yer alan halka açıklık oranları, SPK’nın 2010/30 sayılı Haftalık Bülteninde 
+belirtilen 23/07/2010 tarih ve 21/655 sayılı Kurul Kararı çerçevesinde MKK tarafından hesaplanarak 
+duyurulan “Fiili Dolaşımdaki Paylar Raporu”ndaki bilgiler dikkate alınarak aylık bazda güncellenir. 
+5.1.14 Gerçekleşen İşlemlerin Belirlenmesi (Üyelere Raporlanması) 
+Seansın bitiminde, yapılan tüm işlemlere ilişkin fiyatların, miktarların ve tutarların belirtildiği işlem 
+raporları elektronik ortamda üyelerin erişimine sunulur. Üyeler Borsa tarafından üretilen işlem 
+raporlarını kullanarak kendi yasal kayıtlarını oluştururlar. İşlem raporlarındaki bilgiler hakkında 
+herhangi bir uyuşmazlık oluşması durumunda Borsa kayıtları esas alınır. 
+5.1.15 Maddi Hata Nedeniyle İşlem İptali 
+BİAŞ Yönetmeliğinin 33/b maddesi uyarınca işlem yapma yetkisi verilenlerden en az biri tarafından 
+alım satım sistemine iletilen hatalı emir veya emirler sonucunda gerçekleşen işlemlerin iptal 
+taleplerinde aşağıda belirtilen yöntem izlenir. 
+ 
+Girilen hatalı emrin neden olduğu işlem veya işlemlerin taraflarından biri veya her iki taraf, işlem 
+iptal isteğini işlemin saatinden 15 dakika içinde baş temsilci yetkili İşlem Terminalleri (TW, Omnet 
+API) ve/veya yazılı, elektronik iletişim kanalları vb. araçlar yoluyla PPD’ye gönderir. Normal fiyat 
+oluşumunun dışında; 
+• 
+İşlem fiyatı ile aynı fiyattan farklı üyeler arasında başka işlem yapılmamışsa ve/veya 
+• 
+Hatalı işlem/işlemlere ait fiyatlara %3’ten daha yakın fiyatlardan işlem/işlemler 
+oluşmamışsa 
+bahse konu olan ve iptal isteği gönderilen işlem/işlemler, PPD tarafından değerlendirilir. 
+ 
+Varant (.V) ve sertifika (.C) işlemlerine ilişkin maddi hata nedeniyle işlem iptal talebi değerlendirme 
+kriterleri varant işlem esaslarının yer aldığı EK-3’te ayrıca belirlenmiştir. 
+ 

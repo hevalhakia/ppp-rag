@@ -1,0 +1,17 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 102 ) 
+• 
+Yapılacak düzeltmelerde aynı emirden kaynaklanan birden fazla işlem varsa tamamının 
+değiştirilmesi ve hepsinde aynı değişikliklerin yapılması gerekmektedir. Emirlerin sadece bir 
+kısmının değiştirilmesi, kalan kısmın olduğu gibi bırakılması mümkün değildir. Bu konuda 
+BISTECH Piyasa tarafında kontrol yapılıyor olmakla birlikte sorumluluk üyeye aittir. Bu 
+düzenlemeye aykırı olarak düzeltme işlemi gerçekleştiren üyelerimiz hakkında disiplin 
+hükümleri uygulanacaktır. 
+ 
+Sonuç olarak, yeni Sistemin devreye alınmasıyla birlikte Borsa bünyesinde (T+1) süresi içerisinde 
+yapılmakta olan hatalı emir düzeltme bildirimi uygulaması sona ermiş, bunun yerine Takasbank 
+bünyesinde Takas terminalleri kullanılarak yapılan işlem düzeltme uygulamasına geçilmiştir. 
+Dolayısıyla bu kapsamda Takasbank tarafından yapılacak düzenlemelerin takibi gereklidir. İşlem 
+düzeltme uygulaması ücrete tabidir ve Takasbank tarafından duyurulan ücret tarifesi geçerlidir. 

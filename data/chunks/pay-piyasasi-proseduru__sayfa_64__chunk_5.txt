@@ -1,0 +1,6 @@
+arttırılabilir veya iptal edilebilir, 
+• Kapanış seansı/son işlem fiyatından farklı fiyatta bekleyen emirlerin miktarları azaltılabilir fakat 
+arttırılamaz ancak bu emirler iptal edilebilir veya fiyatları sadece kapanış seansı/son işlem fiyatına 
+değiştirilebilir. 
+Kapanış fiyatından işlemler aşamasında limit fiyatlı emirler (KİE ve açığa satış) girilebilir ve özel 
+işlem bildirimi yapılabilir. Bu emir türlerinde de emir fiyatı son işlem fiyatı olmak zorundadır.

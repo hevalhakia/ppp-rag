@@ -1,0 +1,6 @@
+işlem fiyatından beklemekte olan pasif emirlerle veya bu aşamada girilen emirlerle öncelik kuralları 
+çerçevesinde karşılaşarak işlemlerin gerçekleştirileceği son aşamadır. 
+ 
+2 dakika süren bu aşamada, sadece o ana kadar işlem görmüş olan kıymetlere emir girilebilir. Sisteme 
+girilebilecek yeni alış ve satış emirleri sadece belirlenmiş kapanış/son işlem fiyatından olabilir ve 
+aynı fiyattaki bir pasif emir ile karşılaşması hâlinde öncelik sırasına göre işleme dönüşür, işlem

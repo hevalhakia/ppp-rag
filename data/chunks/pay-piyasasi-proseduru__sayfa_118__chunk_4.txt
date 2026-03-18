@@ -1,0 +1,7 @@
+kotasyon verilemez. 
+• Kotasyon, normal emirlerle birlikte fiyat ve zaman önceliği kuralına uygun olarak emir 
+defterinde yer alır. 
+• Kotasyon girişlerinde bir seferde girilebilecek en fazla kotasyon miktarı sınırına (maksimum 
+kotasyon miktarı) uyulur. 
+• Kotasyon girişinde kotasyonun müşteri tipi piyasa yapıcı tarafından belirlenir. Piyasa yapıcı, 
+piyasa yapıcılık işlemleri için ihraççı kuruluşa veya risk hesaplamada ve operasyonda etkinlik

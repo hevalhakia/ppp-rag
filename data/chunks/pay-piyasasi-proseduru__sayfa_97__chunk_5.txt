@@ -1,0 +1,7 @@
+konu olacak sermaye piyasası aracının en son gerçekleşen işlem fiyatından daha yüksek bir fiyat 
+üzerinden yapılır. Ancak, açığa satışa konu olan sermaye piyasası aracının en son gerçekleşen 
+fiyatının bir önceki fiyattan daha yüksek olması hâlinde açığa satış işlemi en son gerçekleşen fiyat 
+düzeyinden de yapılabilir. 
+ 
+Yıldız Pazar’da işlem gören paylarda yukarıda açıklanan yukarı adım kuralı geçerli değildir ve fiyat 
+sınırları dâhilindeki her fiyattan açığa satış emri girilebilir.

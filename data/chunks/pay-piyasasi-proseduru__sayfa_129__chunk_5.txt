@@ -1,0 +1,7 @@
+− Kaydi teslimat olur ve varant sahibi ihraççı hesaplarına pay aktarır. Diğer taraftan ihraççı da 
+işleme koyma bedelini varant sahibi hesabına aktarır (Put). 
+− İhraçcı ve varant sahibi arasında herhangi bir nakit ya da kıymet aktarımı yapılmaz (Varantın 
+başabaşta ya da zararda olması durumu). 
+ 
+Varantta son işlem günü, sirkülerde aksi belirtilmedikçe vade sonu günüdür. İhraççı kuruluş 
+tarafından sirkülerde belirtilmesi şartıyla varantta son işlem günü varantın vade sonundan önceki

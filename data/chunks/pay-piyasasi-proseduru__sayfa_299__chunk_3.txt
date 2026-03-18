@@ -1,0 +1,6 @@
+gerçek değerini yansıtmadığının değerlendirilmesi durumunda referans fiyat; 
+pasifte bekleyen en iyi alış satış fiyatı, bir önceki kapanış fiyatı, içsel değer (işleme 
+koyma fiyatı – dayanak fiyatı), dayanak varlığın fiyat değişimi veya piyasa yapıcının 
+görüşü de değerlendirilerek Pay Piyasası Operasyon Direktörlüğü tarafından 
+belirlenir. Referans fiyat hesaplanırken bulunan değer virgülden sonra 2 haneye 
+(kuruşa) yuvarlanarak dikkate alınır (referans fiyat 1 kuruş ve katları olabilir).

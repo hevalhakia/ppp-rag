@@ -1,0 +1,56 @@
+(TL) 
+Fiyat Adımı
+(TL) 
+0,010 
+- 
+49,999 
+0,010 
+50,000 
+- 
+99,999 
+0,020 
+100,000 
+- 
+249,999 
+0,050 
+250,000 
+- 
+üzeri 
+0,100 
+ 
+ 
+4.2.4.1.1 BYF Katılma Belgelerinin Borsada Alım Satımı ve İşlem Kurallar 
+(…) 
+ 
+Tablo-5: BYF Katılma Belgelerinde Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat Adımı 
+(TL) 
+0,010 
+- 
+49,999 
+0,010 
+50,000 
+- 
+99,999 
+0,020 
+100,000 
+- 
+249,999 
+0,050 
+250,000 
+- 
+499,999 
+0,100 
+500,000 
+- 
+999,999 
+0,250 
+1000,000 
+- 
+2499,999 
+0,500 
+2500,000 
+- 
+üzeri

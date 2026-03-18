@@ -1,0 +1,177 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 125 ) 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+0 
+0 
+1 
+ 
+V 
+- 
+ 
+Yukarıda birden fazla paydan oluşturulan bir sepete ait bir varantın kısa kodu görülmektedir. 
+SEPET kelimesine ait “S” ve “P” harflerinin devamında 001-999 arası rakamlar yer alır. 
+ 
+Kısa Kod-2 Formatı (III) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+0 
+1 
+X 
+ 
+V 
+- 
+ 
+Yukarıda birden fazla paydan oluşturulan bir sepete ait bir varantın kısa kodu görülmektedir. 
+SEPET’ ait “S” ve “P” harflerinin devamında 1-99 arası rakamlar yer alır. Son karakter ise 
+ihraççıyı belirtir. 
+ 
+Uzun Kod-2 (Dayanağı Birden Fazla Pay Olan Varantlar İçin) 
+Uzun kod yine 32 karakterden oluşur ve pay sorgu ekranında yer alır. 
+Uzun Kod-2 Formatı 
+AİT OLDUĞU 
+KIYMET 
+CALL 
+VADE 
+İŞLEME KOYMA FİYATI 
+İK 
+DÖNÜŞÜM ORANI 
+Ref 
+PUT 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+21 
+22 
+23 
+24 
+25 
+26 
+27 
+28 
+29 
+30 
+31 
+32 
+S 
+E 
+P 
+E 
+T 
+C/P 
+G 
+G 
+A 
+A 
+Y 
+Y 
+Lr 
+Lr 
+Lr 
+Lr 
+, 
+Kr 
+Kr 
+X 
+C 
+H 
+0 
+1 
+0 
+. 
+0 
+0 
+1 
+R 
+E 
+F 
+ 
+İK: İhraçcı kuruluş, Ref: Referans (varantın özelliğine ilişkin olabilir. Ör. Vanilla için VN, Exotic 
+için EX. Yurtdışı örneklerde en yalın hâliyle çıkartılan varantlara “vanilla” denirken, ayrıntılı 
+hesaplamalara sahip varantlara “exotic” adı verilmektedir. Bu alan ihtiyaca göre varantın tipini 
+(Amerikan-Avrupa) belirtmek üzere de kullanılabilir). 
+ 
+ 
+YERİ 
+ALAN ADI 
+KARAKTER 
+SAYISI 
+AÇIKLAMA 
+1-5 
+DAYANAK 
+5 
+Sepet 
+6 
+CALL - PUT 
+1 
+Varant Türü. Alım ya da satım varantı olduğunu 
+belirtmeye yönelik “C” (call) ya da “P” (put) harfi 
+kullanılır. 
+7-12 
+VADE 
+6 
+Vade. GGAAYY şeklinde ve rakamla yer alır. 
+13-19 
+İŞLEME KOYMA 
+FİYATI 
+7 
+İşleme koyma fiyatı. İlk 4 karakter tam bölümü sonraki 
+2 karakter kuruş bölümünü ifade eder (Örneğin. 102 lira 
+15 kuruş için. 0102,15. 1 lira 2 kuruş için. 0001,02 - 
+Küsuratı göstermek için nokta kullanılır). 
+20-22 
+İHRAÇCI KURULUŞ 
+3 
+İhraçcı kuruluş. 
+23-29 
+DÖNÜŞÜM ORANI 
+7 
+Dönüşüm oranı. 1 birim kıymet almak ya da satmak için 
+ihtiyaç duyulan varant sayısını verir (yukarıda 1 pay için 
+10 adet varant olmalı). 
+30-32 
+REF 
+3 
+Referans alanı (kullanımı zorunlu değildir). 
+ 
+Örnek: 
+- İçerisinde ABCDE, TEST1 ve TEST2 payları bulunan, 
+- Alım hakkı veren, 

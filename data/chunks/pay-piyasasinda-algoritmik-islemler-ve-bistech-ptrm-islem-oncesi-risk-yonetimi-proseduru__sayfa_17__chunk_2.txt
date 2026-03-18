@@ -1,0 +1,5 @@
+Risk limitinin sıfır olarak tanımlanması ilgili limitin sonsuz olduğu anlamına gelir, Sistem sıfır 
+olarak tanımlanan risk limiti için herhangi bir kontrol yapmaz. Sıfır olarak belirlenmiş 
+enstrüman tipi ya da enstrüman limitlerinin gün içerisinde sıfırdan farklı bir değere çekilmesi 
+durumunda ise gün başından itibaren gerçekleşen emirler ve işlemler dikkate alınarak tüketim 
+verileri yayımlanmaya başlar. Gün içinde tanımlanan sıfırdan farklı değer, tanımlamanın

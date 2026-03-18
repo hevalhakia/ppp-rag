@@ -1,0 +1,5 @@
+Maksimum Emir Değeri: 
+Fon katılma payları için maksimum emir değeri 5 milyon TL olarak uygulanır. 
+ 
+Kredili Alım ve Açığa Satış: 
+Fon katılma payları kredili alım ve açığa satış işlemlerine konu edilemez.

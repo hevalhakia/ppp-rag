@@ -1,0 +1,61 @@
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+4 
+İşlem Terminali 2 
+(Baş Temsilci) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+5 
+İşlem Terminali 1  
+(Piyasa Yapıcı) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+6 
+İşlem Terminali 2  
+(Piyasa Yapıcı) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+7 
+FixAPI 1 
+X / İ 
+X / İ 
+X / İ 
+D / İ 
+X / İ 
+X / İ 
+8 
+FixAPI 2 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+9 
+FixAPI 1 
+(Piyasa Yapıcı) 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+D / İ 
+X / İ 
+10 
+FixAPI 2 
+(Piyasa Yapıcı)

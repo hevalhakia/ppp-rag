@@ -1,0 +1,63 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 67 ) 
+• 
+Bir sermaye piyasası aracının işlemlerinin durdurulduğu süre boyunca Sistemde var olan bir 
+kotasyon emri üzerinde herhangi bir değişiklik yapılamaz ve iptal edilemez. 
+• 
+Girilen bir normal emir öncelik kurallarına uygun olarak bir kotasyonla veya kotasyon 
+haricindeki başka bir emirle eşleşerek işlem görebilir. 
+• 
+Piyasa yapıcı üye, portföyünde karşılığı bulunmayan miktardaki kotasyon satışını kotasyon 
+alışından önce gerçekleştirebilir. 
+• 
+Bir sermaye piyasası aracında birden fazla piyasa yapıcı ve birden fazla (farklı piyasa yapıcı 
+kurumlara ait) kotasyon girişi mümkündür. 
+• Kotasyonlar tamamen iptal edilebilir. 
+• Açılış, kapanış seansı gibi tek fiyat yönteminin uygulandığı bölümlerde de kotasyon 
+girilebilmektedir. 
+• Kotasyon girişlerinde piyasa yapıcılar AFK alanına PYM/PYP ibarelerinden uygun olan birini 
+girmek zorundadır. 
+• Piyasa yapıcının indirimi günlük yapılacak değerlendirmelerden hesaplanmakta, aylık 
+tahakkuk ettirilmektedir. 
+• Kotasyon emirlerinin güncellenmesinde yapılan her değişiklikte (miktar azaltılsa dahi) öncelik 
+kaybolmaktadır çünkü her kotasyon değişikliği iptal ve yeni emir girişi olarak addedilmektedir. 
+ 
+ 
+Piyasa Yapıcılık Kriterleri 
+Piyasa yapıcı olmak için iki temel kriter bulunmaktadır.  
+ 
+Bu kriterler ve uygulama usulleri aşağıdaki gibidir: 
+ 
+Tablo-11: Piyasa Yapıcı Olabilme Kriterleri 
+Kriterler 
+Geçerli 
+Pazarlar 
+1) Kısmi yetkili (en az işlem aracılığı, en iyi gayret aracılığı faaliyetleri ve sınırlı saklama 
+hizmeti için Kuruldan faaliyet izni almış olmak şartı ile) veya geniş yetkili olmak. 
+ 
+2) Değerlendirme yapılan aydan geriye doğru son bir yıl içinde, farklı günlerde düştüğü 2 
+milyon TL ve üstü tutarlı takas temerrüdü sayısı bakımından 5’i aşmamış olmak (Sınırı 
+aşan temerrüt sayısı belirlenirken Pay Piyasasında gerçekleştirilen işlemlerden 
+kaynaklanan yükümlülüklerin zamanında yerine getirilmemesi sonucu oluşan takas 
+temerrütleri dikkate alınır). 
+ 
+Piyasa yapıcılık değerlendirmesi için üye bazında dikkate alınacak temerrüt sayısı, aşağıda 
+yer alan hususlar çerçevesinde belirlenir. 
+ 
+• 
+Aynı gün kapatılan temerrütler dikkate alınmaz. 
+• 
+Bir üyenin aynı günde farklı pay sıralarında birden fazla 2 milyon TL veya üzeri 
+tutarda temerrüdü olması halinde bu durum 1 adet temerrüt olarak değerlendirmeye 
+alınır. 
+• 
+Bir üyenin aynı günde farklı pay sıralarında her biri 2 milyon TL’den az tutarda birden 
+fazla temerrüdü olması halinde temerrüt tutarlarının genel toplamına bakılmaksızın bu 
+temerrütler değerlendirmeye alınmaz. 
+• Ana Pazar 
+• Alt Pazar 
+• YÜFP 
+• GSP 
+• EP 

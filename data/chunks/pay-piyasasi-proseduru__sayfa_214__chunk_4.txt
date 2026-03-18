@@ -1,0 +1,19 @@
+görünmez. 
+ 
+2. Adım: İlgili payın sırasına 10 lot Piyasa satış emri geldiğinde bu emir alış tarafında 10,70 
+TL fiyat seviyesinden bekleyen 10 lotluk emir ile eşleşir ve işlem gerçekleşir. Bu durumda 
+bir önceki adımda girilmiş olan Limit fiyatlı Durdurma emrinin şartı tetikleneceği için (Son 
+≤ 10,70 TL), emir ilgili payın emir defterinde 10,60 TL fiyat seviyesinden alış tarafına pasife 
+yazılır. 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,60 
+11,00 
+10 
+10 
+10,40

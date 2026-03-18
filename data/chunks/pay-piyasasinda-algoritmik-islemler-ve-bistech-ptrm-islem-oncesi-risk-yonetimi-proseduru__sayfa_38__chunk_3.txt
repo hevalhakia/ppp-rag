@@ -1,0 +1,21 @@
+terminalinin yanısıra FIX ve OUCH 
+protokollerinden sisteme gönderilen 
+emirler, işlem öncesi ve işlem sonrası olmak 
+üzere kontrol edilir. 
+(…) 
+Risk hesaplama yönteminin “hacim” (value) 
+olarak belirlenmesi hâlinde fiyat bilgisi 
+olmayan 
+bu 
+emirler 
+için 
+hacim 
+hesaplamasında aşağıdaki fiyatlar dikkate 
+alınır: 
+(…) 
+6.2. Risk Grubu Kontrolleri (Kullanıcı 
+Limitleri) 
+Uygulama vasıtası ile Sisteme gönderilen 
+emirler, işlem öncesi ve işlem sonrası olmak 
+üzere kontrol edilir. 
+(…)

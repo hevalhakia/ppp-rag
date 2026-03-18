@@ -1,0 +1,6 @@
+alınan endeksteki sermaye piyasası araçlarının satın alınmasıyla oluşturulan portföylerdir. BYF’ler, 
+baz aldıkları endeksteki payları ya da diğer enstrümanların (altın, tahvil, döviz vb.) getirisini 
+endeksteki ağırlıkları oranında yansıtmakta ve riskini taşımaktadır. BYF katılma belgeleri, piyasa 
+üyesi yatırım kuruluşları vasıtasıyla Pay Piyasasında alınıp satılabilmektedir. 
+ 
+Yatırım Kuruluşu Varantı (Varant)

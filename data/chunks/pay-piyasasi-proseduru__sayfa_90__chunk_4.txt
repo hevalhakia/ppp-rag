@@ -1,0 +1,8 @@
+• 
+PP Alım Satım Sistemi tarafından otomatik olarak yapılan ya da Borsa tarafından 
+gerçekleştirilen emir iptallerinde herhangi bir ücret alınmamaktadır. 
+• 
+PP’de uygulanacak olan emir iptali, miktar azaltımı ve fiyat kötüleştirme ücretlerini ve 
+uygulama şeklini gösteren tablo “Borsa Payı ve Diğer Ücretlere İlişkin Tarife”de yer almaktadır 
+[Ek-20]. 
+Diğer taraftan, yüksek frekanslı işlem (YFİ) kullanıcıları emir iptaline, fiyat kötüleştirilmesine ve

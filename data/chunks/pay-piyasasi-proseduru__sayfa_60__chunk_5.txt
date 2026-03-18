@@ -1,0 +1,6 @@
+bekleyen limit fiyatlı emirler kalmasına rağmen karşı tarafta eşleşebilecek fiyat seviyesinde limit 
+fiyatlı emrin bulunmadığı durumda, bu limit fiyatlı emirler karşı taraftaki dengeleyici emirler ile 
+eşleşerek işlem görür. 
+ 
+Dengeleyici emirler, açılış ve kapanış seansları da dâhil olmak üzere tek fiyat yöntemi uygulanan tüm 
+seans bölümlerinde, fiyat belirleme sürecinde hesaba katılmayan ancak belirlenen eşleşme fiyatı

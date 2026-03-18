@@ -1,0 +1,5 @@
+5) Herhangi bir referans fiyatın olmadığı durumda, muhtemel açılış fiyatlarından en yüksek ve en 
+düşüğünün aritmetik ortalamasının en yakın fiyat adımına yuvarlanması ile ulaşılan fiyat, denge 
+fiyatı olarak belirlenir. 
+6) İlgili sıraya gelen en yüksek fiyatlı limit emre bir fiyat adımı ilave edilerek ve en düşük fiyatlı 
+limit emirden bir fiyat adımı çıkarılarak bulunan fiyatların arasında bulunan tüm geçerli fiyatlar

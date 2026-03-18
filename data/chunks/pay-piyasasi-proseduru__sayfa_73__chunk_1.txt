@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 73 ) 
+• 
+Alış ve satış kotasyonlarının fiyatı birbirine eşit olamaz. 
+• 
+Alış kotasyon fiyatı satış kotasyon fiyatından yüksek olamaz. 
+• 
+Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan minimum farkı 
+(minimum kotasyon yayılma aralığı) 1 fiyat adımıdır. 
+• 
+Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan maksimum

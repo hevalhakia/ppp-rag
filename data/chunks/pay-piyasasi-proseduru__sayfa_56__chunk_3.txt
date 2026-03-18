@@ -1,0 +1,8 @@
+Geçici olarak işleme kapalı olduğu için birinci tek fiyat sürecine (açılış seansı) katılamayan bir işlem 
+sırası, aynı gün içerisinde tekrar işleme açılırsa, açılışı itibarıyla ilgili saatte devrede olan tek fiyat 
+sürecine dâhil edilir ve işlemlere devam edilir. 
+ 
+Aynı gün içinde tek fiyat belirleme süreçlerinde işlem görmeyerek kalan ve geçerliliği devam eden 
+emirler bir sonraki tek fiyat sürecine aktarılır. 
+ 
+1) Tek Fiyat İşlem Yönteminde Süreçler

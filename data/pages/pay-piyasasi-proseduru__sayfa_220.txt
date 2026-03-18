@@ -1,0 +1,57 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 220 / 375 
+ 
+(“spread”) hiçbir zaman için fiyat limitleri dışında oluşamayacağı için fiyat limitleri 
+dışında işlem gerçekleşmez. 
+• 
+Orta Nokta Limit (MPL) emirlerinde her türlü fiyat değişikliği emrin zaman önceliğini 
+kaybettirir. 
+• 
+Orta Nokta Piyasa (MPM) ve Orta Nokta Limit (MPL) emirlerde miktar artırma emrin 
+zaman önceliğini kaybettirir. 
+• 
+Orta Nokta Limit (MPL) emrin fiyatı fiyat adım kuralına uygun olmalıdır. 
+• 
+KİE olarak girilebilirler ancak günlük ya da tarihli gönderilen bir Orta Nokta limit emir 
+KİE’ye dönüştürülemez. 
+• 
+Kısmi görünme koşullu olarak girilemezler. 
+• 
+Minimum ve maksimum tutar hesaplanırken: 
+- MPL Alış Emri: Girilen limit fiyat, “E” sırasındaki mevcut Orta Nokta fiyatından 
+düşükse tutar hesaplamasında limit fiyat kullanılır. Girilen limit fiyat, “E” sırasındaki 
+mevcut Orta Nokta fiyatından yüksekse tutar hesaplamasında Orta Nokta fiyat kullanılır. 
+- MPL Satış Emri: Girilen limit fiyat, “E” sırasındaki mevcut orta nokta fiyatından 
+yüksekse tutar hesaplamasında limit fiyat kullanılır. Girilen limit fiyat, “E” sırasındaki 
+mevcut orta nokta fiyatından düşükse tutar hesaplamasında Orta Nokta fiyat kullanılır. 
+- MPM: Tutar hesaplamasında Orta Nokta fiyatı kullanılır. 
+ 
+Orta Nokta fiyattan gerçekleşen işlemlerin fiyatı işlem ve takas terminalleri, emir ve işlem 
+raporlarında virgülden sonra 3 hane olarak yer alacak ancak takas pozisyonları işlem bazında 
+virgülden sonra iki haneye yuvarlanarak oluşturulacaktır. 
+ 
+6.3 Orta Nokta Emirlerinin Eşleşmesine İlişkin Örnekler 
+ 
+Örnek 1: 
+ 
+Başlangıçta emir defteri (miktar @ fiyat): 
+ 
+EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+10@10,00 
+10@12,00 
+ 
+ORTA NOKTA EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+ 
+200.000@MPM 
+ 
+100.000@12,00 bir MPL emrinin geldiği durumda; 
+ 
+➢ (10+12)/2=11,00 fiyat seviyesinden ve 100.000 lotluk bir Orta Nokta işlemi gerçekleşir. 
+ 

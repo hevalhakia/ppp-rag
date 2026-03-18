@@ -1,0 +1,8 @@
+fiyatlarından daha iyi fiyatla emir girme olanağı sağlar. Örneğin en iyi alış satış fiyatları 
+1,91 ve 1,92 TL olan bir sırada bu fiyat aralığında normal emirler ile işlem 
+gerçekleştirmek mümkün olmadığı hâlde Orta Nokta emirler ile 1,915 TL’den işlem 
+gerçekleştirmek mümkündür. 
+• 
+Normal emir defteri ile aynı platform üzerinde ilave bir yatırım yapmadan kapalı bir 
+likidite havuzuna (dark pool) doğrudan erişim imkânı sağlar. 
+•

@@ -1,0 +1,3 @@
+piyasa koşullarını dikkate alarak tek fiyat işlem yöntemi uygulanmasına karar verebilir. 
+ 
+İşlem Birimi

@@ -1,0 +1,7 @@
+(Emir gerçekleştiğinde ise hesaplamalar işlem fiyatı üzerinden 
+gerçekleştirilir). 
+▪ Önceki güne ait hesaplanmış bir kapanış fiyatı ya da uzlaşma fiyatı yok 
+ise emir reddedilir. 
+o Girilen/eşleşen emrin AOF serilerinde olması durumunda: 
+Risk hesaplama yönteminin “hacim” (value) olarak belirlenmesi hâlinde, “.AOF” sırasına 
+girilen limit emirler için hacim hesaplamasında ilgili fiyat “.E” pay sırasında oluşan son işlem

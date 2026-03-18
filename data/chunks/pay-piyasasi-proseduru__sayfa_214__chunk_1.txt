@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 214 / 375 
+ 
+Emir defteri yukarıdaki tabloda görüldüğü gibi iken 10 lotluk 10,60 TL limit fiyatlı alış emri, 
+Satış ≤ 10,70 TL şartı ile giriliyor. Emrin bağlı olduğu şart gerçekleşene kadar (ilgili payın 
+sırasına 10,70 TL’den veya daha düşük bir fiyattan satış emri gelene kadar) girilen emir ilgili 
+payın emir defterinde görünmez.

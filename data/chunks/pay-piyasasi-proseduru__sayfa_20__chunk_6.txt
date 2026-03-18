@@ -1,0 +1,8 @@
+(aralık fiyatları dâhil) değiştirilebilir. 
+ 
+Satış Fiyatı ve Dağıtım: Dağıtım sırasında üç durum söz konusudur: 
+ 
+• Denge: Dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talep miktarının 
+toplam arz miktarına eşit olması durumunda en düşük alış fiyat seviyesi halka arz fiyatı olarak 
+belirlenir ve tüm alış emirleri bu fiyat seviyesinden karşılanır. 
+• Az Talep: Dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talep miktarının

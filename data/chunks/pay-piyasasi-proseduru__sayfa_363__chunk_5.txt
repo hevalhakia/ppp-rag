@@ -1,0 +1,19 @@
+içeri doğru yapılır. Buna göre; üst fiyat limiti bulunurken aşağı adıma, alt fiyat 
+limiti bulunurken yukarı adıma yuvarlama yapılır. 
+ 
+Alış 
+Kotasyonu 
+Fiyatı 
+Fiyat Marjları 
+Sapma 
+Eşikleri  
+(TL) 
+0,01 – 0,80 
+0,08 (TL) 
+0,03 (TL) 
+0,81 ve üzeri 
+%10 
+%3 
+ 
+Pay Piyasası Direktörü piyasanın gerektirdiği durumlarda resen varant ve 
+sertifikalarda geçerli fiyat marjlarını ve/veya sapma eşiklerini iki katına kadar

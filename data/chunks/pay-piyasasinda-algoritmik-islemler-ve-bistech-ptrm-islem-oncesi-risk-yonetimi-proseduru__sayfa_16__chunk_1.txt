@@ -1,0 +1,12 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+16/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.2.3.1. 
+Risk Limitleri 
+Risk grubuna bağlı kullanıcıların risk grubuna atanmış olan enstrüman tipi ve/veya enstrüman 
+için tanımlanan ve girilen emirlerinin ve gerçekleştirilen işlemlerinin kontrol edildiği 
+limitlerdir.

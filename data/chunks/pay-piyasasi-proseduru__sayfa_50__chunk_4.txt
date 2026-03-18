@@ -1,0 +1,6 @@
+Her sermaye piyasası aracı için Borsa kaydına alınan fiyatlar ve işlem miktarları seansın bitmesini 
+takiben, Borsa Genel Müdürlüğü tarafından belirlenen içerikte ve biçimde Pay Piyasası Borsa 
+Bülteni’nde ve/veya belirlenen diğer elektronik ortamlarda ilan edilir. Bir sermaye piyasası aracı için 
+o seansta Borsa kaydına alınacak bir fiyat oluşmamışsa bu durum da Pay Piyasası Borsa Bülteni’nde 
+ilan edilir. 
+5.1.6 Ağırlıklı Ortalama Fiyat

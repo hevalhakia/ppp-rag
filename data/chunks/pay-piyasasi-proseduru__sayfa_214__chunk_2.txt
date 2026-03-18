@@ -1,0 +1,26 @@
+payın emir defterinde görünmez. 
+ 
+2. Adım: İlgili payın sırasına 10,70 TL Limit fiyatlı satış emri geldiğinde, bir önceki adımda 
+girilmiş olan Limit fiyatlı Durdurma emrinin şartı tetikleneceği için (Satış ≤ 10,70 TL), emir 
+ilgili payın emir defterinde 10,60 TL fiyat seviyesinden alış tarafına pasife yazılır. 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,60 
+10,70 
+10 
+10 
+10,50 
+11,00 
+10 
+10 
+10,40 
+ 
+ 
+ 
+Örnek 3: İşlem Şartı

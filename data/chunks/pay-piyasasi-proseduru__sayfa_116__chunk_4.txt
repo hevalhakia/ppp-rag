@@ -1,0 +1,8 @@
+alış kotasyonu 0,95 TL olmuştur ve 0,95 TL fiyat seviyesi için sapma eşiği 0,04 TL’dir. Bu 
+sebeple, 0,92 TL’lik bir alış kotasyonu iletilmesi durumunda fiyat değişme sınırları 
+değişmeyecektir çünkü 0,95 TL fiyat seviyesi için belirlenmiş sapma eşiği 0,04 TL’dir. 0,92 
+TL’den daha düşük veya 0,98 TL’den daha yüksek bir alış kotasyonu iletilmesi durumunda ise 
+0,04 TL’lik sapma eşiğine ulaşılacak ve fiyat değişme sınırları ilgili fiyat seviyesine göre yeniden 
+hesaplanacaktır. 
+ 
+Fiyat Adımı

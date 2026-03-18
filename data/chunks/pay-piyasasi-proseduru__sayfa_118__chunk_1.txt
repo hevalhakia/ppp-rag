@@ -1,0 +1,8 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 118 ) 
+• Piyasa yapıcı alış kotasyonu varant sırasında o anda geçerli olan hareketli fiyat değişme 
+sınırlarının dışında bir fiyata çekilebilir. Bu durumda işlemler, defterde bekleyen emirlerin 
+fiyatından gerçekleşebilir. Bu işlemlerin fiyatı yeni oluşan fiyat limitlerinin dışında kalabilir. 
+• Bir üyenin girdiği emir, kendisinin ya da diğer üyelerin girdikleri emirlerle veya piyasa

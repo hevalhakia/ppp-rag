@@ -1,0 +1,24 @@
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+Y 
+Z 
+X 
+... 
+... 
+ 
+V 
+- 
+ 
+Kısa kod 5 karakterden oluşur ve alfasayısal yapıdadır. Piyasa izleme ekranında bu kod yer alır. 
+İlk iki karakter harflerden oluşur ve dayanak endeksi ifade eder (örneğin XU030 için 27/06/2016 
+tarihinden önce OZ, bu tarihten sonra ise UZ harfleri, XU050 için EL harfleri, XU100 için YZ 
+harfleri kullanılır). Devamında ihraççı kuruluşu temsil eden bir harf yer alır.

@@ -1,0 +1,9 @@
+ve 
+iptal 
+edilen 
+toplam 
+emir 
+sayısının 
+gerçekleştirilen toplam işlem sayısına oranının 15:1 aşması 
+durumunda; bu oranın aşılmasına neden olan emir 
+girme/düzeltme/iptal operasyonlarının her birinden 0,03 TL

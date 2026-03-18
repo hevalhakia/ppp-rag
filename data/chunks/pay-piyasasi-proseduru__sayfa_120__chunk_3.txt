@@ -1,0 +1,7 @@
+bölümü bulunur. Bu seans bölümünün ardından varant sıralarına emir girişi başlar. 
+• Seansın açılış ve kapanış bölümlerinde varant sıralarına emir girilmez. 
+• Bir varant sırasına emir iletilebilmesi için daha önce piyasa yapıcı tarafından alış kotasyonu 
+girilmiş olması gereklidir. 
+• Varant sıralarına piyasa ve piyasadan limite emir türleri iletilemez. 
+• Varantlara iletilecek emirlerin fiyatı 100 TL fiyat seviyesi ile sınırlandırılmıştır. Bu fiyat 
+seviyesinin üstünde emir iletilemez.

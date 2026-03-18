@@ -1,0 +1,98 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+10/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+P 
+123 
+- 
+✓ 
+P 
+123 
+P 
+✓ 
+P 
+123 
+M 
+x 
+P 
+123 
+F 
+x 
+P 
+123 
+789 
+x 
+P 
+123 
+ABC 
+x 
+P 
+123 
+PYP 
+✓ 
+P 
+123 
+PYM 
+x 
+x: Emir reddedilir.          ✓: Emir kabul edilir. 
+Hesap Tipi “P” ise AFK alanına: 
+• “P” veya “PYP” yazılabilir. 
+• Boş bırakılabilir. 
+Not: Üyeler için Takasbank tarafında acil durumlarda kullanılmak üzere hesap tipi Porföy olan 
+DA (Default Account) hesabı tanımlanabilmektedir. Bu hesap kodunun AFK alanına 
+girilmemesi gerekmektedir. 
+Tablo 3: Fon Hesap Tipi Örneği 
+Hesap 
+Tipi 
+Hesap No 
+AFK 
+Emir Girişi 
+Kabul / Ret 
+F 
+- 
+- 
+x 
+F 
+123 
+- 
+x 
+F 
+123 
+F 
+x 
+F 
+123 
+M 
+x 
+F 
+123 
+P 
+x 
+F 
+123 
+789 
+x 
+F 
+123 
+ABC 
+✓ 
+F 
+123 
+PYP 
+x 
+F 
+123 
+PYM 
+x 
+×: Emir reddedilir.       √: Emir kabul edilir. 
+Hesap Tipi “F” ise AFK alanına sadece Takasbank sisteminde tanımlı olan “Fon Kodu” 
+yazılabilir. 
+Not: Tabloda yer alan ABC fon kodunun Takasbank sisteminde tanımlı olduğu 
+varsayılmaktadır. 
+Yukarıda yer alan 1, 2 ve 3 no’lu tabloları incelediğimizde, Sistemin emir girişinde hesaplarla 
+ilgili olarak girilmesi gereken zorunlu alanların kontrolü ile birlikte doldurulan bu alanların, 
+Takasbank sisteminde tanımlı olan işlem hesapları ile tutarlı olup olmadıklarını da kontrol ettiği 
+görülmektedir. 

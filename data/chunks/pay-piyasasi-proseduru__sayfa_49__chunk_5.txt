@@ -1,0 +1,8 @@
+Eski uygulamada emir numarası, başında tarih yer alacak şekilde birden başlayarak verilmekteydi, 
+BISTECH yapısında ise başında tarih olmadan, 64 bit, grup (partition), emir defteri ve alış/satış tarafı 
+bazında özgün (unique) bir şekilde verilmektedir. 
+ 
+İşlem numarası ise gün içerisinde grup (partition) bazında özgün (unique) ve sıralı olarak 
+verilmektedir. Bir emrin tekliği aşağıdaki 3 parametreye bağlıdır: 
+ 
+1) Emrin girildiği yatırım aracı

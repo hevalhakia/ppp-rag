@@ -1,0 +1,77 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 371 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+ 
+ 
+ 
+ 
+ 
+Örnek 2: 
+Emir defterine iletilen ilk alış kotasyonunun 1 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı %10 olacağından fiyat değişme sınırları 0,90 TL ve 1,10 
+TL olarak belirlenir. Böylelikle 0,90 TL’den daha küçük ve 1,10 TL’den daha 
+büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında iletilen 0,98 TL, 
+0,99 TL, 1,00 TL, 1,01 TL ve 1,02 TL fiyatlı alış kotasyonları 1 TL fiyat seviyesi 
+için %3 olarak belirlenmiş olan sapma eşiğine ulaşmadığından fiyat değişme 
+sınırlarını değiştirmeyecektir. Fakat 0,97 TL seviyesinden alış kotasyonu 
+iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 0,97 TL seviyesi üzerine 
+uygulanacak %10’luk fiyat marjıyla yeniden hesaplanan fiyat değişme sınırları 
+0,88 TL ve 1,06 TL olacaktır.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(…) 
+11) Piyasa Yapıcının Alım Satım Kotasyonları ve Performans Değerlendirmesi 
+(…) 
+ 
+Minimum ve Maksimum Yayılma Aralığı  
+Kotasyon yayılma aralığı, piyasa yapıcı üye tarafından verilen alış satış kotasyon 
+fiyatları arasındaki farktır. Minimum yayılma aralığı 1 fiyat adımından oluşur. Piyasa 
+yapıcı üyelerin performans değerlendirmesinde dikkate alınacak maksimum yayılma 
+aralığı tabloda gösterilmiştir.  
+eden son alış kotasyonu 0,60 TL olmuştur ve 0,60 TL fiyat seviyesi için sapma 
+eşiği 0,04 TL’dir. Bu sebeple, 0,57 TL’lik bir alış kotasyonu iletilmesi 
+durumunda fiyat değişme sınırları değişmeyecektir çünkü 0,60 TL fiyat seviyesi 
+için belirlenmiş sapma eşiği 0,04 TL’dir. 0,57 TL’den daha düşük veya 0,63 
+TL’den daha yüksek bir alış kotasyonu iletilmesi durumunda ise 0,04 TL’lik 
+sapma eşiğine ulaşılacak ve fiyat değişme sınırları ilgili fiyat seviyesine göre 
+yeniden hesaplanacaktır. 
+ 
+Örnek 2: 
+Emir defterine iletilen ilk alış kotasyonunun 1 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı %10 olacağından fiyat değişme sınırları 0,90 TL ve 1,10 
+TL olarak belirlenir. Böylelikle 0,90 TL’den daha küçük ve 1,10 TL’den daha 
+büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında iletilen 0,96 TL, 
+0,97 TL, 0,98 TL, 0,99 TL, 1 TL, 1,01 TL, 1,02 TL, 1,03 TL ve 1,04 TL fiyatlı alış 
+kotasyonları 1 TL fiyat seviyesi için %5 olarak belirlenmiş olan sapma eşiğine 
+ulaşmadığından fiyat değişme sınırlarını değiştirmeyecektir. Fakat 0,95 TL 
+seviyesinden alış kotasyonu iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 
+0,95 TL seviyesi üzerine uygulanacak 0,06 TL’lik alt ve 0,08 TL’lik üst fiyat 
+marjlarıyla yeniden hesaplanan fiyat değişme sınırları 0,89 TL ve 1,03 TL 
+olacaktır. Bu örnekte fiyat değişme sınırlarına referans teşkil eden son alış 
+kotasyonu 0,95 TL olmuştur ve 0,95 TL fiyat seviyesi için sapma eşiği 0,04 
+TL’dir. Bu sebeple, 0,92 TL’lik bir alış kotasyonu iletilmesi durumunda fiyat 
+değişme sınırları değişmeyecektir çünkü 0,95 TL fiyat seviyesi için belirlenmiş 
+sapma eşiği 0,04 TL’dir. 0,92 TL’den daha düşük veya 0,98 TL’den daha yüksek 
+bir alış kotasyonu iletilmesi durumunda ise 0,04 TL’lik sapma eşiğine ulaşılacak 
+ve fiyat değişme sınırları ilgili fiyat seviyesine göre yeniden hesaplanacaktır. 
+ 
+(…) 
+11) Piyasa Yapıcının Alım Satım Kotasyonları ve Performans Değerlendirmesi 
+(…) 
+ 
+Minimum ve Maksimum Yayılma Aralığı  
+Kotasyon yayılma aralığı, piyasa yapıcı üye tarafından verilen alış satış kotasyon 
+fiyatları arasındaki farktır. Minimum yayılma aralığı 1 fiyat adımından oluşur. Piyasa 

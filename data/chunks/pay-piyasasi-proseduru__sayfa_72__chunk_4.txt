@@ -1,0 +1,6 @@
+doğrultusunda yapılır. 
+ 
+FixAPI ve OUCH terminallerinden kotasyon girişi yetkilendirmesi piyasa yapıcı üyenin 
+kontrolündedir. Kotasyon belirlenmesi ve girişi sadece piyasa yapıcı üye yetkililerince yapılabilir. 
+Üyenin kotasyon girişinde kullanacağını bildirdiği portföy dışındaki hesapların sahipleri kotasyonun 
+belirlenmesinde hiçbir şekilde etkin olamaz. Kotasyonun üye yetkilileri dışında belirlendiğinin tespit

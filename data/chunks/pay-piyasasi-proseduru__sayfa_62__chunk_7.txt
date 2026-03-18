@@ -1,0 +1,6 @@
+emirlere ilaveten, yeni alış ve satış emirlerinin Sisteme iletildiği aşamadır. Bu aşama süresince emirler 
+eşleştirilmez (işlem gerçekleşmez). Bu aşamada Sisteme iletilen emirlerin fiyatları sermaye piyasası 
+aracındaki normal emir dosyasında gerçekleşen son işlemin fiyatına göre belirlenmiş olan fiyat marjı 
+içinde olabilir. 
+ 
+40 26/03/2020 tarihli ve 2020/25 sayılı Duyuru ile beraber 30/03/2020 tarihi itibarıyla geçerli olmak üzere, Genel Müdürlük tarafından

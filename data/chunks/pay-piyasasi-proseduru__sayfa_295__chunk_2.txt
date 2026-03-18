@@ -1,0 +1,48 @@
+Limit 
+Fiyatlı 
+Normal 
+Emir 
+0,1 
+0,625 
+0,375 
+0,25 
+KİE (Sistem tarafından 
+iptal edilen) 
+0 
+0 
+0 
+0 
+Birincil Piyasa (Sabit veya 
+Değişken Fiyattan Talep 
+Toplama) 
+0,125 
+0,125 
+0,125 
+0,125 
+Birincil Piyasa (Sürekli 
+İşlem) 
+0,1 
+0,625 
+0,375 
+0,25 
+Seansın 
+Tek 
+Fiyatlı 
+Bölümleri 
+0,125 
+0,125 
+0,125 
+0,125 
+Kapanış 
+Fiyatından 
+İşlemler Aşaması 
+0,1 
+0,625 
+0,375 
+0,25 
+ 
+(…) 
+ 
+Notlar: 
+… 
+•

@@ -1,0 +1,5 @@
+da gerçekleşebilir. Ancak hareketli fiyat değişme sınırları dışında emir kabul edilmez. 
+ 
+66 Daha önceki uygulamada varantlarda ve sertifikalarda piyasa yapıcısı olacak üyeler, piyasa yapıcılığını üstlendikleri her bir 
+ihraççı adına bir sefere mahsus 500.000 TL tutarında Varant Piyasa Yapıcılığı Teminatı adı altında maktu bir teminat yatırmak 
+durumunda idi.

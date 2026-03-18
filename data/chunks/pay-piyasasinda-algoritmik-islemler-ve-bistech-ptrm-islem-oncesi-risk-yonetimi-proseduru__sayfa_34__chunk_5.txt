@@ -1,0 +1,24 @@
+n Y
+Pozisyon
+Limitleri
+Maksimum
+Emir 
+Büyüklüğü
+Fiyat
+Tolerans
+Limiti
+Tekrarlanan
+Emir Limiti
+Emir/Sn. 
+Limiti
+Tekrarlaya
+n Emir 
+Süresi
+Bildirimler
+E-posta
+uyarıları
+Bildirimler
+(%)
+İkazlar (%)
+Kullanıcıla
+r

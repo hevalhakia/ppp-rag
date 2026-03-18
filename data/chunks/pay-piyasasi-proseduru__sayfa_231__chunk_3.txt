@@ -1,0 +1,7 @@
+göre farklı hesaplanmaktadır. Üç kademede yapılan hesaplamada emirlerin sisteme iletilmesini veya emir üzerinde yapılan en son değişikliği 
+takiben; 
+➢ 5 saniyeye kadar gerçekleştirilenler için (beşinci saniye dâhil) 0,750 bps, 
+➢ 6 saniye ile 10 saniye arasında gerçekleştirilenler için (onuncu saniye dâhil) 0,450 bps, 
+➢ 11 saniye sonrasında gerçekleştirilenler için 0,300 bps 
+ücret tahakkuk ettirilir. 
+•

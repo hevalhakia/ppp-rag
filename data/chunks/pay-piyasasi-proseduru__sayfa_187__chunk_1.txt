@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 187 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılabilir. 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+İlgili sırada kısıtlama olmaması hâlinde açığa satış girilebilir. 
+Emirler iptal edilebilir. 
+P_TEKFIYAT_EMIR_TPL2

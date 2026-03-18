@@ -1,0 +1,21 @@
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+X 
+A 
+B 
+... 
+... 
+ 
+C 
+- 
+ 
+Yukarıda dayanağı ABCDE olan bir sertifikanın kısa kodu görülmektedir. İlk sırada ihraççı 
+kuruluşu temsil eden bir harf yer alır ardından dayanak olan ABCDE’ye ait “A” ve “B” harfleri yer 
+alır. Dayanak varlığın birden fazla paydan, bir sepetten oluşması durumunda ilk iki karakter “SP” 
+harflerinden oluşur. Endekse dayalı olarak çıkartılan sertifikalarda, ilk iki karakter XU030 için OZ, 
+XU050 için EL, XU100 için YZ olarak belirlenir.

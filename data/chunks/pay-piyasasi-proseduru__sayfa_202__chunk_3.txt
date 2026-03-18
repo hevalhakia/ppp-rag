@@ -1,0 +1,20 @@
+1.1 
+BISTECH Pay Piyasasındaki Emir Tipleri 
+ 
+Geçerli olan emir tipleri ve özel işlem bildirimine ilişkin özet bilgi aşağıdaki tabloda 
+çıkartılmıştır. Bu değerler ilgili emirlerin girilebildiği tüm sıralarda aşağıdaki şekilde 
+belirlenmiştir ancak bunlar parametrik olup önceden duyurularak işlem sırası bazında ya da 
+tüm piyasa için değiştirilebilir. 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM BİLDİRİMİ/ 
+KOTASYON 
+Açığa Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL

@@ -1,0 +1,7 @@
+fiyatı, o seansta Borsa kaydına alınan en son fiyattır. 
+ 
+5.2.2.3.1 
+Kapanış Seansı İşleyiş Esasları 
+Kapanış seansı, normal seans sürecinden kalan tüm emirlerin aktarılması suretiyle, belirlenmiş zaman 
+dilimi boyunca yeni emirlerin de herhangi bir eşleşme yapılmaksızın Sisteme kabul edildiği ve bu 
+süre sonunda en yüksek miktarda işlemin gerçekleşmesini sağlayan tek bir fiyat seviyesinin (Kapanış

@@ -1,0 +1,5 @@
+dosyada bulunan bir kıymetin satışının gerçekleştiği günü takip eden 2. iş günü sonunda tamamlanır. 
+ 
+Resmî müzayede satışına aracılık eden kuruma bu işlem karşılığında satış tutarı toplamı üzerinden 50 
+bps23F24 oranında işlem komisyonu ödenir.24F25 Satışı yapan kurum, satış tutarından işlem komisyonunu 
+ve varsa vergi ve benzeri yasal yükümlülüklerin karşılığını düştükten sonra kalan meblağı en geç son

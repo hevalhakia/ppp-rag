@@ -1,0 +1,38 @@
+P_GECICI_DUR_EBDK_SI 
+00:00:00 
+2 
+trading continues in its regular 
+course 
+Seans kaldığı yerden devam 
+eder 
+00:30:00 
+ 
+ 
+ 
+2 
+CALL AUCTION (Order 
+Collection)_MWCB 
+P_TF_EMIR_TPL2_EBDK 
+00:10:00 
+3 
+trading continues in its regular 
+course 
+Seans kaldığı yerden devam 
+eder 
+00:20:00 
+ 
+ 
+“.V”, “.C”, “F” sıraları 
+“.V”, “.C”, “F” Series   
+  
+EN– only for information 
+TR 
+SAAT 
+1 
+TEMPORARILY HALT_ 
+MWCB_Quotatiıon 
+P_GECICI_DUR_EBDK_KT 
+00:00:00 
+2 
+trading continues in its regular 
+course

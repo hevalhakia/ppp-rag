@@ -1,0 +1,6 @@
+duyurularak kıymet bazında veya tüm piyasa için değiştirilebilir. Bu tutar 
+aralığında özel işlem bildirimi, ilgili sermaye piyasası aracının son işlem fiyatı 
+üzerinden ±%6 fiyat limitleri dâhilinde gerçekleştirilebilir (Uygulama, 
+07/03/2016 tarihinden itibaren yürürlüktedir). 
+b) İkinci Kademe: Özel işlem bildirimi için aranan minimum tutar 30.000.001 TL, 
+maksimum tutar ise 150 milyon TL’dir. Bu tutar aralığında özel işlem bildirimi,

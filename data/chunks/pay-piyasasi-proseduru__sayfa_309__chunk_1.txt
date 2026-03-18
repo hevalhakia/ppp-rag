@@ -1,0 +1,18 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 309 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:36, Sürüm 3.16 ile yapılan değişiklikler 
+(…) 
+ 
+(…) 
+ 
+5.7.2 FixAPI 
+ 
+BISTECH sisteminde FixAPI protokolü 3 amaçla kullanılmaktadır: 
+•             Emir İletimi (FixAPI Order Entry): Emir, kotasyon ve ilave olarak özel işlem 
+bildirimi işleri için kullanılır. Her üyenin iki gruba (Partition) bağlı tüm işlem

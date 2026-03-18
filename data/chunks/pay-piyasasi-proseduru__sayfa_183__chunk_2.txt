@@ -1,0 +1,9 @@
+Özel işlem bildirimi yapılamaz. 
+P_GUNSONU_ISTATISTIK 
+Alım satım işlemleri bittikten sonra baz fiyatların hesaplandığı ve yayımlandığı seans aşamasıdır. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GUNSONU 
+Bir işlem gününün tamamlandığını gösteren seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+İşleme dönüşmeyen Günlük emirlerin iptal edildiği aşama.

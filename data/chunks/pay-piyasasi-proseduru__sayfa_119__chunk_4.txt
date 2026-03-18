@@ -1,0 +1,5 @@
+işlem saatlerinin %90’ında sağlayan üyeler, görevli oldukları varantın emir defterinde piyasa 
+yapıcı olarak başarılı sayılır ve kotasyon ile gerçekleştirdikleri işlemler üzerinden %50 oranında 
+indirimli borsa payı öderler. Varantlarda piyasa yapıcılık performansı dayanak varlık bazında yılda 
+2 kez olmak üzere ayrıca bir değerlendirmeye tabi tutulur. Bu değerlendirmede varant emir 
+defterlerine ilk satış kotasyonunun iletilmesinden önceki günler dikkate alınmaz. Aynı dayanak

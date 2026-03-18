@@ -1,0 +1,18 @@
+4 
+İHRAÇÇI 
+3 
+İhraçcıyı ifade eden 3 karakterli kod. Örneğin ZYX Menkul Değerler için ZYX. 
+5 
+ÇARPAN / 
+DÖNÜŞÜM ORANI 
+7 
+Bir adet sertifikanın kaç adet dayanak varlığa denk geldiğini gösteren oranı ifade 
+eder. 
+6 
+REFERANS 
+3 
+• 
+İlk harf takas şeklini (N. Nakit, K. Kaydi) 
+• 
+İkinci ve üçüncü harf çeşidini (T. Turbo, I. Endeks, D. İskontolu, B. Primli, 
+S. Sepet, G. Garantili, ...) gösterir.

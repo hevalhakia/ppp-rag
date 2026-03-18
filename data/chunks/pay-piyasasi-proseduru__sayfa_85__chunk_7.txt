@@ -1,0 +1,8 @@
+durumda adı “Pay Piyasasında Algoritmik İşlemler ve BISTECH PTRM/İşlem Öncesi Risk Yönetimi 
+Prosedürü” olarak değiştirilmiştir. 
+ 
+Bahse konu prosedür, son sürümüyle Borsa internet sitesinin “Düzenlemeler” bölümünde yer 
+almaktadır. 
+5.3.6 Gruplama Uygulaması 
+BISTECH Alım Satım Sistemi altı adet gruptan (partition) oluşmaktadır. Pay Piyasasında işlem gören 
+enstrümanlar ilk dört gruba alfabetik olarak dağıtılmıştır. Alfabetik dağılım zaman içinde her grubun

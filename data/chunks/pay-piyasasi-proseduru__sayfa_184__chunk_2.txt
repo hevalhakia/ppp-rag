@@ -1,0 +1,7 @@
+P_KAPANIS_EMIR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_KAPANIS_EMIR_TPL seans bölümü ile aynıdır. 
+P_KAPANIS_FIY_ISLEM 
+Son işlem fiyatından işlemlerin yapıldığı seans durumudur. 
+Limit fiyatlı ve kısmi görünme koşullu emirlere izin verilir (Fill and Kill ve Açığa satış emirleri dâhil). 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir.

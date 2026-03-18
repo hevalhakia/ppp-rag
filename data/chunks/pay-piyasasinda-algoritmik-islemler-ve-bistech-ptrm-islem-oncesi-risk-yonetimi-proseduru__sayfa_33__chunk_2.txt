@@ -1,0 +1,26 @@
+Limitleri) 
+(…) 
+Söz 
+konusu 
+emirlerin 
+ve 
+gerçekleşen 
+işlemlerin kontrolü, risk yönetimi amacı ile 
+üyenin BISTECH PTRM/İşlem Öncesi Risk 
+Yönetimi Uygulaması kullanıcısı (PTRM 
+GUI 
+kullanıcısı) 
+tarafından 
+tanımlanan 
+limitler 
+doğrultusunda 
+yapılır. 
+Gerekli 
+görülmesi durumunda Borsa da üye(ler) için 
+limit(ler) tanımlayabilir. 
+ 
+• İşlem Öncesi Risk Kontrolleri 
+o Maksimum emir büyüklüğü 
+o İşlem yapılabilir enstrüman 
+kısıtı 
+o Fiyat toleransı limiti

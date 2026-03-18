@@ -1,0 +1,16 @@
+“Seçili dışındakiler” seçeneği seçilmişse, 
+risk grubunda yer alan kullanıcılar üye 
+tarafından risk limiti tanımlanmış 
+enstrümanlarda emir girişi yapamaz, 
+diğer enstrümanlarda emir/işlem girişi 
+serbesttir. Bu seçeneğin seçili olduğu 
+durumlarda, Borsa limitinin tanımlı 
+olduğu ve üye limitinin tanımlı olmadığı, 
+risk takibi yapılmayan enstrümanlar için 
+emir girişine izin verilir. 
+6.2.3.1. Risk Limitleri 
+Tablo 5: Pozisyon risk limitleri 
+A: 
+Açık Alış Emirleri 
+B: 
+Açık Satış Emirleri

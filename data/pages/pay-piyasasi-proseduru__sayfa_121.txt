@@ -1,0 +1,64 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 121 ) 
+yapılabilir. Seans tamamlandıktan sonra işlem iptali yapılmaması esastır. Seansın bitimine 
+kalan sürenin 30 dakikadan az olduğu veya seans bitimine kalan sürenin iptal talebinin 
+sağlıklı bir şekilde değerlendirilebilmesi için yeterli olmadığı durumlarda iptal talebi PPD 
+tarafından reddedilebilir. Seans tamamlandıktan sonra işlem iptali başvurusu yapılamaz. 
+ 
+ii. 
+Hatalı İşlem İptal Talebi Başvurusunda Gerekli Bilgiler: Hatalı işleme/işlemlere ilişkin 
+olarak işlem sırası ve hesap numarası bilgilerinin başvuru süresi içerisinde bildirilmesi 
+gereklidir. İptale konu emir numarası ve ilgili emre bağlı olarak gerçekleşen hatalı 
+işlemlerin işlem numaraları ile fiyat ve miktar bilgilerinin ise başvuruyla birlikte veya 
+başvuruyu takiben ivedilikle iletilmesi gerekir. 
+ 
+iii. 
+Hatalı İşlem İptal Talebinin Kabul Edileceği Fiyat Seviyeleri: İşlem iptal talebinin 
+değerlendirmeye alınması için işlem fiyatının referans fiyata göre minimum uzaklıkları 
+aşağıdaki gibi belirlenmiştir. Tabloda belirtilen oranlarla referans fiyat üzerinden 
+hesaplanacak fiyat aralıkları dışında kalan fiyatlardan gerçekleşmiş işlemler, hatalı işlem 
+iptali talebine konu olabilir. 
+ 
+Referans Fiyat  
+(TL) 
+Sapma 
+0,01 – 0,09 
+3 adım 
+0,10 – 0,29 
+%40 
+0,30 – 0,99 
+%20 
+1,00 – 4,99 
+%15 
+5,00 – 9,99 
+%10 
+10 ve üzeri 
+%5 
+ 
+iv. 
+İşlem İptali Referans Fiyatı: İptali talep edilen işlemlerin fiyat kriterini sağlayıp 
+sağlamadığının değerlendirilmesinde ve zarar tutarının hesaplanmasında işlem iptali 
+referans fiyatı kullanılır.  
+ 
+Aşağıdaki fiyatlardan biri veya birden fazlası dikkate alınarak piyasayı adil bir şekilde yansıttığı 
+değerlendirilen fiyat PPD tarafından işlem iptali referans fiyatı olarak belirlenir. 
+ 
+• İptali talep edilen işlemlerin gerçekleşme anında geçerli olan piyasa yapıcı kotasyonlarına 
+ait fiyatlar veya bu fiyatların ortalaması, 
+• İptal talebinin kotasyon fiyatının yanlışlığından kaynaklandığı durumlarda son doğru 
+kotasyon fiyatı, 
+• Hatalı işlemlerden önceki işlemlerin fiyatı,  
+• Hatalı işlemlerden sonra gerçekleşen işlemlerin fiyatı,   
+• Önceki işlem gününde oluşan kapanış fiyatı, 
+• Emir defterinde bekleyen en iyi alış - satış fiyatları,  
+• İçsel değer, 
+• İlgili dayanak varlığa bağlı diğer varantların fiyatları 
+ 
+Referans fiyat hesaplanırken bulunan değer virgülden sonra 2 haneye (kuruşa) yuvarlanarak 
+dikkate alınır (referans fiyat 1 kuruş ve katları olabilir).   
+ 
+ 
+ 
+ 

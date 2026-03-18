@@ -1,0 +1,11 @@
+maddesi uyarınca fiili dolaşım oranı %5’in altında 
+kalan ve diğer pazarlardan PÖİP’e alınan paylar, varsa 
+PÖİP’te işlem görmeye başlamadan önceki son işlem 
+fiyatlarına göre oluşmuş baz fiyat ve PÖİP fiyat 
+marjlarına göre hesaplanacak fiyat limitleriyle işlem 
+görmeye başlar.  
+ 
+ 
+4.3.4.1 Ortaklıkların İşlem Sıralarının Geçici Olarak 
+Kapatılması Taleplerinin Borsaya İletilme Yöntemi 
+Ortaklıkların işlem sıralarının geçici olarak kapatılması

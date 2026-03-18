@@ -1,0 +1,31 @@
+Açılış fiyatı hesaplamasında: 
+ 
+- 
+limit emirler 
+- 
+piyasa emirler, 
+- 
+piyasadan limite emirler, 
+- 
+kalanı iptal et (KİE) emirler, 
+- 
+rezerv emirler ve 
+- 
+kotasyonlar  
+ 
+dikkate alınır 70F71. 
+ 
+- 
+küsurat,  
+- 
+hepsi ya da hiçbiri (*), 
+- 
+gerçekleşmezse iptal et, 
+- 
+gösterge emirler (*), 
+- 
+dengeleyici emirler, 
+- 
+tetiklenmemiş stop ve stop limit emirler (*) 
+ 
+hesaplamaya dâhil edilmez [ (*) BISTECH Sistemine geçişte devreye alınmamıştır, devreye alınma

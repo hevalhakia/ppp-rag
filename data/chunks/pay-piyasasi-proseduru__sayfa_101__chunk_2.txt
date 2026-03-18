@@ -1,0 +1,7 @@
+Borsa dışında daha önce gerçekleştirilmiş işlemler olduğu bilinmektedir. Bu durum göz önünde 
+bulundurularak üyelerin bünyesinde anlaşma sağlanan alım satım taleplerinin, yeni yapıda yer alan 
+özel işlem bildirimi işlevi ile Borsamıza bildirilmesi ve işleme dönüştürülmesi söz konusu olmuştur. 
+ 
+Dolayısıyla BISTECH Sistemine geçişle birlikte daha önceki yapıda kullanılan özel emir uygulaması 
+sona ermiştir. 
+7.3 MAKSİMUM LOT MİKTARI

@@ -1,0 +1,3 @@
+aşamasında girilen piyasadan limite emirleri, eşleştirme 
+başlayana kadar emir defterinde bekletilir, eşleştirme 
+başladığında ise işleme dönüşür.

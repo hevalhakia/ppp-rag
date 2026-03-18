@@ -1,0 +1,74 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 303 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:33, Sürüm 3.13 ile yapılan değişiklikler 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Toplam Borsa Payı İade Tutarı: Her bir üye için hesaplanacak olan toplam borsa payı 
+iade tutarı yukarıda bahsi geçen iki farklı kriter sonucu elde edilen borsa payı iade 
+tutarlarından çeyrek dönemler itibarıyla büyük olanı kadar olur. 
+ 
+Sonuç olarak yukarıda belirtilen yeni iade modeli kapsamında: 
+• Büyüklük kriterine göre; bir takvim yılının çeyrek dönemleri itibarıyla Pay 
+Piyasasındaki toplam işlem hacminin en az %5’ini yapan ve ilgili döneme ilişkin işlem 
+hacmi tutarı 30 milyar TL’yi geçen üyeler için [İşlem hacmi; Özel İşlem Bildirimleri, 
+Toptan Alış Satış İşlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa (BP) işlemleri 
+hariç tutulmak suretiyle hesaplanır.] ilgili çeyrek dönemin son ayına ilişkin olarak 
+yapılan borsa payı tahakkukunda %5 oranında borsa payı iadesi yapılır. 
+ 
+(…) 
+ 
+• İade tutarı, iadeye hak kazanılan dönemde kapsam dışı tutulan işlemler düşüldükten 
+sonra kalan işlemlerden alınan borsa payı tutarı üzerinden hesaplanır, ilgili çeyrek 
+dönemin son ayına ilişkin olarak tahakkuk ettirilen (Örneğin ilk olarak Mart ayı için 
+hesaplanacak olan) borsa payından mahsup edilir. 
+ 
+• Gelişim kriterine göre; bir takvim yılının üçer aylık çeyrek dönemleri itibarıyla her 
+üye için yapılacak değerlendirmede, o çeyreğin toplamında bir önceki çeyreğe 
+göre daha fazla borsa payı tahakkuk ettirilen üyeye ilgili çeyrek dönemin son 
+ayına ilişkin olarak yapılan borsa payı tahakkukunda aradaki farkın %30’u iade 
+edilir. 
+Dipnot 74: İndirgenmiş Borsa Payı Tutarı: Üyenin ilgili ay için hesaplanan Borsa 
+payı tutarından piyasanın o aydaki toplam Borsa payı artış oranı arındırılarak 
+hesaplanır.  
+ 
+Örnek: Ekim ayında Pay Piyasasının tamamı için hesaplanan Borsa payı tutarı 
+Eylül ayına göre %3 artmış olsun. ABC üyesinin Ekim ayı için hesaplanan normal 
+Borsa payı tutarı ise 200 TL olsun. Bu durumda ABC üyesinin Ekim ayı için 
+indirgenmiş Borsa payı tutarı 200 / (1+0,03) olarak hesaplanır. 
+ 
+(…) 
+ 
+Toplam Borsa Payı İade Tutarı: Her bir üye için hesaplanacak olan toplam borsa payı 
+iade tutarı yukarıda bahsi geçen iki farklı kriter sonucu elde edilen borsa payı iade 
+tutarlarından aylık dönemler itibarıyla büyük olanı kadar olur. 
+ 
+Sonuç olarak yukarıda belirtilen yeni iade modeli kapsamında: 
+• Büyüklük kriterine göre; aylık dönemler itibarıyla Pay Piyasasındaki toplam işlem 
+hacminin en az %5’ini yapan ve ilgili döneme ilişkin işlem hacmi tutarı 20 milyar TL’yi 
+geçen üyeler için [İşlem hacmi; Özel İşlem Bildirimleri, Toptan Alış Satış İşlemleri 
+(TAS), Halka Arz ve Borsa Birincil Piyasa (BP) işlemleri hariç tutulmak suretiyle 
+hesaplanır.] ilgili aya ilişkin olarak yapılan borsa payı tahakkukunda %5 oranında borsa 
+payı iadesi yapılır. 
+ 
+(…) 
+ 
+• İade tutarı, iadeye hak kazanılan ayda kapsam dışı tutulan işlemler düşüldükten sonra 
+kalan işlemlerden alınan borsa payı tutarı üzerinden hesaplanır, ilgili aya ilişkin olarak 
+tahakkuk ettirilen borsa payından mahsup edilir. 
+ 
+ 
+• Gelişim kriterine göre ilgili aydaki indirgenmiş Borsa payı tutarı (ilgili dönemde 
+piyasa toplam Borsa payında artış yok ise üyeye tahakkuk ettirilen Borsa payı 

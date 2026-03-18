@@ -1,0 +1,46 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 299 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:33, Sürüm 3.13 ile yapılan değişiklikler 
+1 ve üzeri 
+%20 
+ 
+İşlem İptali Referans Fiyatı: İptali talep edilen işlemlerin fiyat kriterini sağlayıp 
+sağlamadığının değerlendirilmesinde ve asgari işlem değeri hesaplamasında işlem 
+iptali referans fiyatı kullanılır. İptali talep edilen işlemlerin gerçekleşme anında 
+geçerli olan piyasa yapıcı kotasyonlarına ait fiyatların ortalaması veya kotasyonun 
+tek tarafının olması durumunda bu fiyat referans fiyat olarak alınır. İlgili anda 
+piyasa yapıcı kotasyonunun bulunmaması veya iptal talebinin kotasyon fiyatının 
+yanlışlığından kaynaklanması halinde girilmiş olan son doğru kotasyon veya iptali 
+talep edilen işlemlerden önceki son işlem fiyatı referans fiyat olarak alınır. İptali 
+talep edilen işlemden önce bir fiyatın bulunmadığı veya son fiyatın enstrümanın 
+gerçek değerini yansıtmadığının değerlendirilmesi durumunda referans fiyat; 
+pasifte bekleyen en iyi alış satış fiyatı, bir önceki kapanış fiyatı, içsel değer (işleme 
+koyma fiyatı – dayanak fiyatı), dayanak varlığın fiyat değişimi veya piyasa yapıcının 
+görüşü de değerlendirilerek Pay Piyasası Operasyon Direktörlüğü tarafından 
+belirlenir. Referans fiyat hesaplanırken bulunan değer virgülden sonra 2 haneye 
+(kuruşa) yuvarlanarak dikkate alınır (referans fiyat 1 kuruş ve katları olabilir). 
+ 
+Asgari İşlem Değeri: İşlem iptali başvurusunun değerlendirmeye alınabilmesi için 
+iptale konu işlemin değerinin en az 20.000 TL olması gerekmektedir. İşlem 
+değerinin tespiti işlem fiyatı veya referans fiyattan yüksek olanı kullanılarak 
+yapılacaktır. Toplam işlem değeri; aynı aracı kurum ve müşteri hesap 
+numarasından aynı işlem sırasında tek emir ve/veya tek seferde gerçekleşmiş 
+işlemlerin toplam değeri bulunarak hesaplanır. Bu kriterin değerlendirilmesinde 
+iptali talep edilen işlem veya işlemlerin diğer değerlendirme koşullarını sağlaması 
+şartı aranacaktır. 
+ 
+Hatalı İşlem İptal Talebi Başvuru Şekli ve Talebin Asgari Unsurları: Hatalı işleme 
+/ işlemlere ilişkin iptal talebi, işlemlerin taraflarından biri veya her iki taraf 
+aracılığıyla baş temsilci yetkili İşlem Terminalleri (TW, Omnet API) ve/veya yazılı, 
+elektronik iletişim kanalları vb. araçlar yoluyla PPOD’ye gönderilir. İşlem iptal 
+taleplerinin işlem terminalleri üzerinden iletilmesi esastır. İptal talebi, iptali talep 
+edilen işlemlere ait işlem zamanı, işlem sırası, sözleşme numarası, işlem fiyatı, işlem 
+miktarı, işlemi gerçekleştiren yanlış emrin numarası, emri giren kullanıcı bilgisi ve 
+müşteri hesap numarası unsurlarını içerecek şekilde pay@borsaistanbul.com 
+adresine gönderilir.  

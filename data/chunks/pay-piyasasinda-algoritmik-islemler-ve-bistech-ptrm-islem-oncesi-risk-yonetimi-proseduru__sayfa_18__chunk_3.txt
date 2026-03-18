@@ -1,0 +1,7 @@
+Risk Limitleri: Risk grubuna bağlı kullanıcıların risk grubuna atanmış olan enstrüman tip(ler)i 
+ve/veya enstrüman(lar) için tanımlanan ve girilen emirler ve gerçekleştirilen işlemlerin kontrol 
+edildiği limitlerdir. 
+• Açık Alış Emirleri: Enstrüman tipi ve/veya enstrüman için açık alış emirlerinin 
+toplamını gerçek zamanlı gösteren risk limitidir. 
+• Açık Satış Emirleri: Enstrüman tipi ve/veya enstrüman için açık satış emirlerinin 
+toplamını gerçek zamanlı gösteren risk limitidir.

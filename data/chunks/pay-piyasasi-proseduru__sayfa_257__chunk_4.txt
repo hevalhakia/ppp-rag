@@ -1,0 +1,24 @@
+5.2 İŞLEM YÖNTEMLERİ 
+Emir Toplama Aşaması 
+• 
+Emirler, iptal edilebilir. 
+• 
+Açılış seansının son beş dakikalık bölümünde otr 
+yapılamaz. Emirlerin fiyatları kötüleştirilimez, 
+miktarları 
+azaltılamaz. 
+Emir 
+toplamanın 
+rastlantısal 
+olarak 
+kesildiği 
+maksimum 
+30 
+saniyelik süre söz konusu beş dakikalık süreye 
+ilave edilir.  
+• 
+(…) 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve 
+Dengeleyici emirler, emir toplama aşamasında 
+girilebilecek emir türleridir. Pay Piyasasında açılış

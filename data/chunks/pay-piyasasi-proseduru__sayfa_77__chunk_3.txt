@@ -1,0 +1,8 @@
+bir kotasyon emri üzerinde herhangi bir değişiklik yapılamaz ve iptal edilemez. 
+ 
+Durdurmanın seansın hangi bölümünde yapıldığına bağlı olmaksızın işlemler başlatılmadan önce 
+sermaye piyasası aracında kotasyon girişine izin verilmez. 
+ 
+5.3.1.17.2 Seansın Durdurulması veya Kesintiye Uğraması Durumunda Kotasyon Girişi veya 
+Değişiklik Kuralları 
+Seansın durdurulması veya kesintiye uğraması durumunda herhangi bir emir girişi, düzeltmesi veya

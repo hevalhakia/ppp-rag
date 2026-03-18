@@ -1,0 +1,14 @@
+A: 
+Açık Alış Emirleri 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri 
+6.2.3.1. Risk Limitleri 
+Tablo 5: Pozisyon risk limitleri 
+A: 
+Açık Alış Emirleri 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri

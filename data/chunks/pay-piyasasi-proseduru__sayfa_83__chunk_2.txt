@@ -1,0 +1,6 @@
+yürütülürken belirli bir referans değer üzerinden hesaplanan fiyat değişiminin Borsa tarafından 
+belirlenmiş olan eşik değerlere (oranlara) ulaşması veya aşması hâlinde ilgili sermaye piyasası 
+aracının işlemleri geçici süre ile emir toplama aşamasına alınacaktır. 
+ 
+İlgili sermaye piyasası aracında tek fiyat yöntemi kullanılarak fiyat belirlemesi yapılır. Tek fiyat 
+yöntemine ilişkin süreçlerin tamamlanmasının ardından ilgili sermaye piyasası aracının işlemleri

@@ -1,0 +1,5 @@
+emirlerdir. Karşı taraftaki en iyi fiyatlı emirlerle eşleşerek işleme dönüşürler. Bu emir 
+tipi, sadece KİE olarak girilebildiğinden karşı tarafta eşleşecek hiçbir emir yoksa 
+otomatik olarak iptal edilirler. Kapanış bölümü ve tek fiyat yönteminde emir toplama 
+aşamasında girilen piyasa emirleri, eşleştirme başlayana kadar emir defterinde 
+bekletilir, eşleştirme başladığında ise işleme dönüşür. İşleme dönüşmeyen piyasa

@@ -1,0 +1,1 @@
+• Varant sıralarına piyasa ve piyasadan limite emir türleri iletilemez.

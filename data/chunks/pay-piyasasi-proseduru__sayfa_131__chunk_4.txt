@@ -1,0 +1,6 @@
+temerrüt hükümleri uygulanır. 
+− Alım (Call) Varantlarda İşleme koyma fiyatının varlığın piyasa fiyatından düşük olması, 
+Satım (Put) Varantlarda işleme koyma fiyatının varlığın piyasa fiyatından yüksek olması 
+durumunda ise (varantın kârda olması durumu) aradaki fark (nakit uzlaşı tutarı) temerrüde 
+düşen üye/üyelerden tahsil edilerek alacaklı üye/üyelerin Takasbank nezdindeki serbest cari 
+hesaplarına aktarılır. Temerrüde düşen kurumun nakit uzlaşı tutarını belirlenen sürede

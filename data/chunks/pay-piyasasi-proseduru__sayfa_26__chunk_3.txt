@@ -1,0 +1,6 @@
+kredili alım ve açığa satış işlemleri yapılamayacak, Açık Takas Pozisyonu Özkaynak oranı %100, 
+Özkaynak Oranı da %0 olarak uygulanacak ve açılış seansında piyasa ve piyasadan limite emir tipleri 
+kullanılamayacaktır. T. İş Bankası A.Ş. (Kurucu, ISKUR) paylarının işlem sırasında fiyat marjı %50 
+olarak uygulanmaya devam edecektir. 
+ 
+Kurul’un kredili alım ve açığa satışla ilgili düzenlemelerinde müşterinin malvarlığı ve ödeme gücü

@@ -1,0 +1,81 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 266 / 375 
+ 
+07.01.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:22, Sürüm 3.2 ile yapılan değişiklikler 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.2 Piyasa Emirleri 
+Piyasa emirleri (market order), fiyat olmaksızın sadece miktar belirtilerek girilen 
+emirlerdir. Karşı taraftaki en iyi fiyatlı emirlerle eşleşerek işleme dönüşürler. Bu emir 
+tipi, sadece KİE olarak girilebildiğinden karşı tarafta eşleşecek hiçbir emir yoksa 
+otomatik olarak iptal edilirler. Kapanış bölümü ve tek fiyat yönteminde emir toplama 
+aşamasında girilen piyasa emirleri, eşleştirme başlayana kadar emir defterinde 
+bekletilir, eşleştirme başladığında ise işleme dönüşür. İşleme dönüşmeyen piyasa 
+emirleri seansın sürekli işlem veya takip eden tek fiyat bölümüne aktarılmaz, iptal 
+edilir. Piyasa emirlerinde sabit maksimum emir değeri sınırı uygulanmamaktadır, her 
+bir pay sırası için ilgili sırada geçerli olan maksimum emir değeri sınırı kullanılır 
+(detaylı bilgiye 5.6.4 Emirlerde Uygulanan Değer Sınırları bölümünden erişilebilir). 
+Bu tutar en son işlem fiyatı üzerinden hesaplanır. Son işlem fiyatı yoksa bir önceki 
+kapanış fiyatına bakılır. Her ikisinin de olmadığı durumda manuel olarak Borsa 
+tarafından girilen bir fiyat varsa ona bakılır yoksa işlem olana kadar sistem tarafından 
+piyasa emri girilmesine izin verilmez. 
+ 
+ 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.2 Piyasa Emirleri 
+Piyasa emirleri (market order), fiyat olmaksızın sadece miktar belirtilerek girilen 
+emirlerdir. Karşı taraftaki en iyi fiyatlı emirlerle eşleşerek işleme dönüşürler. Bu emir 
+tipi, sadece KİE olarak girilebildiğinden karşı tarafta eşleşecek hiçbir emir yoksa 
+otomatik olarak iptal edilirler. Kapanış bölümü ve tek fiyat yönteminde emir toplama 
+aşamasında girilen piyasa emirleri, eşleştirme başlayana kadar emir defterinde 
+bekletilir, eşleştirme başladığında ise işleme dönüşür. İşleme dönüşmeyen piyasa 
+emirleri seansın sürekli işlem veya takip eden tek fiyat bölümüne aktarılmaz, iptal 
+edilir. Piyasa emirlerinde sabit maksimum emir değeri sınırı uygulanmamaktadır, her 
+bir pay sırası için ilgili sırada geçerli olan maksimum emir değeri sınırı kullanılır 
+(detaylı bilgiye 5.6.4 Emirlerde Uygulanan Değer Sınırları bölümünden erişilebilir). 
+Bu tutar en son işlem fiyatı üzerinden hesaplanır. Son işlem fiyatı yoksa bir önceki 
+kapanış fiyatına bakılır. Her ikisinin de olmadığı durumda manuel olarak Borsa 
+tarafından girilen bir fiyat varsa ona bakılır yoksa işlem olana kadar sistem tarafından 
+piyasa emri girilmesine izin verilmez. 
+ 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem 
+sıralarında baz fiyatın oluştuğu seansın sonuna kadar piyasa emri girilemez. 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.3 Piyasadan Limite Emirler 
+Piyasadan Limite Emirler (Market To Limit Order), piyasa emirleri gibi fiyatsız 
+olarak girilen emirlerdir. Karşı taraftaki sadece en iyi fiyat kademesinde bekleyen 
+emirlerle eşleşerek işleme dönüşürler. Ancak işleme dönüşmeyen kısım, gerçekleştiği 
+son işlem fiyatını alarak limit fiyatlı emre dönüşür ve emir defterinde pasif olarak 
+yazılır (ancak KİE olarak girilirse pasife yazılmaz). Maksimum 3 milyon TL sınırına 
+tabidir. Bu tutar piyasa emirlerinde olduğu gibi belirlenir. 
+ 
+Kapanış bölümü ve tek fiyat yönteminde emir toplama aşamasında girilen piyasadan 
+limite emirleri, eşleştirme başlayana kadar emir defterinde bekletilir, eşleştirme 
+başladığında ise işleme dönüşür. İşleme dönüşmeyen piyasadan limite emirleri sürekli 
+işlem aşamasına geçerken gerçekleştiği son işlem fiyatını alarak limit fiyatlı emre 
+dönüşür ve emir defterinde pasif olarak yazılır (ancak KİE olarak girilirse pasife 
+yazılmaz). İlgili açılış, kapanış ve tek fiyat bölümünde fiyat oluşmaması hâlinde veya 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.3 Piyasadan Limite Emirler 
+Piyasadan Limite Emirler (Market To Limit Order), piyasa emirleri gibi fiyatsız 
+olarak girilen emirlerdir. Karşı taraftaki sadece en iyi fiyat kademesinde bekleyen 
+emirlerle eşleşerek işleme dönüşürler. Ancak işleme dönüşmeyen kısım, gerçekleştiği 
+son işlem fiyatını alarak limit fiyatlı emre dönüşür ve emir defterinde pasif olarak 
+yazılır (ancak KİE olarak girilirse pasife yazılmaz). Maksimum 3 milyon TL sınırına 
+tabidir. Bu tutar piyasa emirlerinde olduğu gibi belirlenir. 
+ 
+Kapanış bölümü ve tek fiyat yönteminde emir toplama aşamasında girilen piyasadan 
+limite emirleri, eşleştirme başlayana kadar emir defterinde bekletilir, eşleştirme 
+başladığında ise işleme dönüşür. İşleme dönüşmeyen piyasadan limite emirleri sürekli 
+işlem aşamasına geçerken gerçekleştiği son işlem fiyatını alarak limit fiyatlı emre 
+dönüşür ve emir defterinde pasif olarak yazılır (ancak KİE olarak girilirse pasife 
+yazılmaz). İlgili açılış, kapanış ve tek fiyat bölümünde fiyat oluşmaması hâlinde veya 

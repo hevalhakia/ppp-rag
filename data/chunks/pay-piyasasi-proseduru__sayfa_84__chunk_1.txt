@@ -1,0 +1,8 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 84 ) 
+emir toplama süresi 10 dakikadan 15 dakikaya çıkartılır ve sırada eşleştirme yapılmadan emir 
+toplama süreci izleyen kapanış seansı aşamasında da devam eder. Eşleştirme, kapanış seansının 
+emir toplama aşamasının sona ermesi ile birlikte gerçekleştirilir. 
+İlgili sırada devre kesicinin çalışması hâlinde bu sıraya bağlı yeni pay alma hakkı, varant, temerrüt

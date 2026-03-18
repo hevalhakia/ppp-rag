@@ -1,0 +1,23 @@
+hesaplamasına dahil olur, OTR’ye dahil olmaz. 
+Örneğin 
+bir 
+TW 
+kullanıcısı 
+FIXHFT 
+kullanıcısının bir emrini iptal ederse, bu iptal, 
+üyenin emir iptal defterinde görünür ve üye emir 
+iptal 
+ücreti 
+öder. 
+Ancak 
+iptal 
+OTR 
+hesaplamasında bir aksiyon olarak sayılmaz. 
+Zira iptal etme aksiyonu HFT kullanıcısı 
+tarafından değil, TW kullanıcısı tarafından 
+alınmıştır.  
+• BISTECH PTRM/İşlem Öncesi Risk Yönetimi 
+Uygulamasından 
+üyenin 
+PTRM 
+kullanıcısı

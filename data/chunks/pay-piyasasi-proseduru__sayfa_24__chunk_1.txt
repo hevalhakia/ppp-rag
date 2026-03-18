@@ -1,0 +1,38 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 24 ) 
+Tablo-3: Pazarları Belirleme Kriterleri 
+Pazarlarda 
+İşlem 
+Görme 
+Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt Pazar 
+Piyasa Değeri (PD) 
+> 6 milyar TL  
+> 1 milyar TL 
+ 
+Fiili Dolaşımdaki Payların Piyasa 
+Değeri (FDPD) 
+> 1 milyar TL  
+> 400 milyon TL 
+ 
+Fiili Dolaşım Oranı (FDO) 
+> %10 
+> %10 
+ 
+İmtiyaz 
+İmtiyaz varsa FDO < %90 
+İmtiyaz varsa FDO < %90 
+ 
+Yerli Fon 
+> 30 milyon TL  
+ 
+ 
+Likidite 
+< 0,15 
+< 0,5 
+ 
+(*)

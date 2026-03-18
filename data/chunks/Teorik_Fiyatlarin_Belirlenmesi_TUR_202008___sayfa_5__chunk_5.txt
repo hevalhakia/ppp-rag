@@ -1,0 +1,8 @@
+7.1. Ortakların rüçhan haklarını tamamen veya kısmen kullanması durumunda;
+Ft = Fk + n2R −T
+1 + n1 + n2
+ Fr = [Ft −R] × n2 
+Payın “temettü, bedelli ve bedelsiz hakları üzerinde” olan son kapanış fiyatı rüçhan 
+hakkı kullanma fiyatının altındaysa veya temettü ve bedelsiz hakları kullanılmış olarak 
+hesaplanan teorik fiyatı rüçhan hakkı kullanma fiyatının altına düşüyorsa, teorik 
+fiyatın tespitinde, rüçhan hakkı kullanma oranı (n2) ve fiyatı (R) hesaplamaya dahil

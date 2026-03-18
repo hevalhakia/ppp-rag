@@ -1,0 +1,4 @@
+karşılanmayan emir miktarları yayımlanır. 
+Seansın başladığına dair mesaj gönderilir. 
+ 
+(…)

@@ -1,0 +1,11 @@
+olan iştirak payları hariç, devralan şirket ile 
+devrolan şirketin/şirketlerin paylarının son kapanış 
+fiyatlarına göre hesaplanan piyasa değerleri 
+toplamının, devralan şirketin devralma işlemi 
+sonrasındaki sermayesini temsil eden pay sayısına 
+bölünmesi suretiyle hesaplanır. 
+9.1.Payları Borsa’da işlem gören bir şirketin, 
+payları Borsa’da işlem gören bir veya birden 
+fazla şirketi/şirketleri devralması (Devrolan 
+şirketlerden en az birinin paylarının Borsa’da 
+işlem görmesi) durumunda;

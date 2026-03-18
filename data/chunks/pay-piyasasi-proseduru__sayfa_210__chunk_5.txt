@@ -1,0 +1,8 @@
+5.1.1 
+Hepsi ya da Hiçbiri (All or None) 
+• 
+Girilen emir miktarının tamamının tek seferde karşılanması esastır. 
+• 
+Emrin kısmen gerçekleşmesi söz konusu değildir. 
+• 
+Emrin tamamının tek seferde karşılanmadığı durumda emir pasife yazılır.

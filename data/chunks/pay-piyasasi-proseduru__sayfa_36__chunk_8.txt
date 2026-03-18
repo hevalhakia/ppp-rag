@@ -1,0 +1,5 @@
+işlemin takasını takip eden iş günü, kendisine bildirilmiş olan hesaba iletir. Vergi ve benzeri yasal 
+yükümlülükler ilgili kurum tarafından takip edilir ve ödenir. 
+ 
+24 Baz puan (basis points) uluslararası finans piyasalarında çoğunlukla faiz hesaplamalarında oranların değişimini ifade etmek için 
+kullanılan bir ölçü birimidir, BPS kısaltmasıyla kullanılır. Baz puan, rakamın virgülden sonraki 4. hanesine (0,0001) karşılık gelir ve

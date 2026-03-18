@@ -1,0 +1,6 @@
+Paylarda, piyasa yapıcılık ve likidite sağlayıcılık faaliyetleri isteğe bağlı olarak yapılabilir. Paylarda 
+bu faaliyetlerin yürütülmesinin uygulanacak işlem yöntemine etkisi olmaz. 
+ 
+Piyasa yapıcılı olarak sürekli işlem yöntemiyle işlem görmesi zorunlu olan BYF’lerde atanmış bir 
+piyasa yapıcı üye olmaması, piyasa yapıcının faaliyetinin herhangi bir sebeple sona ermesi, yerini 
+alacak bir yedek piyasa yapıcı üye olmaması ya da yedek piyasa yapıcı üyenin faaliyete

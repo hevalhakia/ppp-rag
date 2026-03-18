@@ -1,0 +1,61 @@
+Emir Sıra Numarası 
+(1) 
+(2) 
+(3) 
+(4) 
+(5) 
+Yatırımcı MKK Sicil Numarası 
+A 
+B 
+C 
+A 
+D 
+Lot Miktarı 
+3 
+14 
+23 
+6 
+8 
+  
+Birinci Tur Sonunda Kalan 
+2 
+13 
+22 
+6 
+7 
+İkinci Tur Sonunda Kalan 
+1 
+12 
+21 
+6 
+6 
+Üçüncü Tur Sonunda Kalan 
+0 
+11 
+20 
+6 
+5 
+Dördüncü Tur Sonunda Kalan 
+0 
+10 
+19 
+6 
+4 
+Beşinci Tur Sonunda Kalan 
+0 
+9 
+18 
+6 
+3 
+Altıncı Tur Sonunda Kalan 
+0 
+8 
+17 
+6 
+3 
+İŞLEM MİKTARI 
+3 
+6 
+6 
+0 
+5

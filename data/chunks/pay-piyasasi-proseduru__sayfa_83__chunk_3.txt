@@ -1,0 +1,9 @@
+yeniden seansın sürekli işlem bölümüne alınır ve işlemlere çok fiyat yöntemi ile devam edilir. 
+Pay bazında devre kesici uygulamasında: 
+• 
+Devre kesici yalnızca paylarda uygulanır. 
+• 
+Devre kesici seansın sadece sürekli işlem yöntemi bölümlerinde çalışır. 
+• 
+Devre kesici referans fiyatı, en son tek fiyat yöntemiyle belirlenen fiyat (açılış seansı, tekil açılış, 
+devre kesici seansında oluşan fiyat) veya ilgili payın baz fiyatı olacaktır. En son tek fiyat

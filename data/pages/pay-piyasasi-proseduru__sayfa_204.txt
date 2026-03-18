@@ -1,0 +1,62 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 204 / 375 
+ 
+ve "/" ile ayrılan değerlerde "/"den önce gelen harf, değişikliğin yapılıp yapılamayacağını, 
+"/"den sonra gelen harf ise iptalin yapılıp yapılamayacağını gösterir. 
+ 
+Buna göre tabloda yer alan harfler; 
+D 
+: Değişiklik yapabilir, 
+İ  
+: İptal edebilir, 
+D/İ 
+: Hem değişiklik yapabilir hem de iptal edebilir, 
+X/İ 
+: Değişiklik yapamaz ama iptal edebilir, 
+X/X 
+: Değişiklik yapamaz ve iptal edemez 
+anlamındadır. 
+ 
+• 
+1A: İşlem Terminali 1 (Temsilci) kendi emirlerini değiştirebilir ve iptal edebilir. 
+• 
+1B: İşlem Terminali 1 (Temsilci) kendi kurumuna ait İşlem Terminali 1’in (Baş Temsilci) 
+emirlerini değiştiremez ve iptal edemez. 
+• 
+2A: İşlem Terminali 2 (Temsilci) kendi kurumundan İşlem Terminali 1’in (Temsilci) 
+emirlerini değiştiremez ve iptal edemez (normal bir temsilci kendi emirleri dışında hiçbir 
+kullanıcının emirleri üzerinde değişiklik ya da iptal işlemi yapamaz). 
+• 
+3A: İşlem Terminali 1 (Baş Temsilci) İşlem Terminali 1’in (Temsilci) emirlerini 
+değiştirebilir ve iptal edebilir (Baş Temsilci kendi kurumuna ait tüm kullanıcıların 
+emirlerini değiştirebilir ve iptal edebilir). 
+• 
+5A: Kotasyon girme yetkisine sahip piyasa yapıcısı bir kuruma ait kullanıcı İşlem 
+Terminali 1 (Piyasa Yapıcı) İşlem Terminali 1’in (Temsilci) emirlerini değiştirebilir ve 
+iptal edebilir (İşlem Terminali 1 - Piyasa Yapıcı, kendi kurumuna ait tüm kullanıcıların 
+emirlerini değiştirebilir ve iptal edebilir). 
+• 
+7A: FixAPI 1 kullanıcısı kendi kurumuna ait İşlem Terminali 1’in (Temsilci) emirlerini 
+değiştiremez ancak iptal edebilir. FixAPI kullanıcıları kendi kurumuna ait diğer 
+kullanıcıların emirlerini değiştiremez ancak iptal edebilir. 
+• 
+11A: OUCH 1 kullanıcısı İşlem Terminali 1’in (Temsilci) emirlerini değiştiremez ve iptal 
+edemez. OUCH kullanıcıları sadece kendi emirlerini değiştirebilir ve iptal edebilir. 
+ 
+Gölgeli hücreler (mavi boyalı) kullanıcıların kendi emirleri üzerindeki yetkilerini 
+göstermektedir (tüm kullanıcı tipleri kendi emirlerini değiştirip iptal edebilirler). 
+ 
+Bir OUCH kullanıcısının girdiği emirin aynı kuruma ait bir baş temsilci tarafından işlem 
+terminali kullanılarak değiştirilmesi hâlinde emri giren OUCH kullanıcısının bu emir üzerinde 
+değişiklik yapma ya da emri iptal etme yetkisi sona erer. Söz konusu emri ancak değişikliği 
+yapan baş temsilci tekrar değiştirebilir ya da iptal edebilir. 
+ 
+Ancak normal temsilci ya da baş temsilci tarafından işlem terminali kullanılarak girilen bir 
+emir, aynı kuruma ait diğer bir baş temsilci tarafından değiştirildiğinde aynı durum söz 
+konusu olmaz. Emri giren kullanıcı değişikliğe uğratılan emirini tekrar değiştirebileceği gibi 
+iptal de edebilir. 
+ 
+ 

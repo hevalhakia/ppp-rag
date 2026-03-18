@@ -1,0 +1,9 @@
+alacaktır. 
+ 
+Bu alfabetik yapıya dayalı bölümlendirmenin gruplardaki yoğunluğa göre değişmesi 
+mümkündür. Örneğin birinci grupta yer alan ABCD.E sırası ikinci gruba alınabilir. Söz 
+konusu değişikliklerin sık olmamakla birlikte zaman zaman önceden duyurulmak 
+suretiyle yük dengeleme maksatlı olarak yapılabileceği göz önünde bulundurulmalıdır. 
+ 
+Pay Piyasası enstrümanlarına emir iletimi sırasında emir iletim kanalları 
+üzerinden (TW, FIXAPI-OE, OUCH) gruplara ayrı ayrı bağlantı kurulması

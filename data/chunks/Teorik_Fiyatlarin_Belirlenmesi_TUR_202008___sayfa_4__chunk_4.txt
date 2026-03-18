@@ -1,0 +1,7 @@
+İşlem gören şirketlerin sermaye artırımı/azaltımı ve/veya temettü ödemelerinin Türk 
+Lirasından farklı bir para birimi cinsinden gerçekleştirilmesi halinde, teorik fiyat 
+hesaplamasında, ilgili işlemin başlangıç tarihinden bir önceki iş gününe ait döviz kuru 
+kullanılarak Türk Lirasına çevrilen tutarlar kullanılır. 
+5.
+İşlemlerin Başlama Tarihlerine İlişkin Uygulama Esasları
+a) Sermaye artırımı, temettü ödemesi, devralma/devrolma suretiyle birleşme, sermaye

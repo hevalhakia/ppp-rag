@@ -1,0 +1,52 @@
+“işlem” 
+sayısına 
+katılmaz). 
+Örneğin 
+bir 
+emirden hacimleri 400, 490, 500, 
+510, 2000 ve 2500 TL olmak üzere 6 
+işlem oluştu ise 500 TL ve üzerindeki 
+4 tane işlem, işlem sayısı olarak kabul 
+edilir. 
+(…) 
+Hesaplama Örnekleri: 
+Günlük 
+Emir 
+Sayısı 
+500 TL ve 
+Üzeri 
+Tutarlı 
+İşlem 
+Sayısı 
+OTR 
+(A/B
+) 
+Ücret 
+Sınırındaki 
+Emir Sayısı 
+Fazla 
+Emir 
+Sayısı 
+(A-C) 
+Günlük 
+OTR Ücreti 
+- TL 
+(A) 
+(B) 
+(5 x B) 
+ 
+(D x 0,25 
+TL) 
+ 
+ 
+(C) 
+(D) 
+ 
+10.000 
+2.500 
+4 
+12.500 
+- 
+- 
+20.000 
+8.000

@@ -1,0 +1,10 @@
+Özel işlem bildirimi yapılabilir 
+Emirler son işlem fiyatından sürekli işlem esasına göre eşleşerek işleme dönüşür. 
+Emirler iptal edilebilir. 
+P_KESIR_KAPFIY_ISLEM 
+Son işlem fiyatından küsurat işlemleri yapılan seans durumudur. 
+Sadece piyasa emri girilebilir. 
+Emirler üzerinde miktar değişikliği yapılabilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler bağlı sıradaki son işlem fiyatından sürekli işlem esasına göre eşleşerek işleme dönüşür. 
+Açığa satış yapılamaz.

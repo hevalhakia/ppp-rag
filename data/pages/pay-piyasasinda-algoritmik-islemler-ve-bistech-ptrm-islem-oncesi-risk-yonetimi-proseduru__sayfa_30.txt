@@ -1,0 +1,56 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+30/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+kullanıcıları için geçerli olan 
+ücret tarifesine tabi olurlar. 
+ 
+maktu ücret alınır. Hesaplamalar günlük bazda yapılır, 
+ücretler ise aylık bazda Borsa payları ile birlikte tahakkuk 
+ettirilir. Borsa payı ücretlerinde bu kullanıcılar için herhangi 
+bir değişiklik söz konusu değildir. 
+ 
+Borsa eş yerleşim merkezinden OUCH emir iletim 
+protokolü ile emir ileten kullanıcılar YFİ kullanıcıları olarak 
+kabul edilirler ve YFİ kullanıcıları için geçerli olan ücret 
+tarifesine tabi olurlar. 
+ 
+YFİ 
+kullanıcılarının 
+OTR 
+yöntemi 
+ile 
+ücretlendirilmesine ilişkin hesaplama ekte (Ek-1) yer 
+alan esaslara göre yapılır. 
+ 
+EK-1: 
+YFİ 
+Kullanıcılarının 
+OTR 
+Yöntemi 
+ile 
+Ücretlendirilmesi 
+ 
+OTR hesaplaması kullanıcı bazında yapılır. Bir aracı 
+kuruma ait birden fazla bu tip kullanıcı olması 
+durumunda bu kullanıcılara ait detaylar üye borsa payı 
+raporlarında da ayrı ayrı gösterilir. 
+Emir / İşlem Oranı Hesaplama Detayları: 
+Emre İlişkin Kurallar: 
+• YFİ kullanıcıları tarafından yapılan her yeni 
+emir girişi hesaplamaya dahil edilir. 
+• Emrin girişinden veya üzerinde yapılan son 
+değişiklikten sonra 10 saniyeden az süre geçmiş 
+olan emirler üzerinde yapılan iptal, fiyat 
+kötüleştirme ve/veya miktar azaltma işlemleri 
+hesaplamaya dahil edilir (emir / işlem oranındaki 
+emir sayısına katılır). 10 sn.’den sonra yapılan 
+değişiklikler ve iptaller emir hareketi olarak 
+sayılmaz. Kotasyon girişleri, değişiklik ve 
+iptalleri emir hareketi hesaplamasına dahil 
+edilmez.   
+• Emrin fiyatını iyileştiren ve/veya miktarını 
+artıran değişiklikler, orijinal emir Sistem’de 10 

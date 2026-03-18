@@ -1,0 +1,95 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 363 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+(…) 
+ 
+ 
+ 
+ 
+ 
+EK 3 – VARANTLARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL 
+VE ESASLAR 
+8) Varant İşlemleri 
+ 
+(…) 
+ 
+Baz Fiyat ve Fiyat değişme Sınırları 
+• Varantlarda baz fiyat uygulanmaz. Dolayısıyla fiyat oluşumunda alt ve üst 
+limit yoktur (serbest marj uygulanır). 
+(…) 
+ 
+Varant Piyasa Yapıcılığı Genel Kuralları 
+ 
+(…) 
+ 
+•    Varantlar için seans açılışında yalnızca piyasa yapıcı kotasyonlarının 
+girilebileceği bir seans bölümü bulunur. 
+• Bir varantta piyasa yapıcı tarafından kotasyon verilmeden emir kabulü ve 
+işlemler başlayabilir. 
+ 
+(…) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Yatırım kuruluşu varant ve sertifikalarında piyasa yapıcının seans boyunca ilettiği 
+alış kotasyonlarını referans alan hareketli fiyat değişme sınırları uygulanır. 
+Hareketli fiyat değişme sınırları uygulama esasları EK-3’te yer almaktadır. 
+ 
+(…) 
+ 
+EK 3 – VARANTLARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL 
+VE ESASLAR 
+8) Varant İşlemleri 
+ 
+(…) 
+ 
+Hareketli Fiyat Değişme Sınırları Uygulaması 
+•    Varantlarda piyasa yapıcının alış kotasyonlarını referans alan, seans içinde 
+geçerli hareketli fiyat değişme sınırları uygulanır.  
+•    Fiyat değişme sınırları, emir defterlerine iletilen alış kotasyonları arasındaki 
+fiyat farkı belirli bir eşik seviyeye ulaşana kadar aynı kalır. Eşik seviyeye 
+ulaşıldıktan sonra emirlerin iletilebileceği alt ve üst fiyat sınırları son alış 
+kotasyonu referans alınarak yeniden oluşturulur.  
+•   Fiyat 
+marjları 
+ile 
+hareketli 
+fiyat 
+değişme 
+sınırlarının 
+yeniden 
+oluşturulmasına referans teşkil edecek olan alış kotasyonu fiyatı sapma eşikleri 
+aşağıdaki tabloda yer almaktadır. Hareketli 
+fiyat değişme 
+sınırları 
+hesaplanırken yuvarlama, işlem yapılabilecek fiyat aralığını daraltıcı şekilde 
+içeri doğru yapılır. Buna göre; üst fiyat limiti bulunurken aşağı adıma, alt fiyat 
+limiti bulunurken yukarı adıma yuvarlama yapılır. 
+ 
+Alış 
+Kotasyonu 
+Fiyatı 
+Fiyat Marjları 
+Sapma 
+Eşikleri  
+(TL) 
+0,01 – 0,80 
+0,08 (TL) 
+0,03 (TL) 
+0,81 ve üzeri 
+%10 
+%3 
+ 
+Pay Piyasası Direktörü piyasanın gerektirdiği durumlarda resen varant ve 
+sertifikalarda geçerli fiyat marjlarını ve/veya sapma eşiklerini iki katına kadar 

@@ -1,0 +1,8 @@
+5.6.3 Maksimum Kotasyon Miktarı 
+Paylarda piyasa yapıcı üyenin bir kerede girebileceği maksimum kotasyon tutarı, ilgili sermaye 
+piyasası aracının maksimum emir değeri gruplandırmasındaki grubuna karşılık gelen miktarla 
+sınırlıdır 
+53F54. 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+PP’de işlem görmekte olan sıralara gönderilen limit, piyasa, piyasadan limite, dengeleyici, kısmi 
+görünme koşullu emirlerde ve kotasyonlarda, maksimum emir değeri sınırı (maksimum TL kuralı)

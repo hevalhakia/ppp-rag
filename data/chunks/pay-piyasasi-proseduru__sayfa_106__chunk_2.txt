@@ -1,0 +1,10 @@
+Fiyat 
+ 
+ 
+= 5,00 TL 
+ 
+Önemli Not: 25/09/2020 tarihli ve 2020/62 sayılı Borsa Duyurusu uyarınca aynı ve/veya farklı aracı 
+kurumlardan iletilen ancak aynı MKK Sicil Numarasına sahip olan yatırımcı emirlerinden, yalnızca 
+fiyat ve zaman önceliğine sahip olan ilk emre dağıtım yapılır. Aynı MKK sicil numarasına sahip olan 
+diğer emirler dağıtıma konu edilmez. Dağıtım yapılabileceği tespit edilen her bir emre, fiyat ve zaman 
+önceliği kuralına göre sırayla birer lot dağıtım yapılır.

@@ -1,0 +1,6 @@
+(mevcut durumda yalnızca BYF’ler), 
+• PÖİP ve YİP’te işlem gören paylar ile Borsa Genel Müdürlüğünce geçici veya sürekli olarak tek 
+fiyat yöntemiyle işlem görmesi kararlaştırılan sermaye piyasası araçları. 
+Tek fiyat işlem yönteminin uygulandığı sermaye piyasası araçlarında her seans açılış ve kapanış 
+seansları da dâhil olmak üzere günde 5 kez fiyat belirlenir ve işlemler belirlenen bu fiyatlar ile 
+gerçekleştirilir.

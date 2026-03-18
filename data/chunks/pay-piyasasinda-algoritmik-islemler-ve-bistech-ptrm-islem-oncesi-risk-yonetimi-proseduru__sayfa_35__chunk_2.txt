@@ -1,0 +1,12 @@
+düzeltme sırasında kontrol edilir. 
+Girilen emir büyüklüğü ≥ Maksimum Alış 
+veya Satış Büyüklüğü ise sistem emir 
+girişine izin vermez. Maksimum alış veya 
+satış büyüklüğü enstrüman tipi ve/veya 
+enstrüman bazında tanımlanabilir ve limit 
+sistem tarafından emir girişi ve emir 
+düzeltme sırasında kontrol edilir. 
+6.2.2.2. Kısıtlanmış Enstrüman 
+Risk grubuna ait kısıtlanmış enstrüman 
+seçeneğinin “seçili olanlar” olarak 
+işaretlenmesi durumunda, ilgili risk

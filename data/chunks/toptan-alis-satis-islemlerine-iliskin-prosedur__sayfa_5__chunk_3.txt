@@ -1,0 +1,5 @@
+iskonto uygulaması sonucunda oluşacak fiyatlar, Borsa tarafından uygun görülmesi halinde, fiyat 
+marjları dışında kalabilir. 
+ii) Daha önce gerçekleşen toptan alış satış işlemlerinde belirli bir süre ile sınırlı olmak üzere alıcılara 
+anlaşma fiyatından ilave pay alım hakkı verilmesi durumunda, konuya ilişkin bilgilerin önceden 
+gerçekleşen satış işleminde kamuya açıklanması ve işlemin talep edildiği tarihten asgari 2 iş günü

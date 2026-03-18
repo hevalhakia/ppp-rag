@@ -1,0 +1,5 @@
+limit emirden bir fiyat adımı çıkarılarak bulunan fiyatların fiyat limitlerini aşması hâlinde 
+oluşacak olan açılış fiyatının fiyat limitlerini geçmesine izin verilmez. Açılış fiyatı taban ya da 
+tavan fiyat olarak belirlenir. 
+8) Limit fiyatlı emirlerin yanı sıra, piyasa emirleri (market orders), piyasadan limite emirler (market 
+to limit orders)37F38, kalanı iptal et emirleri (fill and kill), kısmi görünme koşullu (rezerv) emirler

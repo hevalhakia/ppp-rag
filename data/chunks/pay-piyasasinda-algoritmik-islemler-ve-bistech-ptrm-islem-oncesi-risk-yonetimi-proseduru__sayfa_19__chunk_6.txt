@@ -1,0 +1,5 @@
+edilmesi söz konusu değildir. Tarihli ve iptale kadar geçerli emirler için maksimum emir 
+büyüklüğü kontrolleri her günün başında yeniden yapılmaz. 
+Aktif Olmayan Emirler: Kullanıcıların kendi isteğiyle inaktif duruma getirdiği emirler risk 
+grubu hesaplamalarına dâhil edilmez. Emirlerin inaktif duruma getirilmesi hâlinde limit 
+kullanımı söz konusu emirler iptal olmuşçasına güncellenir. Ancak Sistem tarafından inaktif

@@ -1,0 +1,12 @@
+tanımlanabildiği emirlerdir. Yeni sistemin ilk etabında kullanılmayacak olan koşullu emirler 
+dört şekilde verilebilir: 
+ 
+5.1 Miktar Koşullu Emirler 
+Emrin içerdiği miktarın tamamı belirtilen fiyat seviyesinde karşılanmıyorsa işlem görmeyen 
+emirlerdir. Ancak emrin içerdiği miktarın tamamının karşılanması hâlinde işleme tabi olurlar 
+(BISTECH Sistemine geçişte devreye alınmamıştır, devreye alınma tarihi ayrıca 
+duyurulacaktır). 
+ 
+5.1.1 
+Hepsi ya da Hiçbiri (All or None) 
+•

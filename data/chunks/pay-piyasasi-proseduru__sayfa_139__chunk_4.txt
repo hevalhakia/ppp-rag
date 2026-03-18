@@ -1,0 +1,22 @@
+S. Sepet, G. Garantili, ...) gösterir. 
+ 
+Referans alanında kullanılabilecek kısaltmalar ve anlamları aşağıdaki tabloda yer almaktadır. Bu 
+Tablo PPD tarafından değiştirilebilir veya tabloya ekleme yapılabilir. Böyle bir durumda değişiklik 
+KAP’ta yapılacak duyuru ile yürürlüğe girer. 
+ 
+ÖZELLİĞE GÖRE SINIFI 
+KISALTMA 
+PRİM ÖDEYEN (BONUS) 
+B 
+TURBO 
+T 
+GARANTİLİ (GUARENTEE) 
+G 
+İSKONTOLU (DISCOUNT) 
+D 
+YÜKSEK PERFORMANS (OUTPERFORMANCE) 
+O 
+ENDEKS (INDEX) 
+I 
+EXPRESS 
+E

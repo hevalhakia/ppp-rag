@@ -1,0 +1,66 @@
+BORSA İSTANBUL A.Ş. 
+ÖZSERMAYE HALLERİNDE PAYLARIN TEORİK/REFERANS FİYATLARININ 
+BELİRLENMESİ PROSEDÜRÜ 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel sürümü Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+4 / 8 
+4.4. Piyasa Değeri 
+Piyasa değeri, sermayeyi temsil eden toplam pay sayısının (esas sermaye sisteminde 
+yapılan sermaye artırımlarında sermayenin tescil ve ilanına kadar MKK’da oluşturulan 
+geçici paylar da dahil olmak üzere) pay fiyatı ile çarpılması suretiyle hesaplanır. 
+4.5. Formüllerde Kullanılan Semboller 
+Ft 
+= 
+Payların özsermaye hali sonrasında hesaplanan teorik fiyatı. 
+Fr 
+= 
+Rüçhan hakkının referans fiyatı. 
+Fk 
+= 
+Payların özsermaye hali öncesi son kapanış fiyatı. 
+n1 
+= 
+Bedelsiz pay alma oranı. 
+n2 
+= 
+Rüçhan hakkı kullanma oranı. 
+T 
+= 
+Brüt temettü. 
+R 
+= 
+1 TL nominal değerli bir payın rüçhan hakkı kullanma fiyatı. 
+4.6. Veri Hassasiyetleri 
+Ft 
+: Tam sayıdan sonra 3 hane 
+Fr 
+: Tam sayıdan sonra 3 hane 
+Fk 
+: Tam sayıdan sonra 3 hane 
+n1 
+: Tam sayıdan sonra 7 hane 
+n2 
+: Tam sayıdan sonra 7 hane 
+T 
+: Tam sayıdan sonra 7 hane 
+R 
+: Tam sayıdan sonra 2 hane 
+4.7. Döviz Kuru 
+TCMB tarafından ilan edilen Döviz Alış kurlarını ifade eder. 
+4.8. Türk Lirasından Farklı Bir Para Birimi Cinsinden Gerçekleştirilen İşlemler 
+İşlem gören şirketlerin sermaye artırımı/azaltımı ve/veya temettü ödemelerinin Türk 
+Lirasından farklı bir para birimi cinsinden gerçekleştirilmesi halinde, teorik fiyat 
+hesaplamasında, ilgili işlemin başlangıç tarihinden bir önceki iş gününe ait döviz kuru 
+kullanılarak Türk Lirasına çevrilen tutarlar kullanılır. 
+5.
+İşlemlerin Başlama Tarihlerine İlişkin Uygulama Esasları
+a) Sermaye artırımı, temettü ödemesi, devralma/devrolma suretiyle birleşme, sermaye
+azaltımı, kısmi bölünme ve benzeri özsermaye hallerine başlama tarihleri, SPK’nın
+“Özel Durumlar Tebliği”nde belirtilen süre içinde şirketler tarafından KAP’ta
+yayımlanır.
+b) KAP’ta iş günlerinde saat 16:30’dan sonra (yarım günlerde saat 12:00’den sonra)
+yayımlanan bildirimler ile tatil günlerinde yayımlanan bildirimler, takip eden iş günü
+yayımlanmış sayılır.
+c) KAP’ta yayımlanmış bildirimler ve konuya ilişkin diğer Borsa mevzuatı dikkate
+alınarak, bir sonraki iş günü sermaye artırımı, temettü ödemesi, devralma/devrolma
+suretiyle birleşme, sermaye azaltımı, kısmi bölünme ve benzeri özsermaye hallerine

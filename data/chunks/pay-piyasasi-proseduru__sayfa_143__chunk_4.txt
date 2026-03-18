@@ -1,0 +1,8 @@
+yapıcı işlemleri için paylarda geçerli olan Borsa payı indirimleri uygulanır. 
+ 
+İşlem Sırasının Kapatılma Zamanı 
+Sertifikaların işlemleri, sertifikada vade bulunması durumunda vade bitiş tarihinden takas süresi 
+kadar (2 gün) önce durdurulur. 
+ 
+Sahipliğe Dayalı Kira Sertifikası (SDKS) Sahiplerine Yapılacak Dönemsel Ödemeler 
+SDKS sahiplerine yapılacak dönemsel ödemelerin, ilan edilmiş olan tarihlerde hesabında SDKS

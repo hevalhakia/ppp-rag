@@ -1,0 +1,47 @@
+BORSA İSTANBUL A.Ş. 
+ÖZSERMAYE HALLERİNDE PAYLARIN TEORİK/REFERANS FİYATLARININ 
+BELİRLENMESİ PROSEDÜRÜ 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel sürümü Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+6 / 8 
+b) Rüçhan hakları tamamen kısıtlanarak yapılan bedelli artırım ile birlikte bedelsiz
+artırım ve/veya brüt temettü ödemesi de yapılıyorsa, payların Birincil Piyasa’da
+halka arzına başlandığı veya TSİ’ne konu edildiği gün teorik fiyat, brüt temettü
+ödeme tarihine göre madde 7.1.’deki formülde n2=0 varsayılarak belirlenir.
+8.
+Sermaye Azaltımlarında Teorik Fiyatın Belirlenmesi
+Payların sermaye azaltımı sonrası teorik fiyatı aşağıdaki yöntemle hesaplanır:
+(Şirketin Sermaye Azaltımı Öncesi Piyasa Değeri) = (Şirketin Sermaye Azaltımı Sonrası
+Piyasa Değeri)
+(Azaltım Öncesi Pay Sayısı X Azaltım Öncesi Fk ) = (Azaltım Sonrası Pay Sayısı X
+Azaltım Sonrası Pay Fiyatı (Ft))
+Ft = (Azaltım Öncesi Pay Sayısı  X  Azaltım Öncesi Fk )
+Şirketin Azaltım Sonrası Pay Sayısı
+9.
+Devralma/Devrolma Suretiyle Birleşme İşlemlerinde Teorik/Referans Fiyatın
+Belirlenmesi
+9.1. Payları Borsa’da işlem gören bir şirketin, bir veya birden fazla şirketi devralması
+(Devrolan şirketlerden en az birinin paylarının Borsa’da işlem görmesi) 
+durumunda; 
+Devralma sonucunda referans fiyat, birbirlerine olan iştirak payları hariç, devralan 
+şirket ile devrolan şirketin/şirketlerin (Sadece payları Borsa’da işlem görenler) 
+paylarının son kapanış fiyatlarına göre hesaplanan piyasa değerleri toplamının, 
+devralan şirketin devralma işlemi sonrasındaki sermayesi içinde Borsa’da işlem gören 
+devralan ve devrolan şirketleri temsil eden pay sayısına bölünmesi suretiyle 
+hesaplanır. 
+9.2. Payları Borsa’da işlem gören bir şirketin, payları Borsa’da işlem görmeyen 
+şirketi/şirketleri devralması durumunda; 
+Devralan şirketin paylarının son kapanış fiyatı teorik fiyat olarak alınır. 
+9.3. Payları Borsa’da işlem gören bir şirketin, payları Borsa’da işlem görmeyen bir 
+başka şirkete devrolması ve devir sonrası devralan şirket paylarının Borsa’da 
+işlem görmeye başlayacak olması durumunda; 
+Referans fiyat, devrolan şirket paylarının son kapanış fiyatının 1 TL nominal değerli 
+1 adet devrolan şirket payı karşılığında verilen 1 TL nominal değerli devralan şirketin 
+pay adedine bölünmesi suretiyle hesaplanır. 
+10. Kısmi Bölünmelerde Referans Fiyatın Belirlenmesi
+Kısmi bölünmelerde referans fiyat, değerleme raporunda kullanılan değerleme yöntemi
+dikkate alınarak Genel Müdür tarafından belirlenir.
+11. Referans Fiyat Hesaplanmaması Hali
+Genel Müdür, işlem sırasının uzun süre kapalı kalması veya hesaplamaya ilişkin yeterli
+veri bulunmaması gibi hallerde, payları BIST Pay Endeksleri kapsamında yer almayan
+şirketler için özsermaye halleri sonrasında referans fiyat hesaplanmamasına karar verebilir.

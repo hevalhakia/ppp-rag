@@ -1,0 +1,85 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 124 ) 
+YERİ 
+ALAN ADI 
+KARAKTER 
+SAYISI 
+AÇIKLAMA 
+20-22 
+İHRAÇCI 
+KURULUŞ 
+3 
+İhraçcı kuruluş. 
+23-29 
+DÖNÜŞÜM 
+ORANI 
+7 
+Dönüşüm oranı. 1 adet pay almak ya da satmak için ihtiyaç 
+duyulan varant sayısını verir (yukarıda 1 pay için 50 adet varant 
+olmalı). 
+30-32 
+REF 
+3 
+Referans alanı (kullanımı zorunlu değildir) 
+ 
+Örnek: 
+- ABCDE.E’ye ait, 
+- Alım hakkı veren, 
+- 30 Aralık 2015 tarihli, 
+- 30 TL işleme koyma fiyatlı, 
+- XCH tarafından çıkartılan, 
+- Dönüşüm oranı “50” olan, 
+- Referansı VN1 olan 
+ 
+varantın uzun kodu“ABCDE C 301215 0030.00 XCH 050.001 VN1” olur. 
+ 
+Kısa Kod-2 (Dayanağı Birden Fazla Pay Olan Varantlar İçin) 
+Dayanak varlığın birden fazla paydan, bir sepetten oluşması durumunda yine aynı yöntem 
+izlenerek kısa ve uzun olmak üzere iki tür kod kullanılır. 
+Kısa kod alfasayısal yapıdadır ve 5 karakterden oluşur. Piyasa izleme ekranında bu kod yer alır. 
+Kısa kod PPD tarafından verilir ve kodun belirlenmesinde aşağıdaki üç yöntemlerden uygun olan 
+kullanılır. İlk iki karakter “SP” harflerinden oluşur ve dayanak paylardan bir sepetten oluştuğunu 
+ifade eder. 
+ 
+Kısa Kod-2 Formatı (I) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+X 
+... 
+... 
+ 
+V 
+- 
+ 
+Yukarıda birden fazla paydan oluşturulan bir sepete ait bir varantın kısa kodu görülmektedir. 
+SEPET kelimesine ait “S” ve “P” harflerinin devamında ihraççı kuruluşu temsil eden bir harf yer 
+alır. Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir (Ç, İ, Ö, Ğ, 
+Ş, Ü harfleri kullanılmaz). 
+ 
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir. 
+ 
+Dördüncü karakter için A-O arası harfler alım hakkı veren (call) varantlar için, P-Z arası harfler 
+satım hakkı veren (put) varantlar için kullanılır. 
+ 
+Alım varantları için son iki harf. AA ile başlar ve OZ ile biter. AB, AC, AD,..., BA, BB, BC, ..., 
+OA, OB, OC ... OZ. 
+ 
+Satım varantları için son iki harf. PA ile başlar ve ZZ ile biter. PA, PB, PC, ..., ZA, ZB, ZC ... ZZ. 
+ 
+Kısa Kod-2 Formatı (II) 
+VARANT KODU 
+ 
+ÖZELLİK 

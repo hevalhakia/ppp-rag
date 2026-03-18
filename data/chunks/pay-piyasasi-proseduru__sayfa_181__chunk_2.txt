@@ -1,0 +1,9 @@
+seans durumudur. 
+Emir girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Emirler iptal edilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DRDURMA_TF2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz.

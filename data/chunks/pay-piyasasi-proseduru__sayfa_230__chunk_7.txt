@@ -1,0 +1,49 @@
+Puan–bps) 
+1 
+Sürekli İşlem Yönteminde Limit 
+Fiyatlı Normal Emir 
+0,120 
+0,750 
+0,450 
+0,300 
+2 
+KİE (Sistem tarafından iptal edilen) 
+0 
+0 
+0 
+0 
+3 
+Birincil Piyasa (Sabit veya Değişken 
+Fiyattan Talep Toplama) 
+0,150 
+0,150 
+0,150 
+0,150 
+4 
+Birincil Piyasa (Sürekli İşlem) 
+0,120 
+0,750 
+0,450 
+0,300 
+5 
+Seansın Tek Fiyatlı Bölümleri 
+0,150 
+0,150 
+0,150 
+0,150 
+6 
+Kapanış 
+Fiyatından 
+İşlemler 
+Aşaması 
+0,120 
+0,750 
+0,450 
+0,300 
+7 
+Varant ve Sertifika İşlemleri 
+Tüm Emirler 
+0 
+0 
+0 
+0

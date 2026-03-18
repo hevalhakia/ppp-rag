@@ -1,0 +1,8 @@
+yuvarlanmaz. 
+• AOF’den emirler, piyasa emri ya da KİE olarak verilebilir (piyasadan limite olarak 
+verilemezler). AOF’den emirler limit fiyatlı olarak ya da piyasa emri olarak girilebilir. 
+Limit fiyatlı girilmesi hâlinde fiyat alanına -0,02/-0,01/0,00/0,01 ve 0,02 değerleri 
+girilebilir. Piyasa emri olarak girilmesi durumunda fiyat alanı boş veya 0,00 olarak 
+girilebilir. 
+• 
+AOF’den emirler açığa satış olarak girilemez.

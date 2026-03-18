@@ -1,0 +1,5 @@
+geçerek işleme dönüşen özel işlem bildirimlerine ilişkin istatistikler, emir defterinde 
+gerçekleşen işlemlerden ayrı olarak özel işlem bildirimi başlığı altında ayrıca duyurulur. Yeni 
+yapı iki tür özel işlem bildirimi yöntemini desteklemektedir: 
+1. Tek taraflı özel işlem bildirimi: İşlemin taraflarının farklı üyeler olması durumunda 
+kullanılır. Üyelerden biri sadece kendi tarafına (alış veya satış) ait miktar, fiyat,

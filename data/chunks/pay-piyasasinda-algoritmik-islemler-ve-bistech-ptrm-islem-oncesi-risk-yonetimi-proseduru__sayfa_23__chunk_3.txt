@@ -1,0 +1,6 @@
+sn.’den sonra yapılan değişiklikler ve iptaller emir hareketi olarak sayılmaz. 
+• Kotasyon girişleri, değişiklik ve iptalleri emir hareketi hesaplamasına dahil edilmez. 
+• Emrin fiyatını iyileştiren ve/veya miktarını artıran değişiklikler, orijinal emir Sistem’de 
+10 saniyenin altında beklemiş olsa bile bu oranın hesaplamasına dahil edilmez. 
+• Bağlantının kopmasında tüm emirlerin inaktif yapılması seçeneğinin kullanıldığı 
+durumlarda inaktif edilen emirler hesaplamaya dahil edilir.

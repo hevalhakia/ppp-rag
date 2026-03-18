@@ -1,0 +1,6 @@
+kurumdur. 
+Risk Grubu (Pre-trade limits group - PTLG): İlgili kullanıcı grubunun riskini takip etmek 
+ve kontrol etmek üzere, üyenin PTRM kullanıcısı ya da Borsa PTRM kullanıcısı tarafından 
+oluşturulan temel kavramsal birimdir.  
+Kullanıcı: Riski gözlemleyen (PTRM kullanıcısı) veya riski gözlemlenen üye temsilcisidir. 
+Enstrüman: Emir girilen ve/veya işlem gerçekleştirilen sermaye piyasası araçlarıdır.

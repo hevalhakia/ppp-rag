@@ -1,0 +1,5 @@
+ve alış tarafındaki piyasa emirlerinin toplam miktarı satış tarafındaki tüm emirlerin toplam 
+miktarından fazla olduğundan; algoritma piyasa emirleri lehine çalışacak ve aynı koşulları sağlayan 
+en iyi limit fiyatlı satış emrinin (20,00) bir kademe üzerindeki 20,10 TL fiyatı açılış fiyatı olarak 
+belirlenecek ve 20 lot işlem gerçekleşecektir. Bu kuralın devrede olmadığı durumda piyasa yönüne 
+bakılarak hareket edilseydi; piyasa yönü alış taraflı olduğundan en yüksek fiyat olan 20,30 fiyat

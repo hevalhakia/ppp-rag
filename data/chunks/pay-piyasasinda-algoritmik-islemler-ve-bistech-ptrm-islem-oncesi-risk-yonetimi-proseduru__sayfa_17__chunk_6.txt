@@ -1,0 +1,5 @@
+enstrümana iletilen aynı miktarlı, aynı fiyatlı ve aynı yönlü (alış/satış) emirlerin sayısına 
+sınırlama getirilebilir. Sınırlama enstrüman tipi ve/veya enstrüman bazında tanımlanabilir. Bir 
+enstrümanda tekrar eden emir limitine ulaşılması halinde ilgili risk grubu, limitin tanımlı olduğu 
+enstrüman tipi ve/veya enstrüman bazında engellenir ve risk grubunda tanımlı kullanıcılar 
+tarafından söz konusu enstrüman tipine ve/veya enstrümana yeni emir girişine izin verilmez.

@@ -1,0 +1,7 @@
+diğer emir tipleri kullanılarak kotasyon girilemez. Ancak piyasa yapıcı üye, atandığı sermaye 
+piyasası aracında piyasa yapıcı olarak kullandığı hesaplara piyasa yapıcılık faaliyeti kapsamında 
+özel işlem bildirimi yoluyla alış ve/veya satış yapabilir. 
+• 
+Mevcut özel işlem bildirimi kuralları piyasa yapıcılı sermaye piyasası araçları için de geçerlidir. 
+• 
+Sürekli işlem yöntemindeki piyasa yapıcılı sermaye piyasası araçlarına ait birincil piyasa,

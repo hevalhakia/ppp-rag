@@ -1,0 +1,6 @@
+yapılamayan pazarlardan birine geçmesi halinde likidite sağlayıcılık sona erer. 
+ 
+Altı aylık dönemler itibarıyla yapılan değerlendirmelerde likidite sağlayıcının ilgili işlem sırasında 
+yaptığı likidite sağlama işlemlerinin, söz konusu sermaye piyasası aracının 6 aylık işlem hacminin 
+%80’inden fazla olması hâlinde likidite sağlayıcı yatırım kuruluşu PPD tarafından uyarılır. İzleyen 
+ilk 6 aylık dönemde de söz konusu kritere uyulmaması hâlinde yatırım kuruluşunun ilgili sermaye

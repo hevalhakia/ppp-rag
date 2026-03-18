@@ -1,0 +1,6 @@
+Borsada işlem görmeyen ancak satış işlemleri ÖİB tarafından yürütülen bir ortaklığın belirli miktarın 
+üzerindeki pay işlemleri "Toptan Alış Satış İşlemi" olarak gerçekleştirilebilir. Bu kapsamda; 
+a) Sermaye artırımı yoluyla ihraç edilecek payların, 
+b) Mevcut ortakların sahip oldukları payların, önceden anlaşma yapılmış veya yapılmamış alıcılara 
+tahsisli ve/veya toplu olarak satışı ve ayrıca 
+c) VII-128.1 sayılı Pay Tebliği’nde yer alan “Payları borsada işlem gören ortaklıkların sermaye

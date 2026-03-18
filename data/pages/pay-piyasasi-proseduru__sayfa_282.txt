@@ -1,0 +1,56 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 282 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:28, Sürüm 3.8 ile yapılan değişiklikler 
+… 
+• Kotasyon fiyatları, herhangi bir fiyat değişim sınırına tabi değildir (serbest marjlıdır). 
+• Kotasyonun alış ve satış fiyatları arasında olabilecek maksimum farka ilişkin 
+herhangi bir sınır uygulanmaz. 
+• Alış ve satış fiyat kotasyonları birbirine eşit olamaz. Alış kotasyonu satış 
+kotasyonundan yüksek olamaz. 
+… 
+ 
+… 
+• Kotasyon fiyatları, herhangi bir fiyat değişim sınırına tabi değildir (serbest 
+marjlıdır). 
+• Alış ve satış fiyat kotasyonları birbirine eşit olamaz. Alış kotasyonu satış 
+kotasyonundan yüksek olamaz. 
+… 
+Minimum ve Maksimum Yayılma Aralığı 
+Piyasa yapıcı üye tarafından verilen alış satış kotasyon fiyatları arasındaki farktır. 
+Minimum yayılma aralığı bir fiyat adımından oluşur. Varantlarda yayılma 
+aralığının maksimum ne olabileceğine ilişkin bir sınır yoktur. Piyasa yapıcı, 
+kotasyonunun genişliğini dayanak kıymetteki fiyat hareketlerine ve piyasa 
+koşularına göre kendisi belirler. 
+… 
+Minimum ve Maksimum Yayılma Aralığı 
+Kotasyon yayılma aralığı, piyasa yapıcı üye tarafından verilen alış satış kotasyon 
+fiyatları arasındaki farktır. Minimum yayılma aralığı 1 fiyat adımından oluşur. 
+Piyasa yapıcı üyelerin performans değerlendirmesinde dikkate alınacak 
+maksimum yayılma aralığı, tabloda gösterilmiştir.  
+ 
+Fiyat Seviyesi 
+(TL) 
+Maksimum Yayılma Aralığı Adım
+Sayısı / % Fiyat Aralığı 
+0,01 – 0,29 
+4 
+0,30 – 0,59 
+5 
+0,60 – 1,49 
+6 
+1,50 – 1,99 
+7 
+2 ve üzeri 
+%5 
+ 
+Performans Değerlendirmesi 
+Piyasa yapıcı üyeler, minimum kotasyon miktarı ve maksimum yayılma aralığı 
+kriterlerine göre varant bazında ve günlük olarak değerlendirmeye tabi 
+tutulur. Miktar ve fiyat kriterlerini sürekli işlem saatlerinin %90’ında 
+sağlayan üyeler, görevli oldukları varantın emir defterinde piyasa yapıcı olarak 

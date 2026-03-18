@@ -1,0 +1,7 @@
+o Pozisyon risk limitleri 
+o Emir/sn limiti 
+o Tekrar eden emir süresi ve limiti 
+Bu fonksiyonlara ek olarak üyenin tüm risk gruplarında bulunan tüm kullanıcılarının, bir risk 
+grubu altında bulunan tüm kullanıcıların veya herhangi bir risk grubu içerisinden seçilen bir 
+kullanıcının bekleyen emirlerinin tek seferde iptal edilmesi de mümkündür. 
+Bir üye farklı risk limitleriyle oluşturulmuş birden çok risk grubuna sahip olabilirken bir

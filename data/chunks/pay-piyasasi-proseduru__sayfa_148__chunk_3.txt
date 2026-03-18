@@ -1,0 +1,19 @@
+.MF1 
+Yatırım Fonları Katılma Payları için Resmi Müzayede 
+ 
+Girişim sermayesi yatırım fonu (GSF) katılma payları özellik kodları aşağıda belirtilmiştir: 
+ 
+ÖZELLİK KODU 
+AÇIKLAMA 
+.F2 
+Girişim Sermayesi Yatırım Fonu Katılma Payları 
+.HF2 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar  
+.BF2 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TF2 
+Yatırım Fonları Katılma Payları İçin Temerrüt 
+.MF2 
+Yatırım Fonları Katılma Payları için Resmi Müzayede 
+ 
+Maksimum Emir Değeri:

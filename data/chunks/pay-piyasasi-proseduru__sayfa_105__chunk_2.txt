@@ -1,0 +1,74 @@
+6 
+4 
+2 
+6 
+8 
+ 
+Birinci Tur Sonunda Kalan 
+5 
+3 
+1 
+5 
+7 
+İkinci Tur Sonunda Kalan 
+4 
+2 
+0 
+4 
+6 
+Üçüncü Tur Sonunda Kalan 
+3 
+1 
+0 
+3 
+5 
+Dördüncü Tur Sonunda Kalan 
+2 
+0 
+0 
+2 
+4 
+Beşinci Tur Sonunda Kalan 
+1 
+0 
+0 
+1 
+4 
+İŞLEM MİKTARI 
+5 
+4 
+2 
+5 
+4 
+ 
+Gerçekleşen İşlemler: 
+MKK Sicil No(Alıcı) 
+İşlem Fiyatı 
+İşlem Miktarı 
+C 
+5,00 
+2 
+B 
+5,00 
+4 
+A 
+5,00 
+5 
+D 
+5,00 
+5 
+E 
+5,00 
+4 
+Toplam 
+20 
+ 
+ 
+Örnek 4:  
+Satılacak miktar  
+= 23 lot 
+Gelen toplam talep  = 57 lot 
+Fiyat 
+ 
+ 
+= 5,00 TL

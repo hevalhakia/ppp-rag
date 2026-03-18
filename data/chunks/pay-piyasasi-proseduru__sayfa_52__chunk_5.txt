@@ -1,0 +1,2 @@
+referans alan hareketli fiyat değişme sınırları uygulanır. Hareketli fiyat değişme sınırları uygulama 
+esasları EK-3’te yer almaktadır.

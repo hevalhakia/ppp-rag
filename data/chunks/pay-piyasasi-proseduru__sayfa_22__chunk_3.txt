@@ -1,0 +1,6 @@
+BISTECH ile birlikte özel emir uygulamasının sona ermesi nedeniyle yeni pay alma haklarının 
+kullanımından kalan payların birincil piyasada satışında özel emre ilişkin kurallar kaldırılmıştır. 
+Ayrıca bu sıralarda özel işlem bildirimi de kullanılmayacaktır. 
+ 
+Birincil piyasa seansı başladıktan en geç 5 dakika sonra satışa aracılık eden üye, varsa uygun fiyatlı 
+emirleri gerçekleştirdikten sonra satış fiyatını bildirmek zorundadır.

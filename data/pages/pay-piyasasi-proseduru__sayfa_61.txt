@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 61 ) 
+BISTECH Veri Yayın Sistemi’nden her gün başlangıcında işlem günü tarihini ve gün içerisinde işlem 
+görecek her bir sermaye piyasası aracı için gün içerisinde değişmeyen referans (temel) verilerin yayını 
+yapılmaktadır. Referans veriler, ilgili sermaye piyasası aracına ilişkin tanımlayıcı bilgileri, sermaye 
+piyasası aracının tipini, bir önceki güne ait özet durumunu, bağlı olduğu sektör/liste/endeks var ise 
+bunlara ilişkin bilgileri içermektedir. 
+ 
+Emir toplama seanslarının emir girişi aşamasında paylara ilişkin olarak gönderilen emirlere göre 
+oluşan denge fiyatı ve denge miktarı bilgisinin veri yayını yapılır. Eşleştirme işlemlerinin 
+başlamasıyla birlikte açılış fiyatları, gerçekleşen işlemler, işlemler sonrası kalan emirlere ilişkin 
+bilgiler veri yayın kuruluşlarına gönderilir. 
+ 
+Piyasa olarak yapılan emir toplama uygulamasına paralel olarak, pay bazında yapılan emir toplama 
+aşaması süresince de söz konusu paya ilişkin olarak denge fiyatının ve miktarının veri yayını yapılır. 
+Paydaki eşleştirme işlemlerinin başlamasıyla birlikte veriler hemen yayına gönderilir. 
+ 
+Sürekli işlem seanslarında emir defteri değişikleri, gerçekleşen işlemler ve buna bağlı değişen 
+istatistiklere ilişkin bilgiler gönderilmektedir.  
+ 
+Aynı zamanda, gün boyunca tanımlanan zaman aralığına göre hesaplanan endeks değerlerinin de veri 
+yayını yapılmaktadır. 
+ 
+4) Gerçekleşen İşlemler ve İşlem Defterleri 
+BISTECH ile birlikte gün sonunda üyeler ve veri yayın kuruluşları için üretilen tüm dosyalar 
+(emir/işlem defterleri, bültenler vs.) VERDA (Veri Dağıtımı) dosya paylaşım uygulaması üzerinden 
+alınabilmektedir. 
+ 
+5) Açılış Seansında Bir Payın İşlemlerinin Geçici/Sürekli Olarak Durdurulması 
+Bir payın işlem sırası şirketle ilgili bir haberin duyurulması, şirketle ilgili bir belirsizlik hâlinin 
+oluşması vs. nedenlerle açılış seansı öncesinde ya da açılış seansının emir toplama aşaması sırasında 
+durdurulabilir. 
+ 
+Bu durumdaki bir pay, yeterli zaman bulunduğu takdirde, tekrar işleme açılarak diğer paylar ile 
+birlikte işlem görmek üzere seansların başlangıcındaki açılış seanslarına dâhil edilebilir. 
+ 
+Sürekli işlem yöntemindeki bir pay, seansın başında açılış seansına alınmadığı takdirde, seansın 
+sürekli işlem bölümünde tekil olarak açılış seansına konu olabilir. Bu tür pay bazında yapılan açılış 
+seansı uygulamalarında açılış seansı kuralları aynen geçerlidir. 
+ 
+Tek fiyat yöntemindeki bir pay, geçici olarak işleme kapalı olduğu için birinci tek fiyat sürecine 
+(açılış seansına) alınmadığı takdirde aynı gün içerisinde tekrar işleme açılırsa, açılışı itibarıyla ilgili 
+saatte devrede olan tek fiyat sürecine girer ve işlemlere devam edilir. 
+ 
+Açılış seansında durdurulmuş bir işlem sırasının kapanış seansı sürecinde yeniden işleme açılması 
+durumunda, işlem sırasında kapanış seansı süreci emir ve işlem esasları geçerli olacaktır (Mevzuata 
+uygun olarak açığa satış emri girilebilecek, oluşan fiyat kapanış seansı fiyatı olarak tescil edilecektir). 
+ 
+Sürekli işlem ve tek fiyat yönteminde bir pay geçici olarak işleme kapatıldığında bu paydaki emirler 
+değiştirilebilir (miktarı artırılamaz ancak azaltılabilir ve emrin önceliği korunur, fiyatı 
+kötüleştirilebilir) ve iptal edilebilir. Bu uygulamaya paralel olarak, açılış seansının (gün başında veya 

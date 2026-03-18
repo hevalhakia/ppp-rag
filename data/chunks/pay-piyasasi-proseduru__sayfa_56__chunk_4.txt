@@ -1,0 +1,8 @@
+1) Tek Fiyat İşlem Yönteminde Süreçler 
+Temel olarak iki bölümden oluşur: Emir Toplama ve Fiyat Belirleme. 
+ 
+Emir Toplama Aşaması 
+Emir girişi, emir toplama aşaması olarak tanımlanan dönemde gerçekleştirilir. 
+ 
+Tek fiyat veya sürekli işlem bölümü ayrımı olmaksızın seansın bütün emir toplama aşamalarında 
+üyeler/temsilciler, kendi girdiği emirlere ilişkin bilgileri emir defteri ekranından; denge seviyesine

@@ -1,0 +1,24 @@
+T 
+= 
+Brüt temettü. 
+R 
+= 
+1 TL nominal değerli bir payın rüçhan hakkı kullanma fiyatı. 
+4.6. Veri Hassasiyetleri 
+Ft 
+: Tam sayıdan sonra 3 hane 
+Fr 
+: Tam sayıdan sonra 3 hane 
+Fk 
+: Tam sayıdan sonra 3 hane 
+n1 
+: Tam sayıdan sonra 7 hane 
+n2 
+: Tam sayıdan sonra 7 hane 
+T 
+: Tam sayıdan sonra 7 hane 
+R 
+: Tam sayıdan sonra 2 hane 
+4.7. Döviz Kuru 
+TCMB tarafından ilan edilen Döviz Alış kurlarını ifade eder. 
+4.8. Türk Lirasından Farklı Bir Para Birimi Cinsinden Gerçekleştirilen İşlemler

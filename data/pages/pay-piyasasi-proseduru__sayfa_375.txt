@@ -1,0 +1,73 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 375 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+değerinin tespiti işlem fiyatı veya referans fiyattan yüksek olanı kullanılarak 
+yapılacaktır. Toplam işlem değeri; aynı aracı kurum ve müşteri hesap 
+numarasından aynı işlem sırasında tek emir ve/veya tek seferde gerçekleşmiş 
+işlemlerin 
+toplam 
+değeri 
+bulunarak 
+hesaplanır. 
+Bu 
+kriterin 
+değerlendirilmesinde 
+iptali 
+talep 
+edilen 
+işlem 
+veya 
+işlemlerin 
+diğer 
+değerlendirme koşullarını sağlaması şartı aranacaktır. 
+  
+Hatalı İşlem İptal Talebi Başvuru Şekli ve Talebin Asgari Unsurları: Hatalı 
+işleme / işlemlere ilişkin iptal talebi, işlemlerin taraflarından biri veya her iki taraf 
+aracılığıyla baş temsilci yetkili İşlem Terminalleri (TW, Omnet API) ve/veya yazılı, 
+elektronik iletişim kanalları vb. araçlar yoluyla PPD’ye gönderilir. İşlem iptal 
+taleplerinin işlem terminalleri üzerinden iletilmesi esastır. İptal talebi, iptali talep 
+edilen işlemlere ait işlem zamanı, işlem sırası, sözleşme numarası, işlem fiyatı, işlem 
+miktarı, işlemi gerçekleştiren yanlış emrin numarası, emri giren kullanıcı bilgisi ve 
+müşteri hesap numarası unsurlarını içerecek şekilde pay@borsaistanbul.com adresine 
+gönderilir. 
+ 
+en az 50.000 TL olması gerekmektedir. Toplam zarar tutarı; aynı yatırım 
+kuruluşu ve müşteri hesap numarasından aynı işlem sırasında 
+gerçekleşmiş iptale konu olabilecek işlemlerin toplam değeri bulunarak 
+hesaplanır. 
+ 
+vi. 
+Hatalı İşlem İptal Talebi Başvuru Şekli ve Talebin Asgari Unsurları: 
+Hatalı işleme / işlemlere ilişkin iptal talebi, işlemlerin tarafı olan üyelerden 
+biri veya her ikisi aracılığıyla baş temsilci yetkili İşlem Terminalleri (TW, 
+Omnet API) ve/veya yazılı, elektronik iletişim kanalları vb. araçlar yoluyla 
+PPD’ye gönderilir. İşlem iptal taleplerinin işlem terminalleri üzerinden 
+iletilmesi esastır. İptal talebi, iptali talep edilen işlemlere ait işlem zamanı, 
+işlem sırası, sözleşme numarası, işlem fiyatı, işlem miktarı, işlemi 
+gerçekleştiren yanlış emrin numarası, emri giren kullanıcı bilgisi ve müşteri 
+hesap numarası unsurlarını içerecek şekilde pay@borsaistanbul.com adresine 
+gönderilir. 
+ 
+b) Hatalı işlem/işlemlerin iptale konu olabilmesi için piyasa eğiliminin hatalı 
+işlem iptali talebinde bulunulan fiyat/fiyatlar yönünde olup olmaması ayrıca 
+dikkate alınabilir. 
+ 
+c) Hatalı işlem iptaline ilişkin olarak yukarıda belirtilen şartlar sağlanmış olsa 
+dahi Borsanın işlem iptali talebinin tamamını ya da bir kısmını yerine 
+getirme/getirmeme 
+hakkı 
+saklıdır. 
+Yukarıda 
+belirtilen 
+şartların 
+sağlanmadığı durumlarda BİAŞ Yönetmeliğinin 33 üncü maddesi 
+uygulanır. 
+ 
+ 
+ 

@@ -1,0 +1,42 @@
+10:00:10 
+4 
+P_SUREKLI_ISLEM_HFL 
+10:02:00 
+5 
+P_ARA 
+18:00:00 
+6 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+7 
+P_GUNSONU_ISTATISTIK 
+18:13:00 
+8 
+P_MARJ_YAYIN 
+18:15:00 
+9 
+P_GUNSONU 
+18:19:00 
+ 
+ 
+PAY (5 Kez Tek Fiyat) 
+P_TEK_FY_APY 
+(Açılış seansında emir iptali, miktar azaltması ve fiyat kötüleştirmesi 
+yapılamayan işlem sıraları için) 
+SAAT  
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_ACILIS_EMIR_TPL 
+09:40:00 
+4 
+P_ACS_EMR_TP_EIY 
+09:50:00 
+5 
+P_ESLESTIRMETEKFIYAT 
+09:55:00 
+6

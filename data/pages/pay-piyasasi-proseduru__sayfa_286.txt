@@ -1,0 +1,112 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 286 / 375 
+ 
+02.01.2023 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:29, Sürüm 3.9 ile yapılan değişiklikler 
+19- BORSA PAYI VE DİĞER ÜCRETLERE İLİŞKİN TARİFE 
+ 
+PAY PİYASASI İŞLEMLERİ 
+Borsa Payı 
+[İşlem hacmi 
+üzerinden Baz 
+puan-bps (**)] 
+Borsa Payı 
+[İşlem miktarı 
+üzerinden 
+Kuruş (***)] 
+A) Pay Piyasasındaki tüm pazarlarda 
+(varant, sertifika ve BYF işlemleri hariç) 
+gerçekleştirilen işlemler 
+0,25 
+ 
+B) BIST endekslerine, yabancı endekslere 
+dayalı olanlar dışındaki tüm varant ve 
+sertifikalardaki işlemler 
+0,30 
+0,010 
+C) BIST endekslerine, yabancı endekslere 
+dayalı varant ve sertifikalardaki işlemler 
+0,40 
+0,013 
+Ç) BYF İşlemleri 
+0,00 
+ 
+D) Piyasa Yapıcı İşlemleri 
+ 
+1. Paylarda 
+a) Piyasa Yapıcı İşlemleri (Kotasyon ile) 
+• Piyasa yapıcı olarak atandığı sermaye 
+piyasası aracında piyasa yapıcı performans 
+koşullarını sağladığı günler için temel 
+borsa payı (0,25) üzerinden %50 indirimli 
+oran 
+0,125 
+ 
+b) Piyasa Yapıcı İşlemleri (Kotasyon Dışı)  
+0,25 
+ 
+2. Varantlar ve Sertifikalar 
+a) Piyasa Yapıcı İşlemleri (Kotasyon ile) 
+• Endekse dayalı varant ve sertifikalar 
+dışındaki diğer varant ve sertifikalarda 
+0,15 
+0,0050 
+19- BORSA PAYI VE DİĞER ÜCRETLERE İLİŞKİN TARİFE 
+ 
+PAY PİYASASI İŞLEMLERİ 
+Borsa Payı [ 
+İşlem hacmi 
+üzerinden 
+Baz puan-bps 
+(*) ] 
+Borsa Payı 
+[İşlem 
+miktarı 
+üzerinden 
+Kuruş (**)] 
+A) 
+Pay 
+Piyasasındaki 
+tüm 
+pazarlarda 
+(varant, sertifika ve BYF işlemleri hariç) 
+gerçekleştirilen işlemler 
+0,25 
+ 
+B) BIST endekslerine, yabancı endekslere 
+dayalı olanlar dışındaki tüm varant ve 
+sertifikalardaki işlemler 
+0,30 
+0,010 
+C) BIST endekslerine, yabancı endekslere 
+dayalı varant ve sertifikalardaki işlemler 
+0,40 
+0,013 
+Ç) BYF İşlemleri 
+0,25 
+ 
+D) Piyasa Yapıcı İşlemleri 
+ 
+1. Paylarda 
+a) Piyasa Yapıcı İşlemleri (Kotasyon ile) 
+• Piyasa yapıcı olarak atandığı sermaye 
+piyasası aracında piyasa yapıcı performans 
+koşullarını sağladığı günler için temel borsa 
+payı (0,25) üzerinden %50 indirimli oran 
+0,125 
+ 
+b) Piyasa Yapıcı İşlemleri (Kotasyon Dışı)  
+0,25 
+ 
+2. Varantlar ve Sertifikalar 
+a) Piyasa Yapıcı İşlemleri (Kotasyon ile) 
+• Endekse dayalı varant ve sertifikalar 
+dışındaki diğer varant ve sertifikalarda 
+geçerli olan borsa payı (0,30) üzerinden 
+0,15 
+0,0050 

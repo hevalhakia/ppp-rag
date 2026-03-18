@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 188 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTRF_IPMO_CAG_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Tek Taraflı Çağrıda üyeler tarafından emir girişinin olmadığı 
+Borsa tarafından alış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TEKTRF_IPMO_CAG_GZ

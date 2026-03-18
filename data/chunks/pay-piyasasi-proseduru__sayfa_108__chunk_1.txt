@@ -1,0 +1,48 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 108 ) 
+MKK Sicil No 
+İşlem Fiyatı 
+İşlem Miktarı 
+A 
+4,30 
+500 
+B 
+4,30 
+500 
+C 
+4,30 
+1.000 
+D 
+4,30 
+1.000 
+E 
+4,30 
+1000 
+F 
+4,30 
+1.250 
+Toplam 
+5.250 
+ 
+- 
+A hesabına 500 lot 
+- 
+B hesabına 500 lot, 
+- 
+C hesabına 1.000 lot, 
+- 
+D hesabına 1.000 lot, 
+- 
+E hesabına 1.050 lot, 
+- 
+F hesabına 1.250 lot, 
+ 
+dağıtılır. 
+ 
+ 
+Örnek 2:  Satılacak miktar   
+= 6.000 lot 
+Fiyat aralığı  
+= 4,00 – 4,80 TL

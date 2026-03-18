@@ -1,0 +1,16 @@
+üzere kontrol edilir. 
+(…) 
+ 
+Risk hesaplama yönteminin “hacim” (value) 
+olarak belirlenmesi hâlinde fiyatsız olan bu 
+emirler için hacim hesaplamasında aşağıdaki 
+fiyatlar dikkate alınır: 
+(…) 
+6.2.3.1. Risk Limitleri 
+(…) 
+Risk limitinin sıfır olarak tanımlanması ilgili 
+limitin sonsuz olduğu anlamına gelir, sistem 
+sıfır olarak tanımlanan risk limiti için 
+herhangi bir kontrol yapmaz. Sıfır limitli bir 
+enstrüman tipi ve/veya sınıfı  limitinin gün 
+içerisinde sıfırdan farklı bir değere

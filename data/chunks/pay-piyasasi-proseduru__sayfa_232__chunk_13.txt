@@ -1,0 +1,9 @@
+tahakkuk ettirilen (örneğin ilk olarak Nisan ayı için hesaplanacak olan) borsa payından mahsup edilir. 
+• Yeni iade modeli 03/04/2023 tarihli işlemlerden  itibaren geçerlidir. 
+ 
+ 
+ 
+75 İndirgenmiş Borsa Payı Tutarı: Üyenin ilgili ay için hesaplanan Borsa payı tutarından piyasanın o aydaki toplam Borsa payı artış 
+oranı arındırılarak hesaplanır. 
+ 
+Örnek: Ekim ayında Pay Piyasasının tamamı için hesaplanan Borsa payı tutarı Eylül ayına göre %3 artmış olsun. ABC üyesinin

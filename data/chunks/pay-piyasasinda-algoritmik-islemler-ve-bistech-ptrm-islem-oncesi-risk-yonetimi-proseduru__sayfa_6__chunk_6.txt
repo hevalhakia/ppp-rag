@@ -1,0 +1,5 @@
+Sistem: BISTECH İşlem Platformu üzerindeki Pay Piyasası Alım Satım Sistemi’dir. 
+Yüksek Frekanslı İşlem Kullanıcıları - YFİ Kullanıcıları (High Frequency Traders): 
+Algoritmik emir üretim/iletim sistemlerini kullanarak yüksek hızda ve çok sayıda emir iletme 
+ve işlem gerçekleştirme potansiyeline sahip olan kullanıcılardır. Bir kullanıcının YFİ kullanıcısı 
+sayılabilmesi için bu kullanıcı adına emir üretecek sunucuların üye tarafından Borsanın eş

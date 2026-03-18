@@ -1,0 +1,4 @@
+Tek fiyat yönteminde girilen piyasa emirlerinin limit fiyatlı emirlere göre fiyat öncelikleri 
+bulunmakla beraber piyasa emirleri kendi aralarında zaman önceliğine göre değerlendirilirler. Piyasa 
+emirleri, belirlenen denge fiyatı üzerinden eşleştikten sonra varsa pasifte kalan piyasa emirleri limit 
+fiyatlı emirler ile yine denge fiyatı üzerinden eşleşirler. Piyasa emirleri eşleştikten sonra pasifte kalan

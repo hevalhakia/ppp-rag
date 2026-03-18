@@ -1,0 +1,7 @@
+üyenin kontrolündedir. Kotasyon belirlenmesi ve girişi sadece piyasa yapıcı üye 
+yetkililerince yapılabilir... 
+5.7.3 OUCH 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı 
+işlemlerin gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni 
+bir emir iletim protokolüdür. Bu emir iletim protokolünde sadece limit emirler 
+kullanılabilir. Her üyenin iki gruba (Partition) bağlı tüm işlem sıralarına emir iletimi

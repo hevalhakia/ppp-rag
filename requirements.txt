@@ -1,0 +1,7 @@
+sentence-transformers
+numpy
+faiss-cpu
+openai
+groq
+langchain
+pymupdf

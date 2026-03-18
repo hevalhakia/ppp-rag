@@ -1,0 +1,7 @@
+arzların gerçekleştirildiği birincil piyasada (.HE sıralarında) kullanılacaktır. 
+ 
+ 
+Tarihli 
+Fiyat adımı ve fiyat değişme sınırları çerçevesinde geçerli olacakları son tarih belirtilerek Sisteme 
+girilen, işlem görene veya iptal edilene kadar Sistemde geçerliliğini koruyan emirlerdir. Tarihli girilen 
+emirlerin geçerli olabileceği azami süre Yönetim Kurulu tarafından belirlenir. Tarihli girilen emirler

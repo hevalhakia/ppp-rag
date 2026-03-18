@@ -1,0 +1,7 @@
+defterine iletmeden işleme dönüştürmek amacıyla Borsaya bildirebileceklerdir. Borsa Sisteminde 
+gerekli kontrollerden geçerek işleme dönüştürülen bu bildirimler özel işlem bildirimi olarak ayrıca 
+duyurulur. Ancak Borsanın belirleyeceği limitler dâhilinde özel işlem bildirimi yapılabilecektir. 
+ 
+Özel işlem bildirimi fiyat limitleri 2 kademeli olarak belirlenmiştir. 
+ 
+a) İlk Kademe: Özel işlem bildirimi için aranan minimum tutar 10 milyon TL, maksimum tutar

@@ -1,0 +1,6 @@
+performans ortaya koyduğunu gösteren veriler bildirilmek suretiyle Borsa Genel Müdürlüğü 
+tarafından uyarılabilir. Uyarıyı gerektiren durumun son 6 ay içinde ikinci kez tekrar etmesi hâlinde 
+üyenin ilgili sermaye piyasası aracındaki piyasa yapıcılık faaliyeti durumun ortaya çıktığı günün 
+sonunda Borsa Genel Müdürlüğü tarafından sona erdirilebilir. 
+ 
+Atanmış üyenin bir sermaye piyasası aracındaki piyasa yapıcılık faaliyetine yetersiz performans

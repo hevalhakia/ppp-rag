@@ -1,0 +1,6 @@
+7.4 KOTASYON EMİR NUMARASINA İLİŞKİN BİLGİ 
+Daha önceki sistemde kotasyonun alış tarafına, satış tarafına ve kotasyonun kendisine ayrı ayrı emir 
+numarası verilmekte idi. BISTECH sisteminde kotasyona ayrı bir numara verilmemektedir. 
+7.5 HATALI İŞLEM DÜZELTME BİLDİRİMLERİ 
+Borsa Yönetim Kurulunun 19/08/2015 tarihli ve 30 sayılı toplantısında alınan karar uyarınca Pay 
+Piyasasında BISTECH İşlem Platformu’na geçiş öncesinde üyeler tarafından Borsa bünyesinde (T+1)

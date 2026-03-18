@@ -1,0 +1,55 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 194 / 375 
+ 
+• İşlem Para Birimi (d): Sözleşmenin hangi para birimi üzerinden yapıldığı (TL, EUR, USD vb.) 
+belirtilmelidir. 
+• Miktar (e): Gerçekleşen sözleşmenin miktarı belirtilmelidir. 
+• Fiyat (f): Gerçekleşen sözleşmenin işlem fiyatı bildirilmelidir. 
+• Tutar (g): Gerçekleşen sözleşmenin tutarı bildirilmelidir. 
+• Müşteri Tipi (h): Müşteri (M) veya Portföy (P) olduğu belirtilmelidir. 
+ 
+Örnek: Yukarıdaki tabloda yer alan başlıkların açıklamalarda belirtildiği şekilde doldurulması 
+suretiyle yapılacak CSV formatındaki bir bildirim aşağıdaki gibi olacaktır.  
+ 
+18032010,HSVS,TRAISKUR91N3,USD,10000,1.5,15000,M 
+        a            b                 c                    d       e       f       g      h 
+ 
+Bütün alanların doldurulması gerekmektedir. Doldurulamıyor olması hâlinde gerekçesi e-posta 
+mesajında belirtilmelidir. 
+ 
+Bildirim Şekli 
+ 
+Bildirimler, PPD’ye e-posta ile yapılacaktır. 
+ 
+Bildirimde bulunması gereken kurumların BİAŞ’a resmî bildirim yapmaya yetkili kişi isimlerini 
+ve e-posta adreslerini, yurt içinde faaliyet gösteren ve Telekomünikasyon Kurumu tarafından yetki 
+verilmiş Elektronik Sertifika Hizmet Sağlayıcılardan alınmış, e-posta adresleri ile ilişkilendirilmiş 
+elektronik sertifika seri numarası ve elektronik sertifikanın “thumbprint” alanında bulunan sayısal 
+bilgilerini, bir kereye mahsus olarak PPD’ye hitaben yazılı olarak iletmeleri gerekmektedir. 
+ 
+Bu düzenleme kapsamında gönderilecek e-postaların, bildirim yapmaya yetkili olduğu PPD’ye 
+iletilmiş kişi adına olması ve e-posta içeriği imzalama/şifreleme özelliği bulunan nitelikli 
+elektronik sertifika ile imzalanması yeterli olacaktır. Bu özelliğe sahip olmayan e-postalar 
+değerlendirmeye alınmayacaktır. 
+ 
+Yetkili kullanıcının gönderim yetkisinin kaldırılması hâlinde bu hususun BİAŞ’a en kısa sürede 
+yazılı olarak iletilmesi gerekmektedir. 
+ 
+Bildirim Süresi 
+ 
+Bu düzenleme kapsamında gerçekleştirilen tezgâhüstü işlemler takip eden ay içinde bildirilir. 
+Bildirimler toplu ya da ayrı ayrı olabilir. 
+ 
+Geç ya da Hatalı Bildirimler 
+ 
+Süresi içinde bildirilmeyen işlemler, zamanında yapılmayan bildirime ait olduğuna dair bilginin 
+e-posta mesajında net olarak yer alması kaydıyla bildirim süresi sonrasında iletilebilir.Hatalı 
+bildirimlere ilişkin düzeltmeler, hangi işlemin ve alanın düzeltilmek istendiği bilgilerine e-posta 
+mesajında net olarak yer verilmek kaydıyla yapılabilir. 
+ 
+BİAŞ Yönetim Kurulu, geç ya da hatalı bildirimler için cezai müeyyide belirlemeye yetkilidir. 
+ 
+ 

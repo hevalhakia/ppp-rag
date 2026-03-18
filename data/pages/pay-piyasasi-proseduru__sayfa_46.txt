@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 46 ) 
+Küsurat portföy hesabına seans dışında yapılan virmanlarda ise belirlenmiş en son kapanış fiyatı 
+kulanılır. 
+ 
+• Hesaplama sonucunda sermaye piyasası aracının değerinin virgülden sonra 3 hane olması hâlinde 
+bu değer müşteri lehine bir üst kuruşa yuvarlanır. 
+• 1 lot ve/veya üzerindeki miktarlar bu kapsamdaki bir virmana konu olamaz. 
+• 1 lot ve üzerindeki miktarlar bölünerek küsurat hâle getirilmek suretiyle bu kapsamdaki virmana 
+konu edilemez. 
+• Bu kapsamdaki küsurat işlemlerinden dolayı müşterilerden herhangi bir komisyon/ücret talep 
+edilemez. 
+• Küsurat portföy hesabına yapılan sermaye piyasası aracı virmanları tescil edilmez ve Borsa payı 
+tahakkuk ettirilmez. 
+• Üye, küsurat portföy hesabında birikecek miktarları dilediği şekilde değerlendirebilir. 
+• Üyenin küsurat portföy hesabına sadece E özellik kodlu sermaye piyasası araçlarının virmanı 
+yapılabilir. 
+• Bu kapsamda yapılacak lottan daha küçük miktarlı küsurat sermaye piyasası aracı virmanları 
+üyenin alıcı taraf olacağı şekilde, sadece tek yönlü olarak yapılabilir. 
+• Sırası geçici ya da sürekli kapalı olan sermaye piyasası araçlarında kapalılık süresi boyunca 
+küsurat virmanı gerçekleştirilemez. 
+• Fiyatı serbest bırakılan sermaye piyasası araçlarında fiyat tescili gerçekleşmeden küsurat virmanı 
+gerçekleştirilemez. 
+ 
+Bu uygulama, yukarıda yer alan ayrıntılardan da anlaşılacağı üzere “Borsa Dışı Lot Altı İşlemleri”26F27 
+kapsamında yetkili Borsa üyelerince gerçekleştirilen işlemlerden bağımsızdır. Dolayısıyla 
+üyelerimizin müşteri hesaplarında bulunan küsurat (lottan küçük) miktarların nakte dönüştürülmesi 
+ile ilgili olarak yukarıda yer alan esaslar kapsamında tesis edilecek işlemlerin “Borsa Dışı Lot Altı 
+İşlemleri” kapsamına girecek şekilde yapılmaması gerekmektedir. 
+4.4.2 Pay Tescil İşlemleri 
+6362 sayılı Sermaye Piyasası Kanunu’ndaki “Menkul kıymet alım satım işlemlerinin tescili” 
+başlıklı Geçici Madde 9 ile yatırım kuruluşları tarafından BİAŞ’ta işlem gören, kote olan veya BİAŞ 
+kaydında bulunan sermaye piyasası araçlarıyla ilgili olarak BİAŞ dışında yapılan alım satım 
+işlemlerinin Borsanın belirlediği ve Kurulun onayladığı şartlarla Borsaya tescil ettirilmesi 
+mecburiyeti getirilmiştir.27F28 
+ 
+Söz konusu Kanun çerçevesinde; payları Borsada işlem gören ve Borsa kaydında bulunan şirketlerin 
+mevcut ortaklarının paylarının Borsa dışında halka arzlarında uygulanacak Borsaya tescil yöntemi, 
+Borsamız Yönetim Kurulunun 14/11/2000 tarih ve 771 sayılı toplantısında aşağıdaki şekilde 
+kararlaştırılmıştır. 
+ 
+• Mevcut ortakların paylarının Borsa dışında halka arzında maliyeti artırmamak, halka açılmaları 
+teşvik etmek ve sermaye artırım yoluyla ihraçlar ile bu tür halka arzlar arasında maliyet farkı 
+oluşturmamak amacıyla, bu yöntemde yapılan halka arzların tescilinden tescil ücreti 
+alınmayacaktır (tescil ücreti %0 olarak belirlenmiştir). 
+ 
+27 Borsamız Yönetim Kurulunun 19/11/2015 tarihli ve 2015/38 sayılı toplantısında alınan karar çerçevesinde bu uygulama, BISTECH 
+geçişi ile birlikte 30/11/2015 tarihinden itibaren sona erdirilmiştir. 
+28 BİAŞ kaydında bulunan sermaye piyasası araçlarının BİAŞ’a tesciline ilişkin hükümler ihtiva eden 23/05/2000 tarih ve 4568 sayılı 
+Bazı Fonların Tasfiye Edilmesine İlişkin Kanun’un 6. maddesinin 4. fıkrası, 6362 sayılı Sermaye Piyasası Kanununun 142. maddesiyle 
+yürürlükten kaldırılmıştır. 

@@ -1,0 +1,69 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 193 / 375 
+ 
+15 – TEZGÂHÜSTÜ TÜREV İŞLEMLERİNİN BİLDİRİMİ 
+ 
+BİAŞ’ta İşlem Gören veya BİAŞ Kaydında Olan Paylar ile BYF’ler Üzerinde BİAŞ 
+Dışında Yapılan ve Fiziki Teslim İle Sonuçlanan Tezgâhüstü Türev İşlemlerinin 
+Bildirimi 
+ 
+Bildirime Konu İşlemler 
+ 
+Bu düzenleme kapsamında, BİAŞ’ta işlem gören veya BİAŞ kaydında olan paylar ve BYF’ler 
+üzerinde BİAŞ dışında yapılan ve fiziki teslim ile sonuçlanan tezgâhüstü türev işlemlerinin 
+bildirimine ilişkin bilgiler yer almaktadır. 
+ 
+Bildirimle Yükümlü Olan Kurumlar 
+ 
+Borsa üyesi olsun ya da olmasın, banka ve aracı kurumlar Kanun kapsamında bildirimle yükümlü 
+tutulmuştur. 
+ 
+Bildirim Ücreti 
+ 
+Bildirilen işlemlerden Borsa tarafından alınacak ücret oranı hâlihazırda %0 olarak belirlenmiştir. 
+BİAŞ Yönetim Kurulu bu ücreti yeniden belirlemeye yetkilidir. Belirlenen ücret SPK’nın onayı 
+ile yürürlüğe girer. 
+ 
+Bildirim İçeriği 
+ 
+Bildirim, aşağıda yer alan örnekte görüldüğü şekilde, CSV formatında (alanlar arasında virgül (,) 
+kullanılarak), aşağıdaki sütun başlıkları ve tanımlamalar ile yapılacaktır (BYF’ler için de 
+paylardaki bildirim içeriği geçerlidir). 
+ 
+İşlem 
+Tarihi 
+Türev Ürün 
+Türü 
+Sermaye 
+Piyasası Aracı 
+ISIN Kodu 
+İşlem Para 
+Birimi 
+Miktar 
+Fiyat 
+Tutar 
+Müşteri 
+Tipi 
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+ 
+• İşlem Tarihi (a): Tezgâhüstü türev işlemi sonucu pay alımının-satımının gerçekleştiği tarihtir. 
+• Türev Ürün Türü (b): Aşağıdakilerden biri olmalıdır. 
+- PVS     (Pay Vadeli Sözleşmesi), 
+- POS     (Pay Opsiyon Sözleşmesi), 
+- PSS      (Pay Swap Sözleşmesi),  
+- PVRS   (Pay Varant Sözleşmesi), 
+Not: Bildirime konu türev ürün türünün yukarıda yer alanlardan farklı olması hâlinde bildirim 
+öncesinde PPD ile iletişim kurulmalıdır. 
+ 
+• Sermaye Piyasası aracı ISIN Kodu (c): Sadece BİAŞ kaydında olan sermaye piyasası 
+araçlarının bildirimi olacağından ISIN kodunun belirtilmesi gerekmektedir. 

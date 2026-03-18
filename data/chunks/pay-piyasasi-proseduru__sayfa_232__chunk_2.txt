@@ -1,0 +1,3 @@
+borsa payındaki gelişimi kriter olarak alır (Gelişim Kriteri). Her bir üyeye yapılacak toplam borsa payı iadesi ise bu iki kriterin koşulları 
+çerçevesinde elde edilebilecek borsa payı iade tutarlarından büyük olanı kadar olur. Diğer bir ifade ile her bir üye, bu kriterlerin sadece birinden 
+(tutar olarak daha büyük olanından) faydalanarak borsa payı iadesi alabilir.

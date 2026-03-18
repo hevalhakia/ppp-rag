@@ -1,0 +1,6 @@
+pay alma haklarının işlem görebileceği en üst ve en alt fiyat limitlerinin belirlenmesine esas teşkil 
+etmeyen, fiyat tescili yapılıncaya kadar yatırımcılar tarafından referans değer olarak kullanılması 
+amaçlanan fiyattır. 
+5.1.11 Fiyat Değişme Sınırları (Fiyat Marjı ve Fiyat Limitleri) 
+Baz fiyat yöntemine göre işlem gören her sermaye piyasası aracı için seans sırasında tek fiyat veya 
+sürekli işlem yöntemine göre oluşan fiyatlar bu düzenlemede tanımlanan baz fiyattan;

@@ -1,0 +1,39 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 212 / 375 
+ 
+Bu durumda emir defteri: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,50 
+10,50 
+- 
+400 
+ 
+100 
+10,50 
+ 
+ 
+ 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+4. Adım: 200 lot, 10,50 TL fiyat seviyesinden “Hepsi ya da Hiçbiri” koşullu satış emri 
+girildiğinde ilgili emir alış tarafında 10,50 TL fiyat kademesinde bekleyen toplam 200 lotluk

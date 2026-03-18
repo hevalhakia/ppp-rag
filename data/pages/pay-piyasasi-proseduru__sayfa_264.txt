@@ -1,0 +1,83 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 264 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:20, Sürüm 3.0 ile yapılan değişiklikler 
+• 
+Yerli Bireysel Yatırımcı Sayısı: MKK verilerine göre ilgili payda son bir yıl 
+içinde 500 TL ve üzeri piyasa değerine sahip olan ortalama yerli bireysel 
+yatırımcı sayısını, 
+ 
+ 
+(…) 
+• 
+Yerli Bireysel Yatırımcı Sayısı: MKK verilerine göre ilgili payda son bir yıl 
+içinde 1.000 TL ve üzeri piyasa değerine sahip olan ortalama yerli bireysel 
+yatırımcı sayısını, 
+ 
+ 
+ 
+03.12.2021 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:21, Sürüm 3.1 ile yapılan değişiklikler 
+5.3.1.11 Kotasyon Girme Yetkisi 
+Kotasyon girişleri piyasa yapıcı olarak atanmış üyelerin FixAPI terminallerinden 
+ve/veya Borsa terminallerinden yapılır. 
+ 
+FixAPI terminallerinden yapılan kotasyon girişleri, piyasa yapıcı üye tarafından 
+edinilen veya geliştirilen arayüz yazılımı ile gerçekleştirilir. Yazılım, BİAŞ’ın 
+yayımladığı kurallar doğrultusunda yapılır. 
+ 
+FixAPI terminallerinden kotasyon girişi yetkilendirmesi piyasa yapıcı üyenin 
+kontrolündedir. Kotasyon belirlenmesi ve girişi sadece piyasa yapıcı üye 
+yetkililerince yapılabilir... 
+5.3.1.11 Kotasyon Girme Yetkisi 
+Kotasyon girişleri piyasa yapıcı olarak atanmış üyelerin FixAPI ile OUCH 
+terminallerinden ve/veya Borsa terminallerinden yapılır. 
+ 
+FixAPI ve OUCH terminallerinden yapılan kotasyon girişleri, piyasa yapıcı üye 
+tarafından edinilen veya geliştirilen arayüz yazılımı ile gerçekleştirilir. Yazılım, 
+BİAŞ’ın yayımladığı kurallar doğrultusunda yapılır. 
+ 
+FixAPI ve OUCH terminallerinden kotasyon girişi yetkilendirmesi piyasa yapıcı 
+üyenin kontrolündedir. Kotasyon belirlenmesi ve girişi sadece piyasa yapıcı üye 
+yetkililerince yapılabilir... 
+5.7.3 OUCH 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı 
+işlemlerin gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni 
+bir emir iletim protokolüdür. Bu emir iletim protokolünde sadece limit emirler 
+kullanılabilir. Her üyenin iki gruba (Partition) bağlı tüm işlem sıralarına emir iletimi 
+sağlayabilmesi için en az iki OUCH oturumunun kurulması zorunludur. Ouch emir 
+iletim protokolü, 27/06/2016 tarihinde devreye alınmıştır. 
+5.7.3 OUCH 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı 
+işlemlerin gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni 
+bir emir iletim protokolüdür. Bu emir iletim protokolünde limit emirler ve kotasyon 
+emirleri kullanılabilir. Her üyenin iki gruba (Partition) bağlı tüm işlem sıralarına emir 
+iletimi sağlayabilmesi için en az iki OUCH oturumunun kurulması zorunludur. Ouch 
+emir iletim protokolü, 27/06/2016 tarihinde devreye alınmıştır. 
+3-VARANTLARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL VE 
+ESASLAR 
+... 
+Varant Piyasa Yapıcılığı Genel Kuralları 
+... 
+• 
+Varantlar seansın açılış ve kapanış bölümlerinde işlem görmez. 
+• 
+Piyasa yapıcı üyenin FixAPI kullanıcıları ve baş temsilcileri kotasyon 
+girişi/değişikliği yapabilir.  
+3-VARANTLARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL VE 
+ESASLAR 
+... 
+Varant Piyasa Yapıcılığı Genel Kuralları 
+... 
+• 
+Varantlar seansın açılış ve kapanış bölümlerinde işlem görmez. 
+• 
+Piyasa yapıcı üyenin FixAPI ile OUCH kullanıcıları ve baş temsilcileri 
+kotasyon girişi/değişikliği yapabilir.  

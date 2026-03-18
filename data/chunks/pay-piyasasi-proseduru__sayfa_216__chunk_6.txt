@@ -1,0 +1,8 @@
+koşulu ile girilebilir. 
+• 
+Bu emirler üzerinde FIX aracılığı ile değişiklik yaparken “max floor” alanı 
+gönderilmediğinde, ilk gönderilen “max floor” bilgisi otomatik olarak değişiklik isteğine 
+eklenir. Bu ekleme dolayısıyla emrin görünen kısmında artış olması hâlinde, toplam 
+miktar azalmış olsa dahi emir önceliğini kaybeder. 
+• 
+Kısmi görünme koşullu emirler temsilci iş istasyonundan (TW) piyasa emri olarak

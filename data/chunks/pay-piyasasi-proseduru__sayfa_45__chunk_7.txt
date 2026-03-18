@@ -1,0 +1,7 @@
+oluşacak tutardır. Transfer edilecek nakit işlem tutarının belirlenmesinde; 
+ 
+Küsurat portföy hesabına seans içinde gelen virmanlarda; 
+ 
+• İlgili sermaye piyasası aracının o seans içinde belirlenmiş (ya da belirlenecek) olan açılış fiyatı, 
+• İlgili sermaye piyasası aracında belirlenmiş bir açılış fiyatı yoksa belirlenmiş en son kapanış fiyatı 
+üzerinden işlem yapılır.

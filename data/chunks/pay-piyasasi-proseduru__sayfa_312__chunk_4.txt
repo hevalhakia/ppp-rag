@@ -1,0 +1,43 @@
+Özkaynak oranı %100, Özkaynak Oranı da %0 olarak uygulanacaktır.  
+(…) 
+ 
+4.2 
+İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ 
+ 
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+(…) 
+ 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt Pazar 
+YİP 
+PÖİP 
+(…) 
+ 
+ 
+ 
+ 
+ 
+Açılış Seansında Son 5 
+Dakikada Emir İptal, 
+Emir Kötüleştirme ve 
+Miktar Azaltım(14)  
+YOK 
+YOK 
+YOK 
+YOK 
+YOK 
+Açılış Seansında Piyasa 
+ve 
+Piyasadan 
+Limite 
+Emri(14)  
+VAR 
+VAR 
+YOK 
+YOK 
+YOK 
+(…)

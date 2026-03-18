@@ -1,0 +1,8 @@
+Sistemde bekleyen emirler üzerinde yapılan her değişiklikten sonra (miktar azaltma, miktar artırma, 
+fiyat iyileştirme, fiyat kötüleştirme) yeniden başlatılmaktadır. 
+ 
+Cari fiyat kademeleri dışında kalan fiyat kademelerinde emir iptali, miktar azaltımı ve fiyat 
+kötüleştirmesi gerçekleştirildiğinde ise bu değişiklikler farklı oranda ücretlendirilmektedir. 
+ 
+• 
+PP bünyesindeki varant ve sertifika pazarında, yapılan emir/kotasyon iptallerinden,

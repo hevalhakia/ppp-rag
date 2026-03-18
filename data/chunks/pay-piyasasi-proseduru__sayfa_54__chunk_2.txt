@@ -1,0 +1,6 @@
+fiyat" yöntemleri kullanılmaktadır. Söz konusu yöntemler, bu düzenlemede yer alan ve Genel Müdür 
+tarafından belirlenen esaslar çerçevesinde uygulanır. 
+5.2.1 Sürekli İşlem Yöntemi 
+Bir sermaye piyasası aracı için Sisteme iletilen emirlerin Borsa tarafından belirlenen işlem süreleri 
+boyunca sürekli bir şekilde, öncelik ve işlem kurallarına uygun olarak farklı fiyat seviyelerinden 
+eşleştirilmesi yöntemidir. Sürekli işlem yöntemi, “Çok Fiyat Yöntemi” olarak da adlandırılmaktadır.

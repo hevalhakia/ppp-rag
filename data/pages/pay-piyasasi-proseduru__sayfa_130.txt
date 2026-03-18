@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 130 ) 
+ 
+Vade sonunda (V günü piyasa kapandıktan sonra) varantı elinde tutan hak sahibi, yukarıdaki 
+dönüşüm koşullarında belirtilen şartları dönüşüm tarihinde yerine getirmeyi taahhüt eder. MKS 
+hak sahibi kayıtlarının oluşması için, son işlem gününde gerçekleşen işlemlerin takasının 
+tamamlanması gerekmektedir (V+2 gün sonu). Dolayısıyla varantın son hak sahipleri V+2'de 
+belirlenir. Hak kullanım işlemleri en erken V+3'te başlar. 
+ 
+Nakit Uzlaşı ile Varant Dönüşümü 
+Nakit uzlaşı ile varant dönüşümünde işleme koyma fiyatı ve dayanağın piyasa fiyatı karşılaştırılır 
+(Dayanak varlığın piyasa fiyatı olarak, varantın sirkülerinde aksi belirtilmedikce, varantın vade 
+sonunda dayanak varlığın / gün sonu ağırlıklı ortalama fiyatı alınır). 
+ 
+Alım (Call) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit veya fazla olması 
+durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme koyma 
+fiyatının varlığın piyasa fiyatından düşük olması durumunda ise aradaki fark müşteri hesabına 
+aktarılır (varantın kârda olması durumu). 
+ 
+Satım (Put) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit veya az olması 
+durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme koyma 
+fiyatının varlığın piyasa fiyatından yüksek olması durumunda ise aradaki fark müşteri hesabına 
+aktarılır (varantın kârda olması durumu). 
+ 
+Vade sonunda varant dönüşümü MKS’de gerçekleştirilir. Müşteri hesaplarında bulunan varant 
+bakiyeleri V+2 gün sonunda otomatik olarak silinerek, ödemeler ihraççı tarafından ödenen nakdin, 
+MKK tarafından yatırım kuruluşlarının Takasbank nezdindeki serbest cari hesaplarına aktarımı ile 
+gerçekleşir. Ödeme tarihi, varantın sirkülerinde aksi belirtilmedikce, ihraççının nakdi MKK 
+hesabına ödediği tarih olacaktır (en erken V+3 günü). 
+ 
+Dayanağı sepetten ya da bir endeksten oluşan varantların dönüşümü sadece nakit uzlaşı ile yapılır.  
+ 
+Dayanağın endeks olması durumunda hesaplamaya esas olacak endeks değeri (işleme koyma 
+seviyesi), sirkülerinde aksi belirtilmedikce, varantın vade sonunda dayanak endeksin kapanış 
+değeridir. 
+ 
+Amerikan tipi varantlarda ise; vadeye kadar olan dönemde belirlenen süreler içerisinde hak 
+kullanımı talep eden müşteri hesabında bulunan varantlar silinerek ihraççı tarafından ödenen nakit 
+ilgili yatırım kuruluşunun Takasbank nezdindeki serbest cari hesabına aktarım yapılarak 
+gerçekleşir. 
+ 
+Kaydi Teslimat ile Varant Dönüşümü 
+Kaydi teslimat ile varant dönüşümünde işleme koyma fiyatı ve dayanağın piyasa fiyatı 
+karşılaştırılır. 
+ 
+Alım Hakkı Veren (Call) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit veya 
+fazla olması durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme 
+koyma fiyatının varlığın piyasa fiyatından düşük olması durumunda ise (varantın kârda olması 
+durumu) ilgili senet ya da senetlerin yatırımcının hesabına aktarılabilmesi için işleme koyma 
+bedelinin ödenmesi gerekmektedir.  
+ 

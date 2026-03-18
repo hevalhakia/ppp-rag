@@ -1,0 +1,16 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 328 / 375 
+ 
+02.01.2024 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:40, Sürüm 3.20 ile yapılan değişiklikler 
+5.4.3 Piyasadan Limite Emirler 
+(…) 
+Maksimum 3 milyon TL sınırına tabidir. Bu tutar piyasa emirlerinde olduğu gibi 
+belirlenir. 
+5.4.3 Piyasadan Limite Emirler 
+(…)

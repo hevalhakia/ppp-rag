@@ -1,0 +1,10 @@
+Artık Değer 
+Sertifikaların nakavt olması durumunda ve sirkülerde belirtilmesi kaydıyla, ihraççı tarafından 
+hesaplanan ve yatırımcılara ödenecek tutarı ifade eder. Bu tutarın ödenmesi her ihraçta söz konusu 
+olmayabilir. 
+ 
+Dönüşüm Oranı 
+Bir adet sertifikanın kaç adet dayanak varlığa denk geldiğini gösteren oranı ifade eder. 
+ 
+3) Borsaya Başvuru 
+Yatırım kuruluşu varantları için uygulanan Borsaya başvuru esasları sertifikalar için de geçerlidir.

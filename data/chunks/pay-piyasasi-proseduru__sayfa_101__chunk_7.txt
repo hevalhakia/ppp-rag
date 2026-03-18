@@ -1,0 +1,2 @@
+(Müşteri/Portföy/Fon-M/P/F) ve Müşteri Hesabı (MKK müşteri numarası) alanlarında yer alan 
+bilgiler düzeltilebilecektir.

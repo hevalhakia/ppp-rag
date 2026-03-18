@@ -1,0 +1,3 @@
+Açığa satış yapılabilir. 
+Limit emir, piyasa emri, piyasadan limite, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir.

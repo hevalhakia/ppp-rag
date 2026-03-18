@@ -1,0 +1,66 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 232 / 375 
+ 
+Model iki farklı borsa payı iade modelinin birleşiminden oluşur. Bu modellerden ilki borsa payı iadesinde Pay Piyasasında yapılan işlem hacmi 
+büyüklüğünü temel kriter olarak alırken (Büyüklük Kriteri), diğer model ise her bir üyenin Pay Piyasası işlemlerinden dolayı Borsaya ödediği 
+borsa payındaki gelişimi kriter olarak alır (Gelişim Kriteri). Her bir üyeye yapılacak toplam borsa payı iadesi ise bu iki kriterin koşulları 
+çerçevesinde elde edilebilecek borsa payı iade tutarlarından büyük olanı kadar olur. Diğer bir ifade ile her bir üye, bu kriterlerin sadece birinden 
+(tutar olarak daha büyük olanından) faydalanarak borsa payı iadesi alabilir. 
+ 
+Büyüklük Kriteri: Aylık bazda Pay Piyasasındaki toplam işlem hacminin en az %5’ini yapan ve bu aya ilişkin işlem hacmi tutarı 20 milyar 
+TL’yi geçen üyelere [Özel İşlem Bildirimleri, Toptan Alış Satış İşlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa (BP) işlemleri hariç 
+tutulmak suretiyle] ilgili aya ilişkin olarak yapılan borsa payı tahakkukunda %5 oranında borsa payı iadesi yapılır. 
+ 
+Gelişim Kriteri: Her bir üyenin aylık gelişimi üzerine kurulan bu kriter üyelerin aylık dönemler bazında ödemiş oldukları borsa paylarını göz 
+önüne alır. Gelişim kriteri kapsamında üye bazında iade tutarı aşağıdaki şekilde hesaplanır: 
+ 
+•Üyenin Borsa payı tutarından piyasanın ilgili aydaki toplam Borsa payı artış oranı arındırılarak üyeye ait indirgenmiş Borsa payı hesaplanır. 
+ 
+•İlgili aydaki indirgenmiş Borsa payı tutarı74F75 (ilgili ayda piyasa toplam Borsa payında artış yok ise üyeye tahakkuk ettirilen Borsa payı tutarı) 
+daha önceki 11 aylık dönemin tahakkuk ettirilen en yüksek aylık Borsa payı tutarından yüksek ise (son 12 aylık dönem için en yüksek değer 
+ise) üye ilgili ay için gelişim kriteri kapsamında indirim hesaplanmasına hak kazanır. 
+ 
+•Gelişim kriteri kapsamında hesaplanan indirim tutarı, ilgili ayın indirgenmiş Borsa payı tutarı ile önceki 11 aylık dönem için tahakkuk ettirilen 
+en yüksek Borsa payı tutarının farkının %30’u kadardır. 
+ 
+Burada yapılacak borsa payı karşılaştırmasında Özel İşlem Bildirimleri, Toptan Alış Satış işlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa 
+(BP) işlemleri için ödenen borsa payı ücretleri ve İAK (emir iptali, miktar azaltımı, emir kötüleştirme) ücretleri hariç tutulur.  
+ 
+Toplam Borsa Payı İade Tutarı: Her bir üye için hesaplanacak olan toplam borsa payı iade tutarı yukarıda bahsi geçen iki farklı kriter sonucu 
+elde edilen borsa payı iade tutarlarından aylık dönemler itibarıyla büyük olanı kadar olur. 
+ 
+Sonuç olarak yukarıda belirtilen yeni iade modeli kapsamında: 
+• Büyüklük kriterine göre; aylık dönemler itibarıyla Pay Piyasasındaki toplam işlem hacminin en az %5’ini yapan ve ilgili döneme ilişkin işlem 
+hacmi tutarı 20 milyar TL’yi geçen üyeler için [İşlem hacmi; Özel İşlem Bildirimleri, Toptan Alış Satış İşlemleri (TAS), Halka Arz ve Borsa 
+Birincil Piyasa (BP) işlemleri hariç tutulmak suretiyle hesaplanır.] ilgili aya ilişkin olarak yapılan borsa payı tahakkukunda %5 oranında borsa 
+payı iadesi yapılır. 
+• İade yapılacak borsa payı matrahına Özel İşlem Bildirimlerinden, Toptan Alış Satış İşlemlerinden (TAS), Halka Arz ve Borsa Birincil Piyasa 
+(BP) işlemlerinden alınan borsa payları, emir/işlem (OTR, order to trade) oranından ve İAK’den (emir iptali, miktar azaltımı, emir 
+kötüleştirme) alınan ücretler dâhil edilir. 
+• İade tutarı, iadeye hak kazanılan ayda kapsam dışı tutulan işlemler düşüldükten sonra kalan işlemlerden alınan borsa payı tutarı üzerinden 
+hesaplanır, ilgili aya ilişkin olarak tahakkuk ettirilen borsa payından mahsup edilir. 
+• Gelişim kriterine göre; ilgili aydaki indirgenmiş Borsa payı tutarı (ilgili dönemde piyasa toplam Borsa payında artış yok ise üyeye tahakkuk 
+ettirilen Borsa payı tutarı) daha önceki 11 aylık dönemin tahakkuk ettirilen en yüksek aylık Borsa payı tutarından yüksek olan (son 12 aylık 
+dönem için en yüksek değer olan) üyeye ilgili ay için gelişim kriteri kapsamında ilgili ayın indirgenmiş Borsa payı tutarı ile önceki 11 aylık 
+dönem için tahakkuk ettirilen en yüksek Borsa payı tutarının farkının  %30’u iade edilir. 
+• Yapılacak borsa payı karşılaştırmasında; Özel İşlem Bildirimleri, Toptan Alış Satış işlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa (BP) 
+işlemleri için ödenen borsa payları, OTR ve İAK’den (emir iptali, miktar azaltımı, emir kötüleştirme) alınan ücretler hariç tutulur. 
+• Her bir üyeye yapılacak toplam borsa payı iadesini bu iki kriterin koşulları çerçevesinde elde edilebilecek borsa payı iade tutarlarından büyük 
+olanı belirler. Diğer bir ifade ile her bir üyeye, her bir ay için bu kriterlerin sadece birinden (tutar olarak daha büyük olanından) borsa payı 
+iadesi yapılır. 
+• İade tutarı, 2023 yılının Nisan ayından başlamak ve önceki 11 aylık dönem ile karşılaştırılmak suretiyle hesaplanır, ilgili aya ilişkin olarak 
+tahakkuk ettirilen (örneğin ilk olarak Nisan ayı için hesaplanacak olan) borsa payından mahsup edilir. 
+• Yeni iade modeli 03/04/2023 tarihli işlemlerden  itibaren geçerlidir. 
+ 
+ 
+ 
+75 İndirgenmiş Borsa Payı Tutarı: Üyenin ilgili ay için hesaplanan Borsa payı tutarından piyasanın o aydaki toplam Borsa payı artış 
+oranı arındırılarak hesaplanır. 
+ 
+Örnek: Ekim ayında Pay Piyasasının tamamı için hesaplanan Borsa payı tutarı Eylül ayına göre %3 artmış olsun. ABC üyesinin 
+Ekim ayı için hesaplanan normal Borsa payı tutarı ise 200 TL olsun. Bu durumda ABC üyesinin Ekim ayı için indirgenmiş Borsa 
+payı tutarı 200 / (1+0,03) olarak hesaplanır. 
+ 

@@ -1,0 +1,6 @@
+likidite sağlayıcı arasında bu doğrultuda bir anlaşma yapılması gereklidir. Diğer sermaye piyasası 
+araçları için ise ilgili sermaye piyasası aracının ihraçcı kuruluşunun yönetim kurulu tarafından karar 
+alınması ve ihraçcı ile likidite sağlayıcı arasında anlaşma yapılması gereklidir. Bu anlaşma ile taraflar 
+işlemlerin ileri bir tarihte başlamasını da kararlaştırabilirler. 
+ 
+Bir sermaye piyasası aracında birden fazla likidite sağlayıcı görevlendirilebilir. Likidite sağlayıcılık

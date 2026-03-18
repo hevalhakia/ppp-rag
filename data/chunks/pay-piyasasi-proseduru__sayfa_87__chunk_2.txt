@@ -1,0 +1,6 @@
+durumda manuel olarak Borsa tarafından girilen bir fiyat varsa ona bakılır yoksa işlem olana kadar 
+sistem tarafından piyasa emri girilmesine izin verilmez. 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem sıralarında baz fiyatın 
+oluştuğu seansın sonuna kadar piyasa emri girilemez. 
+5.4.3 Piyasadan Limite Emirler 
+Piyasadan Limite Emirler (Market To Limit Order), piyasa emirleri gibi fiyatsız olarak girilen

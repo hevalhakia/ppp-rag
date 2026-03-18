@@ -1,0 +1,18 @@
+fiyat seviyesi denge fiyatı olarak belirlenir. En çok işlemin gerçekleşebileceği 20,00 ve 20,10 fiyat 
+seviyelerinden 20,10 fiyat seviyesinde arta kalan miktar daha az olduğundan denge fiyatı 20,10 olarak 
+belirlenir ve 60 lot işlem gerçekleşir. 
+ 
+ 
+Örnek 3-A: En Fazla İşlem ve En Az Arta Kalan Miktar Şartlarını Sağlayan Birden Fazla Fiyat 
+Seviyesinin Bulunması Durumu: 
+ 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar

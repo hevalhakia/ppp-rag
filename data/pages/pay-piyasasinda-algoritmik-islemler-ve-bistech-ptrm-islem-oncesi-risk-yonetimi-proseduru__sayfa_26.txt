@@ -1,0 +1,59 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+26/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+enstrümanlar için emir giremez ve dolayısı 
+ile işlem gerçekleştiremezler. 
+atanmamış 
+olan 
+diğer 
+pazar 
+ve/veya 
+enstrümanlar için emir giremez ve dolayısı 
+ile 
+işlem 
+gerçekleştiremezler. 
+“Seçili 
+dışındakiler” seçeneğinin işaretlenmesi 
+durumunda ise risk grubunda yer alan 
+kullanıcılar üye tarafından risk limiti 
+tanımlanmış pazar ve/veya enstrümanlar 
+için sisteme emir girişi yapamazlar, diğer 
+enstrümanlarda ise emir girişi serbesttir. 
+ 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri)  
+2.1.3 Fiyat Toleransı Limiti 
+Fiyat Toleransı Limiti, kontrol fiyatından 
+belirlenen yüzde değere eşit ya da yüzde 
+değerden yüksek oranda sapan fiyatlı 
+emirlerin 
+reddedilmesi 
+için 
+üyeler 
+tarafından tanımlanabilir. Eğer emir 
+gönderilen enstrüman için fiyat tolerans 
+limiti tanımlanmışsa, risk grubuna dahil 
+kullanıcıların gönderdiği bir emir sisteme 
+kabul edilmeden ya da emir düzeltme 
+öncesinde, aşağıda yer alan fiyat limiti 
+kontrollerinden geçer:  
+• Emir Fiyatı ≤ Kontrol Fiyatı - | 
+Fiyat Toleransı Limiti * Kontrol 
+Fiyatı| ---> reddedilir  
+• Emir Fiyatı ≥Kontrol Fiyatı + | 
+Fiyat Toleransı Limiti * Kontrol 
+Fiyatı| ---> reddedilir  
+• Kontrol Fiyatı - | Fiyat Toleransı 
+Limiti * Kontrol Fiyatı|< Emir 
+Fiyatı < Kontrol Fiyatı + | Fiyat 
+Toleransı Limiti * Kontrol Fiyatı| -
+--> Kabul edilir. 

@@ -1,0 +1,6 @@
+Talep Toplama Aşamasında Ortak Olan Noktalar: 
+• Seans Saatleri: Alış emirleri birincil piyasa için belirlenen seans saatleri içerisinde girilir. 
+• Emir Türleri: Sadece iptale kadar geçerli özelliğiyle limit fiyatlı alış emirleri girilir. 
+• Müşteri/Portföy/Fon Ayrımı: Bu düzenlemenin ilgili bölümünde yer alan kurallar aynen 
+uygulanır. 
+• Emirlerin Geçerlilik Süresi: Emirler, üyeler tarafından iptal edilmediği müddetçe talep

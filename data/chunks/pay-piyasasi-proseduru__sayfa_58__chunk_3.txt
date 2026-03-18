@@ -1,0 +1,13 @@
+Gerçekleşen 
+İşlemler ve İşlem 
+Defterleri 
+• Üyeler, açılış ve tek fiyat sürecinde gerçekleştirdikleri işlemlere VERDA 
+(Veri Dağıtımı) dosya paylaşım uygulaması üzerinden ulaşabilirler. 
+Fiyat 
+Belirlenememesi 
+Durumu 
+• Açılış fiyatı / tek fiyat belirlenemediği takdirde girilmiş olan limit fiyatlı 
+emirler ve mevcut kurallar dâhilinde takip eden emir toplama sürecine 
+aktarılır. 
+• Tüm gün boyunca işlem görmeyen emirler bir sonraki güne aktarılmaz, 
+günün sonunda iptal edilir.

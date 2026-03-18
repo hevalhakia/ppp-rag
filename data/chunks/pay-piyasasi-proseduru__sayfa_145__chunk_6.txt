@@ -1,0 +1,5 @@
+İşlem Sırasının Kapatılma Zamanı 
+Sertifikaların işlemleri tali edimin bitiş tarihinden 2 gün (takas süresi kadar) önce durdurulur. İhraç 
+edilen sertifikaların tamamının asli edime konu edilmesi veya tali edim döneminde sertifikaların 
+temsil ettiği gayrimenkullerin tamamının satılması durumunda da sertifikaların işlem sırası tali edim 
+bitiş tarihini beklemeden kapatılır. Söz konusu bildirim ihraççı tarafından Borsaya yapılır.

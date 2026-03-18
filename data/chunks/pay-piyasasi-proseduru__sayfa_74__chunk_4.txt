@@ -1,0 +1,8 @@
+faaliyette bulunmayı kabul etmediğini bildirmesi hâlinde o üye söz konusu sermaye piyasası 
+aracındaki yedek piyasa yapıcıları arasından çıkarılır. Piyasa yapıcı olma çağrısı, varsa bir sonraki 
+yedek piyasa yapıcı üyeye iletilir. 
+ 
+ Piyasa Yapıcılığı İsteğe Bağlı Olan Sermaye Piyasası Araçlarında Yedek Piyasa 
+Yapıcılık 
+İsteğe bağlı piyasa yapıcılı olarak işlem gören sermaye piyasası araçları için yedek piyasa yapıcılığı 
+başvurusu da yapılabilir.

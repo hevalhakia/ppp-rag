@@ -1,0 +1,6 @@
+• BİAŞ bünyesinde elektrik veya kesintisiz güç kaynağı (UPS) sistemlerindeki arızalar nedeniyle 
+enerji kesintisi olması ve bunun sonucunda Sistemin çalışmaması veya çalışmasının tehlikeye 
+girmesi, 
+• Seansın yapılmasını engelleyecek nitelikte deprem, radyasyon tehlikesi, yangın, su baskını, vb. 
+doğal afetler, enerji kesintileri veya terör olayları gibi durumlar olması,  
+• Veri yayınının Borsadan kaynaklanan nedenlerle yapılamadığının ve yayının başlamasının makul

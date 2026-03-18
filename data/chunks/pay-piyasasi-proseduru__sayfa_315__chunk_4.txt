@@ -1,0 +1,31 @@
+EN 
+TR 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION 
+P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00 
+4 OPENING AUCTION ORDER COLLECTION 
+P_ACS_EMR_TP2_PY_EIY 
+09:40:00 
+5 UNCROSSING 
+P_ESLESTIRMETEKFIYAT 
+09:55:00 
+(…) 
+ 
+ 
+P_STD_APY_YG 
+(Açılış seansının emir toplama bölümünün son 5 dakikasında emir iptali, miktar azaltması ve fiyat 
+kötüleştirmesi yapılamayan işlem sıraları için) 
+  
+EN 
+TR 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION 
+P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00

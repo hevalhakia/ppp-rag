@@ -1,0 +1,8 @@
+Yapılmasını Engelleyebilecek Olağan Dışı Durumlar 
+Aşağıdaki durumlardan en az birinin ortaya çıkması hâlinde seanslar başlatılmaz veya başlamış ise 
+durdurulur: 
+ 
+• Sistem, şebeke (network), veri yayını (Borsadan kaynaklanan) ya da veriden/veri tabanından 
+kaynaklanan teknik sorunların ortaya çıkması, 
+• Piyasamızda faaliyette bulunan (Sistemde açık olarak tanımlanmış ve PP’de son takvim ayından 
+geriye doğru son üç ayda piyasada işlem yapmış olan) üyelerin 1/4’ünden fazlasının teknik

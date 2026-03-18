@@ -1,0 +1,16 @@
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz 
+EK-19- SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+(…) 
+EK-19- SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+(…) 
+ 
+Seansın Bölümü 
+Emir Tipleri 
+A B C D E F G H I J K L M N O P 
+P_SALTKOTASYON 
+0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1

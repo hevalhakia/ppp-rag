@@ -1,0 +1,7 @@
+ile dört gruba da bağlantı sağlayabilir. İşlem terminallerinde temsilci yardımcısı, temsilci ve baş 
+temsilci (şef broker) uygulamaları devam edecektir. 
+ 
+Üyelerin gerek Borsa’da gerekse merkez ofislerinde bulunan işlem terminalleri aynı özelliklere sahip 
+tek tip terminaller hâlindedir. Pay Piyasasında işlem yapan üyelere tahsis edilecek olan BISTECH 
+işlem terminallerini BISTECH üye temsilcisi eğitimlerine katılmış ve başarılı olmuş üye temsilcileri 
+kullanabilir.

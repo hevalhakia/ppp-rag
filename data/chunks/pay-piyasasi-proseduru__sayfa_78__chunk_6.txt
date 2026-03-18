@@ -1,0 +1,6 @@
+likidite sağlayıcı olarak faaliyette bulunmak amacıyla başvuru yapabilir. Likidite sağlayıcı olarak 
+faaliyet yapılabilecek sermaye piyasası aracı sayısı Borsa Yönetim Kurulu tarafından yatırım 
+kuruluşu bazında sınırlandırılabilir. 
+ 
+Bir yatırım kuruluşunun likidite sağlayıcılık görevi yaptığı paylara ilişkin fiili dolaşımda bulunan 
+payların piyasa değerleri toplamı likidite sağlayıcı yatırım kuruluşunun özkaynaklarının 20 katını

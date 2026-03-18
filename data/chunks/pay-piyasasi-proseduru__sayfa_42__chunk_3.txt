@@ -1,0 +1,5 @@
+kalmaması hâlinde girilen emirler için geçerli olan son emir numarası, gerçekleşen işlemler için 
+ise geçerli olan son işlem numarası zaman bilgileriyle duyurularak ODM’de işlem defteri ve 
+bültenler alınır, seans tamamlanır. Kesinti sırasında yaşanabilecek veri kaybı ve Sistemdeki 
+emirlerin/işlemlerin iptal edilmesi durumlarında yatırım kuruluşlarına ek bilgilendirme yapılır. 
+• Ayrıca, Borsamızın BISTECH uygulamaları kapsamında verdiği kritik hizmetlerin devamlılığını

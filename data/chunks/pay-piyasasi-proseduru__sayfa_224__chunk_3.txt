@@ -1,0 +1,7 @@
+Gün sonunda ISCTR.E’de oluşan AOF = 59,78 
+Kullanıcı-1, 59,88 fiyattan 100 lot ISCTR.E alır. 
+Kullanıcı-2, 59,68 fiyattan 50 lot ISCTR.E alır. 
+Kullanıcı-3, 59,88 fiyattan 100 lot ve 59,68 fiyattan 50 lot satar. 
+Not: İşlem fiyatları payın normal işlem sırasında (.E) oluşan AOF üzerine AOF 
+işlem sırasında (.AOF) geçerli olan fiyat adımlarının uygulanması ile 
+oluşmaktadır.

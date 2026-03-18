@@ -1,0 +1,1 @@
+fiyatlı 100 lotluk emirle eşleşir (Eşleşmeden kalan 100 lot iptal edilir).

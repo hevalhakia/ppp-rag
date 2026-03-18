@@ -1,0 +1,6 @@
+Tek Taraflı Çağrı / Halka Arz Birincil Piyasasının Borsa tarafından başlatılmaması durumunda seans 
+aşaması P_BP_TEK_TARAFLI_CAG olarak görülecek ve emir girişi yapılamayacaktır. 
+P_BP_TEK_TARAF_CAGSN 
+Borsa dışında yapılan çağrı yoluyla ortaklık paylarının toplanması işleminin Borsa içinde yapılmasına 
+imkân vermek ve birincil halka arz işlemlerinin yapılabilmesi için oluşturulmuş seansın üçüncü 
+aşamasıdır.

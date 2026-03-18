@@ -1,0 +1,46 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+23/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+8. Ekler 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi ile Ücretlendirilmesi 
+OTR hesaplaması kullanıcı bazında yapılır. Bir aracı kuruma ait birden fazla bu tip kullanıcı 
+olması durumunda bu kullanıcılara ait detaylar üye borsa payı raporlarında da ayrı ayrı 
+gösterilir. 
+Emir / İşlem Oranı Hesaplama Detayları: 
+Emre İlişkin Kurallar: 
+• YFİ kullanıcıları tarafından yapılan her yeni emir girişi hesaplamaya dahil edilir. 
+• Emrin girişinden veya üzerinde yapılan son değişiklikten sonra 10 saniyeden az süre 
+geçmiş olan emirler üzerinde yapılan iptal, fiyat kötüleştirme ve/veya miktar azaltma 
+işlemleri hesaplamaya dahil edilir (emir / işlem oranındaki emir sayısına katılır). 10 
+sn.’den sonra yapılan değişiklikler ve iptaller emir hareketi olarak sayılmaz. 
+• Kotasyon girişleri, değişiklik ve iptalleri emir hareketi hesaplamasına dahil edilmez. 
+• Emrin fiyatını iyileştiren ve/veya miktarını artıran değişiklikler, orijinal emir Sistem’de 
+10 saniyenin altında beklemiş olsa bile bu oranın hesaplamasına dahil edilmez. 
+• Bağlantının kopmasında tüm emirlerin inaktif yapılması seçeneğinin kullanıldığı 
+durumlarda inaktif edilen emirler hesaplamaya dahil edilir.  
+• Kalanı İptal Et (KİE) emirlerin girişi yeni bir emir olarak OTR’ye dahil edilir. İşleme 
+dönüşmeden iptal olan KİE emirleri ya da KİE emirlerinin kısmi işlem görme 
+sonrasında arda kalan ve iptal olan kısımları “iptal” anlamında hesaplamaya dahil 
+edilmez, tek fiyat seanslarında (açılış, kapanış, öğle arası ve devre kesici) yapılan KİE 
+emirleri iptali ve değişiklikleri dahil edilir. 
+• Borsa’nın ya da Sistemin iptal ettiği (süresi dolan emir, açığa satışta yukarı adım 
+kuralını yerine getirmeyen vb.) emirler bu hesaplamaya dahil edilmez. Süresi dolan 
+emirde emrin girişi sayılırken iptali sayılmaz ancak açığa satışta yukarı adım kuralını 
+yerine getirmeyen emirde giriş de iptal de sayılmaz. 
+• YFİ kullanıcısının girdiği emirleri aynı kurumdan bir başka kullanıcının değiştirmesi ya 
+da iptal etmesi halinde bu değiştirme veya iptaller, üyenin emir iptal/değişiklik 
+hesaplamasına dahil olur, OTR’ye dahil olmaz. Örneğin bir TW kullanıcısı FIXHFT 
+kullanıcısının bir emrini iptal ederse, bu iptal, üyenin emir iptal defterinde görünür ve 
+üye emir iptal ücreti öder. Ancak iptal OTR hesaplamasında bir aksiyon olarak 
+sayılmaz. Zira iptal etme aksiyonu YFİ kullanıcısı tarafından değil, TW kullanıcısı 
+tarafından alınmıştır.  
+• BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulamasından üyenin PTRM 
+kullanıcısı tarafından bir YFİ kullanıcısının emirleri toplu iptal seçeneği kullanılarak 
+iptal edilirse bunlar HFT kullanıcısının emir hareketi olarak kabul edilir ve hesaplamaya 
+dahil edilir. 
+• Kısmi görünme koşullu (Iceberg) emirlerde görünür hale gelen her emir yeni bir emir 
+girişi olarak hesaplamaya dahil edilir. 

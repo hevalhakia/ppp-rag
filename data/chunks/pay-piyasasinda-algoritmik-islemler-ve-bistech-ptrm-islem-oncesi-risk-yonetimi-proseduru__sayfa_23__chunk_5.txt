@@ -1,0 +1,6 @@
+kuralını yerine getirmeyen vb.) emirler bu hesaplamaya dahil edilmez. Süresi dolan 
+emirde emrin girişi sayılırken iptali sayılmaz ancak açığa satışta yukarı adım kuralını 
+yerine getirmeyen emirde giriş de iptal de sayılmaz. 
+• YFİ kullanıcısının girdiği emirleri aynı kurumdan bir başka kullanıcının değiştirmesi ya 
+da iptal etmesi halinde bu değiştirme veya iptaller, üyenin emir iptal/değişiklik 
+hesaplamasına dahil olur, OTR’ye dahil olmaz. Örneğin bir TW kullanıcısı FIXHFT

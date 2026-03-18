@@ -1,0 +1,38 @@
+4.1.1.2 Talep Toplama Yöntemleri 
+Maksimum Emir Değeri: Maksimum emir değeri sınırı 
+PPOD tarafından belirlenir. 
+ 
+Ek-2: 
+TALEP 
+TOPLAMA 
+YÖNTEMLERİNİN 
+İŞLEYİŞİNE İLİŞKİN ÖZET ÇİZELGE 
+ 
+KONU 
+SFY (Sabit 
+Fiyat Yöntemi) 
+DFY (Değişken 
+Fiyat Yöntemi) 
+Maksimum 
+Emir Değeri 
+(TL) 
+Yok 
+Yok 
+ 
+Ek-2: 
+TALEP 
+TOPLAMA 
+YÖNTEMLERİNİN 
+İŞLEYİŞİNE İLİŞKİN ÖZET ÇİZELGE 
+ 
+KONU 
+SFY (Sabit 
+Fiyat Yöntemi) 
+DFY (Değişken 
+Fiyat Yöntemi) 
+Maksimum 
+Emir Değeri 
+(TL) 
+PPOD 
+tarafından 
+belirlenir

@@ -1,0 +1,4 @@
+Gelişim Kriteri: Her bir üyenin aylık gelişimi üzerine kurulan bu kriter üyelerin aylık dönemler bazında ödemiş oldukları borsa paylarını göz 
+önüne alır. Gelişim kriteri kapsamında üye bazında iade tutarı aşağıdaki şekilde hesaplanır: 
+ 
+•Üyenin Borsa payı tutarından piyasanın ilgili aydaki toplam Borsa payı artış oranı arındırılarak üyeye ait indirgenmiş Borsa payı hesaplanır.

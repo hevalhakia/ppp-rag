@@ -1,0 +1,19 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 215 / 375 
+ 
+ 
+5.3 Zaman Koşullu Emirler 
+ 
+Seansın önceden belirlenen bir bölümünde aktif hâle gelen veya seansın bir bölümünde 
+geçerli olmak üzere girilen emirlerdir (BISTECH Sistemine geçişte devreye alınmamıştır, 
+devreye alınma tarihi ayrıca duyurulacaktır). 
+ 
+5.3.1 
+Kapanış Emirleri (At Close Orders) 
+ 
+• 
+Kapanış seansı öncesinde kapanış seansına katılmak üzere girilen emirlerdir. 
+•

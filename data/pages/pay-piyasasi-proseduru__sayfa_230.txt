@@ -1,0 +1,127 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 230 / 375 
+ 
+PAY PİYASASI İŞLEMLERİ 
+Borsa Payı [ İşlem hacmi 
+üzerinden Baz puan-bps (**) ] 
+Borsa Payı [İşlem miktarı 
+üzerinden Kuruş (***)] 
+Ğ) 
+BORSA 
+DIŞI 
+OPSİYON/VARANT/SERTİFİKA 
+İŞLEMLERİ SONUCUNDA GERÇEKLEŞEN PAY 
+VE BYF İŞLEMLERİNİN TESCİL ÜCRETİ 
+0,00 
+ 
+H) 
+ÇAĞRI 
+YOLUYLA 
+TOPLANAN 
+PAYLARIN 
+BORSAYA BİLDİRİMİ 
+0,00 
+ 
+(*)   Borsa Payı, Sermaye Piyasası Kurulunun 03/04/2015 tarihinde yapılan 9 sayılı toplantısında; diğer ücretler ise Kurulun 10/04/2014 tarihinde yapılan 11 sayılı toplantısında 
+onaylanmıştır. 
+(**) Baz puan (basis points) uluslararası finans piyasalarında çoğunlukla faiz hesaplamalarında oranların değişimini ifade etmek için kullanılan bir ölçü birimidir, BPS kısaltmasıyla 
+kullanılır. Baz puan, rakamın virgülden sonraki 4. hanesine (0,0001) karşılık gelir ve %1’lik dilimin %1‘ine denk gelen kısmı belirtir. Diğer bir deyişle 1/10.000 değerinde bir 
+finansal ölçü birimidir. 1 baz puan %0,01’e eşit iken 100 baz puan %1’lik dilime karşılık gelmektedir. 
+(***) İşlem bazında hacim ve miktar oranları ile hesaplanan borsa payı tutarları arasından büyük olan alınır. 
+ 
+PAY PİYASASI İŞLEMLERİ DİĞER ÜCRETLER 
+I) HATALI İŞLEM DÜZELTME BİLDİRİMİ VE DİSİPLİNE SEVK 
+Toplam İşlem Sayısı İçerisindeki Hatalı İşlem Düzeltme Oranı 
+Disipline Sevk 
+%10’a kadar (%10 hariç) 
+HAYIR 
+%10 ve üzeri 
+EVET 
+Notlar: 
+• Yukarıdaki tabloda belirtilen “Hatalı İşlem Düzeltme Oranı”; bir üyenin bir takvim ayı süresince Pay Piyasasında düzelttiği işlemlerin toplam 
+adedinin Sistemde aynı ay süresince gerçekleştirdiği tüm işlemlerin toplam adedine bölünmesi suretiyle hesaplanacaktır. 
+• Hatalı işlem düzeltmesi, (T+1) gününde gün sonuna kadar Takasbank sisteminde “Takas Terminali” kullanılarak gerçekleştirilecektir ve buna 
+ilişkin ücretlendirme Takasbank tarafından yapılacaktır. 
+• Takasbank (T+1)’de düzenlemeye aykırı olarak gerçekleştirilen hatalı işlem düzeltmelerini dönemsel olarak Borsamıza raporlayacaktır. 
+• Pay Piyasası’na ilişkin olarak Takasbank bünyesinde yapılan hatalı işlem düzeltme bildirimlerinde üyelerin Disiplin Komitesi’ne sevki için 
+belirlenen eşik oranlar yukarıdaki çizelgede belirtilen kapsamda uygulanacaktır. 
+ 
+İ) EMİR İPTALİ, FİYAT KÖTÜLEŞTİRME, MİKTAR AZALTIMI (15 Şubat 2023 tarihinden itibaren geçerli) 
+Sıra 
+Emir/Piyasa/Pazar/ Seans Tipleri 
+Emir İptali/Miktar 
+Azaltımı/Fiyat 
+Kötüleştirme 
+(Baz Puan–bps) 
+Cari Fiyat Seviyesinde Emir İptali/Miktar 
+Azaltımı/Fiyat Kötüleştirme 
+0-5 Saniye 
+(Baz Puan–bps) 
+6-10 saniye 
+(Baz Puan–bps) 
+11. saniye ve 
+sonrası (Baz 
+Puan–bps) 
+1 
+Sürekli İşlem Yönteminde Limit 
+Fiyatlı Normal Emir 
+0,120 
+0,750 
+0,450 
+0,300 
+2 
+KİE (Sistem tarafından iptal edilen) 
+0 
+0 
+0 
+0 
+3 
+Birincil Piyasa (Sabit veya Değişken 
+Fiyattan Talep Toplama) 
+0,150 
+0,150 
+0,150 
+0,150 
+4 
+Birincil Piyasa (Sürekli İşlem) 
+0,120 
+0,750 
+0,450 
+0,300 
+5 
+Seansın Tek Fiyatlı Bölümleri 
+0,150 
+0,150 
+0,150 
+0,150 
+6 
+Kapanış 
+Fiyatından 
+İşlemler 
+Aşaması 
+0,120 
+0,750 
+0,450 
+0,300 
+7 
+Varant ve Sertifika İşlemleri 
+Tüm Emirler 
+0 
+0 
+0 
+0 
+8 
+Borsa Yatırım Fonu (BYF) 
+0 
+0 
+0 
+0 
+9 
+Tüm Piyasa Yapıcı Kotasyonları 
+0 
+0 
+0 
+0 

@@ -1,0 +1,27 @@
+Üye
+Risk Grubu
+Risk 
+Parametreleri
+Enstrüman X
+Pozisyon Limitleri
+Maksimum Emir 
+Büyüklüğü
+Fiyat Tolerans Limiti
+Tekrarlanan Emir 
+Limiti
+Enstrüman Y
+Pozisyon Limitleri
+Maksimum Emir 
+Büyüklüğü
+Fiyat Tolerans Limiti
+Tekrarlanan Emir 
+Limiti
+Emir/Sn. Limiti
+Tekrarlayan
+Emir Süresi
+Bildirimler
+E-posta
+uyarıları
+Bildirimler (%)
+İkazlar (%)
+Kullanıcılar

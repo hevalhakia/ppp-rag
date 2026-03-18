@@ -1,0 +1,10 @@
+şirketi tarafından belirlenen ve KAP’ta duyurulan son fon pay birim değeri Borsa’da ilk işlem 
+gününde baz fiyat olarak alınır. Sonraki günlerde baz fiyat paylarda geçerli olan yöntem ile 
+belirlenir. 
+ 
+Fiyat Marjı:  
+Fon katılma paylarında fiyat marjı %20 olarak uygulanır. 
+ 
+Fiyat Adımı: 
+Borsa yatırım fonu (BYF) katılma belgelerinde uygulanan fiyat seviyeleri ve fiyat adımları fon 
+katılma payları için de geçerlidir.

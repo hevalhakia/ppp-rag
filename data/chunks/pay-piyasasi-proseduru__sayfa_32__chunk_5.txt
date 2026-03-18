@@ -1,0 +1,6 @@
+maddesi uyarınca fiili dolaşım oranı %5’in altında kalan ve diğer pazarlardan PÖİP’e alınan 
+paylar, varsa PÖİP’te işlem görmeye başlamadan önceki son işlem fiyatlarına göre oluşmuş baz 
+fiyat ve PÖİP fiyat marjlarına göre hesaplanacak fiyat limitleriyle işlem görmeye başlar. 
+c) Pay Piyasası için uygulanan “Özsermaye Hâllerinde Payların Teorik/Referans Fiyatlarının 
+Belirlenmesi” hakkındaki düzenleme21F22 hükümleri Platformda işlem görecek paylar için de 
+geçerlidir.

@@ -1,0 +1,20 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+34/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Pozisyon risk limitleri ve maksimum emir  
+büyüklüğü 
+kontrollerinde 
+yapılan 
+risk 
+hesaplamasında 
+aşağıdaki 
+farklı 
+risk 
+hesaplama yöntemleri kullanılabilir: 
+(…) 
+• İlgili enstrümanda/sözleşmede son 
+işlem fiyatı olması hâlinde bu fiyat

@@ -1,0 +1,40 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 183 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler iptal edilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+P_GUNSONU_ISLEMLERI 
+Alım satım işlemleri bittikten sonra uzlaşma (settlement) fiyatlarının hesaplandığı ve yayımlandığı seans 
+aşamasıdır. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GUNSONU_ISTATISTIK 
+Alım satım işlemleri bittikten sonra baz fiyatların hesaplandığı ve yayımlandığı seans aşamasıdır. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GUNSONU 
+Bir işlem gününün tamamlandığını gösteren seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+İşleme dönüşmeyen Günlük emirlerin iptal edildiği aşama. 
+Özel işlem bildirimi yapılamaz. 
+P_GUNSN_ISLM_EBDK_BP 
+EBDKS’nin çalışıp tamamlanmasının ardından BE uzantılı birincil piyasa sıralarında (alım satım işlemleri 
+bittikten sonra) uzlaşma (settlement) fiyatlarının hesaplandığı ve yayımlandığı seans aşamasıdır. 
+Bu aşamada, emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. Üyeler 
+tarafından herhangi bir işlem yapılamaz. 
+P_GUNSN_ISTK_EBDK_BP 
+EBDKS’nin çalışıp tamamlanmasının ardından BE uzantılı birincil piyasa sıralarında (alım satım işlemleri 
+bittikten sonra) gün sonu istatistiklerinin oluşturulduğu seans aşamasıdır. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_KAPANIS_EMIR_TPL 
+Kapanış seansında emirlerin toplandığı seans durumudur. 
+Fiyat limitleri günlük fiyat limitlerinden farklı olarak belirlenir. 
+Açığa satış yapılabilir. 
+Limit emir, piyasa emri, piyasadan limite, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 

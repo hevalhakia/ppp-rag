@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 196 / 375 
+ 
+2- Örnekler 
+ 
+Aşağıdaki örneklerde açılış fiyatı hesaplanırken: 
+ 
+“Alış Tarafı Toplam Miktar” ve “Satış Tarafı Toplam Miktar” sütunlarındaki rakamlar her bir fiyat 
+seviyesindeki toplam emir miktarlarının en iyi fiyattan en kötü fiyata doğru, diğer bir ifadeyle alış 
+tarafı için en yüksek fiyattan en düşük fiyata; satış tarafı için ise en düşük fiyattan en yüksek fiyata

@@ -1,0 +1,10 @@
+5.3.1.12 Kotasyon Fiyatı 
+• Piyasa yapıcı üye, kotasyon fiyatlarını, sermaye piyasası aracına ait marj içinde 
+kalacak şekilde, belirlenmiş kotasyon fiyat yayılma aralığı sınırları dâhilinde 
+serbestçe belirler. 
+ 
+(…) 
+ 
+5.6.2 Fiyat Değişme Sınırları 
+Fiyat değişme sınırları, baz fiyata sermaye piyasası aracında geçerli olan fiyat marjı 
+uygulanarak bulunur. Bu fiyat aralığı, sermaye piyasası aracının fiyat değişme

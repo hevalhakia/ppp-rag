@@ -1,0 +1,7 @@
+grubu Sistem tarafından otomatik olarak bloke edilir. 
+• Risk grubu üye veya gerekli görülmesi durumunda Borsa kullanıcısı tarafından manuel 
+olarak bloke edilebilir. 
+• Risk grubuna izlenen kullanıcı atanmış olduğu durumda, izlenen kullanıcının Sistemden 
+kopması veya çıkması hâlinde risk grubu otomatik olarak bloke edilir. 
+• Risk grubu için belirlenmiş olan emir iletim hızı limiti aşıldığı durumda Sistem ilgili 
+risk grubunu otomatik olarak bloke eder.

@@ -1,0 +1,111 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 370 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+ 
+Alış Kotasyonu Fiyatı 
+Fiyat Marjları 
+Sapma Eşikleri  
+(TL) 
+0,01 – 0,80 
+0,08 (TL) 
+0,03 (TL) 
+0,81 ve üzeri 
+%10 
+%3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(…) 
+ 
+Hareketli fiyat değişme sınırları ve sapma eşiklerine ilişkin örneklere aşağıda yer 
+verilmektedir: 
+Örnek 1: 
+Emir defterine iletilen ilk alış kotasyonunun 0,20 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı 0,08 TL olacağından ilk olarak fiyat değişme sınırları 
+0,12 TL ve 0,28 TL olarak belirlenir. Böylelikle 0,12 TL’den daha küçük ve 0,28 
+TL’den daha büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında 
+iletilen 0,18 TL, 0,19 TL, 0,20 TL, 0,21 TL ve 0,22 TL fiyatlı alış kotasyonları 
+0,20 TL fiyat seviyesi için 0,03 TL olarak belirlenmiş olan sapma eşiğine 
+ulaşmadığından fiyat değişme sınırlarını değiştirmeyecektir. 0,23 TL 
+seviyesinden alış kotasyonu iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 
+0,23 TL seviyesi üzerine uygulanacak 0,08 TL’lik fiyat marjıyla yeniden 
+hesaplanan fiyat değişme sınırları 0,15 TL ve 0,31 TL olacaktır. 
+ 
+ 
+Alış Kotasyonu Fiyatı 
+(TL) 
+Alt Fiyat Marjları Üst Fiyat Marjları Sapma Eşikleri 
+ 
+0,01 
+0,00 (TL) 
+0,03 (TL) 
+0,02 (TL) 
+ 
+0,02 
+0,01 (TL) 
+0,02 (TL) 
+0,01 (TL) 
+ 
+0,03 – 0,09 
+0,01 (TL) 
+0,03 (TL) 
+0,02 (TL) 
+ 
+0,10 – 0,29 
+0,02 (TL) 
+0,04 (TL) 
+0,02 (TL) 
+ 
+0,30 – 0,59 
+0,04 (TL) 
+0,06 (TL) 
+0,03 (TL) 
+ 
+0,60 – 0,99 
+0,06 (TL) 
+0,08 (TL) 
+0,04 (TL) 
+ 
+1 ve üzeri 
+%10 
+%10 
+%5 
+ 
+ 
+ 
+•   Sapma eşiğinin belirlenmesinde referans alınan fiyat seviyesi, 
+fiyat limitlerinin hesaplanmasında referans alınan son fiyat seviyesidir. 
+(…) 
+ 
+Hareketli fiyat değişme sınırları ve sapma eşiklerine ilişkin örneklere aşağıda yer 
+verilmektedir: 
+Örnek 1: 
+Emir defterine iletilen ilk alış kotasyonunun 0,57 TL olduğu bir varant sırasında 
+uygulanacak alt fiyat marjı 0,04 TL ve üst fiyat marjı 0,06 TL olacağından ilk 
+olarak fiyat değişme sınırları 0,53 TL ve 0,63 TL olarak belirlenir. Böylelikle 
+0,53 TL’den daha küçük ve 0,63 TL’den daha büyük fiyatlı emirler emir 
+defterine kabul edilmez. Sonrasında iletilen 0,55 TL, 0,56 TL, 0,57 TL, 0,58 TL 
+ve 0,59 TL fiyatlı alış kotasyonları 0,57 TL fiyat seviyesi için 0,03 TL olarak 
+belirlenmiş olan sapma eşiğine ulaşmadığından fiyat değişme sınırlarını 
+değiştirmeyecektir. 0,60 TL seviyesinden alış kotasyonu iletilmesi halinde sapma 
+eşiğine ulaşılmış olacak ve 0,60 TL seviyesi üzerine uygulanacak 0,06 TL’lik alt 
+ve 0,08 TL’lik üst fiyat marjlarıyla yeniden hesaplanan fiyat değişme sınırları 
+0,54 TL ve 0,68 TL olacaktır. Bu örnekte fiyat değişme sınırlarına referans teşkil 

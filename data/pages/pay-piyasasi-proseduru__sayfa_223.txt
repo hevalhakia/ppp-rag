@@ -1,0 +1,65 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 223 / 375 
+ 
+• 
+Ağırlıklı ortalama fiyattan gerçekleşen işlemlerin takas pozisyonları, işlem bazında 
+virgülden sonra iki haneye yuvarlanarak oluşturulur. 
+• AOF sıralarına iletilen emirlerde miktar, bu sıralarda minimum adet olan 100.000 lot ve 
+üzerinde, 1.000’in katları olarak girilir. Girilebilecek rakamlar 101.000, 102.000 ve 
+benzeri şekilde olabilir. Ancak 100.001 veya 100.999 gibi 1.000’in katları olmayan 
+şekilde miktar girişine izin verilmez. 
+• “.AOF” sıralarındaki fiyatlar, ilgili payın “.E” sırasındaki ağırlıklı ortalama fiyatına bağlı 
+olduğundan gün sonunda kesinleşir. Emirlere ait raporlarda fiyatlar girildiği şekilde, 
+fark/delta olarak (-0,02, -0,01, 0, 0,01 ve 0,02 şeklinde) yer alır. İşlem raporları ve 
+Bülten’de ise gerçek değerleri ile (fark/delta + “.E” sırasındaki AOF) yer alır. 
+• Gün sonunda AOF’nin tavan ya da taban fiyattan oluşması hâlinde fark/delta olarak (-
+0,02, -0,01, 0, 0,01 ve 0,02) şeklinde girilen fiyatın eklenmesi (ya da çıkartılması) 
+durumunda fiyat “.E” sırasındaki limitlerin dışında oluşabilir. Örneğin: GARAN.E 
+sırasında baz fiyatın 10,00 TL; fiyat limitlerinin ise 8,00 – 12,00 TL olduğu ve bu sırada 
+gün sonunda AOF’nin 12,00 TL olduğu durumda “.AOF” sırasında 0,02 fiyatla 
+gerçekleşmiş bir işlemin fiyatı 12,02 TL olacaktır. “.AOF” sırasındaki işlemler “.E” 
+sırasındaki fiyat istatistiklerini etkilemeyeceği için 12,02 TL GARAN.E sırasındaki 
+maksimum fiyatı etkilemeyecektir. 
+• “.AOF” işlem sırasının bağlı olduğu payın işlemlerinin durdurulması durumunda, “.AOF” 
+sırasındaki işlemler de durdurulur. 
+• 
+Durdurulma hâlinin gün sonuna kadar devam etmesi durumunda; durdurma anında 
+paylarda oluşan AOF, “.AOF” sırasında meydana gelen işlemlerin fiyatını belirlemekte 
+kullanılır. 
+ 
+7.2 AOF Emirlerin Eşleşmesine İlişkin Örnekler 
+ 
+Örnek 1: 
+ 
+BISTECH sisteminde aynı anda bir paya ait iki farklı işlem sırası bulunmaktadır. 
+➢ İlgili payın işlem sırası  : GARAN.E 
+➢ AOF işlem sırası 
+ 
+: GARAN.AOF 
+ 
+İşlem 
+Sırası 
+Emir 
+İşlem 
+GARAN.E 
+Alış 40@8,50   
+- 
+GARAN.E 
+Satış 20@8,50   
+GARAN.E 20@8,50 
+GARAN.E 
+Alış 40@8,60   
+- 
+GARAN.E 
+Satış 10@8,60   
+GARAN.E 10@8,60 
+GARAN.AOF 
+Alış  150.000@0,00  (Kullanıcı 1) 
+- 
+GARAN.AOF 
+Satış 100.000@0,00  (Kullanıcı 2) 
+GARAN.AOF 100.000@0.00 
+Gün sonunda GARAN.E’de oluşan AOF = (20 * 8,50 + 10 * 8,60)/(20 + 10) = 8,533 

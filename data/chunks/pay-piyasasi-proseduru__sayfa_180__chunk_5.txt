@@ -1,0 +1,5 @@
+seans durumudur. 
+Emir girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Emirler iptal edilebilir.

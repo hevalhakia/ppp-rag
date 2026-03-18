@@ -1,0 +1,11 @@
+arz yoluyla ihraç ediliyor ise YÜFP’de, nitelikli yatırımcılara ihraç ediliyor ise 
+NYİP’te “S” özellik kodu ile işlem görür. 
+(…) 
+4.2.4.4 Sahipliğe Dayalı Kira Sertifikaları 
+(…) 
+Pay Piyasasında işlem görmesi uygun görülen sahipliğe dayalı kira sertifikaları 
+halka arz yoluyla ihraç ediliyor ise YÜFP’de, nitelikli yatırımcılara ihraç ediliyor 
+ise GSP’de “S” özellik kodu ile işlem görür. 
+(…) 
+4.2.4.5 Gayrimenkul Sertifikaları (GMS) 
+(…)

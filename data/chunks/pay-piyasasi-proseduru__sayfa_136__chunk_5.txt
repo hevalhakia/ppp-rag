@@ -1,0 +1,9 @@
+mevcut kurallar çerçevesinde gerçekleştirilir. 
+ 
+Seansın Açılış ve Kapanış Bölümleri: Sertifikalar seansın bu bölümlerinde işlem görmez. 
+ 
+6) Emir – İşlem Kuralları 
+a) Emir Türleri: 
+• Normal Emirler: Varantlardaki mevcut kurallar çerçevesinde emir girilebilir. 
+• Özel İşlem Bildirimi: Varantlardaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+• Açığa Satış Emirleri. Sertifikalarda açığa satışa izin verilmez.

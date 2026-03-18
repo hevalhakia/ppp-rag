@@ -1,0 +1,12 @@
+4.2.4.5 Gayrimenkul Sertifikaları (GMS) 
+(…) 
+Borsada işlem görmesi uygun görülen gayrimenkul sertifikaları, Pay Piyasası 
+bünyesinde YÜFP’te, nitelikli yatırımcıya ihraç edilmesi durumunda ise NYİP’te “G” 
+özellik kodu ile işlem görür. 
+(…) 
+4.2.4.5 Gayrimenkul Sertifikaları (GMS) 
+(…) 
+Borsada işlem görmesi uygun görülen gayrimenkul sertifikaları, Pay Piyasası 
+bünyesinde YÜFP’te, nitelikli yatırımcıya ihraç edilmesi durumunda ise GSP’de 
+“G” özellik kodu ile işlem görür. 
+(…)

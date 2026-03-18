@@ -1,0 +1,11 @@
+görür. BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 tarihinde 
+uygulanmaya başlanmıştır. 
+ 
+6.1 Orta Nokta Emir Türünün Avantajları 
+ 
+• 
+Spread maliyeti avantajı: Bekleyen en iyi alış – satış fiyatlarından daha iyi fiyatla işlem 
+yapılmasına olanak sağlar. 
+• 
+Normal emir defterine kıyasla fiyat önceliği: Özellikle en iyi alış ve satış fiyatı arasındaki 
+farkın bir fiyat adımına eşit olduğu sıralarda piyasada bekleyen en iyi alış ve satış

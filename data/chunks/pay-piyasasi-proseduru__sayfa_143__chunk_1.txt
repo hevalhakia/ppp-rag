@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 143 ) 
+Örnek: XYZ şirketinin 1. tertip kira sertifikası ihracına ilişkin için işlem kodu aşağıdaki şekilde 
+belirlenir. 
+ 
+İşlem kodu: XYZ01, XYZ02 vb. olacaktır. 
+ 
+Uzun kodda ise ihraççı bilgisi, vade tarihi, dönemsel ödeme sayısı gibi açıklayıcı bilgiler yer alır. 
+ 
+Özellik Kodu 
+Sahipliğe dayalı kira sertifikaları için belirlenen özellik kodları aşağıdaki tabloda gösterilmektedir.

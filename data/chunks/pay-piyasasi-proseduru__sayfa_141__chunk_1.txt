@@ -1,0 +1,36 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 141 ) 
+VARANT/SERTİFİKA SIRA KAPATMA TALEP FORMU 
+I) 
+SIRA KAPATMA TALEBİNİN NEDENİ: 
+ 
+TEKNİK ARIZA 
+YANLIŞ FİYAT KOTASYONU 
+DİĞER NEDENLER: 
+ Tüm varantlar/sertifikalar işleme kapatılsın. 
+ 
+ Dayanak varlığı aşağıda belirtilen varantlar/sertifikalar işleme kapatılsın. 
+ 
+ Aşağıda kodları belirtilen varantlar/sertifikalar işleme kapatılsın. 
+ 
+ 
+Kısa Kod 
+Uzun Kod 
+1  
+ 
+2  
+ 
+3  
+ 
+4  
+ 
+5  
+ 
+6  
+ 
+7  
+ 
+ 
+II)

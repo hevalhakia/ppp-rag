@@ -1,0 +1,5 @@
+bir süre içerisinde mümkün olamayacağının belirlenmesi, 
+• KAP sunucularında veya genel ağ sistemlerinde oluşan bir arıza nedeniyle, şirketler ve KAP’ı 
+kullanan diğer kurumlar tarafından kamuyu aydınlatma amaçlı olarak gönderilen bildirimlerin 
+KAP’a ulaşmaması veya KAP yayın sitesinin çalışmaması ve arızanın giderilmesinin makul bir 
+süre içerisinde mümkün olamayacağının belirlenmesi hâlinde durum kamuyu aydınlatmanın ne

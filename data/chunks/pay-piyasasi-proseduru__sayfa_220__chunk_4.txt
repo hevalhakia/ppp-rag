@@ -1,0 +1,21 @@
+Orta Nokta fiyattan gerçekleşen işlemlerin fiyatı işlem ve takas terminalleri, emir ve işlem 
+raporlarında virgülden sonra 3 hane olarak yer alacak ancak takas pozisyonları işlem bazında 
+virgülden sonra iki haneye yuvarlanarak oluşturulacaktır. 
+ 
+6.3 Orta Nokta Emirlerinin Eşleşmesine İlişkin Örnekler 
+ 
+Örnek 1: 
+ 
+Başlangıçta emir defteri (miktar @ fiyat): 
+ 
+EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+10@10,00 
+10@12,00 
+ 
+ORTA NOKTA EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+ 
+200.000@MPM

@@ -1,0 +1,4 @@
+duruma getirilen emirler risk grubu hesaplamalarında limit dâhilinde hesaplanmaya devam 
+eder. 
+İşlem İptali: Gerçekleştirilen işlemlerin iptal edilmesi durumunda ilgili risk limiti 
+kullanımında herhangi bir güncelleme olmaz.

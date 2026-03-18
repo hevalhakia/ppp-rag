@@ -1,0 +1,18 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 213 / 375 
+ 
+5.2.1 
+Durdurma Emirleri (Stop Orders) 
+• 
+Belli bir fiyat şartına bağlı olarak girilirler. 
+• 
+Durdurma emrinin girildiği payda belirlenen fiyat şartından emir girilmesi veya 
+işlem gerçekleşmesi durumunda durdurma emri aktif hâle gelir. (Belirtilen şart 
+gerçekleştiğinde emir tetiklenir ) 
+• 
+Emir aktif hâle gelene kadar emir defterinde yer almaz. 
+ 
+Örnek 1: Alış Şartı

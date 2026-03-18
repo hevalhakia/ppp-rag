@@ -1,0 +1,17 @@
+yapılacaktır. 
+• 
+(T+0) ve (T+1) düzeltmeleri artık emir bazında değil, işlem bazında yapıldığından daha 
+öncesinde “hatalı emir düzeltme” olarak isimlendirilen bu süreç “hatalı işlem düzeltme” olarak 
+adlandırılmıştır. 
+• 
+Hatalı 
+işlem 
+düzeltmesi 
+Takasbank 
+tarafında 
+“Takas 
+Terminali” 
+kullanılarak 
+gerçekleştirilecektir. 
+• 
+Düzeltme yapılırken sadece Hesap (İşlem hesabı, BI AAA P, BI AAA M gibi), Müşteri kategorisi

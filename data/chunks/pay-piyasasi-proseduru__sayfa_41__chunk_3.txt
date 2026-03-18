@@ -1,0 +1,9 @@
+kapanış seansı yapılarak seans gerçekleştirilir ve gün bitirilir. 
+ 
+4.3.3.2.2 
+Seansın Sürekli İşlem Bölümleri 
+Seansın sürekli işlem bölümünün zamanında başlamaması veya başlamışsa kesintiye uğraması ve, 
+17:45’e kadar başlatılamaması durumlarında artık sürekli işlem yapılmaz. Kalan süreye ve teknik 
+imkânlara göre sadece kapanış seansı gerçekleştirilir. 
+ 
+Seans başlamış ve daha sonra yukarıda belirtilen durumlardan herhangi biri nedeniyle kesilmişse,

@@ -1,0 +1,6 @@
+pasif emirlerin iptal edilmesine, fiyatlarının kötüleştirilip, miktarlarının azaltılabilmesine, geçerlilik 
+sürelerinin kısaltılabilmesine izin verilir. Ancak yeni emir girişine, fiyatlarının iyileştirilmesine, 
+miktarlarının arttırılmasına, geçerlilik sürelerinin uzatılmasına izin verilmez. 
+ 
+Piyasa yapıcılı olarak işlem gören sermaye piyasası araçlarının işlem sırasının durdurulması 
+durumunda bu sermaye piyasası aracının işlemlerinin durdurulduğu süre boyunca Sistemde var olan

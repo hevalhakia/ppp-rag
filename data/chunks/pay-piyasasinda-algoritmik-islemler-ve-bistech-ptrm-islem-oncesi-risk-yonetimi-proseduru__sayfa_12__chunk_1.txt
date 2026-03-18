@@ -1,0 +1,18 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+12/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Tablo 4: Risk hesaplama yöntemleri 
+Yöntem 
+Pay Piyasası için karşılığı 
+Adet (Quantity) 
+Emir/işlem miktarı 
+Miktar (Volume) 
+Emir/işlem miktarı*Lot büyüklüğü1 
+Hacim (Value) 
+Emir/işlem miktarı*Emir/işlem fiyatı*Lot büyüklüğü1 
+ 
+• Adet (Quantity): Emir/İşlem Miktarı

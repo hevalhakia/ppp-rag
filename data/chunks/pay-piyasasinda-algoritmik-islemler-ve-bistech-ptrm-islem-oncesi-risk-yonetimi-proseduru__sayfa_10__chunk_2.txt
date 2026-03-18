@@ -1,0 +1,48 @@
+• Boş bırakılabilir. 
+Not: Üyeler için Takasbank tarafında acil durumlarda kullanılmak üzere hesap tipi Porföy olan 
+DA (Default Account) hesabı tanımlanabilmektedir. Bu hesap kodunun AFK alanına 
+girilmemesi gerekmektedir. 
+Tablo 3: Fon Hesap Tipi Örneği 
+Hesap 
+Tipi 
+Hesap No 
+AFK 
+Emir Girişi 
+Kabul / Ret 
+F 
+- 
+- 
+x 
+F 
+123 
+- 
+x 
+F 
+123 
+F 
+x 
+F 
+123 
+M 
+x 
+F 
+123 
+P 
+x 
+F 
+123 
+789 
+x 
+F 
+123 
+ABC 
+✓ 
+F 
+123 
+PYP 
+x 
+F 
+123 
+PYM 
+x 
+×: Emir reddedilir.       √: Emir kabul edilir.

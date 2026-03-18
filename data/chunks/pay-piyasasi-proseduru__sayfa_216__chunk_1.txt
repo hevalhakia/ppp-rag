@@ -1,0 +1,15 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 216 / 375 
+ 
+• 
+Açılış ve/veya Kapanış seanslarında girildikleri durumda, emrin toplam miktarı (görünen 
++ gizli) eşleşme fiyatı hesaplamasında dikkate alınır. 
+• 
+Emrin, parçalı hâlde işlem gördüğü durumlarda, görünen kısımda yenilenen emirler, yeni 
+bir emir gibi fiyat-zaman önceliği almasına rağmen aynı emir numarasını alırlar. 
+• 
+Seansın emir girilebilen tüm bölümlerinde girilebilirler. 
+•

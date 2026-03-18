@@ -1,0 +1,39 @@
+her birinden 0,25 TL maktu ücret alınır. 
+(…) 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi 
+ile Ücretlendirilmesi 
+İşleme İlişkin Kurallar: 
+(…) 
+• YFİ kullanıcısı emir girip 
+değişiklik yapmasına karşın 
+hiç işlem yapmazsa (oran X/0 
+olursa) oranın sağlanamadığı 
+kabul 
+edilir. 
+Bunun 
+sonucunda 
+tüm 
+emir 
+hareketleri 
+0,03 
+TL 
+ile 
+ücretlendirilir. 
+(…) 
+ 
+ 
+Hesaplama Örnekleri: 
+Günlük 
+Emir 
+Sayısı 
+50 TL ve 
+Üzeri 
+Tutarlı 
+İşlem 
+Sayısı 
+OTR 
+Ücret 
+Sınırındaki 
+Emir Sayısı 
+Fazla 
+Emir

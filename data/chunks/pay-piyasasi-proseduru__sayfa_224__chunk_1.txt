@@ -1,0 +1,22 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 224 / 375 
+ 
+Kullanıcı 1: GARAN.E 100.000@8,533 alır. 
+Kullanıcı 2: GARAN.E 100.000@8,533 satar. 
+ 
+AOF işlemi, GARAN.E işlem sırasında gerçekleşen miktar ve hacme dâhil edilmez, ayrıca 
+duyurulur. 
+ 
+Örnek 2: 
+ 
+BISTECH sisteminde aynı anda bir paya ait iki farklı işlem sırası bulunmaktadır. 
+➢ İlgili pay işlem sırası 
+: ISCTR.E – Fiyat adımı: 0,50 
+➢ AOF işlem sırası 
+ 
+: ISCTR.AOF – Fiyat adımı: 0,10 
+ 
+•

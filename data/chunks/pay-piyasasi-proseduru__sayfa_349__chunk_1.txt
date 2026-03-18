@@ -1,0 +1,26 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 349 / 375 
+ 
+ 
+ 
+ 
+12.05.2025 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:48, Sürüm 3.28 ile yapılan değişiklikler 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+TAM GÜNLER 
+(…) 
+ 
+BİRİNCİL PİYASA (.HE SIRALARI YENİ YÖNTEM HALKA ARZ) 
+P_BP_TEK_TRF 
+SAAT 
+1 
+P_BP_TEK_TARAF_CAGON 
+10:00:00 
+2

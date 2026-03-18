@@ -1,0 +1,11 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 89 ) 
+• 
+Merkezi emir defterinden ayrı bir sırada işlem görürler (Örneğin GARAN.AOF sırasında). 
+• 
+İşlem gerçekleşmesinin ardından piyasaya bilgi verilmez ancak işlem bilgileri Günlük Bültende 
+yer alır. 
+Bu emirlerin girişi ve miktarlarının değiştirilmesi sırasında minimum ve maksimum miktar kontrolü 
+yapılır. AOF (TAR) emirlerin içereceği miktarın yapılan düzenleme uyarınca minimum 100.000 lot

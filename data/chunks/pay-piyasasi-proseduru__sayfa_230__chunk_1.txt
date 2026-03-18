@@ -1,0 +1,26 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 230 / 375 
+ 
+PAY PİYASASI İŞLEMLERİ 
+Borsa Payı [ İşlem hacmi 
+üzerinden Baz puan-bps (**) ] 
+Borsa Payı [İşlem miktarı 
+üzerinden Kuruş (***)] 
+Ğ) 
+BORSA 
+DIŞI 
+OPSİYON/VARANT/SERTİFİKA 
+İŞLEMLERİ SONUCUNDA GERÇEKLEŞEN PAY 
+VE BYF İŞLEMLERİNİN TESCİL ÜCRETİ 
+0,00 
+ 
+H) 
+ÇAĞRI 
+YOLUYLA 
+TOPLANAN 
+PAYLARIN 
+BORSAYA BİLDİRİMİ 
+0,00

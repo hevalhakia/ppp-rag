@@ -1,0 +1,8 @@
+• 
+Tek fiyat işlem yöntemi ile işlem gören sıralar için ilk fiyatın oluştuğu emir toplama aşaması 
+sonrasında belirlenen eşleşme fiyatı baz fiyat olacaktır. 
+• 
+Sürekli işlem yöntemi ile işlem gören sıralar için ilk işlemin fiyatı baz fiyat olarak alınacaktır 
+(Açılış seansında fiyat oluşmuşsa bu fiyat, oluşmamışsa sürekli işlem aşamasında gerçekleşen 
+ilk işlemin fiyatı baz fiyat olarak alınacaktır). 
+•

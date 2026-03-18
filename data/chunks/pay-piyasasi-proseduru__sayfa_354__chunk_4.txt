@@ -1,0 +1,16 @@
+EBDKS’nin devreye girmesi halinde açığa satış yapılabilen işlem sıralarında 
+açığa satış işlemlerinde seans sonuna kadar yukarı adım kuralı uygulanır. 
+ 
+(…) 
+ 
+5.8.2 Açığa Satışta Fiyat Sınırı 
+ 
+(…) 
+ 
+ 
+• “.V”, “.C”, “.F”, “.R” sıraları (varantlar, yatırım kuruluşu sertifikaları, borsa yatırım 
+fonları ve yeni pay alma hakkı kuponları) 20 dakika boyunca geçici olarak durdurulur. 
+ 
+(…) 
+ 
+• Varantlar, yatırım kuruluşu sertifikaları ve borsa yatırım fonlarında (.V, .C ve .F

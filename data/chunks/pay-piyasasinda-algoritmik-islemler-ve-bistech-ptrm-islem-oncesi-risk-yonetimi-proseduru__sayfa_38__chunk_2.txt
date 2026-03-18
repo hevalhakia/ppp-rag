@@ -1,0 +1,43 @@
+150.000 
+30.000 
+900,00 
+200.000 
+7.500 
+26,66 
+112.500 
+87.500 
+2.625,00 
+ 
+100.000 
+12.500 
+8 
+62.500 
+37.500 
+9.375,00 
+150.000 
+30.000 
+5 
+150.000 
+- 
+- 
+180.000 
+30.000 
+6 
+150.000 
+30.000 
+7.500,00 
+200.000 
+22.500 
+8,89 
+112.500 
+87.500 
+21.875,00 
+ 
+ 
+Yürürlükteki Mevzuat Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan 
+Değişiklik 
+6.2. Risk Grubu Kontrolleri (Kullanıcı 
+Limitleri) 
+Uygulama vasıtası ile BISTECH işlem 
+terminalinin yanısıra FIX ve OUCH

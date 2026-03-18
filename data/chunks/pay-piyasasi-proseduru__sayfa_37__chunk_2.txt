@@ -1,0 +1,6 @@
+duyuru, satışın yapılacağı günden bir gün önce KAP’ta yapılır. Borsa Genel Müdürlüğü tarafından 
+ayrı bir resmî müzayede sırası açılmasına gerek görülmediği durumlarda, işlemler ilgili sermaye 
+piyasası aracının ikincil piyasadaki işlem sırasında gerçekleştirilir ve önceden bir duyuru yapılmaz. 
+ 
+Resmî müzayede satışı, BİAŞ (özel olarak bu işlemler için Sistemde tanımlanmış olan XRM kodu) 
+ya da hacizli sermaye piyasası araçlarını alt hesabında bulunduran üye tarafından yapılır. Satışın

@@ -1,0 +1,5 @@
+Kısmen görünen emirlerde, emir defterinde görülmesi istenen kısmın tamamı işlem gördüğünde 
+gizli bölümden belirlenen miktar kadar kısım açığa çıkar. Açığa çıkan bu kısım, açığa çıktığı anda 
+girilmiş yeni bir emir gibi fiyat ve zaman önceliğine göre emir defterinde yerini alır. Bu süreç 
+emrin tamamı karşılanıp bitinceye, geçerlilik süresi sona erinceye veya emir iptal edilinceye kadar 
+devam eder. BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 tarihinde

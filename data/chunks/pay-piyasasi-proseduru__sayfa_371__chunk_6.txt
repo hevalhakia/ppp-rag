@@ -1,0 +1,6 @@
+0,97 TL, 0,98 TL, 0,99 TL, 1 TL, 1,01 TL, 1,02 TL, 1,03 TL ve 1,04 TL fiyatlı alış 
+kotasyonları 1 TL fiyat seviyesi için %5 olarak belirlenmiş olan sapma eşiğine 
+ulaşmadığından fiyat değişme sınırlarını değiştirmeyecektir. Fakat 0,95 TL 
+seviyesinden alış kotasyonu iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 
+0,95 TL seviyesi üzerine uygulanacak 0,06 TL’lik alt ve 0,08 TL’lik üst fiyat 
+marjlarıyla yeniden hesaplanan fiyat değişme sınırları 0,89 TL ve 1,03 TL

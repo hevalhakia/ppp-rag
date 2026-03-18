@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 91 ) 
+sınırlarını oluşturur. Fiyat değişme sınırları hesaplanırken baz fiyata fiyat marjı uygulandıktan sonra 
+bulunan değerler alt sınır için en yakın yukarı fiyat adımına, üst sınır için en yakın aşağı fiyat adımına 
+yuvarlanır. 
+ 
+Yeni pay alma hakları ve T. İş Bankası Kurucu pay sıralarında, ±%50 oranında fiyat marjı 
+uygulanmaktadır.

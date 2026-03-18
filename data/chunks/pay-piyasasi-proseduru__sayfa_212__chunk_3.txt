@@ -1,0 +1,35 @@
+aşağıdaki duruma gelir: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.1.2 
+Gerçekleşmezse İptal Et (Fill or Kill) 
+• 
+Girilen emir miktarının tamamının tek seferde karşılanması esastır. 
+• 
+Emrin kısmen gerçekleşmesi söz konusu değildir. 
+• 
+Emrin tamamının tek seferde karşılanmadığı durumda emrin tamamı iptal olur. 
+ 
+5.2 Fiyat Koşullu Emirler

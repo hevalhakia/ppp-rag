@@ -1,0 +1,10 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+13/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+▪ İlgili enstrümanda son işlem fiyatı olması hâlinde bu fiyat dikkate alınır 
+(Emir gerçekleştiğinde ise ilgili işlem fiyatı ile günceller). 
+▪ Gün içinde son işlem fiyatı yok ise önceki günün kapanış fiyatı kullanılır

@@ -1,0 +1,5 @@
+emirlerin içerdiği miktar olarak alış veya satış tarafının ağırlığına bakılır ve piyasa alış ağırlıklı 
+ise söz konusu iki fiyattan yüksek olanı, piyasa satış ağırlıklı ise söz konusu iki fiyattan düşük 
+olanı açılış fiyatı olarak belirlenir (market pressure). 
+4) Hâlâ tüm koşulları sağlayan birden fazla fiyat seviyesinin olması hâlinde referans fiyata bakılır; 
+referans fiyata en yakın fiyat, açılış fiyatı olarak belirlenir.

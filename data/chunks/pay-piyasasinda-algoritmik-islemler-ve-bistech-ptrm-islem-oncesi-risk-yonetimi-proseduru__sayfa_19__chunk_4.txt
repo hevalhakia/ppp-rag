@@ -1,0 +1,6 @@
+tarafından otomatik olarak bloke edilir. Bloke durumda olan risk grubuna bağlı kullanıcının 
+emirleri Sistem tarafından kabul edilmez, reddedilir. Kullanıcı emir düzeltemez fakat emir iptali 
+gerçekleştirebilir. 
+Özel İşlem Bildirimleri: Tek taraflı ve çift taraflı özel işlem bildirimi kapsamında yapılan 
+bildirimler ve oluşan işlemler de risk grubu kontrollerinde alım işlemleri ve satım işlemleri 
+hesaplamaları altında dikkate alınır. Limit kullanımı kullanıcılar Sisteme özel işlem bildirimi

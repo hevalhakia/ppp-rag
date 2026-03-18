@@ -1,0 +1,9 @@
+içerisinde sıfırdan farklı bir değere 
+6.2.3.1. Risk Limitleri 
+(…) 
+Risk limitinin sıfır olarak tanımlanması ilgili 
+limitin sonsuz olduğu anlamına gelir, sistem 
+sıfır olarak tanımlanan risk limiti için 
+herhangi bir kontrol yapmaz. Sıfır olarak 
+belirlenmiş enstrüman tipi ya da 
+enstrüman sınıfı limitlerinin gün

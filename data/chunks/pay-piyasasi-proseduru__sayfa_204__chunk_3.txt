@@ -1,0 +1,8 @@
+kullanıcının emirleri üzerinde değişiklik ya da iptal işlemi yapamaz). 
+• 
+3A: İşlem Terminali 1 (Baş Temsilci) İşlem Terminali 1’in (Temsilci) emirlerini 
+değiştirebilir ve iptal edebilir (Baş Temsilci kendi kurumuna ait tüm kullanıcıların 
+emirlerini değiştirebilir ve iptal edebilir). 
+• 
+5A: Kotasyon girme yetkisine sahip piyasa yapıcısı bir kuruma ait kullanıcı İşlem 
+Terminali 1 (Piyasa Yapıcı) İşlem Terminali 1’in (Temsilci) emirlerini değiştirebilir ve

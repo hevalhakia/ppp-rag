@@ -1,0 +1,20 @@
+istatistiklerinden ayrı olarak yayımlanır. Ancak ilgili sıranın ve tüm piyasanın hacim ve 
+miktar bilgilerine dâhil edilir. 
+ 
+ 
+1.2. 
+Özel İşlem Bildirimine İlişkin Örnekler 
+ 
+Örnek 1: 
+İşlem Sırası 
+: GARAN.E 
+İşlem Yöntemi 
+: Sürekli İşlem 
+Son İşlem Fiyatı : 3,01 TL 
+Fiyat Adımı 
+: 0,01 
+Fiyat Marjı  
+: Son İşlem Fiyatı ± %6 
+ 
+Özel işlem bildirimi yapılabilecek minimum fiyat  
+: [3,01 – (3,01 x 0,06)] = 2,83 TL

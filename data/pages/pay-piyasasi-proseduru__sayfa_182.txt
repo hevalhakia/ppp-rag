@@ -1,0 +1,37 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 182 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emir ve kotasyonlarda herhangi bir değişiklik yapılamaz. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DUR_EBDK_SI 
+EBDKS çalıştıktan sonra işlem sıraları durdurulduğu esnada "sürekli işlem" aşamasında olan rüçhan, AOF 
+ve temerrüt sıralarını durdurmak için kullanılan seans durumudur. 
+Emir ve kotasyon girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Emirler iptal edilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DUR_EBDK_KT 
+EBDKS çalıştıktan sonra "piyasa yapıcılı" varant, sertifika ve BYF’leri durdurmak için kullanılan seans 
+durumudur. 
+Emir girilemez. 
+Emirler iptal edilebilir. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Kotasyonlar girilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+Kotasyonlar üzerinde her türlü değişiklik yapılabilir. 
+P_GECICI_DUR_EBDK_BP 
+EBDKS çalıştıktan sonra "sürekli işlem" aşamasında olan BE uzantılı birincil piyasa işlem sıraları 
+durdurulduğu esnada kullanılan seans durumudur. 
+Emir ve kotasyon girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 

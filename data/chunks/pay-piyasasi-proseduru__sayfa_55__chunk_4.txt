@@ -1,0 +1,7 @@
+mümkündür. 
+d) Emir toplama sona erdikten sonra en çok işlem miktarının gerçekleşmesini sağlayan tek fiyat 
+belirlenir ve ilan edilir. İlgili emir toplama süresine tekabül eden tüm işlemler, bu fiyat üzerinden 
+öncelik kurallarına göre gerçekleştirilir. 
+ 
+Yapılandırılmış Ürünler ve Fon Pazarında (YÜFP) işlem gören BYF’ler, atanmış bir piyasa yapıcı 
+üye olmaması, piyasa yapıcının faaliyetinin herhangi bir sebeple sona ermesi, yerini alacak bir yedek

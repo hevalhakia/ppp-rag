@@ -1,0 +1,8 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 61 ) 
+BISTECH Veri Yayın Sistemi’nden her gün başlangıcında işlem günü tarihini ve gün içerisinde işlem 
+görecek her bir sermaye piyasası aracı için gün içerisinde değişmeyen referans (temel) verilerin yayını 
+yapılmaktadır. Referans veriler, ilgili sermaye piyasası aracına ilişkin tanımlayıcı bilgileri, sermaye 
+piyasası aracının tipini, bir önceki güne ait özet durumunu, bağlı olduğu sektör/liste/endeks var ise

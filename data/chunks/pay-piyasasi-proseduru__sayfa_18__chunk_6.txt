@@ -1,0 +1,8 @@
+terminali (TW) kullanıcısı veya iletişim kanalları aracılığı ile gerçekleştirilir. 
+ 
+25/09/2020 tarihli ve 2020/ 62 sayılı Duyuru uyarınca yatırım kuruluşları tarafından, birden 
+fazla hesabı bulunan yatırımcıların taleplerinin yatırımcı bazında konsolide edilerek tek 
+hesaptan iletilmesi gerekmektedir. 
+ 
+• Dağıtım Aşaması:  Talep toplama aşamasında iletilen tüm emirler Borsa tarafında MKK sicil 
+numarası kullanılarak yatırımcı bazında tekleştirilip dağıtıma konu edilir.

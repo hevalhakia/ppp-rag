@@ -1,0 +1,9 @@
+seviyesinin (Açılış Seansı Fiyatı) hesaplanarak, tüm işlemlerin bu fiyat seviyesinden 
+gerçekleştirildiği tek fiyat yöntemiyle çalışan özel bir seans uygulamasıdır. 
+ 
+Yukarıda tek fiyat yönteminde belirtilen Emir Toplama ve Fiyat Belirleme aşamaları, açılış seansında 
+da geçerlidir36F37. 
+ 
+Emir değiştirme ve iptal işlevlerine ilişkin olarak emir toplama aşamasında yer alan kural geçerlidir. 
+ 
+36 Marjlar için bkz. “Pazarlarda Uygulanacak İşlem Esasları” [Tablo-4].

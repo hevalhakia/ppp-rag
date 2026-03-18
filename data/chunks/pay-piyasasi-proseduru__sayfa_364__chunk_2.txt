@@ -1,0 +1,6 @@
+fiyat değişme sınırları oluşuncaya kadar emir iletimi mümkün değildir.  
+•   İletilen alış kotasyonunun fiyatı, kotasyon işleme dönüşüp bekleyen emirler 
+arasında yer almasa veya işleme dönüşmeden iptal edilse dahi hareketli fiyat 
+değişme sınırlarının hesaplanmasına referans teşkil etmeye devam eder.  
+•   Seans içerisinde güncellenen fiyat değişme sınırlarının dışında kalan daha 
+önce girilmiş emirler emir defterinde kalmaya devam eder.

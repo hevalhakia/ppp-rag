@@ -1,0 +1,10 @@
+farkı (maksimum kotasyon yayılma aralığı) aşağıdaki tabloda yer alan fiyat adımı sayısına göre 
+belirlenir. Piyasa yapıcı üyelerin değerlendirilmesinde dikkate alınacak olan geçerli 
+kotasyonların maksimum kotasyon yayılma aralığına uygun olması gereklidir. Varant ve 
+sertifikalarda maksimum kotasyon yayılma aralığı varant işlem esaslarının yer aldığı EK-3’te 
+ayrıca belirlenmiştir. 
+ 
+Tablo-12: Maksimum Kotasyon Yayılma Aralığı Çizelgesi 
+ 
+ 
+•

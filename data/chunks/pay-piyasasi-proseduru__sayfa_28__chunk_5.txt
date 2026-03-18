@@ -1,0 +1,8 @@
+Fon Birim Pay Değeri 
+Borsada işlem görecek BYF’nin birim pay değeri, en az 1 TL olacak şekilde belirlenir. 
+ 
+ 
+ 
+Fon Değerinin İlanı 
+PP işlem saatlerinde Kurucu, fon payının içinde yer alan varlıkların toplam değerini Tebliğde 
+belirtilen şekilde hesaplar ve gösterge niteliğindeki fon toplam değerinin ve birim pay değerinin kendi

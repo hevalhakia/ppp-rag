@@ -1,0 +1,24 @@
+emirler 10:30-13:00 saatleri arasında toplanır ve “HE” 
+özellik kodlu sıralarda halka arzın sonuçlandırılacağı gün 
+18:15’ten sonra uygun görülen bir süre içerisinde dağıtım 
+yapılır. Yarım iş günlerinde ise emirler 10:30-12:00 saatleri 
+arasında toplanır ve dağıtımın yarım iş gününe denk 
+gelmesi 
+durumunda 
+12:45’ten 
+sonra 
+dağıtım 
+gerçekleştirilir. 
+ 
+ 
+4.1.1.2 Talep Toplama Yöntemleri 
+Maksimum 
+Emir 
+Değeri: 
+Herhangi 
+bir 
+sınır 
+bulunmamaktadır 
+ 
+ 
+4.1.1.2 Talep Toplama Yöntemleri

@@ -1,0 +1,8 @@
+yöntemiyle belirlenen fiyat veya baz fiyattan en son güncellenen fiyat, devre kesici referans fiyatı 
+olacaktır. 
+• 
+Devre kesici referans fiyatına ilgili pazarda geçerli olan marj48F49 uygulanarak devre kesici fiyat 
+limitleri bulunur. 
+• 
+Bu fiyat limitlerine kadar normal işlemler devam eder ancak bu fiyat limitlerini geçen işlemi 
+gerçekleştirecek emir iptal edilerek bu limitlerin dışında işlem olmasına izin verilmez ve devre

@@ -1,0 +1,8 @@
+• 
+Tek fiyat yönteminde emir toplama aşamasında73F74 girilen piyasadan limite emirleri, 
+eşleştirme başladığında belirlenen eşleştirme fiyatından işleme dönüşür. Emrin 
+eşleşmeden kalan kısım ise eşleştirme fiyatından olmak üzere emir defterinde tutularak 
+bir sonraki seansa aktarılırlar. 
+• 
+Tek fiyat yönteminde girilen piyasadan limite emirleri limit fiyatlı emirlere göre fiyat 
+önceliğine sahip olmakla beraber varsa diğer piyasa emirleri ve piyasadan limite emirleri

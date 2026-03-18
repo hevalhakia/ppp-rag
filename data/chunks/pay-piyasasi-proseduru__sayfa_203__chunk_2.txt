@@ -1,0 +1,28 @@
+kullanılacaktır. 
+ 
+1.2 
+Öncelik Kuralları 
+ 
+Emir önceliği: 
+• 
+Miktar azaltıldığında korunur, 
+• 
+Miktar artırıldığında kaybolur, 
+• 
+Emir 
+bilgileri 
+(MPF-AFK-Hesap 
+No) 
+değiştiğinde 
+kaybolur 
+(bu 
+alanların 
+değiştirilmesine izin verilmez). 
+• 
+Süre uzatıldığında kaybolur, 
+• 
+Süre kısaldığında korunur, 
+• 
+Fiyat kötüleştirildiğinde kaybolur, 
+• 
+Fiyat iyileştirildiğinde kaybolur (emir ilgili kademede en sona gider).

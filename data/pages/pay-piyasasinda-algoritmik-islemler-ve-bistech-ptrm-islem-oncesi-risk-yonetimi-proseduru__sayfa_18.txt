@@ -1,0 +1,45 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+18/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.3. 
+Uygulama Parametreleri 
+İşlem Öncesi Risk Uygulamasında yer alan terimler, parametreler ve açıklamaları aşağıda 
+belirtilmiştir: 
+Üye: BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulamasını kullanan Borsa Üyesi 
+kurumdur. 
+Risk Grubu (Pre-trade limits group - PTLG): İlgili kullanıcı grubunun riskini takip etmek 
+ve kontrol etmek üzere, üyenin PTRM kullanıcısı ya da Borsa PTRM kullanıcısı tarafından 
+oluşturulan temel kavramsal birimdir.  
+Kullanıcı: Riski gözlemleyen (PTRM kullanıcısı) veya riski gözlemlenen üye temsilcisidir. 
+Enstrüman: Emir girilen ve/veya işlem gerçekleştirilen sermaye piyasası araçlarıdır. 
+Risk Limitleri: Risk grubuna bağlı kullanıcıların risk grubuna atanmış olan enstrüman tip(ler)i 
+ve/veya enstrüman(lar) için tanımlanan ve girilen emirler ve gerçekleştirilen işlemlerin kontrol 
+edildiği limitlerdir. 
+• Açık Alış Emirleri: Enstrüman tipi ve/veya enstrüman için açık alış emirlerinin 
+toplamını gerçek zamanlı gösteren risk limitidir. 
+• Açık Satış Emirleri: Enstrüman tipi ve/veya enstrüman için açık satış emirlerinin 
+toplamını gerçek zamanlı gösteren risk limitidir. 
+• Alış İşlemleri: Enstrüman tipi ve/veya enstrüman  için alış işlemlerinin toplamını 
+gerçek zamanlı gösteren risk limitidir. 
+• Satış İşlemleri: Enstrüman tipi ve/veya enstrüman  için satış işlemlerinin toplamını 
+gerçek zamanlı gösteren risk limitidir. 
+• Net İşlem: Enstrüman tipi ve/veya enstrüman için Alış İşlemleri - Satış İşlemleri 
+farkının mutlak değerini gösterir. 
+• Toplam Açık Emirler: Enstrüman tipi ve/veya enstrüman için Açık Alış Emirleri + 
+Açık Satış Emirleri toplamını göstermektedir. 
+• Toplam Alış: Enstrüman tipi ve/veya enstrüman için Açık Alış Emirleri + Alım 
+İşlemleri toplamını göstermektedir. 
+• Toplam Satış: Enstrüman tipi ve/veya enstrüman için Açık Satış Emirleri + Satım 
+İşlemleri toplamını göstermektedir. 
+• Toplam Açığa Satış: Enstrüman tipi ve/veya enstrüman için açığa satış emirleri ile 
+açığa satış işlemlerinin toplamını gerçek zamanlı gösteren risk limitidir.  
+• Toplam Net Alış: Enstrüman tipi ve/veya enstrüman  için Alış İşlemleri- Satış İşlemleri 
++ Açık Alış Emirlerini göstermektedir. 
+• Toplam Net Satış: Enstrüman tipi ve/veya enstrüman  için Satış İşlemleri – Alış 
+İşlemleri + Açık Satış Emirlerini göstermektedir. 
+• Maksimum Alış ve Maksimum Satış Büyüklüğü: Sisteme gönderilebilecek emrin 
+maksimum büyüklüğüne ilişkin olarak tanımlanan bir limittir. 

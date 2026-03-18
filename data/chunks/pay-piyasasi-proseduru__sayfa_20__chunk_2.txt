@@ -1,0 +1,12 @@
+“Zaman önceliği” kuralı geçerlidir. 
+ 
+Dağıtım Aşaması: Dağıtım, birincil piyasa süresinin bitişini takiben Borsa tarafından belirlenen 
+zamanda, otomatik olarak yapılır. Dağıtım sırasında üç durum söz konusudur: 
+ 
+• Denge 
+ 
+: MKK sicil numarası kullanılarak yatırımcı bazında tekleştirilme esasına 
+göre dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talebin satılacak miktara 
+eşit olması. 
+• Az Talep  
+: MKK sicil numarası kullanılarak yatırımcı bazında tekleştirilme esasına

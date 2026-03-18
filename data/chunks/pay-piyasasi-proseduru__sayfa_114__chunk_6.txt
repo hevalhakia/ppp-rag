@@ -1,0 +1,7 @@
+emirlerini iletir. 
+• Verilen alış satış emirleri fiyat ve zaman önceliği kurallarına göre Sisteme kabul edilir ve karşı 
+taraftaki uygun fiyatlı alış satış emirleriyle veya kotasyon emirleriyle eşleşerek işleme dönüşür. 
+ 
+Hareketli Fiyat Değişme Sınırları Uygulaması 
+• Varantlarda piyasa yapıcının alış kotasyonlarını referans alan, seans içinde geçerli hareketli 
+fiyat değişme sınırları uygulanır.

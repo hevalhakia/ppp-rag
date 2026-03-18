@@ -1,0 +1,4 @@
+mevcut olmayıp yalnızca temsilci iş istasyonlarında kullanılabilecektir. 
+5.6.6 Emirlerde Müşteri/Portföy/Fon Ayrımı 
+Borsa emirlerinin Sisteme “portföy”, “müşteri”, “fon” ayrımı gözetilerek girilmesi ve bu konuya 
+gerekli özenin gösterilmesi gerekmektedir. Klavye ile emir girişlerinde “portföy”, “müşteri” ve “fon”

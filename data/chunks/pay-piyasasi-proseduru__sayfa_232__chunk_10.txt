@@ -1,0 +1,3 @@
+• Gelişim kriterine göre; ilgili aydaki indirgenmiş Borsa payı tutarı (ilgili dönemde piyasa toplam Borsa payında artış yok ise üyeye tahakkuk 
+ettirilen Borsa payı tutarı) daha önceki 11 aylık dönemin tahakkuk ettirilen en yüksek aylık Borsa payı tutarından yüksek olan (son 12 aylık 
+dönem için en yüksek değer olan) üyeye ilgili ay için gelişim kriteri kapsamında ilgili ayın indirgenmiş Borsa payı tutarı ile önceki 11 aylık

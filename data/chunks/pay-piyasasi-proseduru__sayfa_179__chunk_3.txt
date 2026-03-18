@@ -1,0 +1,9 @@
+Özel işlem bildirimi yapılamaz. 
+Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde rastgele bir 
+anda başlar. Devre kesicileri takip eden eşleştirme seansı rastlantısal olarak değil belirlenen saatinde 
+başlar. 
+Eşleştirme sonrası işlem fiyatları ve kalan emir bilgileri yayınlanır. 
+P_ESLESTIRME_TEKFIYAT 
+Emir toplama bölümünde toplanan emirlerin sistem tarafından eşleştirildiği seans durumudur. 
+Emir girilemez. 
+Emirler üzerinde değişiklik yapılamaz.

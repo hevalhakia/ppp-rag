@@ -1,0 +1,3 @@
+anından itibaren 30 dakika içerisinde hatalı işlem iptal başvurusu yapılabilir. Seansın 
+bitimine kalan sürenin 30 dakikadan az olduğu durumlarda iptali talep edilen işlem veya 
+işlemlerin gerçekleşme anından itibaren 10 dakika içerisinde hatalı işlem iptal başvurusu

@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 48 ) 
+yükümlülüğü olan yatırım kuruluşlarının kullanacakları yöntem, “Tezgâhüstü Türev İşlemlerinin 
+Bildirimi” başlıklı ekte yer almaktadır [Ek-15]. 
+ 
+5. 
+EMİR-İŞLEM ESASLARI ve İŞLEM YÖNTEMLERİ 
+5.1 İŞLEMLERİN YÜRÜTÜLMESİNDE ESAS ALINAN KAVRAM VE 
+KURALLAR 
+5.1.1 İşlem Birimi (Lot) 
+Lot olarak adlandırılan işlem birimi bir sermaye piyasası aracından, kendisi veya katları ile işlem

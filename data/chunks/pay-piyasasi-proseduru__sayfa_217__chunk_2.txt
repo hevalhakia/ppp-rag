@@ -1,0 +1,29 @@
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli 
+Miktar 
+80 
+20 
+10,50 11,00 
+10 
+ 
+ 
+10 
+10,50 11,10 
+10 
+ 
+ 
+10 
+10,50 
+ 
+ 
+ 
+ 
+Sıraya 10,50 TL fiyatından 30 lot satış emri geldiğinde, alış tarafında 10,50 TL fiyatında 
+bekleyen Kısmi Görünme Koşullu emrin görünen 20 lotluk kısmı ve 10,50 TL fiyatında 
+bekleyen diğer 10 lotluk emir işleme dönüşürler. 
+ 
+Kısmi görünümlü emrin gizli olan 80 lotundan 20 lotluk kısmı yeni bir emir gibi açığa çıkarak

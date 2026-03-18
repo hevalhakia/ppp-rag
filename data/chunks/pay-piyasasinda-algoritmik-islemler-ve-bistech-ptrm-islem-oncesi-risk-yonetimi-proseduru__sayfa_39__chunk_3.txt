@@ -1,0 +1,23 @@
+(…) 
+Kullanıcı: Riski gözlemleyen üye 
+temsilcisidir. 
+(…) 
+ 
+6.3. Uygulama Parametreleri 
+(…) 
+Kullanıcı: Riski gözlemleyen (PTRM 
+kullanıcısı) veya riski gözlemlenen üye 
+temsilcisidir. 
+(…) 
+ 
+6.5. Risk Grubunun Bloke Olması 
+(…) 
+ 
+6.5. Risk Grubunun Bloke Olması 
+(…) 
+• 
+Sıfır olarak belirlenmiş enstrüman tipi 
+ya da enstrüman limitlerinin gün 
+içerisinde sıfırdan farklı bir değere 
+çekilmesi durumunda, tanımlanan değer, 
+tanımlamanın geçerli hale getirildiği

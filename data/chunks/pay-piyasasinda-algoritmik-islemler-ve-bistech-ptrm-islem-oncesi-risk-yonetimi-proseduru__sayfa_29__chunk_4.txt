@@ -1,0 +1,19 @@
+OUCH 
+emir 
+iletim protokolü ile emir ileten 
+kullanıcılar YFİ kullanıcıları 
+olarak kabul edilirler ve YFİ 
+3.YFİ Kullanıcıları İçin Getirilen Emir/İşlem Oranı (OTR) 
+Bazlı Fazla Kullanım Ücreti 
+ 
+YFİ kullanıcıları emir iptali, fiyat kötüleştirme ve miktar 
+azaltma ücretlendirmesinden muaftır. Bu tarifenin yerine 
+emir/işlem oranını baz alan, fazla kullanımı ücretlendirmeyi 
+hedefleyen bir uygulamaya tabidirler. Sisteme girilen, 
+düzeltilen 
+ve 
+iptal 
+edilen 
+toplam 
+emir 
+sayısının

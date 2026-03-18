@@ -1,0 +1,10 @@
+şekilde yılda en az iki kere her kriter için belirlenen verilerin 
+son bir yıllık ortalamaları kullanılarak yapılır. Payları yeni 
+işlem görmeye başlayan şirketler, Borsada işlem 
+görmeye başladıkları tarihi takip eden 3 ay içindeki 
+pazar değerlendirmelerine dahil edilmez ve mevcut 
+pazarlarında işlem görmeye devam eder.  
+ 
+İlk defa değerlendirmeye tabi tutulacak payları yeni 
+işlem görmeye başlayan şirketlerin ilk 10 iş gününe ait 
+işlem verisi likidite hesaplamasına dahil edilmez.

@@ -1,0 +1,12 @@
+işaretlenmesi durumunda, ilgili risk 
+grubuna bağlı kullanıcılar sadece bağlı 
+oldukları risk grubuna atanmış 
+pazar(lar)-enstrüman(lar) için sisteme 
+emir girip, işlem gerçekleştirebilirler. 
+Risk grubuna atanmamış olan diğer 
+pazar ve/veya enstrümanlar için emir 
+giremez ve dolayısı ile işlem 
+gerçekleştiremezler. “Seçili dışındakiler” 
+seçeneğinin işaretlenmesi durumunda ise 
+risk grubunda yer alan kullanıcılar üye 
+tarafından risk limiti tanımlanmış pazar

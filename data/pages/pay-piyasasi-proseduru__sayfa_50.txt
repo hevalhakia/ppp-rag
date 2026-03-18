@@ -1,0 +1,47 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 50 ) 
+2) Emrin alış mı satış mı olduğu 
+3) Emir numarası 
+ 
+Bir kotasyon emrinin alış ve satış tarafı aynı anda girildiğinde Sistem her iki taraf için aynı emir 
+numarasını vermektedir (kotasyonun kendisine ayrı bir numara verilmez). 
+ 
+Örnek: 
+ 
+Emir Numarası : 5B6866C1:00002801 
+İşlem Numarası : 09240A4100000001 
+5.1.4 Fiyat Gösterimi 
+BISTECH ile kuruş altı hassasiyette (10 bps 30F31 veya diğer bir deyişle kuruş alanı 3 karakter olacak 
+şekilde) fiyat gösterimi mümkün hâle gelmiştir. Örneğin mevcut durumda 10,05 şeklinde gösterilen 
+fiyat, yeni yapıda 10,050 şeklinde gösterilmektedir.31F32 
+Başlangıçta kuruş altında fiyat adımı belirlenmediğinden, virgülden sonraki üçüncü hanede herhangi 
+bir değer oluşmamaktadır. 
+5.1.5 Fiyat İlanı 
+Borsamız tarafından ilan edilen fiyat, 1 TL nominal değerli payın veya 1 TL nominal değerdeki pay 
+üzerinde yer alan yeni pay alma hakkının piyasa fiyatıdır. Hesaplanan ve ilan edilen tüm fiyatlarda 
+virgülden sonra üç karakter Kuruş (Kr) hanesi bulunur.32F33 
+ 
+BYF katılma belgelerinin fiyatları TL olarak, bir adet katılma belgesinin fiyatını ifade etmektedir. 
+ 
+Her sermaye piyasası aracı için Borsa kaydına alınan fiyatlar ve işlem miktarları seansın bitmesini 
+takiben, Borsa Genel Müdürlüğü tarafından belirlenen içerikte ve biçimde Pay Piyasası Borsa 
+Bülteni’nde ve/veya belirlenen diğer elektronik ortamlarda ilan edilir. Bir sermaye piyasası aracı için 
+o seansta Borsa kaydına alınacak bir fiyat oluşmamışsa bu durum da Pay Piyasası Borsa Bülteni’nde 
+ilan edilir. 
+5.1.6 Ağırlıklı Ortalama Fiyat 
+İşlem gören sermaye piyasası aracının miktar ağırlıklı fiyatıdır. Hesaplanmasında sermaye piyasası 
+aracının seans içinde işlem gördüğü değişik fiyatlardan ve miktarlardan gerçekleşen ve tescil edilen 
+normal emir işlemleri dikkate alınır. Ağırlıklı ortalama fiyat, Sistem tarafından hesaplanır. 
+5.1.7 İşlemlerde Uygulanacak Baz Fiyat Aralıkları ve Fiyat Adımları 
+Pay Piyasasında sermaye piyasası araçlarına ilişkin alım ve satım emirlerinin karşılaştırılması, esas 
+olarak sermaye piyasası araçlarının fiyat kademelerine göre belirlenen fiyat adımlarına uygun 
+fiyatlarla yapılır. 
+ 
+31 Baz puan (basis points) uluslararası finans piyasalarında çoğunlukla faiz hesaplamalarında oranların değişimini ifade etmek için 
+kullanılan bir ölçü birimidir, BPS kısaltmasıyla kullanılır. Baz puan, rakamın virgülden sonraki 4. hanesine (0,0001) karşılık gelir ve 
+%1’lik dilimin %1‘ine denk gelen kısmı belirtir. Diğer bir deyişle 1/10.000 değerinde bir finansal ölçü birimidir. 1 baz puan %0,01’e 
+eşit iken 100 baz puan %1’lik dilime karşılık gelmektedir. 
+32 ISKUR payında fiyat gösterimi kuruş hassasiyetinde (virgülden sonra 2 hane olacak şekilde) yapılmaktadır. 
+33 ISKUR payında fiyat gösterimi kuruş hassasiyetinde (virgülden sonra 2 hane olacak şekilde) yapılmaktadır. 

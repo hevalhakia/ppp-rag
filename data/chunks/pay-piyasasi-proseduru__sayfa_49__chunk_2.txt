@@ -1,0 +1,23 @@
+.HE 
+Halka arz veya pay geri alım çağrısı 
+.HS 
+SDKS talep toplama yöntemleri kullanılarak yapılan halka arzlar ve geri 
+alım çağrıları 
+.HS1 
+Emtia sertifikalarında talep toplama yöntemleri kullanılarak yapılan 
+halka arzlar  
+.R 
+Yeni pay alma (rüçhan) hakları 
+.TE 
+Eski sırasında temerrüt 
+.TV 
+Varant sırasında temerrüt 
+.TC 
+Sertifika sırasında temerrüt 
+.TF 
+BYF sırasında temerrüt 
+.TF1 
+GMF katılma payları için temerrüt 
+.TF2 
+GSF katılma payları için temerrüt 
+.TR

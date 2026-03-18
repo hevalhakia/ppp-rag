@@ -1,0 +1,4 @@
+kapsamı çerçevesinde iptal edilebilir. Durdurulan üye ve/veya hesapta hangi aksiyonların 
+alındığına ilişkin bilgiler uygulama üzerinden izlenebilir. An itibarıyla geçerli olan duruma ek 
+olarak gün boyunca meydana gelen durdurma hareketlerini içeren durdurma geçmişi de ilgili 
+gün için geriye dönük izlenebilir.

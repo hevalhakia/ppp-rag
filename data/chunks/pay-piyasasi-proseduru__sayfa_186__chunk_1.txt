@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 186 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+P_SUREKLI_ISLEM 
+Emirlerin girildiği anda sürekli işlem yöntemiyle eşleşerek işleme dönüştüğü seans durumudur. 
+Limit emir, piyasa emri, piyasadan limite, KİE, Orta Nokta emri ve kısmi görünme koşullu emirler 
+girilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılabilir.

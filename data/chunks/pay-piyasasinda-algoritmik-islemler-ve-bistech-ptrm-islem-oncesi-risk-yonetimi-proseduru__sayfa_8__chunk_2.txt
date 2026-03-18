@@ -1,0 +1,8 @@
+amaçlı algoritmaların emir iletiminde, her bir farklı algoritmik emir iletim sistemi için ayrı birer 
+kullanıcı tanımlanması zorunludur. 
+OUCH  Protokolü kullanarak emir iletecek kullanıcılar da YFİ kapsamında değerlendirilirler 
+ve bu düzenlemede yer alan esaslara tabi olurlar. 
+5.3. 
+YFİ Kullanıcıları İçin Getirilen Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+YFİ kullanıcıları emir iptali, fiyat kötüleştirme ve miktar azaltma ücretlendirmesinden muaftır.

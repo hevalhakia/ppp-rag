@@ -1,0 +1,5 @@
+• Fiyat: Emirler, payları halka arz edilen ortaklık tarafından belirlenen ve duyurulan fiyat 
+aralığında Sisteme gönderilir. Bu aralık, Borsa Pay Piyasası uzmanları tarafından, minimum ve 
+maksimum fiyatlar şeklinde Sisteme girilir (bazı özel durumlarda maksimum sınırın serbest 
+bırakılması amacıyla üst sınır olarak yüksek bir fiyat girilir). Belirlenen bu fiyat aralığı dışında 
+kalan bir fiyattan gelen emirler Sisteme kabul edilmez. Emrin fiyatı verilen aralık dâhilinde

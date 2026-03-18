@@ -1,0 +1,6 @@
+yapamaz. 
+• Bekleyen emirleri, kotasyonları iptal edebilir. 
+• İhlal edilmemiş enstrüman tipinde ve/veya sınıfında emir girişine devam edebilir. 
+ 
+2 Açığa satış (short sell) tiki konularak gönderilmiş satış emirlerinin ve bunlardan gerçekleşen işlemlerin 
+toplamıdır.

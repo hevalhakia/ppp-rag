@@ -1,0 +1,6 @@
+bulunduğu her bir sermaye piyasası aracı için “Piyasa Yapıcı Atanma Başvuru Formu (başvuru 
+formu)”nu doldurup imzalayarak Borsa’ya iletir.42F43 
+ 
+Piyasa yapıcılığına atanmak üzere başvuruda bulunacak yetkili üyeler, piyasa yapıcılığı için gereken 
+yazılımlarını tamamlamış, piyasa yapıcılığı konusunda BİAŞ tarafından verilen eğitime katılmış, 
+gerektiğinde kotasyon vermek için Borsa terminallerini kullanabilecek, Sisteme giriş

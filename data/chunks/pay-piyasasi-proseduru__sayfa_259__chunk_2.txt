@@ -1,0 +1,59 @@
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+ 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt 
+Pazar 
+Yİ
+P 
+PÖİ
+P 
+… 
+… 
+… 
+… 
+… 
+… 
+Özkaynak Oranı 
+Genel 
+Hükü
+mler 
+%75 
+%0 
+%0 
+%0 
+Açık 
+Takas 
+Pozisyonu 
+/ 
+Özkaynak Oranı 
+Genel 
+Hükü
+mler 
+%50 
+%10
+0 
+%1
+00 
+%10
+0 
+… 
+… 
+… 
+… 
+… 
+… 
+(…) 
+ 
+Kurul’un 
+kredili 
+alım 
+ve 
+açığa 
+satışla

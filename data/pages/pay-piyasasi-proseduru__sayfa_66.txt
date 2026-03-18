@@ -1,0 +1,56 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 66 ) 
+ 
+Tanımlar 
+Piyasa Yapıcılık 
+Sürekli işlem yöntemiyle işlem gören sermaye piyasası araçlarında atanmış bir üye tarafından bu 
+amaçla tanımlanmış hesap veya hesaplar kullanılarak çift taraflı sürekli kotasyon (fiyat ve miktar) 
+verilmek suretiyle o sermaye piyasası aracında likiditenin hedeflendiği bir faaliyettir. 
+ 
+Piyasa Yapıcı Üye (Piyasa Yapıcı) 
+Piyasa yapıcılık temel kriterlerini sağlayan üyelerden bir sermaye piyasası aracında piyasa yapıcılık 
+faaliyetinde bulunmak amacıyla yaptığı başvuru BİAŞ Yönetim Kurulu tarafından kabul edilen ve 
+“BİAŞ Pay Piyasası Piyasa Yapıcılık Taahhütnamesi”ni imzalayarak faaliyete başlayan üyedir. 
+ 
+Yedek Piyasa Yapıcı Üye 
+Piyasa yapıcı bulunan bir sermaye piyasası aracında, piyasa yapıcı olarak atanmak üzere sırada 
+bekleyen üyedir. 
+ 
+ 
+ 
+Kotasyon 
+Piyasa yapıcı üye tarafından iletilen tek/çift taraflı (alış ve/veya satış emri şeklindeki) fiyat ve miktar 
+bildirimidir. 
+ 
+Minimum Kotasyon Yayılma Aralığı 
+Bir sermaye piyasası aracındaki alış ve satış kotasyon fiyatları arasında olabilecek minimum farktır. 
+ 
+Maksimum Kotasyon Yayılma Aralığı 
+Bir sermaye piyasası aracındaki alış ve satış kotasyon fiyatları arasında olabilecek maksimum farktır. 
+Piyasa yapıcı üyelerin değerlendirilmesinde dikkate alınacak olan geçerli kotasyonların maksimum 
+kotasyon yayılma aralığına uygun olması gereklidir. 
+ 
+ 
+ 
+Kotasyon Miktarı Alt Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği en düşük kotasyon miktarıdır. Piyasa yapıcı üyelerin 
+değerlendirilmesinde dikkate alınacak olan geçerli kotasyonların miktar alt sınırına uygun olması 
+gereklidir. Hâlihazırda bu alt sınır, 250 lot olarak belirlenmiştir. 
+ 
+Kotasyon Miktarı Üst Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği en yüksek emir değeri sınırına karşılık gelen kotasyon 
+miktarıdır. 
+ 
+ 
+Genel Kurallar 
+• 
+PP’de sürekli işlem yöntemi için geçerli olan emir ve işlem kuralları aksi belirtilmedikçe piyasa 
+yapıcılı sürekli işlem uygulanan sermaye piyasası araçları için de geçerlidir. 
+• 
+Piyasa yapıcılı sürekli işlem uygulanan sermaye piyasası araçlarında sürekli işlem bölümü 
+süresince piyasa yapıcı olarak atanmış üye tarafından alış ve satış tarafında sürekli olarak 
+kotasyon (fiyat ve miktar) verilmesi esastır. 
+• 
+PP’de geçerli olan fiyat ve zaman önceliği kuralları kotasyon emirleri için de geçerlidir. 

@@ -1,0 +1,8 @@
+• 
+Seansın sürekli işlem bölümünde girilen ancak işleme dönüşmeyen Orta Nokta emirleri, 
+seansın sürekli işlem haricinde bir bölüme geçmesi durumunda sistem tarafından iptal 
+edilirler. 
+• 
+İlgili payın sırasında alış ve satış tarafında bekleyen bir emrin bulunması hâlinde diğer 
+bir ifadeyle herhangi bir “fiyat aralığı”nın (“spread”in) varlığı hâlinde girilebilen Orta 
+Nokta emirler daha sonra “fiyat aralığı”nın ortadan kalkması ile iptal olmazlar ve emir

@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 120 ) 
+Yapılan düzenlemeler kapsamında piyasa yapıcının kotasyon vererek piyasa yapıcılık faaliyetini 
+sürdürmesi zorunludur. Ancak aşağıdaki durumların varlığı hâlinde kotasyon verme zorunluluğu 
+ortadan kalkmaktadır. 
+ 
+• Dayanak varlığın sırasının kapalı olması, 
+• Piyasa yapıcının kotasyon girişi için kullandığı FixAPI/OUCH’da ya da bağlantıda sorun 
+olması, 
+• Dayanak varlıkta fiyat oluşmaması,

@@ -1,0 +1,7 @@
+b) Emir girişlerinde miktar veya tutar olarak Yönetim Kurulunca getirilen azami sınırlara uyulur. 
+c) Emirler, Sisteme iletildikleri andan itibaren öncelik kurallarına göre işlem görebilir. 
+ç) Üyeler, daha önce başka üyeler tarafından Sisteme girilmiş olan emirler üzerinde tamamen veya 
+kısmen işlem gerçekleştirebilir. 
+ 
+Süreli Olarak Açılan Sıralardaki İşlem Yöntemi 
+Bir sermaye piyasası aracının ana işlem sırasına bağlı ve geçici olarak, belirli bir süre için açılan işlem

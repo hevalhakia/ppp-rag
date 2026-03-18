@@ -1,0 +1,157 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 257 / 375 
+ 
+01.03.2021 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde 
+yer almaktadır: 
+ 
+Yürürlükteki Mevzuat Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan Değişiklik 
+Revizyon No:17 ile yapılan değişiklikler 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-4: Pazarlarda Uygulanacak İşlem Esasları 
+ 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt 
+Pazar 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+Açılış Seansında Son 5 
+Dakikada Emir İptali 
+VAR 
+YOK 
+YOK 
+ 
+(…) 
+Açılış 
+Seansında 
+Piyasa Emri 
+VAR 
+YOK 
+YOK 
+ 
+(…) 
+ 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt 
+Pazar 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+Açılış Seansında Son 
+5 Dakikada Emir 
+İptal,  Emir 
+Kötüleştirme ve 
+Miktar Azaltım 
+YOK 
+YOK 
+YOK 
+(…) 
+Açılış Seansında 
+Piyasa ve Piyasadan 
+Limite Emri 
+YOK 
+YOK 
+YOK 
+(…) 
+ 
+5.2 İŞLEM YÖNTEMLERİ 
+Emir Toplama Aşaması 
+• 
+Emirler, istenildiği an iptal edilebilir. 
+ 
+ 
+ 
+ 
+ 
+• 
+(…) 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve 
+Dengeleyici 
+emirler, 
+emir 
+toplama 
+aşamasında 
+girilebilecek emir türleridir. 
+5.2 İŞLEM YÖNTEMLERİ 
+Emir Toplama Aşaması 
+• 
+Emirler, iptal edilebilir. 
+• 
+Açılış seansının son beş dakikalık bölümünde otr 
+yapılamaz. Emirlerin fiyatları kötüleştirilimez, 
+miktarları 
+azaltılamaz. 
+Emir 
+toplamanın 
+rastlantısal 
+olarak 
+kesildiği 
+maksimum 
+30 
+saniyelik süre söz konusu beş dakikalık süreye 
+ilave edilir.  
+• 
+(…) 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve 
+Dengeleyici emirler, emir toplama aşamasında 
+girilebilecek emir türleridir. Pay Piyasasında açılış 
+seansı 
+uygulanan 
+tüm 
+sermaye 
+piyasası 
+araçlarında, 
+açılış 
+seanslarında 
+piyasa 
+ve 
+piyasadan limite emir türleri ile emir girilemez.  
+ 
+5.4 Emir Tipleri 
+5.4.2 Piyasa Emirlerİ 
+Açılış, kapanış bölümleri ve tek fiyat yönteminde emir 
+toplama aşamasında girilen piyasadan limite emirleri, 
+eşleştirme başlayana kadar emir defterinde bekletilir, 
+eşleştirme başladığında ise işleme dönüşür. 
+(…) 
+5.4.3 Piyasadan Limite Emirler 
+Açılış, kapanış bölümleri ve tek fiyat yönteminde emir 
+toplama aşamasında girilen piyasadan limite emirleri, 
+eşleştirme başlayana kadar emir defterinde bekletilir, 
+eşleştirme başladığında ise işleme dönüşür. 
+5.4 Emir Tipleri 
+5.4.2 Piyasa Emirleri 
+Kapanış bölümü ve tek fiyat yönteminde emir toplama 
+aşamasında girilen piyasadan limite emirleri, eşleştirme 
+başlayana kadar emir defterinde bekletilir, eşleştirme 
+başladığında ise işleme dönüşür. 
+(…) 
+5.4.3 Piyasadan Limite Emirler 
+Kapanış bölümü ve tek fiyat yönteminde emir toplama 
+aşamasında girilen piyasadan limite emirleri, eşleştirme 
+başlayana kadar emir defterinde bekletilir, eşleştirme 
+başladığında ise işleme dönüşür. 

@@ -1,0 +1,17 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 189 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Özel işlem bildirimi yapılamaz. 
+ 
+NOTLAR: 
+1) P: Tüm seans bölümü isimlerinin başında bulunan "P" harfi, bu seans bölümlerinin Pay Piyasasında işlem gören kıymetlere ait olduğunu ifade eder. 
+2) Uygulamada son hâli bu olmakla birlikte, yukarıda yer alan seans bölümlerinin tamamı kullanılmayabilir, bu seans bölümlerine yeni bölümler eklenip, 
+çıkarılabilir, seans bölümlerine ait özellikler değişebilir. 
+3) Dosyada yer alan özellikler seans durumlarında yer alan tüm özellikler olmayıp genel hatlar verilmeye çalışılmıştır. 
+4) Dokümanda geçen seans durumu ifadesi "session state" yerine kullanılmıştır. 
+ 

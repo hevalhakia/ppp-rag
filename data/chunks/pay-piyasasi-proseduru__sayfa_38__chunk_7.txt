@@ -1,0 +1,7 @@
+yetkilidir. 
+ 
+Sistemde ve ona bağlı çalışan uygulamalarda seans öncesi ya da seans sırasında ortaya çıkabilecek 
+olağan dışı durumlar, bu durumlara yönelik uygulama esasları ve seans sürelerine ilişkin 
+düzenlemeler Genel Müdür tarafından belirlenir. Olağan dışı durumların ortaya çıkması hâlinde 
+seanslar Genel Müdür kararıyla başlatılmayabilir veya başlamış ise durdurulabilir. Seansların olağan 
+saatinde başlayamaması veya kesintiye uğraması durumunda seans süreleri Genel Müdür tarafından

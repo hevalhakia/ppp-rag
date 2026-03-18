@@ -1,0 +1,25 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 374 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+0,01-0.10 
+4 adım 
+0,11-0,29 
+%40 
+0,30-0,99 
+%30 
+1 ve üzeri 
+%20 
+ 
+ 
+ 
+ 
+ 
+ 
+İşlem İptali Referans Fiyatı: İptali talep edilen işlemlerin fiyat kriterini sağlayıp 
+sağlamadığının değerlendirilmesinde ve asgari işlem değeri hesaplamasında işlem

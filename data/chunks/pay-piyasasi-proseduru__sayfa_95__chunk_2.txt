@@ -1,0 +1,5 @@
+numarasının girilmesi zorunludur. Sisteme fon/yatırım ortaklıkları adına yapılan manuel (lokal 
+terminaller/uzaktan erişim terminalleri ile) ve elektronik (FixAPI ile) tüm emir girişlerinde 
+“AFK” ve “Hes. No.” alanlarının mutlaka doldurulması gerekmektedir. 
+c) Piyasa yapıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“PYM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “PYP” girilmesi zorunludur.5F56

@@ -1,0 +1,5 @@
+sağlamak, tasarlanan iş sürekliliği sistemleri ile hizmet devam ettirme yeteneklerinin, geliştirme 
+çalıştırmalarının, yeni uygulama ve işlevlerin denenmesi ve muhtemel acil durumlara karşı alınan 
+önlemleri hayata geçirerek hazırlık seviyesini en üst düzeye çıkartabilmek amaçlarıyla önceden 
+duyurularak dönemsel veya münferit testler yapılabilir. Planlanan testler ODM’ye bağlantı 
+sağlanarak gerçekleştirilebilir. Testlere ilişkin ayrıntılar ve test planları önceden duyurulmakla

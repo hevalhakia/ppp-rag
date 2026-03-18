@@ -1,0 +1,11 @@
+Emir ve kotasyon girilemez. 
+Emir üzerinde fiyat kötüleştirmesi ve miktar azaltımı yapılabilir ancak iyileştirme niteliğinde değişiklikler 
+yapılamaz. 
+Emirler iptal edilebilir. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DUR_EBDK_KT 
+EBDKS çalıştıktan sonra "piyasa yapıcılı" varant, sertifika ve BYF’leri durdurmak için kullanılan seans 
+durumudur. 
+Emir girilemez. 
+Emirler iptal edilebilir.

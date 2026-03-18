@@ -1,0 +1,44 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+6/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Borsa / BİAŞ: Borsa İstanbul Anonim Şirketi’dir. 
+BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması (PTRM - Pre-Trade Risk 
+Management): Sisteme girilen emirler ve gerçekleştirilen işlemlerden dolayı maruz 
+kalınabileceği düşünülen risklerin kontrol edilmesine ve söz konusu risklerin izlenmesine 
+yönelik olarak BISTECH işlem platformuna bütünleşik olarak geliştirilmiş bir risk yönetimi 
+uygulamasıdır. 
+Doğrudan Piyasa Erişimi (Direct Market Access): Borsa üyesi aracı kurum müşterilerine ait 
+emirlerin elektronik kanallar üzerinden toplanıp, üye tarafında elektronik ortamda gerekli 
+pozisyon ve risk kontrolleri yapıldıktan sonra üye emir iletim sistemleri ile Borsaya iletilmesi 
+sürecidir. Bu süreçte Borsaya erişim sadece üyeye Borsa tarafından tahsis edilen emir iletim 
+kanalları ile mümkündür. Müşteri, üye sistemlerini kullanmadan doğrudan Borsaya emir 
+gönderemez. 
+Emir/İşlem Oranı (Order to Trade Ratio-OTR): Yüksek Frekanslı İşlemler (YFİ) kullanıcısı 
+tarafından girilen/düzeltilen/iptal edilen emirlerin kullanıcının gerçekleşen işlemlerine oranını 
+ifade etmektedir. YFİ kullanıcılarına fazla kullanım ücreti uygulanmasında eşik belirleyici 
+parametre olarak kullanılır. 
+Eş Yerleşim (Co-location): Veri yayın kuruluşlarına, servis sağlayıcılara, üyelere ve 
+müşterilerine ait sistem ve sunucuların, belirli standartlar dâhilinde BISTECH İşlem 
+Platformuna en yakın şekilde konuşlandırılarak, emir iletiminde ve veriye erişimde hız 
+kazandırmak üzere sunulan bir veri merkezi hizmetidir. 
+Mesaj Kopyalama (Drop Copy): Üyelerin farklı kullanıcıları tarafından Sisteme iletilen 
+emirleri ve bunun sonucunda gerçekleştirilen işlemleri ile ilgili olarak Sistem tarafından 
+üretilen bilgi/teyit mesajlarına ilişkin kopyaların izleme ve risk kontrolü yapılabilmesi amacıyla 
+ilgili üyenin bu amaçla oluşturulan özel (Drop Copy) kullanıcılarına yönlendirilmesi hizmetidir. 
+OUCH Protokolü: İşlevleri sadeleştirilmek suretiyle daha hızlı emir iletimine imkân sağlamak 
+üzere geliştirilmiş, sadece YFİ kullanıcıları için tahsis edilen özel bir emir iletim protokolüdür.  
+Sistem: BISTECH İşlem Platformu üzerindeki Pay Piyasası Alım Satım Sistemi’dir. 
+Yüksek Frekanslı İşlem Kullanıcıları - YFİ Kullanıcıları (High Frequency Traders): 
+Algoritmik emir üretim/iletim sistemlerini kullanarak yüksek hızda ve çok sayıda emir iletme 
+ve işlem gerçekleştirme potansiyeline sahip olan kullanıcılardır. Bir kullanıcının YFİ kullanıcısı 
+sayılabilmesi için bu kullanıcı adına emir üretecek sunucuların üye tarafından Borsanın eş 
+yerleşim merkezinde konuşlandırılması ve Borsa tarafından bu kullanıcılara ayırt edici 
+özellikteki kullanıcı kodu verilmiş olması gerekmektedir. 
+4. Rol ve Sorumluluklar 
+Bu Prosedürün uygulanmasından Genel Müdür sorumludur. 
+ 
+ 

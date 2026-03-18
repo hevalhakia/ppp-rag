@@ -1,0 +1,44 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+19/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Emir İletim Hızı: Sisteme gönderilen emirler için emir/sn olarak risk grubu bazında 
+tanımlanan bir limittir. 
+E-posta Alıcı Adresleri: İhlal, uyarı ve bildirim mesajlarının gönderildiği e-posta adreslerini 
+ifade eder. 
+Risk Limitlerine İlişkin Bildirim ve Uyarı Yüzdeleri: Risk grubuna bağlı enstrüman tipi 
+ve/veya enstrüman için tanımlanan limitlerin aşımına ilişkin olarak tanımlanan alarm 
+yüzdeleridir. 
+Kısıtlanmış Enstrüman: “Seçili olanlar”, “Seçili dışındakiler” veya “Kapalı” olarak 
+işaretlenebilen olan bu alan, ilgili risk grubuna bağlı kullanıcıların hangi enstrüman tipleri veya 
+enstrümanlarda emir girişi ve dolayısıyla işlem yapabileceğinin kısıtlanabilmesini sağlar.  
+Varsayılan Grup: Bir risk grubunun varsayılan grup olarak atanması hâlinde, Borsa tarafından 
+üye namına girilen işlemlerin PTRM tarafından hesaplanan toplam riske yansıtılması sağlanır. 
+6.4. 
+Risk Limitlerine İlişkin Önemli Hususlar 
+Limit Aşımı: Mevcut Risk Limiti Kullanımı ≥ Belirlenen Risk Limiti olması durumunda limit 
+aşımı gerçekleşir. Belirlenmiş olan risk limitinin aşılması ile beraber ilgili risk grubu Sistem 
+tarafından otomatik olarak bloke edilir. Bloke durumda olan risk grubuna bağlı kullanıcının 
+emirleri Sistem tarafından kabul edilmez, reddedilir. Kullanıcı emir düzeltemez fakat emir iptali 
+gerçekleştirebilir. 
+Özel İşlem Bildirimleri: Tek taraflı ve çift taraflı özel işlem bildirimi kapsamında yapılan 
+bildirimler ve oluşan işlemler de risk grubu kontrollerinde alım işlemleri ve satım işlemleri 
+hesaplamaları altında dikkate alınır. Limit kullanımı kullanıcılar Sisteme özel işlem bildirimi 
+gönderdiklerinde değil, işlem olduğunda gerçekleşir. Risk hesaplamalarında işlem olarak 
+değerlendirilen özel işlem bildirimleri, maksimum emir büyüklüğü kontrollerinde ya da risk 
+grubunun engellenmesi hâlinde reddedilmez. 
+Tarihli ve İptale Kadar Geçerli Emirler: Tarihli ve iptale kadar geçerli emirlerin 
+gerçekleşmemiş kısımları her günün başında Sisteme yeniden yüklenir ve yeni güne ait 
+hesaplamalar bu emirler dikkate alınarak yapılır. Bu aşamada emirlerin reddedilmesi ya da iptal 
+edilmesi söz konusu değildir. Tarihli ve iptale kadar geçerli emirler için maksimum emir 
+büyüklüğü kontrolleri her günün başında yeniden yapılmaz. 
+Aktif Olmayan Emirler: Kullanıcıların kendi isteğiyle inaktif duruma getirdiği emirler risk 
+grubu hesaplamalarına dâhil edilmez. Emirlerin inaktif duruma getirilmesi hâlinde limit 
+kullanımı söz konusu emirler iptal olmuşçasına güncellenir. Ancak Sistem tarafından inaktif 
+duruma getirilen emirler risk grubu hesaplamalarında limit dâhilinde hesaplanmaya devam 
+eder. 
+İşlem İptali: Gerçekleştirilen işlemlerin iptal edilmesi durumunda ilgili risk limiti 
+kullanımında herhangi bir güncelleme olmaz. 

@@ -1,0 +1,14 @@
+içinde her grubun kapasite kullanımına (yoğunluğuna) bakılarak önceden duyurularak 
+değiştirilebilir. 
+ 
+Paylar ve BYF’ler için: 
+•             Grup 1: A-İ 
+•             Grup 2: J-Z 
+Varantlar/Sertifikalar ise dayanak varlığın işlem gördüğü grupta işlem görür. 
+ 
+ 
+ 
+Örneğin AKBNK.E sırası birinci, YKBNK.E sırası ikinci grupta (partition’da) yer 
+alacaktır. 
+ 
+Bu alfabetik yapıya dayalı bölümlendirmenin gruplardaki yoğunluğa göre değişmesi

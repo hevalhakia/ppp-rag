@@ -1,0 +1,5 @@
+çıkması hâlinde Genel Müdür, işlemlerin sürdürülmesi amacıyla ilgili piyasaların, pazarların, 
+platformların ve sistemlerin emir, işlem ve işleyiş esaslarında, olağanüstü durum devam ettiği sürece, 
+seansın açılış ve kapanış saatlerini değiştirmek, işlemleri durdurmak veya kısıtlamak, günlük fiyat 
+değişim limitlerini değiştirmek gibi geçici değişiklikler yapmaya ve bu değişiklikleri uygulamaya 
+yetkilidir.

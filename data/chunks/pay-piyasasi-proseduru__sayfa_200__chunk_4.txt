@@ -1,0 +1,6 @@
+gayrimenkul sertifikası, gayrimenkul yatırım fonu, girişim sermayesi yatırım fonu ve yeni 
+pay alma hakkı sıralarında özel işlem bildirimi yapılabilir. Takası Borsa dışında olan 
+toptan alış satış işlemleri de “.NSE” özellik kodlu işlem sıralarında özel işlem bildirimi 
+ile gerçekleştirilir. 
+b) Özel işlem bildirimi yapılabilecek sermaye piyasası araçları, seansın zaman dilimleri ve 
+yetkili kullanıcılar Borsa tarafından belirlenir. Yeni yapıda baş temsilciler, FixAPI

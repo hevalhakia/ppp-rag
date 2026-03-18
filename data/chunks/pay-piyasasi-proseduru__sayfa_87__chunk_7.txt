@@ -1,0 +1,6 @@
+tanımlanabildiği emirlerdir. Dört şekilde verilebilir: 
+a) Miktar Koşullu Emirler: Belirtilen fiyat seviyesinde emrin içerdiği miktarın tamamı 
+karşılanmıyorsa, işlem görmeyen emirlerdir. Ancak emrin içerdiği miktarın tamamının 
+karşılanması hâlinde işleme tabi olurlar. Bu tür emirlere örnek olarak verilebilecek hepsi ya da 
+hiçbiri (AON - All or None), gerçekleşmezse iptal et (Fill or Kill) türü emirlerin devreye alınma 
+zamanı ayrıca duyurulacaktır.

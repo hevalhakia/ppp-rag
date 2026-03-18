@@ -1,0 +1,8 @@
+Piyasa yapıcı üye, kotasyon verilmesinde kaynak hesap olarak kullanılacak hesaba ilişkin 
+olarak hesap sahibi kuruluş tarafından da imzalanmış ve 
+− ihraç edilen varantların bulunduğu hesabın numarası, 
+− kullanıma konu varantın işlem kodu, 
+− ihraç miktarından farklı ise kullanıma izin verilen miktar, 
+− söz konusu miktarın kullanım süresi 
+bilgilerinin yer aldığı yazıyı Borsaya gönderir. 
+• Kotasyon fiyatları, herhangi bir fiyat değişim sınırına tabi değildir (serbest marjlıdır).

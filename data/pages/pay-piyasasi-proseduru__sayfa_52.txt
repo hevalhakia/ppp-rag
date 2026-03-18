@@ -1,0 +1,95 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 52 ) 
+Tablo-7: Paylarda ve Yeni Pay Alma Haklarında Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat Adımı 
+(TL) 
+0,010 
+- 
+19,999 
+0,010 
+20,000 
+- 
+49,999 
+0,020 
+50,000 
+- 
+99,999 
+0,050 
+100,000 
+- 
+249,999 
+0,100 
+250,000 
+- 
+499,999 
+0,250 
+500,000 
+- 
+999,999 
+0,500 
+1000,000 
+- 
+2499,999 
+1,000 
+2500,000 
+- 
+üzeri 
+2,500 
+ 
+Tablo-8: BYF Katılma Belgelerinde Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat 
+Adımı 
+(TL) 
+0,010 
+- 
+49,999 
+0,010 
+50,000 
+- 
+99,999 
+0,020 
+100,000 
+- 
+249,999 
+0,050 
+250,000 
+- 
+499,999 
+0,100 
+500,000 
+- 
+999,999 
+0,250 
+1000,000 
+- 
+2499,999 
+0,500 
+2500,000 
+- 
+üzeri 
+1,000 
+5.1.10 Referans Fiyat 
+Özsermaye hâlleri sonucunda ortaklık paylarının veya yeni pay alma haklarının ilgili Borsa 
+düzenlemesi kapsamında belirtilen esaslara ve yöntemlere göre hesaplanan ancak payların veya yeni 
+pay alma haklarının işlem görebileceği en üst ve en alt fiyat limitlerinin belirlenmesine esas teşkil 
+etmeyen, fiyat tescili yapılıncaya kadar yatırımcılar tarafından referans değer olarak kullanılması 
+amaçlanan fiyattır. 
+5.1.11 Fiyat Değişme Sınırları (Fiyat Marjı ve Fiyat Limitleri) 
+Baz fiyat yöntemine göre işlem gören her sermaye piyasası aracı için seans sırasında tek fiyat veya 
+sürekli işlem yöntemine göre oluşan fiyatlar bu düzenlemede tanımlanan baz fiyattan; 
+• Paylarda Yıldız Pazar’da±%20'den,  Ana Pazar’da ±%15'ten; Alt Pazar, YİP ve PÖİP’te 
+±%10'dan, 
+• BYF’lerde ±%20'den, 
+• Yeni pay alma haklarında ve ISKUR.E’de ±%50’den, 
+• Gayrimenkul Yatırım Fonlarında (GMF) ve Girişim Sermayesi Yatırım Fonlarında ±%20’den, 
+• Gayrimenkul Sertifikalarında (GMS) ve Emtia sertifikalarında ±%5’ten 
+farklı olamaz. 
+Yatırım kuruluşu varant ve sertifikalarında piyasa yapıcının seans boyunca ilettiği alış kotasyonlarını 
+referans alan hareketli fiyat değişme sınırları uygulanır. Hareketli fiyat değişme sınırları uygulama 
+esasları EK-3’te yer almaktadır. 

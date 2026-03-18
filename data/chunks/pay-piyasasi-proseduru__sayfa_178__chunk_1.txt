@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 178 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Özel işlem bildirimi yapılamaz. 
+Açığa satış emri girilemez. 
+P_BP_TEK_TARAF_CAGON 
+Borsa dışında yapılan çağrı yoluyla ortaklık paylarının toplanması işleminin borsa içinde yapılmasına 
+imkân vermek ve birincil halka arz işlemlerinin yapılabilmesi için oluşturulmuş seansın birinci aşamasıdır.

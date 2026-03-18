@@ -1,0 +1,153 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 208 / 375 
+ 
+1. Piyasadan Limite (Kalanı İptal Et): Karşı taraftaki sadece en iyi fiyat 
+kademesindeki emirlerle işleme dönüşürler. Karşılanmadan kalan kısım ise iptal 
+edilir. 
+2. Piyasadan Limite (Gerçekleşmezse İptal Et): Girilen emir miktarının tamamının 
+karşı taraftaki en iyi fiyat kademesindeki emirlerle karşılanması esas olup, 
+tamamının karşılanmaması durumunda emrin tümü iptal edilir. 
+3. Piyasadan Limite (Gün): Karşı taraftaki sadece en iyi fiyat kademesindeki 
+emirlerle işleme dönüşürler. Karşılanmadan kalan kısım ise gün sonuna kadar geçerli 
+olmak üzere gerçekleşen işlem fiyatı üzerinden pasife yazılır.  
+4. Piyasadan Limite (Tarih): Karşı taraftaki sadece en iyi fiyat kademesindeki 
+emirlerle işleme dönüşürler. Karşılanmadan kalan kısım ise girilen tarih sonuna 
+kadar geçerli olmak üzere gerçekleşen işlem fiyatı üzerinden pasife yazılır. 
+ 
+• 
+Tek fiyat yönteminde emir toplama aşamasında73F74 girilen piyasadan limite emirleri, 
+eşleştirme başladığında belirlenen eşleştirme fiyatından işleme dönüşür. Emrin 
+eşleşmeden kalan kısım ise eşleştirme fiyatından olmak üzere emir defterinde tutularak 
+bir sonraki seansa aktarılırlar. 
+• 
+Tek fiyat yönteminde girilen piyasadan limite emirleri limit fiyatlı emirlere göre fiyat 
+önceliğine sahip olmakla beraber varsa diğer piyasa emirleri ve piyasadan limite emirleri 
+ile zaman önceliğine göre değerlendirilirler. 
+ 
+3.2 Piyasadan Limite Emirlerine İlişkin Örnekler 
+3.2.1 
+Tek Fiyat Yönteminde Piyasadan Limite Emirleri 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar Miktar 
+Taraf 
+10 
+10 
+MTL 
+105 
+10 
+95 
+Satış 
+35 
+25 
+MKT 
+ 
+105 
+ 
+35 
+70 
+Satış 
+35 
+ 
+20,50 
+10 
+105 
+ 
+35 
+70 
+Satış 
+35 
+ 
+20,40 
+10 
+95 
+ 
+35 
+60 
+Satış 
+65 
+30 
+20,30 
+15 
+85 
+ 
+65 
+20 
+Satış 
+80 
+15 
+20,20 
+15 
+70 
+ 
+70 
+10 
+Alış 
+85 
+5 
+20,10 
+5 
+55 
+ 
+55 
+30 
+Alış 
+105 
+20 
+20,00 
+20 
+50 
+ 
+50 
+55 
+Alış 
+120 
+15 
+19,90 
+30 
+30 
+ 
+30 
+90 
+Alış 
+130 
+10 
+19,80 
+ 
+ 
+ 
+ 
+130 
+Alış 
+135 
+5 
+19,70 
+ 
+ 
+ 
+ 
+135 
+Alış 
+ 
+74 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, 
+Ana Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan 
+limite emir türleri ile emir girilebilir. 

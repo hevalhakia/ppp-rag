@@ -1,0 +1,6 @@
+yeniden belirlenebilir ve bu durum KAP’ta ilan edilir. Genel Müdür daha önce iletilmiş emirleri 
+ve/veya gerçekleşmiş işlemleri kısmen veya tamamen iptal edebilir. 
+ 
+Bir sermaye piyasası aracındaki işlemlerin geçici olarak durdurulduğu süre seans süresini aşmışsa, 
+söz konusu sermaye piyasası aracına ilişkin işlemlerin yeniden başlatılacağı zaman ve gerektiğinde 
+uygulanacak baz fiyat Genel Müdür tarafından belirlenir ve KAP’ta ilan edilir.

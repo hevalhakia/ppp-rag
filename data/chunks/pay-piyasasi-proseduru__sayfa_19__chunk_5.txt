@@ -1,0 +1,7 @@
+toplama süresinin sonuna kadar geçerlidir. Dağıtıma konu emirlerin tespit edilerek, 
+dağıtımın yapılmasının ardından işleme dönüşmeyen emirler borsa tarafından belirlenen 
+zamanda iptal edilir. 
+• Emir Aracısı/Fon Kodu (AFK): Bu düzenlemenin ilgili bölümünde yer alan kurallar aynen 
+uygulanır. 
+• Hesap Numarası: Bu düzenlemenin ilgili bölümünde yer alan kurallar aynen uygulanır. 
+• Fiyat Adımı: Bu düzenlemenin ilgili bölümünde yer alan kurallar aynen uygulanır.

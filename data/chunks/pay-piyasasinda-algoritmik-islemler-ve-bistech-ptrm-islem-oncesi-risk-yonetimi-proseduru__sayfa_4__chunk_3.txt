@@ -1,0 +1,22 @@
+23/03/2023 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+İşlem Öncesi Risk Yönetimi Uygulama 
+Yapısı 
+İşlem Öncesi Risk Kontrolleri 
+Uygulama Parametreleri 
+25/10/2019 tarihli ve 2019/69 sayılı 
+duyuruda belirtilen kısıtlanmış enstrüman 
+özelliğinde yapılan değişiklikler ile ilgili 
+güncelleme yapılmıştır. 
+13/05/2022 
+tarihli 
+ve 
+8810 
+sayılı 
+duyuruda belirtilen maksimum emir 
+büyüklüğü kontrolünün maksimum alış 
+emir büyüklüğü ve maksimum satış emir

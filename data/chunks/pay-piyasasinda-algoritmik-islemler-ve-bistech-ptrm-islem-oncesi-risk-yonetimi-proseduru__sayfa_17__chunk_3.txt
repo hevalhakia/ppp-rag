@@ -1,0 +1,10 @@
+geçerli hale getirildiği andaki mevcut tüketimden küçükse bloke meydana gelir. 
+6.2.3.2. 
+Emir İletim Hızı 
+Sisteme gönderilen emirler için emir/sn olarak risk grubu bazında tanımlanan bir limittir. 
+Sisteme gönderilen yeni emirlerin kontrolüne dayanır ve aşağıda belirtilen durumlar kontrolde 
+dikkate alınmaz: 
+• Emir iptalleri 
+• Reddedilen emirler 
+• Emir güncellemeleri 
+• Gerçekleşmezse İptal Et (GİE), Kalanı İptal Et (KİE) gibi emir defterinde kalmayan

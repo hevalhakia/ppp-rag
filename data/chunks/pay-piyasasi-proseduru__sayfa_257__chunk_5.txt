@@ -1,0 +1,21 @@
+seansı 
+uygulanan 
+tüm 
+sermaye 
+piyasası 
+araçlarında, 
+açılış 
+seanslarında 
+piyasa 
+ve 
+piyasadan limite emir türleri ile emir girilemez.  
+ 
+5.4 Emir Tipleri 
+5.4.2 Piyasa Emirlerİ 
+Açılış, kapanış bölümleri ve tek fiyat yönteminde emir 
+toplama aşamasında girilen piyasadan limite emirleri, 
+eşleştirme başlayana kadar emir defterinde bekletilir, 
+eşleştirme başladığında ise işleme dönüşür. 
+(…) 
+5.4.3 Piyasadan Limite Emirler 
+Açılış, kapanış bölümleri ve tek fiyat yönteminde emir

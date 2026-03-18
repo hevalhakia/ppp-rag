@@ -1,0 +1,7 @@
+Emirler üzerinde değişiklik yapılamaz. 
+Emirler iptal edilemez. 
+Özel işlem bildirimi yapılamaz. 
+Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde rastgele bir 
+anda başlar. Devre kesicileri takip eden eşleştirme seansı rastlantısal olarak değil, belirlenen saatinde 
+başlar. 
+Eşleştirme sonrası işlem fiyatları ve en iyi fiyat kademesinde kalan emir bilgisi yayınlanır.

@@ -1,0 +1,7 @@
+6.2.2.2. 
+Kısıtlanmış Enstrüman 
+Kısıtlanmış enstrümanlar sütununda “kapalı” seçeneği seçilmişse, risk grubu tüm 
+enstrümanlarda emir girişi ve işlem yapabilir ve bu durumda sadece risk limiti tanımlanmış 
+enstrümanlarda risk takibi yapılır ve ihlaller oluşur. 
+“Seçili olanlar” seçeneği seçilmişse, risk grubunda yer alan kullanıcılar sadece üye tarafından 
+risk limitleri tanımlanmış enstrümanlarda işlem yapabilir, bu kullanıcıların diğer

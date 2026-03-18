@@ -1,0 +1,16 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 185 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler iptal edilebilir. 
+P_KESIR_SUREK_ISLEM 
+Sürekli işlem yöntemi ile küsurat işlemleri yapılan seans durumudur. 
+Emirler bağlı sıradaki son işlem fiyatından sürekli işlem esasına göre eşleşerek işleme dönüşür. 
+Sadece piyasa emri girilebilir. 
+Emirler üzerinde miktar değişikliği yapılabilir. 
+Özel işlem bildirimi yapılamaz. 
+Açığa satış yapılamaz.

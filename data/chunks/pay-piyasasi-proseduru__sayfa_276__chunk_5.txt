@@ -1,0 +1,11 @@
+(…) 
+5.3.3. Özel İşlem Bildirimi 
+(…) 
+ 
+Tüm pay, varant, sertifika, borsa yatırım fonu, sahipliğe dayalı kira sertifikaları, 
+gayrimenkul sertifikaları, gayrimenkul yatırım fonu, girişim sermayesi yatırım fonu, 
+emtia sertifikası ve yeni pay alma hakkı sıralarında özel işlem bildirimi yapılabilir. 
+Takası Borsa dışında olan toptan alış satış işlemleri de “.NSE” özellik kodlu işlem 
+sıralarında özel işlem bildirimi ile gerçekleştirilir. 
+ 
+(…)

@@ -1,0 +1,8 @@
+emirler (giriş anında işleme dönen emirler hesaba katılır) 
+Sisteme gönderilen emirler saniyenin 1/10’u oranında (100 milisaniye) değerlendirilir. 
+Tanımlanan limite ulaşılması veya aşılması durumunda Sistem risk grubunu bloke ederek 
+sonraki emirleri kabul etmez ve reddeder. Engellenmiş bir risk grubu içindeki kullanıcılar: 
+• Yeni emir giremez. 
+• Bekleyen emirleri değiştiremez. 
+• Bekleyen emirleri iptal edebilir. 
+• Sisteme bağlanabilir ve sorgulama yapabilir.

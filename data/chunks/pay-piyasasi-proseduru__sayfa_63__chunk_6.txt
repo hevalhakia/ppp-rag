@@ -1,0 +1,8 @@
+marjın dışında kalan ve kapanış seansına aktarılmış olan emirler iptal edilebilir veya fiyatları kapanış 
+seansı fiyat marjları içine çekilerek bu emirlerde fiyat / miktar değişikliği yapılabilir. 
+ 
+Açılış seansı aşamasında durdurulmuş bir sermaye piyasası aracı, kapanış seansında işleme açılırsa 
+bu sermaye piyasası aracında kapanış seansı emir giriş kuralları uygulanmaktadır (Açığa satış emri 
+girişi mümkündür). 
+ 
+Kapanış Fiyatı Belirleme Aşaması

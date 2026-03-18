@@ -1,0 +1,31 @@
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,50 
+10,50 
+- 
+400 
+ 
+100 
+10,50 
+11,10 
+100 
+ 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+3. Adım: Sıraya 200 lot, alış, piyasa emri (Kalanı İptal Et) gönderildiğinde girilen piyasa emir 
+miktarı pasifte bekleyen 400 lotluk Hepsi ya da Hiçbiri koşullu emrin tamamını karşılayacak 
+miktarda olmadığı için ilgili Piyasa emri, emir defterinde 2. kademede bekleyen 11,10 TL

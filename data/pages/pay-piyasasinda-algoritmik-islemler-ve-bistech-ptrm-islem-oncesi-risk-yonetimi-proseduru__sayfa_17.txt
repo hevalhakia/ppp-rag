@@ -1,0 +1,47 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+17/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+• Risk grubu içindeki kullanıcıların limit aşımını önleyecek şekilde bekleyen emirleri 
+iptal etmesiyle ihlal sınırlaması otomatik olarak kalkar. Borsa ya da üye risk grubu 
+tarafından ihlal edilen limiti gün içinde arttırarak ihlal durumunu kaldırabilir. 
+Risk limitinin sıfır olarak tanımlanması ilgili limitin sonsuz olduğu anlamına gelir, Sistem sıfır 
+olarak tanımlanan risk limiti için herhangi bir kontrol yapmaz. Sıfır olarak belirlenmiş 
+enstrüman tipi ya da enstrüman limitlerinin gün içerisinde sıfırdan farklı bir değere çekilmesi 
+durumunda ise gün başından itibaren gerçekleşen emirler ve işlemler dikkate alınarak tüketim 
+verileri yayımlanmaya başlar. Gün içinde tanımlanan sıfırdan farklı değer, tanımlamanın 
+geçerli hale getirildiği andaki mevcut tüketimden küçükse bloke meydana gelir. 
+6.2.3.2. 
+Emir İletim Hızı 
+Sisteme gönderilen emirler için emir/sn olarak risk grubu bazında tanımlanan bir limittir. 
+Sisteme gönderilen yeni emirlerin kontrolüne dayanır ve aşağıda belirtilen durumlar kontrolde 
+dikkate alınmaz: 
+• Emir iptalleri 
+• Reddedilen emirler 
+• Emir güncellemeleri 
+• Gerçekleşmezse İptal Et (GİE), Kalanı İptal Et (KİE) gibi emir defterinde kalmayan 
+emirler (giriş anında işleme dönen emirler hesaba katılır) 
+Sisteme gönderilen emirler saniyenin 1/10’u oranında (100 milisaniye) değerlendirilir. 
+Tanımlanan limite ulaşılması veya aşılması durumunda Sistem risk grubunu bloke ederek 
+sonraki emirleri kabul etmez ve reddeder. Engellenmiş bir risk grubu içindeki kullanıcılar: 
+• Yeni emir giremez. 
+• Bekleyen emirleri değiştiremez. 
+• Bekleyen emirleri iptal edebilir. 
+• Sisteme bağlanabilir ve sorgulama yapabilir. 
+Emir/saniye limiti ihlalinden kaynaklanan engelleme gün içinde otomatik olarak kaldırılmaz. 
+Ancak üye tarafından manuel olarak kaldırılabilir. Limit ihlalinin gerçekleştiği gün manuel 
+olarak kaldırılmamış engellemeler ertesi işlem gününün başında otomatik olarak kalkar. 
+6.2.3.3. 
+Tekrar Eden Emir Limiti 
+Bir risk grubu içerisindeki kullanıcılar tarafından belirli bir süre (saniye bazında) içerisinde aynı 
+enstrümana iletilen aynı miktarlı, aynı fiyatlı ve aynı yönlü (alış/satış) emirlerin sayısına 
+sınırlama getirilebilir. Sınırlama enstrüman tipi ve/veya enstrüman bazında tanımlanabilir. Bir 
+enstrümanda tekrar eden emir limitine ulaşılması halinde ilgili risk grubu, limitin tanımlı olduğu 
+enstrüman tipi ve/veya enstrüman bazında engellenir ve risk grubunda tanımlı kullanıcılar 
+tarafından söz konusu enstrüman tipine ve/veya enstrümana yeni emir girişine izin verilmez. 
+Tekrar eden emir limiti ihlalinden kaynaklanan engelleme gün içinde otomatik olarak 
+kaldırılmaz. Ancak üye tarafından manuel olarak kaldırılabilir. Limit ihlalinin gerçekleştiği gün 
+manuel olarak kaldırılmamış engellemeler ertesi işlem gününün başında otomatik olarak kalkar. 

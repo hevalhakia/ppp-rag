@@ -1,0 +1,6 @@
+alış emri, miktar olarak birer birer dağıtım yapıldığından zaman olarak ilk girilmiş emir bile 
+olsa tamamen karşılanmayabilir. 
+ 
+Dağıtım sırasında satış fiyatına eşit fiyatlı ve bu fiyattan daha yüksek fiyatlardaki dağıtıma konu 
+olduğu tespit edilen alış emirleri toplam miktarı, dağıtılacak miktarı geçse de dağıtıma satış fiyatı ve 
+üzerindeki alış emirlerinin tamamı (satış fiyatına eşit fiyatlı ve bu fiyattan daha yüksek fiyatlardaki

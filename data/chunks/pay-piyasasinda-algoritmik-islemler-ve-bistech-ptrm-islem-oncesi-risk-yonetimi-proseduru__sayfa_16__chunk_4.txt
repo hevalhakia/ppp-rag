@@ -1,0 +1,7 @@
+grubu altında Pay Piyasası için enstrüman tipi ve/veya enstrüman seviyesinde belirlenebilir. 
+Belirlenmiş risk limitlerinin aşılması hâlinde limit aşımının gerçekleştiği enstrüman tipi 
+ve/veya enstrüman limit ihlali durumuna geçer.  
+Bir risk grubu limit ihlalindeyken, risk grubu içindeki kullanıcılar: 
+• İhlal edilmiş enstrüman tipinde ve/veya enstrümanda yeni emir giremez. 
+• İhlal edilmiş enstrüman tipinde ve/veya enstrümanda mevcut emirlerinde değişiklik 
+yapamaz.

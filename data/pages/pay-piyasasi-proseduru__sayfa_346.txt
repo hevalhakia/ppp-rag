@@ -1,0 +1,75 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 346 / 375 
+ 
+07.03.2025 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:46, Sürüm 3.26 ile yapılan değişiklikler 
+ 
+EK-9- PAY PİYASASI’NDA PAZARLAR ve SEANS SAATLERİ ÇİZELGELERİ 
+ 
+TAM İŞ GÜNLERİNDE 
+ 
+(…) 
+ 
+ 
+*      :  BYF’ler için açılış emir toplama süreci 09:40 - 09:56 (+) arasındadır.  
+** 
+: (+)İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+***  :ME, MR, MF, MV, MF1, MF2, MG, MC, MS, MS1 koduyla yapılan resmî 
+müzayede işlemleri için geçerli olan seans saatlerini ifade eder. 
+ 
+ 
+YARIM İŞ GÜNLERİNDE 
+ 
+(…) 
+ 
+ 
+*      :  BYF’ler için açılış emir toplama süreci 09:40 - 09:56 (+) arasındadır.  
+** 
+: (+) İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+***   : ME, MR, MF, MV, MF1, MF2, MG, MC, MS, MS1 koduyla yapılan resmî 
+müzayede işlemleri için geçerli olan seans saatlerini ifade eder. 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+TAM GÜNLER 
+ 
+(…) 
+ 
+ 
+EK-9- PAY PİYASASI’NDA PAZARLAR ve SEANS SAATLERİ ÇİZELGELERİ 
+ 
+TAM İŞ GÜNLERİNDE 
+ 
+(…) 
+ 
+ 
+*      :  BYF’ler için açılış emir toplama süreci 09:40 - 09:56 (+) arasındadır. Varantlar 
+ve sertifikalar için seans başlangıç saati 10:00:10’dur. 
+** 
+: (+)İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+***  :ME, MR, MF, MV, MF1, MF2, MG, MC, MS, MS1 koduyla yapılan resmî 
+müzayede işlemleri için geçerli olan seans saatlerini ifade eder. 
+ 
+YARIM İŞ GÜNLERİNDE 
+ 
+(…) 
+ 
+ 
+*      :  BYF’ler için açılış emir toplama süreci 09:40 - 09:56 (+) arasındadır. Varantlar 
+ve sertifikalar için seans başlangıç saati 10:00:10’dur. 
+** 
+: (+) İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+***   : ME, MR, MF, MV, MF1, MF2, MG, MC, MS, MS1 koduyla yapılan resmî 
+müzayede işlemleri için geçerli olan seans saatlerini ifade eder. 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+TAM GÜNLER 
+ 
+(…) 
+ 

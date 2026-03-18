@@ -1,0 +1,6 @@
+ilan edilir. 
+5.1.6 Ağırlıklı Ortalama Fiyat 
+İşlem gören sermaye piyasası aracının miktar ağırlıklı fiyatıdır. Hesaplanmasında sermaye piyasası 
+aracının seans içinde işlem gördüğü değişik fiyatlardan ve miktarlardan gerçekleşen ve tescil edilen 
+normal emir işlemleri dikkate alınır. Ağırlıklı ortalama fiyat, Sistem tarafından hesaplanır. 
+5.1.7 İşlemlerde Uygulanacak Baz Fiyat Aralıkları ve Fiyat Adımları

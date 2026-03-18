@@ -1,0 +1,5 @@
+limit fiyatlı emirlerin bulunması durumunda, bu limit fiyatlı emirler kendi aralarında eşleşirler.  
+ 
+Açılış fiyatından daha “iyi” fiyat seviyelerindeki limit fiyatlı emirler (alışta daha yüksek, satışta daha 
+düşük fiyatlı emirler) ve açılış fiyatı seviyesindeki limit fiyatlı emirler, önce fiyat sonra zaman 
+önceliği dikkate alınarak açılış fiyatından eşleşerek işlem görür. Bir tarafta açılış fiyatı seviyesinde

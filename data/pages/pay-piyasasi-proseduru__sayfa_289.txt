@@ -1,0 +1,32 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 289 / 375 
+ 
+11.01.2023 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:30, Sürüm 3.10 ile yapılan değişiklikler 
+5.3.4.1 Pay Bazında Devre Kesici Sistemi 
+(…) 
+Pay bazında devre kesici uygulamasında: 
+(…) 
+• 
+Emir toplama ve eşleşmenin ardından sırada normal işlemler devam eder.  
+(…) 
+ 
+5.3.4.1 Pay Bazında Devre Kesici Sistemi 
+(…) 
+Pay bazında devre kesici uygulamasında: 
+(…) 
+• 
+Emir toplama ve eşleşmenin ardından sırada normal işlemler devam eder.  
+• 
+Devre kesici uygulamasının başladığı açığa satış yapılabilen işlem 
+sıralarında açığa satış işlemlerinde seans sonuna kadar yukarı adım 
+kuralı uygulanır. 
+(…) 
+ 
+ 
+ 

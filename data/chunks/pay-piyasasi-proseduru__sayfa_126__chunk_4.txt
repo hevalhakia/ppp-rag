@@ -1,0 +1,29 @@
+OB, OC ... OZ). 
+ 
+Satım varantları için son iki harf. PA ile başlar ve ZZ ile biter (PA, PB, PC, ..., ZA, ZP, ZC ... ZZ). 
+ 
+Kısa Kod-3 Formatı (II) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+O 
+Z 
+0 
+0 
+1 
+ 
+V 
+- 
+ 
+Yukarıda BIST 30’a ait bir varantın kısa kodu görülmektedir. “O” ve “Z” harflerinin devamında 
+001-999 arası rakamlar yer alır. 
+ 
+BIST 30 Endeksine dayalı varantların işlem kodunun belirlenmesinde kural değişikliğine

@@ -1,0 +1,8 @@
+P 
+Emir derinlik bilgisi açık mı? 
+* 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı emirler girilebilir. 
+1 
+Var 
+0 
+Yok

@@ -1,0 +1,83 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+35/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Girilen emir büyüklüğü ≥ Maksimum Emir 
+Büyüklüğü ise sistem emir girişine izin 
+vermez. Maksimum emir büyüklüğü pazar 
+ve/veya enstrüman bazında tanımlanabilir 
+ve limit sistem tarafından emir girişi ve emir 
+düzeltme sırasında kontrol edilir. 
+Girilen emir büyüklüğü ≥ Maksimum Alış 
+veya Satış Büyüklüğü ise sistem emir 
+girişine izin vermez. Maksimum alış veya 
+satış büyüklüğü enstrüman tipi ve/veya 
+enstrüman bazında tanımlanabilir ve limit 
+sistem tarafından emir girişi ve emir 
+düzeltme sırasında kontrol edilir. 
+6.2.2.2. Kısıtlanmış Enstrüman 
+Risk grubuna ait kısıtlanmış enstrüman 
+seçeneğinin “seçili olanlar” olarak 
+işaretlenmesi durumunda, ilgili risk 
+grubuna bağlı kullanıcılar sadece bağlı 
+oldukları risk grubuna atanmış 
+pazar(lar)-enstrüman(lar) için sisteme 
+emir girip, işlem gerçekleştirebilirler. 
+Risk grubuna atanmamış olan diğer 
+pazar ve/veya enstrümanlar için emir 
+giremez ve dolayısı ile işlem 
+gerçekleştiremezler. “Seçili dışındakiler” 
+seçeneğinin işaretlenmesi durumunda ise 
+risk grubunda yer alan kullanıcılar üye 
+tarafından risk limiti tanımlanmış pazar 
+ve/veya enstrümanlar için sisteme emir 
+girişi yapamazlar, diğer enstrümanlarda 
+ise emir girişi serbesttir. 
+ 
+6.2.2.2. Kısıtlanmış Enstrüman 
+Kısıtlanmış enstrümanlar sütununda 
+“kapalı” seçeneği seçilmişse, risk grubu 
+tüm enstrümanlarda emir girişi ve işlem 
+yapabilir ve bu durumda sadece risk 
+limiti tanımlanmış enstrümanlarda risk 
+takibi yapılır ve ihlaller oluşur. 
+“Seçili olanlar” seçeneği seçilmişse, risk 
+grubunda yer alan kullanıcılar sadece üye 
+tarafından risk limitleri tanımlanmış 
+enstrümanlarda işlem yapabilir, bu 
+kullanıcıların diğer enstrümanlarda emir 
+girişine izin verilmez. Üye tarafından 
+herhangi bir risk limiti tanımlanmamış 
+enstrümanlarda Borsa tarafından risk 
+limiti tanımlanmış olsa dahi bu seçeneğin 
+seçili olduğu durumlarda söz konusu 
+enstrümanlara emir girilemez. 
+“Seçili dışındakiler” seçeneği seçilmişse, 
+risk grubunda yer alan kullanıcılar üye 
+tarafından risk limiti tanımlanmış 
+enstrümanlarda emir girişi yapamaz, 
+diğer enstrümanlarda emir/işlem girişi 
+serbesttir. Bu seçeneğin seçili olduğu 
+durumlarda, Borsa limitinin tanımlı 
+olduğu ve üye limitinin tanımlı olmadığı, 
+risk takibi yapılmayan enstrümanlar için 
+emir girişine izin verilir. 
+6.2.3.1. Risk Limitleri 
+Tablo 5: Pozisyon risk limitleri 
+A: 
+Açık Alış Emirleri 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri 
+6.2.3.1. Risk Limitleri 
+Tablo 5: Pozisyon risk limitleri 
+A: 
+Açık Alış Emirleri 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri 

@@ -1,0 +1,103 @@
+ŞİRKET İÇİ/INTERNAL
+ 
+ŞİRKET İÇİ/INTERNAL 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde yer 
+almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+7 
+EK 1: Toptan Alış Satış İşlemi Dilekçesi 
+ 
+BORSA İSTANBUL A.Ş. GENEL MÜDÜRLÜĞÜ  
+Kotasyon Direktörlüğü’ne 
+Pay Piyasası Operasyon Direktörlüğü’ne 
+ 
+ 
+Aşağıda detayları verilen paylara ilişkin toptan alış satış işleminin gerçekleştirilmesi hususunda gereğini arz 
+ederiz.  
+ 
+Alıcının/Satıcının/İhraççı Şirketin Yetkilendirdiği Yatırım Kuruluşu Unvanı 
+Yetkili imzalar  
+ 
+Şirket Unvanı / İşlem Kodu 
+ 
+İşlem Türü 
+[  ] Ortak Satışı                         
+[  ] Tahsisli Sermaye Artırımı  
+Satıcı Üye (Yatırım Kuruluşu) 
+ 
+Alıcı Üye (Yatırım Kuruluşu) 
+ 
+İşleme Konu Payların Nominal Tutarı 
+…. TL 
+Payların Grup Bilgisi 
+ 
+İşlem Öncesi Sermaye 
+…. TL  
+İşlem Sonrası Sermaye 
+…. TL 
+İhraççıya/Satıcıya İlişkin Bilgiler (*) 
+- Ad Soyad/Unvan / Satacağı Nominal Tutar TL 
+Alıcıya İlişkin Bilgiler (*) 
+- Ad Soyad/Unvan /  Alacağı Nominal Tutar TL 
+Talep Edilen İşlem Tarihi 
+ 
+ 
+Öngörülen Satış Fiyatı  
+…. TL 
+Payların Niteliği 
+[  ] Borsada işlem gören nitelikte                
+[  ] Borsada işlem görmeyen nitelikte  
+Payların Devir ve Tedavülüne İlişkin 
+Beyan 
+İşleme konu paylara ilişkin olarak payların devir veya 
+tedavülünü kısıtlayan bir husus (rehin, haciz, teminat vb) ya da 
+pay sahibinin haklarını kullanmasına engel olacak herhangi bir 
+hukuki kayıt bulunmamaktadır. 
+Takas Esasları  
+[  ] İşlemin takası, Pay Piyasası takas süreci içinde yapılacaktır.   
+[  ] İşlemin takası, Pay Piyasası takas süreci dışında yapılacak 
+olup, Alıcı ve Satıcı taraflar söz konusu takas işleminde 
+Borsa’nın, Takasbank’ın ve MKK’nın herhangi bir sorumluluğu 
+bulunmadığını kabul ve beyan etmektedirler. 
+İşleme ilişkin olarak 
+[  ] Alıcı/Satıcı taraflarla aracılık sözleşmesi imzalanmıştır  
+[  ] Alım/Satım emirleri alınmıştır 
+(*) Birden fazla alıcı ve/veya satıcı üye olması durumunda her yatırımcı için alıcı üye/yatırım kuruluşu ayrı olarak belirtilmelidir. 
+ 
+ 
+Alıcı(*) 
+Satıcı(*) 
+Yatırım Kuruluşu Kodu  
+ 
+ 
+Temsilci  
+  
+  
+Hesap Numarası  
+  
+  
+Hesap Tipi (Müşteri/Portföy/Fon)  
+  
+  
+Acenta Fon Kodu (AFK)  
+  
+  
+Yatırım Kuruluşunda İletişim Kurulacak Kişi  
+  
+  
+İletişim Bilgisi (Telefon)  
+  
+  
+İletişim Bilgisi (e-posta)  
+  
+  
+İşlem Fiyatı (TL) 
+ 
+ 
+İşleme Konu Payların Nominal Tutarı (İşlem Miktarı (lot)) 
+ 
+ 
+(*) Birden fazla alıcı ve/veya satıcı olması durumunda her bir alıcı-satıcı için karşı taraf bilgileri olacak şekilde ayrı ayrı tablo oluşturularak 
+doldurulmalıdır. 
+ 
+ 
+ 

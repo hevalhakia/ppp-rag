@@ -1,0 +1,21 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 110 ) 
+2 – TALEP TOPLAMA YÖNTEMLERİNİN İŞLEYİŞİNE İLİŞKİN ÖZET ÇİZELGE 
+KONU 
+SFY (Sabit Fiyat Yöntemi) 
+DFY (Değişken Fiyat Yöntemi) 
+Emir Toplama Saatleri 
+10:30-13:00 
+10:30-13:00 
+Dağıtım Saati 
+18:15 (+)  
+ 
+18:15 (+) 
+ 
+Teklif Emirlerinin Fiyatı 
+Sabit 
+Değişken (Verilen Limitler Arasında) 
+Fiyat Tespiti ve Dağıtım Esasları 
+Emirler zaman önceliğine göre sıralanır. Zaman

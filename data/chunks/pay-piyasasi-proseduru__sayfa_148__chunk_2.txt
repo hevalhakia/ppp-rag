@@ -1,0 +1,17 @@
+Özellik Kodu: 
+Fon katılma payları için belirlenen özellik kodları aşağıdaki tabloda gösterilmektedir:  
+ 
+Gayrimenkul yatırım fonu (GMF) katılma payları için kullanılacak özellik kodları aşağıda 
+belirtilmiştir: 
+ 
+ÖZELLİK KODU 
+AÇIKLAMA 
+.F1 
+Gayrimenkul Yatırım Fonu Katılma Payları 
+.HF1 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar  
+.BF1 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TF1 
+Yatırım Fonları Katılma Payları İçin Temerrüt 
+.MF1

@@ -1,0 +1,71 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 301 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:33, Sürüm 3.13 ile yapılan değişiklikler 
+(…) 
+ 
+VARANT/SERTIFIKA 
+(WARRANT/CERTIFICATE) 
+P_SI_KOT_YG 
+  
+EN 
+TR 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00 
+3 QUOTES ONLY 
+P_SALTKOTASYON 
+10:00:00 
+4 CONTINUOUS TRADING 
+P_SUREKLI_ISLEM 
+10:02:00 
+5 BREAK 
+P_ARA 
+12:30:00 
+6 CALCULATE SETTLEMENT PRICE 
+P_GUNSONU_ISLEMLERI 
+12:40:00 
+7 COLLECT DATA SIGNAL READY FOR 
+BASE PRICE CALCULATION 
+P_GUNSONU_ISTATISTIK 12:41:00 
+8 PRICE INFORMATION DISSEMINATION P_MARJ_YAYIN 
+12:43:00 
+9 END OF DAY 
+P_GUNSONU 
+12:44:00 
+ 
+ 
+EK-11- SEANS BÖLÜMLERİ VE AÇIKLAMALARI 
+(…) 
+ 
+EK-11- SEANS BÖLÜMLERİ VE AÇIKLAMALARI 
+(…) 
+ 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz 
+EK-19- SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+(…) 
+EK-19- SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+(…) 
+ 
+Seansın Bölümü 
+Emir Tipleri 
+A B C D E F G H I J K L M N O P 
+P_SALTKOTASYON 
+0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+ 

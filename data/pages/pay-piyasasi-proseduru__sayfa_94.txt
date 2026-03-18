@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 94 ) 
+ayırımı yapılmasına ilişkin tarif edilen hususların FixAPI ile emir girişi sırasında da dikkate alınması 
+ve emirlerin “portföy”, “müşteri” ve “fon” ayrımı gözetilerek Sisteme iletilmesi üyelerin 
+sorumluluğundadır. 
+ 
+Yatırım fonunun yeni kurulması, mevcut bir kodunun bulunmaması veya kodunun değişmesinin 
+gerektiği hâllerde, fon kurucusunun Takasbank’a başvurarak kod alması gerekmektedir. 
+ 
+Ayrıca, yatırım fonları adına emir girişlerinde fon kodu girilmesi uygulaması ve ilgili tüm yöntem, 
+01/09/2003 tarihinden itibaren tüm yatırım ortaklıkları için de geçerlidir. 
+5.6.7 Yatırım Ortaklığı Adına Emir Girişi 
+Yatırım ortaklığı adına yapılan emir girişlerinde emrin müşteri, portföy ya da fon adına mı girilmekte 
+olduğuna ilişkin olarak ilgili alanda emrin yatırım ortaklığı adına girildiğini ifade eden “Fon” 
+belirtecinin, “AFK” alanına ise ilgili yatırım ortaklığı adına tanımlanmış olan, üç karakterden oluşan 
+kodun girilmesi gereklidir. 
+ 
+Yeni Kurulan ya da Mevcut Bir Kodu Bulunmayan Yatırım Ortaklıkları 
+Yatırım ortaklığının yeni kuruluyor olması ya da mevcut bir kodu bulunmaması hâlinde yatırım 
+ortaklığının kurucusu ya da yatırım ortaklığı adına Borsa işlemlerine aracılık yapacak üye tarafından 
+yapılması ve PPD’ye yapılacak başvuruda kod talep edildiği bildirilen bir dilekçe ile ekinde SPK’nın 
+kuruluş izin belgesi örneği yer alır. Talep edilen kod belirlenerek duyurusu KAP aracılığıyla yapılır. 
+ 
+Kod listesinde bulunmayan yatırım ortaklıklarının kurucuları ya da adına Borsa işlemlerinde aracılık 
+yapacak üyelerin yukarıda belirtilen yöntem çerçevesinde PPD’ye başvurmaları gerekmektedir. 
+5.6.8 Hesap Numarası Giriş Zorunluluğu 
+Pay Piyasası’na iletilen tüm emirlerde, müşteri hesap numarası girilmesi zorunludur ve bu zorunluluk 
+seansın tüm aşamalarını kapsamaktadır. 
+ 
+Emir girişlerinde kullanılan hesap numarasının (kendi muhasebe sistemlerinde geçerli olan müşteri 
+hesap numarası), yatırım kuruluşlarının MKK’da müşterileri için açmış oldukları hesap numaralarıyla 
+aynı olması gerekmektedir. 
+5.6.9 Emir Aracısı/Fon Kodu (AFK) 
+Sisteme iletilen emir bilgilerinde, üye işlem terminallerinde yer alan “Emir Gir” penceresinde kısaca 
+“AFK” olarak tanımlanmış “Emir Aracısı/Fon Kodu” (Önceki yapıda “Acente/Fon Kodu”) olarak 
+adlandırılan 3 karakterlik (alfasayısal) bir alan bulunmaktadır.54F55 
+AFK alanına ilişkin olarak; 
+ 
+a) İşlem aracılığı yetki belgesi olan (lehine faaliyet gösterilen) yatırım kuruluşları, emir iletimine 
+aracılık yapan yatırım kuruluşları için ilettikleri emirlerde “Hesap No.” alanına müşterilerin 
+ 
+55 Önceki yapıda bankalar ile aracı kurumlar arasında acentelik sözleşmesiyle gelen bir ilişki söz konusuydu ve bir banka ile acentelik 
+sözleşmesi olan aracı kurumlar, aracı kurumda hesabı olmayan banka müşterileri için ilettiği emirlerde “Hesap No.” alanına 
+müşterilerin acente bankadaki hesap numaralarını, üç haneli “AFK” alanına ise hesabın ait olduğu acentenin üye kodunu girmekte idi. 
+Diğer taraftan, Kurulun 01/07/2014 tarihinde yürürlüğe giren III-37.1 sayılı Tebliği ile yatırım kuruluşlarının faaliyet izni almasına 
+ilişkin esaslar, yatırım hizmetleri ve faaliyetleri ve bunların sunumu sırasında uyulacak ilke ve esaslar düzenlenmiş, Tebliğ kapsamında 
+yatırım kuruluşlarınca yürütülebilecek yatırım hizmetleri ve yatırım faaliyetleri belirlenmiş ve bu faaliyetlerin her biri için Kuruldan 
+izin alınması zorunlu tutulmuş; Tebliğde aracı kurumlar; “dar yetkili”, “kısmi yetkili” ve “geniş yetkili” olarak gruplandırılmıştır. 
+Tebliğ ile yapılan düzenleme kapsamında emir iletimine aracılık, işlem aracılığı ve portföy aracılığı ayrımına gidilmiştir. Dolayısıyla 
+önceki yapıda geçerli olan acentelik ilişkisi sona ermiştir. 

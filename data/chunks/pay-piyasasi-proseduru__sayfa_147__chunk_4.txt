@@ -1,0 +1,11 @@
+İşlem Yöntemi:  
+ 
+Fon katılma payları sürekli işlem yöntemi ile işlem görür. Seansın açılış ve kapanış bölümlerine 
+dâhil edilir. Kurucunun ve/veya portföy yönetim şirketinin talebine bağlı olarak piyasa yapıcılık 
+veya likidite sağlayıcılık faaliyeti yürütülebilir.  
+ 
+İşlem Birimi:  
+Fon katılma paylarının işlem birimi lottur. 1 adet fon katılım payı = 1 lot eşitliği uygulanır. 
+ 
+Baz Fiyat:  
+Fon katılma payları Borsa’da işlem görmeye başlamadan önce kurucu ve/veya ilgili portföy yönetim

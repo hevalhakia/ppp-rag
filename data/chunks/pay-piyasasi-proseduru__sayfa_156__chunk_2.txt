@@ -1,0 +1,34 @@
+10:00:00 
+7 
+P_MARJ_YAYIN_KAPANIS 
+18:00:00 
+8 
+P_KAPANIS_EMIR_TPL 
+18:01:00 
+9 
+P_ESLESTIRME 
+18:05:00 
+10 
+P_MARJ_YAYIN 
+18:07:00 
+11 
+P_KAPANIS_FIY_ISLEM 
+18:08:00 
+12 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+13 
+P_GUNSONU_ISTATISTIK 
+18:13:00 
+14 
+P_MARJ_YAYIN 
+18:15:00 
+15 
+P_GUNSONU 
+18:19:00 
+ 
+ 
+PAY (Sürekli İşlem) 
+P_STNDT2_APY 
+(Tek fiyat emir toplama süresi boyunca bilgi yayını kısıtlanan, açılış seansında 
+piyasa ve piyasadan limite emir kullanılmayan ve açılış seansının emir toplama

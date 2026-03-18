@@ -1,0 +1,84 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 308 / 375 
+ 
+07.08.2023 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:36, Sürüm 3.16 ile yapılan değişiklikler 
+5.3.6 Gruplama Uygulaması 
+ 
+BISTECH Alım Satım sistemi iki adet gruptan (partition) oluşmaktadır. Tüm 
+enstrümanlar bu iki gruba alfabetik olarak dağıtılmıştır. Alfabetik dağılım zaman 
+içinde her grubun kapasite kullanımına (yoğunluğuna) bakılarak önceden duyurularak 
+değiştirilebilir. 
+ 
+Paylar ve BYF’ler için: 
+•             Grup 1: A-İ 
+•             Grup 2: J-Z 
+Varantlar/Sertifikalar ise dayanak varlığın işlem gördüğü grupta işlem görür. 
+ 
+ 
+ 
+Örneğin AKBNK.E sırası birinci, YKBNK.E sırası ikinci grupta (partition’da) yer 
+alacaktır. 
+ 
+Bu alfabetik yapıya dayalı bölümlendirmenin gruplardaki yoğunluğa göre değişmesi 
+mümkündür. Örneğin birinci grupta yer alan ABCD.E sırası ikinci gruba alınabilir. Söz 
+konusu değişikliklerin sık olmamakla birlikte zaman zaman önceden duyurulmak suretiyle 
+yük dengeleme maksatlı olarak yapılabileceği göz önünde bulundurulmalıdır. 
+ 
+FixAPI-OE (OrderEntry – Emir Giriş) ve OUCH kanallarında her iki gruba ayrı 
+ayrı bağlantı kurulması gerekmektedir. Enstrümanların grup (partition) bilgisi FixAPI-
+RD 
+(ReferenceData–Referans 
+Veri) 
+kanalındaki 
+“SecurityDefinition 
+Report” 
+mesajlarında yer almaktadır. Bir enstrüman hangi grupta ise o gruplardan emir 
+gönderilmekte ve yine bu gruplardan gönderilen emre cevap verilmektedir. Bir 
+enstrüman sadece ait olduğu grupta işlem görebilir. 
+5.3.6 Gruplama Uygulaması 
+ 
+BISTECH Alım Satım Sistemi altı adet gruptan (partition) oluşmaktadır. Pay 
+Piyasasında işlem gören enstrümanlar ilk dört gruba alfabetik olarak dağıtılmıştır. 
+Alfabetik dağılım zaman içinde her grubun kapasite kullanımına (yoğunluğuna) 
+bakılarak önceden duyurularak değiştirilebilir. 
+ 
+Paylar ve BYF’ler için: 
+•             Grup 1: A-D 
+•             Grup 2: D-I 
+•             Grup 3: J-S 
+•             Grup 4: S-Z 
+Varantlar/Sertifikalar ise dayanak varlığın işlem gördüğü grupta işlem görür. 
+ 
+Örneğin AKBNK.E sırası birinci, YKBNK.E sırası dördüncü grupta (partition’da) yer 
+alacaktır. 
+ 
+Bu alfabetik yapıya dayalı bölümlendirmenin gruplardaki yoğunluğa göre değişmesi 
+mümkündür. Örneğin birinci grupta yer alan ABCD.E sırası ikinci gruba alınabilir. Söz 
+konusu değişikliklerin sık olmamakla birlikte zaman zaman önceden duyurulmak 
+suretiyle yük dengeleme maksatlı olarak yapılabileceği göz önünde bulundurulmalıdır. 
+ 
+Pay Piyasası enstrümanlarına emir iletimi sırasında emir iletim kanalları 
+üzerinden (TW, FIXAPI-OE, OUCH) gruplara ayrı ayrı bağlantı kurulması 
+gerekli değildir. Herhangi bir emir iletim kanalı üzerinden tüm gruplarda yer alan 
+işlem sıralarına emir iletimi yapılabilir. FixAPI-DC (Drop Copy) kullanımı için ise 
+her dört gruba ayrı ayrı bağlantı kurulması gereklidir. Enstrümanların grup 
+(partition) bilgisi FixAPI-RD (Reference Data – Referans Veri) kanalındaki 
+“SecurityDefinition Report” mesajlarında yer almaktadır.  
+5.7.1 İşlem Terminalleri (TW, Omnet API) 
+(…) 
+ 
+Bu rakam parametrik olup Borsa tarafından önceden duyurularak değiştirilebilir. İşlem 
+terminallerinde iki ayrı gruba (Partition) iki ayrı bağlantı yapılmasına gerek yoktur, bir 
+kullanıcı tek bağlantı ile her iki gruba da bağlantı sağlayabilir.  
+5.7.1 İşlem Terminalleri (TW, Omnet API) 
+(…) 
+ 
+Bu rakam parametrik olup Borsa tarafından önceden duyurularak değiştirilebilir. İşlem 
+terminallerinde her gruba (Partition) ayrı bağlantı yapılmasına gerek yoktur, bir 
+kullanıcı tek bağlantı ile dört gruba da bağlantı sağlayabilir.  

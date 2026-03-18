@@ -1,0 +1,28 @@
+4 
+P_GUNSN_ISTK_EBDK_BP 
+P_GUNSN_ISTK_EBDK_BP 
+15:02:00 
+5 
+P_MARJ_YAYIN_EBDK_BP P_MARJ_YAYIN_EBDK_BP 
+15:03:00 
+6 
+… 
+ … 
+15:04:00 
+ 
+ 
+III) 
+EBDKS’nin 17:30 – 18:00 arasında tetiklenmesi halinde 
+ 
+(…) 
+ 
+ 
+ 
+ 
+  
+14.11.2025 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+5.1.11 Fiyat Değişme Sınırları (Fiyat Marjı ve Fiyat Limitleri) 
+(…)

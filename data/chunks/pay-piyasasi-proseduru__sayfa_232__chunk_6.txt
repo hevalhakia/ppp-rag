@@ -1,0 +1,5 @@
+•Gelişim kriteri kapsamında hesaplanan indirim tutarı, ilgili ayın indirgenmiş Borsa payı tutarı ile önceki 11 aylık dönem için tahakkuk ettirilen 
+en yüksek Borsa payı tutarının farkının %30’u kadardır. 
+ 
+Burada yapılacak borsa payı karşılaştırmasında Özel İşlem Bildirimleri, Toptan Alış Satış işlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa 
+(BP) işlemleri için ödenen borsa payı ücretleri ve İAK (emir iptali, miktar azaltımı, emir kötüleştirme) ücretleri hariç tutulur.

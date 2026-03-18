@@ -1,0 +1,6 @@
+Yatırım kuruluşu varantları ve sertifikalar sadece piyasa yapıcılı sürekli işlem yöntemiyle işlem 
+görebilir. Söz konusu yatırım araçlarında piyasa yapıcı bulunmaması hâlinde ilgili sıraların işlemleri 
+bir piyasa yapıcı göreve başlayana kadar durdurulur. 
+ 
+YÜFP’de sürekli işlem yöntemi ile işlem gören sahipliğe dayalı kira sertifikalarında, gayrimenkul 
+sertifikalarında, gayrimenkul yatırım fonlarında, girişim sermayesi yatırım fonlarında isteğe bağlı

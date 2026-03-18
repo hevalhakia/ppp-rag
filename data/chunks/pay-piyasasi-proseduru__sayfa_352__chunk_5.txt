@@ -1,0 +1,8 @@
+(…) 
+ 
+5.3.4.1   Pay Bazında Devre Kesici Sistemi 
+(…) 
+• 
+Yıldız Pazar, Ana Pazar, Alt Pazar ve Girişim Sermayesi 
+Pazarında devre kesicinin çalışması ile birlikte ilgili sırada 
+10 dakika emir toplama aşamasına geçilir.

@@ -1,0 +1,18 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 371 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+ 
+ 
+ 
+ 
+ 
+Örnek 2: 
+Emir defterine iletilen ilk alış kotasyonunun 1 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı %10 olacağından fiyat değişme sınırları 0,90 TL ve 1,10 
+TL olarak belirlenir. Böylelikle 0,90 TL’den daha küçük ve 1,10 TL’den daha

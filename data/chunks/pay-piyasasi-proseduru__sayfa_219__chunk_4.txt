@@ -1,0 +1,14 @@
+edilir. 
+• 
+İlgili payın sırasında alış veya satış tarafında bekleyen bir emrin bulunmaması hâlinde 
+herhangi bir fiyat aralığı (spread) oluşmayacağından Orta Nokta emir girişine veya 
+eşleşmesine izin verilmez. 
+• 
+Orta Nokta emirler sadece seanslık olarak girilebilirler. 
+• 
+BIST 30 endeksine dâhil sıralarda girilebilir. 
+• 
+Açığa satış olarak verilemezler. 
+• 
+Seansın sadece sürekli işlem bölümünde girilebilirler. 
+•

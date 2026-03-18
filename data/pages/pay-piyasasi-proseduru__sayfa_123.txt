@@ -1,0 +1,180 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 123 ) 
+Dördüncü karakter için A-O arası harfler alım hakkı veren (call) varantlar için, P-Z arası harfler 
+ise satım hakkı veren (put) varantlar için kullanılır. 
+ 
+Alım varantları için son iki harf. AA ile başlar ve OZ ile biter. AB, AC, AD, BA, BB, BC, ..., OA, 
+OB, OC ... OZ. 
+ 
+Satım varantları için son iki harf. PA ile başlar ve ZZ ile biter. PA, PB, PC, ..., ZA, ZB, ZC ... ZZ. 
+ 
+Kısa Kod-1 Formatı (II) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+0 
+1 
+ 
+V 
+- 
+ 
+Yukarıda ABCDE.E’ye ait bir varantın kısa kodu görülmektedir. ABCDE.E’ye ait “A” ve “B” 
+harflerinin devamında 001-999 arası rakamlar yer alır. 
+ 
+Kısa Kod-1 Formatı (III) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+1 
+X 
+ 
+V 
+- 
+ 
+ABCDE.E’ye ait “A” ve “B” harflerinin devamında 01-99 arası rakamlar yer alır. Sonrasında ise 
+ihraççı kurumu belirten bir harf yer alır.  
+ 
+Uzun Kod-1 (Dayanağı Bir Pay Olan Varantlar İçin) 
+Uzun kod, 32 karakterden oluşur ve pay sorgu ekranında yer alır. 
+ 
+Uzun Kod-1 Formatı 
+AİT OLDUĞU 
+KIYMETİN 
+İŞLEM KODU 
+CAL
+L 
+VADE 
+İŞLEME KOYMA FİYATI 
+İK 
+DÖNÜŞÜM ORANI 
+Ref 
+PUT 
+1 
+2 3 
+4 5 
+6 
+7 
+8 
+9 
+1
+0 
+1
+1 
+1
+2 
+1
+3 
+1
+4 
+1
+5 
+1
+6 
+1
+7 
+18 19 
+2
+0 
+2
+1 
+2
+2 
+2
+3 
+2
+4 
+2
+5 
+2
+6 
+2
+7 
+2
+8 
+2
+9 
+3
+0 
+3
+1 
+3
+2 
+A B C D E 
+C/P 
+G G A A 
+Y 
+Y Lr Lr Lr Lr 
+. 
+K
+r 
+K
+r 
+X 
+C 
+H 
+0 
+5 
+0 
+. 
+0 
+0 
+1 
+V 
+N 
+- 
+ 
+İK: İhraçcı kuruluş, Ref: Referans [varantın özelliğine ilişkin olabilir. Ör. Vanilla için VN, Exotic 
+için EX. Yurtdışı örneklerde en yalın hâliyle çıkartılan varantlara “vanilla” denirken, ayrıntılı 
+hesaplamalara sahip varantlara “exotic” adı verilmektedir. Bu alan ihtiyaca göre varantın tipini 
+(Amerikan-Avrupa) belirtmek üzere de kullanılabilir.] 
+ 
+YERİ 
+ALAN ADI 
+KARAKTER 
+SAYISI 
+AÇIKLAMA 
+1-5 
+DAYANAK 
+5 
+Varanta dayanak pay senedi işlem kodu. 
+6 
+CALL - PUT 
+1 
+Varant Türü. Alım ya da satım hakkı veren varant olduğunu 
+belirtmeye yönelik “C” (call) ya da “P” (put) harfi kullanılır. 
+7-12 
+VADE 
+6 
+Vade. GGAAYY şeklinde ve rakamla yer alır. 
+13-19 
+İŞLEME KOYMA 
+FİYATI 
+7 
+İşleme koyma fiyatı. İlk 4 karakter tam bölümü sonraki 2 
+karakter kuruş bölümünü ifade eder (Örneğin. 102 lira 15 kuruş 
+için. 0102.15. 1 lira 2 kuruş için. 0001.02 - Küsuratı göstermek 
+için nokta kullanılır) 

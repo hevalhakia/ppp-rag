@@ -1,0 +1,10 @@
+gerçekleştirilmektedir. 
+ 
+Sabit fiyat ve değişken fiyat yöntemleri, Borsa dışı halka arzlarda kullanılan “Talep Toplama 
+Yöntemi”nden uyarlanarak Borsa emir-işlem kuralları çerçevesinde oluşturulmuştur. 
+ 
+ 
+Sürekli İşlem Yöntemi 
+Borsada ilk defa işlem görecek olan payların Borsa birincil piyasada sürekli işlem yöntemiyle halka 
+arz işleminin 2 günde tamamlanması esastır. Ancak, halka arzı gerçekleştiren üye tarafından 2 günden 
+daha uzun süreli bir satış yapılması da mümkündür.

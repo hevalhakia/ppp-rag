@@ -1,0 +1,7 @@
+kullanım olmaz). 
+• 
+Emrin görünen kısmının tamamı işlem gördüğünde gizli bölümden işlem gören miktar 
+kadar kısım veya emrin kalan kısmı görünen miktardan küçükse kalan miktar - girilmiş 
+olan limit fiyatından - emir defterine yazılır. Ayrıca: 
+- Tek fiyat belirleme (açılış, kapanış, öğle arası tek fiyat, devre kesici tek fiyat gibi) 
+aşamalarında karşı taraftaki emir miktarına bağlı olarak emrin görünen kısımdan daha

@@ -1,0 +1,6 @@
+piyasası aracında ilgili seansın baz fiyatına göre hesaplanmış o gün için geçerli olan fiyat değişim 
+sınırları uygulanır (son işlem fiyatına göre ±%3 marj uygulanarak hesaplanan fiyat değişim 
+sınırları kullanılmaz). 
+ 
+İletilmiş emirler mevcut kurallar dâhilinde değiştirilebilir, iptal edilebilir. Seansın kapanış seansı emir 
+toplama aşaması öncesindeki bölümlerinde girilmiş emirlerden kapanış seansı için belirlenmiş olan

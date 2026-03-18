@@ -1,0 +1,54 @@
+Sınırı (*) 
+(…) 
+ 
+ 
+ 
+ 
+Özel İşlem Bildirimi 
+(1. Kademe) 
+Hayır 
+Hayır 
+3 M – 30 M 
+---  (4) 
+Özel İşlem Bildirimi 
+(2. Kademe) 
+Hayır 
+Hayır 
+30.000.001 – 150 
+M 
+---  (4) 
+(…) 
+ 
+ 
+ 
+ 
+(…) 
+ 
+EK-18- EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+ 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+ 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa 
+Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum 
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+(…)

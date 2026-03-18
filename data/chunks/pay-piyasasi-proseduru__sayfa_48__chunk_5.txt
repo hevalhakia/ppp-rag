@@ -1,0 +1,6 @@
+farklı uygulamalara gidilebileceği göz önünde bulundurularak geliştirme yapılmasında yarar olduğu 
+düşünülmektedir. Örneğin: EREGL.AOF, GARDBLECW001, GARDBLECW999.V vb. 
+Mevcut uygulamada özellik kodu hariç 5 karakterden oluşan işlem kodunun (örneğin AKDAA.V) 
+özellikle varantlarda geçerli olan kodlama sisteminin değişmesi durumunda 5 karakterin üzerine 
+(“.V” dâhil 32 karaktere kadar) çıkabilmesine ilişkin yeni uygulama, ayrıca duyurularak ileri bir 
+tarihte devreye alınacaktır.

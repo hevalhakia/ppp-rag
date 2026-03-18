@@ -1,0 +1,6 @@
+satım gerçekleştiren bir yatırımcı sadece gerçekleştirdiği alım veya satım sonucundaki net fark 
+miktarı kadar teslim yükümlülüğüne tabi olmaktadır. 
+ 
+Netleştirme uygulaması kaldırılan paylarda Takasbank tarafından BT uygulaması yapılmakta, üye ve 
+yatırımcı bazındaki takas alacakları Takasbank tarafından takas süresinden sonra dağıtılmaktadır. 
+Buna göre, söz konusu paylarda alım yapmak isteyen yatırımcıların takas tarihinde hesaplarında

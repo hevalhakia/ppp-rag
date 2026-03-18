@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 97 ) 
+kapsayacak şekilde belirlenmiştir. Buna göre, Yıldız Pazar, Ana Pazar ve Girişim Sermayesi 
+Pazarında işlem gören paylar, buna ek olarak BYF’ler hem kredili alıma hem de açığa satış işlemine 
+konu olabilir. 
+ 
+Varantlarda, sertifikalarda, sahipliğe dayalı kira sertifikalarında, gayrimenkul yatırım fonlarında, 
+girişim sermayesi yatırım fonlarında ve emtia sertifikalarında kredili alım ve açığa satış işlemi 
+yapılamaz. Gayrimenkul sertifikalarında ise kredili alım yapılabilmekle birlikte açığa satış işlemi 
+yapılamaz. 
+ 
+Borsa Yönetim Kurulunun kararı doğrultusunda, Seri: V, No: 65 sayılı “Sermaye Piyasası Araçlarının 
+Kredili Alım, Açığa Satış ve Ödünç Alma ve Verme İşlemleri Hakkında Tebliğ” uyarınca, işlem 
+sıraları sürekli kapatılmış olan paylar hemen, işlem sıraları geçici durdurulmuş olan paylar ise 
+kapalılık hâlinin 5 iş gününden fazla sürmesi durumunda “Kredili Menkul Kıymet İşlemleri ile Açığa 
+Satış İşlemlerine Konu Olan Menkul Kıymetler Listesi”nden çıkartılır. 
+ 
+Listeden çıkarılan paylar, takip eden üç aylık dönemin sonuna kadar Geçici Listede yer alır, söz 
+konusu paylar bu dönem boyunca gerçekleştirilecek yeni Kredili Menkul Kıymet İşlemleri ve Açığa 
+Satış İşlemlerine konu edilemez ancak, kredili işlemlerden doğan hesaplardaki pozisyonlar, krediyi 
+sağlayan banka/aracı kurumun veya müşterinin aksine bir talebinin bulunmaması hâlinde, bu 
+dönemin sonuna kadar korunabilir. 
+ 
+Üç aylık “Geçici Liste” döneminin sonunda geçici listedeki payların yeniden esas listeye alınmaması 
+durumunda, bu paylardaki kredili işlemlerden kaynaklanan pozisyonların doğrudan tasfiyesi gerekir. 
+5.8.2 Açığa Satışta Fiyat Sınırı 
+SPK’nın Seri: V, No: 65 sayılı Tebliğinin 29. maddesi çerçevesinde açığa satış işlemi, açığa satışa 
+konu olacak sermaye piyasası aracının en son gerçekleşen işlem fiyatından daha yüksek bir fiyat 
+üzerinden yapılır. Ancak, açığa satışa konu olan sermaye piyasası aracının en son gerçekleşen 
+fiyatının bir önceki fiyattan daha yüksek olması hâlinde açığa satış işlemi en son gerçekleşen fiyat 
+düzeyinden de yapılabilir. 
+ 
+Yıldız Pazar’da işlem gören paylarda yukarıda açıklanan yukarı adım kuralı geçerli değildir ve fiyat 
+sınırları dâhilindeki her fiyattan açığa satış emri girilebilir. 
+ 
+Ana Pazar’da işlem gören paylar ile borsa yatırım fonu katılma belgelerinde ise yukarı adım kuralı 
+uygulaması geçerlidir. 
+ 
+Seansın açılışında, en son gerçekleşen fiyat bir önceki seansın kapanış fiyatıdır ve açığa satış emri bu 
+fiyatın bir adım üzerinden verilebilir. Baz fiyat, serbest ise açığa satış emri işlem gerçekleştikten sonra 
+verilebilir. Eğer baz fiyat seans içinde değiştirilmişse ve değişimden sonra herhangi bir işlem 
+gerçekleştirilmemiş olsa dahi açığa satış emri girilebilir. Sistem, fiyat sınırı ile ilgili kontrolleri yapar, 
+söz konusu düzenlemeye uymayan emir girişlerine ise izin vermez. 
+ 
+Seansın tüm bölümlerinde ve devre kesici emir toplama aşamasında açığa satış emri girilebilirken 
+sadece açılış seanslarında açığa satış emri iletimi mümkün değildir. Bu kapsamda seans içinde 
+sermaye piyasası aracının ilk açığa satış emri açılış seansından sonra verilebilecek olup, açılış 
+fiyatının oluştuğu durumlarda açığa satış fiyatı, açılış seansında oluşan fiyatın bir kademe üstünden 
+verilebilir; açılış fiyatının oluşmadığı durumlarda ise bir önceki günün kapanış fiyatının bir kademe 
+üstünden açığa satış fiyatı girilebilir. 
+ 

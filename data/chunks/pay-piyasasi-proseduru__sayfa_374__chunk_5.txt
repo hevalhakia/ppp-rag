@@ -1,0 +1,16 @@
+sağlayıp 
+sağlamadığının 
+değerlendirilmesinde 
+ve 
+zarar 
+tutarının 
+hesaplanmasında işlem iptali referans fiyatı kullanılır.  
+ 
+Aşağıdaki fiyatlardan biri veya birden fazlası dikkate alınarak piyasayı adil bir 
+şekilde yansıttığı değerlendirilen fiyat PPD tarafından işlem iptali referans fiyatı 
+olarak belirlenir. 
+ 
+- 
+İptali talep edilen işlemlerin gerçekleşme anında geçerli olan piyasa 
+yapıcı kotasyonlarına ait fiyatlar veya bu fiyatların ortalaması, 
+-

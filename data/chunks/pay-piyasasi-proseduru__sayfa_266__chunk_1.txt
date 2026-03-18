@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 266 / 375 
+ 
+07.01.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:22, Sürüm 3.2 ile yapılan değişiklikler 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.2 Piyasa Emirleri 
+Piyasa emirleri (market order), fiyat olmaksızın sadece miktar belirtilerek girilen

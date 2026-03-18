@@ -1,0 +1,6 @@
+Nakavt durumunda ihraççı Kamuyu Aydınlatma Platformu’nda, nakavt olan sertifikaları, bariyer 
+seviyesine ulaşan dayanak varlıkları ve varsa eğer ödenecek artık değeri ilan eder. Söz konusu 
+sertifikalar otomatik olarak Borsa kotundan çıkarılır, ihraççı varsa artık değeri hesaplar ve bu değeri 
+beş iş gününü (T+5) geçmemek şartıyla yatırımcıya transfer eder. 
+ 
+Nakavt durumlarında dayanak varlığın bariyere ulaşması veya aşmasının takibi ile “Varant/Sertifika

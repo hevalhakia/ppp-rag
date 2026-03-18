@@ -1,0 +1,26 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+36/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+ 
+26/07/2023 tarihinde düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma 
+cetvelinde yer almaktadır: 
+D: 
+Satış İşlemleri 
+E: 
+Toplam Açığa Satış 
+ 
+F: 
+Net İşlem 
+F = |C-D| 
+G: 
+Toplam Açık Emirler 
+G = A+B 
+H: 
+Toplam Alış 
+H= A+C 
+I: 
+Toplam Satış

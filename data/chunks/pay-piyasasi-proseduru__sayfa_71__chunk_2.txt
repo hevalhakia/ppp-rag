@@ -1,0 +1,6 @@
+Üye, piyasa yapıcısı olduğu sermaye piyasası aracında, kotasyon girişlerinde kullanabileceği piyasa 
+yapıcı hesaplarından herhangi biri ile piyasa yapıcılık kapsamında özel işlem bildirimi 
+gerçekleştirebilir. 
+ 
+Bir üyenin piyasa yapıcılık faaliyeti, piyasa yapıcılık faaliyetini yürüttüğü sermaye piyasası aracının 
+pazar değiştirmesi, işlem yönteminin değiştirilmesi gibi nedenlerden dolayı zorunlu olarak sona

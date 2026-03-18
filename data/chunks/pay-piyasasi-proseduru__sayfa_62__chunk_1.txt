@@ -1,0 +1,9 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 62 ) 
+gün içinde pay bazında) emir toplama sürecinde işlemleri durdurulmuş bir payda da emirler 
+değiştirilebilir (emrin miktarı artırılamaz ancak azaltılabilir ve emrin önceliği korunur, fiyatı 
+kötüleştirilebilir) ve iptal edilebilir. Bu işlevler geçici kapalılık hâli devam ettiği sürece kullanılabilir. 
+ 
+Açılış seansının (seans başında veya seans içinde pay bazında) emir toplama sürecinde işlemleri

@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 75 ) 
+Miktar ve fiyat kriterlerini Borsanın belirleyeceği oranlarda sağlayan üyeler görevli oldukları yatırım 
+aracının emir defterinde piyasa yapıcı olarak başarılı sayılırlar. Varant ve sertifikalardaki piyasa 
+yapıcılar için performans değerlendirmesi ile ilgili detaylar Ek-3’te yer almaktadır [Ek-3]. 
+ 
+Buna göre görevli piyasa yapıcıların başarılı sayılmaları için sürekli işlem saatlerinin %90’nında 
+miktar ve fiyat koşullarını sağlayan geçerli kotasyon bulundurmaları gereklidir. İlgili sıradaki fiyatın 
+taban veya tavan olduğu sürelerde (ilgili sıranın tavan fiyattan alıcılı ve satıcısız olması veya taban 
+fiyattan satıcılı ve alıcısız olması hâllerinde) piyasa yapıcının geçerli bir kotasyonunun olmaması 
+hâlinde dahi piyasa yapıcı yükümlülüğünü yerine getirmiş sayılır. 
+ 
+Başarılı addedilen piyasa yapıcılar, atanmış oldukları sermaye piyasası araçlarında kotasyon ile 
+gerçekleştirdikleri işlemler üzerinden %50 oranında indirimli borsa payı öderler. 
+ 
+Piyasa yapıcılar, miktar ve yayılma aralığı kriterlerine uymayan bir kotasyon girdiklerinde veya 
+mevcut kotasyonlarını değiştirerek veya bu kotasyonların işlem görmesi sonucunda bu kriterleri 
+karşılayamaz duruma geldiklerini üye işlem terminali üzerinde sorgulayarak öğrenebilir. 
+ 
+Piyasa yapıcı kullanıcılar işlem terminali ile yapılacak sorgulama ile piyasa yapıcı olduğu her bir 
+enstrüman için ayrı olarak; 
+• 
+Kotasyon asgari geçerlilik şartlarını taşımıyorsa durumun nedenine, 
+• 
+Seansın o aşamasına kadar geçen sürede mevcut yükümlülük karşılayıp karşılamadığı 
+bilgisine ulaşabilirler. 
+ 
+Kotasyon durum sorgulaması FixAPI protokolünde desteklenmemektedir. 
+ 
+ Piyasa Yapıcılık Faaliyetinin Sona Ermesi 
+Piyasa yapıcı olarak atanmış bir üyenin bu faaliyeti aşağıdaki durumlarda sona erer. Bu faaliyeti 
+herhangi bir nedenle sona eren üye, piyasa yapıcılık sıralamasındaki önceliğini kaybeder. 
+ 
+5.3.1.16.1 Üyenin Piyasa Yapıcılıktan Kendi İsteği ile Ayrılması 
+Piyasa yapıcı üye, görevli olduğu sermaye piyasası aracının piyasa yapıcılığından ayrılmak istemesi 
+hâlinde bu talebini yazılı olarak Borsa Genel Müdürlüğüne iletir. Başvuruda, piyasa yapıcı üye bu 
+faaliyetini yürüteceği son iş gününün tarihini açıkça bildirir. Ayrılma başvurusu en az faaliyetin sona 
+ereceği tarihten 2 iş günü öncesinde, BİAŞ’a yazılı olarak yapılmış olmalıdır.  
+ 
+Atanmış üyenin piyasa yapıcılığından ayrılma talebi, başvuruda bulunduğu tarihi takip eden iş günü 
+itibarıyla PPD tarafından duyurulur. 
+ 
+Bu faaliyetini kendi isteğiyle bırakan üye, faaliyetini bırakmasını takip eden 30 günden önce aynı 
+sermaye piyasası aracında yeniden piyasa yapıcı olarak atanmak üzere başvuruda bulunamaz. 
+ 
+5.3.1.16.2 Üyenin Piyasa Yapıcılığı Temel Kriterlerini Kaybetmiş Olması Nedeniyle Faaliyeti 
+Bırakması 
+Üye, piyasa yapıcılık temel kriterlerini yitirmesi ya da gerektiğinde kotasyon vermek için Borsa 
+terminallerini kullanabilecek yetkili tüm üye temsilcilerini kaybetmesi hâlinde, durumu BİAŞ’a 
+derhâl iletmekle yükümlüdür. Atanmış üyenin piyasa yapıcı olma temel kriterlerini ve gereklerini 
+kaybetmiş olduğunun BİAŞ tarafından anlaşıldığı günün sonunda üyenin “Piyasa Yapıcı Olmak İçin 

@@ -1,0 +1,11 @@
+aşan temerrüt sayısı belirlenirken Pay Piyasasında gerçekleştirilen işlemlerden 
+kaynaklanan yükümlülüklerin zamanında yerine getirilmemesi sonucu oluşan takas 
+temerrütleri dikkate alınır). 
+ 
+Piyasa yapıcılık değerlendirmesi için üye bazında dikkate alınacak temerrüt sayısı, aşağıda 
+yer alan hususlar çerçevesinde belirlenir. 
+ 
+• 
+Aynı gün kapatılan temerrütler dikkate alınmaz. 
+• 
+Bir üyenin aynı günde farklı pay sıralarında birden fazla 2 milyon TL veya üzeri

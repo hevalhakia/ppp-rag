@@ -1,0 +1,7 @@
+işlemler aşaması yapılarak seans bitirilir. 
+ 
+Yarım iş günü olması nedeniyle PP’de öğlen 12:40’a kadar seans yapılacak olması durumunda 
+kapanış seansı ve kapanış fiyatından/tek fiyattan işlemler yapılacağından, kapanış seansının veya 
+kapanış fiyatından/tek fiyattan işlemler aşamasının zamanında başlayamaması ya da kesintiye 
+uğraması hâlinde işlemler yeniden saat 12:40’a kadar başlatılabilirse, kapanış fiyatından/tek fiyattan 
+işlemler aşaması yapılarak seans bitirilir.

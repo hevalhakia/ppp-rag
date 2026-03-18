@@ -1,0 +1,28 @@
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri 
+D: 
+Satış İşlemleri 
+E: 
+Net İşlem 
+E = |C-D| 
+F: 
+Toplam Açık Emirler 
+F = A+B 
+G: 
+Toplam Alış  
+G= A+C 
+H: 
+Toplam Satış 
+H = B+D 
+I:  
+Toplam Açığa Satış2 
+Açığa satış emirleri + Açığa satış işlemleri 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+Pozisyon risk limiti kontrollerinde kullanılacak olan limitler ve hesaplama yöntemi bir risk

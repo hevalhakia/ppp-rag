@@ -1,0 +1,10 @@
+kotasyonlarda daha önce 3 milyon TL olarak uygulanmakta olan maksimum emir değeri sınırı, 
+payların işlem hacmi, piyasa değeri gibi likidite durumunu ifade eden göstergeler kullanılarak 
+farklılaştırılmıştır. 
+ 
+Bu kapsamda tüm paylar temelde günlük ortalama işlem hacmi ve piyasa değeri ile yapılan 
+sıralamaya dayanarak 6 farklı gruba ayrılmış ve her grup için farklı bir maksimum emir değeri 
+belirlenmiştir. 
+ 
+ 
+54 Maksimum Emir Değeri Sınırları için bkz. [Tablo-14].

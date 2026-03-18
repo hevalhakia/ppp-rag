@@ -1,0 +1,10 @@
+kurallar çerçevesinde PPD tarafından değerlendirilir.  
+ 
+a) İptali talep edilen işlemlerin iptale konu olabilmeleri için aşağıda belirtilen 
+tüm kriterleri talep esnasında sağlamaları gerekir. 
+ 
+ 
+i. 
+Hatalı İşlem İptal Başvuru Süresi: İptali talep edilen işlem veya işlemlerin 
+gerçekleşme anından itibaren 30 dakika içerisinde hatalı işlem iptal 
+başvurusu yapılabilir. Seansın bitimine kalan sürenin 30 dakikadan az olduğu

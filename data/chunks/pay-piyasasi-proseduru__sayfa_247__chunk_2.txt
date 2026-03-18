@@ -1,0 +1,21 @@
+5.6.4 Emirlerde Uygulanan Diğer 
+Sınırlar 
+Ek-17-Özel İşlem Bildirimi 
+Ek-18-Emir Tiplerine İlişkin 
+Örnekler 
+Borsamızın 31/05/2023 tarihli, 
+2023/17538 sayılı ve “Pay Piyasası 
+Özel İşlem Bildirimi Sınırları 
+Değişikliği Hk.” başlıklı Duyurusunda 
+yer alan hususlar düzenlemenin ilgili 
+bölümleri güncellenerek eklenmiştir. 
+36 
+07/08/2023 
+5.3.6 Gruplama Uygulaması 
+5.7.1 İşlem Terminalleri (TW, 
+Omnet API) 
+5.7.2 FixAPI 
+5.7.3 OUCH 
+5.7.4 ITCH 
+Ek-18-Emir Tiplerine İlişkin 
+Örnekler

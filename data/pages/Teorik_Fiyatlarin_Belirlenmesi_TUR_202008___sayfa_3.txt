@@ -1,0 +1,40 @@
+BORSA İSTANBUL A.Ş. 
+ÖZSERMAYE HALLERİNDE PAYLARIN TEORİK/REFERANS FİYATLARININ 
+BELİRLENMESİ PROSEDÜRÜ 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Bu belgenin güncel sürümü Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce bu dosyanın doğru versiyon olduğunu kontrol ediniz. 
+3 / 8 
+1.
+Amaç ve Kapsam
+Bu Prosedür, Borsa’da işlem gören şirket paylarının, temettü ödemesi, sermaye artırımı,
+devralma/devrolma suretiyle birleşme, sermaye azaltımı, kısmi bölünme ve benzeri
+özsermaye halleri sonrasında oluşacak teorik/referans fiyatlarını tespit etmek amacıyla
+çıkarılmıştır.
+2.
+Dayanak
+Bu Prosedür, Borsa İstanbul A.Ş. Pay Piyasası Yönergesinin 17 ve 18 nci maddelerine
+dayanılarak hazırlanmıştır.
+3.
+Kısaltmalar
+Bu düzenlemede geçen;
+Borsa: Borsa İstanbul A.Ş.’yi
+Genel Müdür: Borsa İstanbul A.Ş. Genel Müdürü’nü
+KAP: Kamuyu Aydınlatma Platformu’nu
+MKK: Merkezi Kayıt Kuruluşu A.Ş.’yi
+SPK: Sermaye Piyasası Kurulu’nu
+TCMB: Türkiye Cumhuriyet Merkez Bankası’nı
+ifade eder.
+4.
+Tanımlar ve Genel Kurallar
+4.1. Teorik Fiyat
+Özsermaye halleri sonucunda, şirket paylarının bu düzenleme kapsamında belirtilen 
+esaslara ve yöntemlere göre hesaplanan ve payların bir gün içinde işlem görebileceği 
+en üst ve en alt fiyat limitlerinin belirlenmesinde kullanılan fiyatını ifade eder. 
+4.2. Referans Fiyat 
+Özsermaye halleri sonucunda, şirket paylarının veya rüçhan haklarının bu düzenleme 
+kapsamında belirtilen esaslara ve yöntemlere göre hesaplanan, ancak payların veya 
+rüçhan haklarının işlem görebileceği en üst ve en alt fiyat limitlerinin belirlenmesine 
+esas teşkil etmeyen fiyatını ifade eder. 
+4.3. Brüt Temettü 
+Borsa’da işlem gören 1 TL nominal değerli bir adet pay için, gelir vergisi tevkifatı 
+yapılmamış nakit temettü tutarını ifade eder. 

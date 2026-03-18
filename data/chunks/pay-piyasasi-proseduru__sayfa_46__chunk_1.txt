@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 46 ) 
+Küsurat portföy hesabına seans dışında yapılan virmanlarda ise belirlenmiş en son kapanış fiyatı 
+kulanılır. 
+ 
+• Hesaplama sonucunda sermaye piyasası aracının değerinin virgülden sonra 3 hane olması hâlinde 
+bu değer müşteri lehine bir üst kuruşa yuvarlanır. 
+• 1 lot ve/veya üzerindeki miktarlar bu kapsamdaki bir virmana konu olamaz.

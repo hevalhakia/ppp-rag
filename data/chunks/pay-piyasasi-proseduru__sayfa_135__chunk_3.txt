@@ -1,0 +1,11 @@
+paydan oluşan sepeti ifade eder. 
+ 
+Dayanak Gösterge 
+Borsa tarafından oluşturulmuş pay endekslerini ifade eder. 
+ 
+Diğer Dayanaklar 
+Kurulca uygun görülmesi durumunda, yukarıda sayılan dayanak varlık ve göstergeler dışında kalan 
+konvertibl döviz, kıymetli maden, emtia, geçerliliği uluslararası alanda genel kabul görmüş 
+endeksler gibi diğer varlık ve göstergeler de sertifikalara dayanak teşkil edebilir. 
+ 
+Artık Değer

@@ -1,0 +1,47 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 120 ) 
+Yapılan düzenlemeler kapsamında piyasa yapıcının kotasyon vererek piyasa yapıcılık faaliyetini 
+sürdürmesi zorunludur. Ancak aşağıdaki durumların varlığı hâlinde kotasyon verme zorunluluğu 
+ortadan kalkmaktadır. 
+ 
+• Dayanak varlığın sırasının kapalı olması, 
+• Piyasa yapıcının kotasyon girişi için kullandığı FixAPI/OUCH’da ya da bağlantıda sorun 
+olması, 
+• Dayanak varlıkta fiyat oluşmaması, 
+• İlgili Borsa düzenlemelerinde yer alan olağanüstü durumların ortaya çıkması nedeniyle seansın 
+durdurulması ya da açılamaması, 
+• Dayanak varlığın o seans için marjının serbest olması durumunda fiyat oluşuncaya kadar. 
+• Borsa Genel Müdürlüğü tarafından kabul edilecek nitelikteki diğer durumlar. 
+ 
+12) Emirler 
+Emir Girişi ve Emir Türleri 
+• Varantlar için seans açılışında yalnızca piyasa yapıcı kotasyonlarının girilebileceği bir seans 
+bölümü bulunur. Bu seans bölümünün ardından varant sıralarına emir girişi başlar. 
+• Seansın açılış ve kapanış bölümlerinde varant sıralarına emir girilmez. 
+• Bir varant sırasına emir iletilebilmesi için daha önce piyasa yapıcı tarafından alış kotasyonu 
+girilmiş olması gereklidir. 
+• Varant sıralarına piyasa ve piyasadan limite emir türleri iletilemez. 
+• Varantlara iletilecek emirlerin fiyatı 100 TL fiyat seviyesi ile sınırlandırılmıştır. Bu fiyat 
+seviyesinin üstünde emir iletilemez. 
+• Varant sıralarında emir iletim anında geçerli olan fiyat limitleri dışında bir fiyattan emir 
+iletilemez. 
+• Varantlarda özel işlem bildirimi yapılabilir. Özel işlem bildirimleri hareketli fiyat değişme 
+sınırları dışında gerçekleştirilemez. 
+• Varantlarda açığa satış yapılamaz. 
+ 
+13) Maddi Hata Nedeniyle İşlem İptali 
+BİAŞ Yönetmeliğinin 33/1-(b) maddesi uyarınca işlem yapma yetkisi verilenlerden en az biri 
+tarafından alım satım sistemine iletilen hatalı emir veya emirler sonucunda varant sıralarında 
+gerçekleşen işlemler için iletilen iptal talepleri aşağıda yer alan kurallar çerçevesinde PPD 
+tarafından değerlendirilir. 
+ 
+a) İptali talep edilen işlemlerin iptale konu olabilmeleri için aşağıda belirtilen tüm kriterleri talep 
+esnasında sağlamaları gerekir. 
+ 
+i. 
+Hatalı İşlem İptal Başvuru Süresi: İptali talep edilen işlem veya işlemlerin gerçekleşme 
+anından itibaren 30 dakika içerisinde hatalı işlem iptal başvurusu yapılabilir. Seansın 
+bitimine kalan sürenin 30 dakikadan az olduğu durumlarda iptali talep edilen işlem veya 
+işlemlerin gerçekleşme anından itibaren 10 dakika içerisinde hatalı işlem iptal başvurusu 

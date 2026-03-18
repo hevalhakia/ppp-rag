@@ -1,0 +1,62 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 110 ) 
+2 – TALEP TOPLAMA YÖNTEMLERİNİN İŞLEYİŞİNE İLİŞKİN ÖZET ÇİZELGE 
+KONU 
+SFY (Sabit Fiyat Yöntemi) 
+DFY (Değişken Fiyat Yöntemi) 
+Emir Toplama Saatleri 
+10:30-13:00 
+10:30-13:00 
+Dağıtım Saati 
+18:15 (+)  
+ 
+18:15 (+) 
+ 
+Teklif Emirlerinin Fiyatı 
+Sabit 
+Değişken (Verilen Limitler Arasında) 
+Fiyat Tespiti ve Dağıtım Esasları 
+Emirler zaman önceliğine göre sıralanır. Zaman 
+önceliği dikkate alınarak satılacak miktar bitinceye 
+kadar bir lot şeklinde dağıtılır. Ancak işlemler dağıtım 
+bittikten sonra (her bir emrin ne kadar karşılandığı belli 
+olduktan sonra) kesinleşir.  
+Emirler fiyat ve zaman önceliğine göre sıralanır. Tüm 
+arzın bittiği fiyat seviyesi satış fiyatı olarak tespit edilir. 
+Bu fiyat seviyesinden ve üstünden gelen tüm alış 
+emirlerine dağıtım yapılır. Ancak işlemler dağıtım 
+bittikten sonra (her bir emrin ne kadar karşılandığı belli 
+olduktan sonra) kesinleşir.  
+İşlem Fiyatı 
+Tek Fiyat 
+Tek Fiyat 
+Fiyat / Zaman Önceliği 
+Zaman Önceliği Var 
+Fiyat ve Zaman Önceliği Var 
+Dağıtım Günü ve Saati 
+Dağıtım; halka arzın talep toplamanın sona erdiği gün 
+saat 18:15’ten sonra yapılır. 
+Dağıtım; halka arzın talep toplamanın sona erdiği gün 
+saat 18:15’ten sonra yapılır. 
+Emir Formatında Fiyat+Miktar 
+Bilgisi 
+Fiyat + miktar bulunmak zorunda 
+Fiyat + miktar bulunmak zorunda 
+Takas (T = Dağıtım Günü) 
+T+2 
+T+2 
+Sorgular 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+Veri Yayın 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+ 
+ 
+ 

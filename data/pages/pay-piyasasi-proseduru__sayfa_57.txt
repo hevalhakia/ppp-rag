@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 57 ) 
+• 
+Emirler iptal edilebilir. 
+• 
+Paylarda açılış seansının emir toplama aşamasının son 5 dakikalık bölümünde emirler iptal 
+edilemez, emirlerin fiyatı kötüleştirilemez ve miktarı azaltılamaz. Emir toplamanın rastlantısal 
+olarak kesildiği maksimum 30 saniyelik süre söz konusu beş dakikalık süreye ilave edilir. 
+• Açığa satış yapılmasına izin verilen işlem sıralarında açılış seansları haricinde açığa satış emri 
+girilebilir. Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir 
+miktarları yayımlanır34F35.  
+• 
+Seansın başladığına dair mesaj gönderilir. 
+• 
+Seansın Açılış ve Kapanış bölümleri hariç olmak üzere özel işlem bildirimi gerçekleştirilebilir. 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve Dengeleyici emirler, emir toplama 
+aşamasında girilebilecek emir türleridir. Yıldız Pazar ve Ana Pazar’da yer almayan paylarda 
+açılış seansında piyasa ve piyasadan limite emir türleri ile emir girilemez. 
+• 
+Emir toplama aşamasında emir toplama süresi belli bir zaman aralığında rastlantısal bir anda 
+kesilmektedir.  Bu zaman aralığı 30 saniye olarak uygulanmaktadır. Emir toplama aşamasını 
+takip eden eşleştirme aşaması 30 saniye içinde herhangi bir anda başlayabilir ve eşleştirme 
+başlayıncaya kadar emir girişi devam eder.  
+ 
+Fiyat Belirleme Aşaması 
+Emir toplama sonrasında, Sisteme iletilmiş alım satım emirlerinin değerlendirilip hesaplamaların 
+yapılarak işlem fiyatının belirlenmesi ve uygun emirlerin eşleştirilmesi sonucu işlemlerin 
+gerçekleştirilmesiyle sonuçlanan aşamadır. Bu aşama için ayrılan maksimum süre 5 dakika olup, 
+eşleştirme süresi fiilen işlem yoğunluğuna bağlı olarak değişmekte ve fiilen yaklaşık olarak 1 dakika 
+sürmektedir. Aynı seans içinde tek fiyat belirleme süreçlerinde işlem görmeyerek kalan ve geçerliliği 
+devam eden emirler bir sonraki tek fiyat sürecine aktarılır. Bu aşamada; 
+• Emir girilemez. 
+• Emirler üzerinde değişiklik yapılamaz. 
+• Emirler iptal edilemez. 
+• Özel işlem bildirimi yapılamaz. 
+• Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde 
+rastlantısal olarak başlar. Devre kesicileri takip eden eşleştirme seansı rastlantısal olarak değil 
+belirlenen saatinde başlar. 
+• Eşleştirme sonrası işlem fiyatları ve kalan emir bilgileri yayınlanır. Eşleştirme sonrası işlem 
+fiyatları ve kalan emir bilgileri, emir ve fiyat derinliği ekranında birer kademe olarak yayınlanır. 
+ 
+2) Tek Fiyata İlişkin Önemli Hususlar 
+Emir Toplama Aşamasında Ekranların Durumu 
+Emir Derinliği Ekranı 
+Kapalı 
+Fiyat Derinliği Ekranı 
+Kapalı 
+ 
+35 14/03/2019 tarihli “Borsa İstanbul A.Ş. Piyasalarında Uygulanacak Gözetim Tedbirleri Yönergesi” 
+uyarınca, yatırım aracı bazında emir toplama süresi boyunca fiyat, miktar ve diğer bilgilerin yayınının gerekli 
+görülmesi halinde kısıtlanması söz konusudur. 

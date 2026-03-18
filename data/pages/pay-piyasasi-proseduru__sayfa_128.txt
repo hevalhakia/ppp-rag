@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 128 ) 
+- XCH tarafından çıkartılan, 
+- Referansı ISE olan 
+ 
+varantın kodu “XU030 C 301212 0056890 XCH 00.0010 ISE” olacaktır.  
+ 
+Söz konusu uzun kod pay sorgu ekranı içerisinde yer alacaktır. 
+ 
+15) Varant Sıralarının Geçici Olarak İşleme Kapatılması 
+• Dayanağı pay olan varantlarda, ilgili payın sırasının işleme kapatılması durumunda, bu pay ile 
+ilgili tüm varant sıraları da işleme kapatılır. 
+• Dayanağı birden fazla paydan, bir sepetten oluşan varantlarda söz konusu paydan herhangi 
+birisinin sırası kapatıldığında sepet varant sırası da işleme kapatılır. 
+• Dayanağı endeks olan varantlarda endekse dâhil paylardan işleme kapatılanlar olsa dahi varant 
+işleme kapatılmaz. Endeks hesaplanmaya devam ettiği sürece varant sırası da açık kalır. Ancak 
+endeks hesaplamasında bir kesinti yaşanması durumunda sıra işleme kapatılabilir. 
+• Yaşanan bir aksaklık neticesinde ya da yatırımcı çıkarlarının korunmasına yönelik olarak piyasa 
+yapıcı ilgili olduğu varant sıralarının geçici olarak işleme kapatılmasını talep edebilir. Söz 
+konusu talep Borsa Genel Müdürlüğünce değerlendirilir. 
+• Piyasa yapıcının faaliyetlerinin Kurul onayıyla geçici ya da sürekli olarak durdurulması ya da 
+piyasa yapıcı olmaya ilişkin şartları yitirdiğinin Kurulca tespiti veya Kurul tarafından 
+onaylanacak haklı gerekçeler nedeniyle piyasa yapıcısında değişiklik olması durumlarında 
+Kurul tarafından yeni bir piyasa yapıcısı atanıncaya kadar ilgili varantların işlem sırası geçici 
+olarak durdurulur. İşlem sırası durdurulduktan sonra Tebliğde belirtilen süre içerisinde yeni bir 
+piyasa yapıcısı belirlenemezse (Kurul tarafından yeni piyasa yapıcısı atanmasına ilişkin yeni 
+bir karar alınmadığı sürece) varantın işlem sırası vade sonuna kadar kapalı kalır. 
+• Varant ihraççısının herhangi bir varantta yükümlülüklerini yerine getirememesi, ihraççı ile ilgili 
+iflas, konkordato talebinde bulunulması durumunda, ihraççının tüm varantları işleme kapatılır. 
+ 
+16) Veri Yayını 
+Mevcut durumda sürekli işlem yönteminde işlem gören sermaye piyasası araçları için veri yayın 
+kuruluşlarına gönderilen bilgiler ve veri yayın uygulaması, varantlar için de geçerlidir. Varantların 
+yüzeysel veri yayınında, sürekli işlem yönteminde piyasa yapıcılı olarak işlem gören sermaye 
+piyasası araçlarına benzer şekilde “Piyasa Yapıcı ve Alış/Satış Kotasyon Fiyatları” bilgileri de 
+gönderilir. Hareketli fiyat değişme sınırlarına ilişkin alt ve üst fiyat limitlerine veri yayınında yer 
+verilir. 
+ 
+17) Varantların Takası, Dönüşümü ve Temerrüt İşlemleri 
+Piyasada işlem gören varantların takası ile vade sonunda hak kullanımından dolayı gerçekleşecek 
+işlemleri ayırt etmek amacıyla, alım satıma konu olan varantların el değiştirmesi işlemleri için 
+“takas” ifadesi, vade sonunda hak kullanımı sonucunda gerçekleşen işlemler için, “varant 
+dönüşümü” ifadesi kullanılmıştır. 
+ 
+Yatırım kuruluşu varantları ihraççıya sorumluluk yükleyen sermaye piyasası araçlarıdır. Borsanın 
+bu üründe herhangi bir yükümlülüğü ve sorumluluğu bulunmaz. Hak kullanımında ihraççının 
+yaşayabileceği herhangi bir ödeme güçlüğünde risk tamamen yatırımcıya aittir. Hak kullanımında 

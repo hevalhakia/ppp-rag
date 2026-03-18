@@ -1,0 +1,5 @@
+marjı uygulanmaktadır. 
+• Bir sermaye piyasası aracı için o seans hesaplanan baz fiyata göre belirlenmiş fiyat değişim 
+sınırlarının dışında bir fiyattan kapanış seansında emir girilmesine izin verilmemektedir. Marjın 
+±%20 olduğu bir örnekte; bir payda o seans için baz fiyatının 3,00, fiyat değişim sınırlarının ise 
+2,40-3,60 olduğu düşünüldüğünde; bu payın kapanış seansı başlangıcı öncesindeki son işlem

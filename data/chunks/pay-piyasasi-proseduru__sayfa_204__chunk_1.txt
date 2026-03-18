@@ -1,0 +1,20 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 204 / 375 
+ 
+ve "/" ile ayrılan değerlerde "/"den önce gelen harf, değişikliğin yapılıp yapılamayacağını, 
+"/"den sonra gelen harf ise iptalin yapılıp yapılamayacağını gösterir. 
+ 
+Buna göre tabloda yer alan harfler; 
+D 
+: Değişiklik yapabilir, 
+İ  
+: İptal edebilir, 
+D/İ 
+: Hem değişiklik yapabilir hem de iptal edebilir, 
+X/İ 
+: Değişiklik yapamaz ama iptal edebilir, 
+X/X 
+: Değişiklik yapamaz ve iptal edemez

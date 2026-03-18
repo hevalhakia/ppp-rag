@@ -1,0 +1,12 @@
+kapsamında eşleştirme seansında olan sıralarda, emirlerin eşleştirilip işlemlerin 
+gerçekleşmesinin ardından durdurma olur. Bu aşamada emir iptali veya değişikliği 
+yapılamaz. 
+ 
+(…) 
+ 
+5.3.4.2 Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+(…) 
+ 
+“.E”, “.F1”, “.F2”, “.G” ve “.S1” sıralarındaki işlemler (paylar, gayrimenkul yatırım 
+fonları, girişim sermayesi yatırım fonları, gayrimenkul sertifikaları ve emtia 
+sertifikaları) 20 dakika boyunca geçici olarak durdurulur. EBDKS’nin devreye

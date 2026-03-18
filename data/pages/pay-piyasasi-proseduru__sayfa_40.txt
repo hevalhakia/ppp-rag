@@ -1,0 +1,50 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 40 ) 
+ 
+Yönetim Kurulu, işlemleri geçici olarak durdurulan sermaye piyasası aracıyla ilgili olarak belirsizlik 
+hâlinin giderilmesi için ilgili ihraççıya, Yönetim Kurulu karar tarihinden itibaren en fazla iki yıl süre 
+verebilir. Yönetim Kurulu, süre sonunda ilgili mevzuat hükümleri doğrultusunda sermaye piyasası 
+araçlarının yeniden işleme açılması veya işlem görmekten men edilmesi hususunda gerekçeli kararını 
+verir ve KAP’ta duyurur. 
+4.3.3 Seansların Uzama ve İptal Esasları ile Seansların ODM’de Yapılması 
+BİAŞ Yönetim Kurulunun 06/11/2009 tarihli kararı uyarınca, Sistemde ve ona bağlı çalışan 
+uygulamalarda seans öncesi ya da seans sırasında ortaya çıkabilecek olağan dışı durumlar, bu 
+durumlara yönelik uygulama esasları ve seans sürelerine ilişkin düzenlemeler aşağıdaki gibi 
+belirlenmiştir. 
+ 
+Seans Öncesinde ya da Sırasında Ortaya Çıkabilecek ve Seansın Sağlıklı Olarak 
+Yapılmasını Engelleyebilecek Olağan Dışı Durumlar 
+Aşağıdaki durumlardan en az birinin ortaya çıkması hâlinde seanslar başlatılmaz veya başlamış ise 
+durdurulur: 
+ 
+• Sistem, şebeke (network), veri yayını (Borsadan kaynaklanan) ya da veriden/veri tabanından 
+kaynaklanan teknik sorunların ortaya çıkması, 
+• Piyasamızda faaliyette bulunan (Sistemde açık olarak tanımlanmış ve PP’de son takvim ayından 
+geriye doğru son üç ayda piyasada işlem yapmış olan) üyelerin 1/4’ünden fazlasının teknik 
+nedenlerden dolayı üye merkezlerinden ve/veya Alternatif Uzaktan Erişim Noktalarından Sisteme 
+girememesi ve/veya Sisteme giremeyen üyelerin -en az 10 üye olmak kaydıyla- PP’de son takvim 
+ayından geriye doğru son üç aydaki toplam işlem hacminin aynı dönemde PP’de gerçekleşen 
+toplam işlem hacminin %50’sini oluşturması, 
+• Olağan dışı iklim koşullarına bağlı olarak veya diğer olağanüstü koşullar nedeniyle İstanbul 
+dâhilinde ulaşımın aksaması sonucunda Borsaya veya üye merkezlerine, üye şubelerine ve üye 
+Alternatif Uzaktan Erişim Noktalarına yeterli sayıda elemanın ulaşamaması nedeniyle üyelerin 
+1/4’ünden fazlasının Sisteme girememesi ve/veya Sisteme giremeyen üyelerin -en az 10 üye olmak 
+kaydıyla-PP’de son takvim ayından geriye doğru son üç aydaki toplam işlem hacminin aynı 
+dönemde PP’de gerçekleşen toplam işlem hacminin %50’sini oluşturması, 
+• BİAŞ bünyesinde elektrik veya kesintisiz güç kaynağı (UPS) sistemlerindeki arızalar nedeniyle 
+enerji kesintisi olması ve bunun sonucunda Sistemin çalışmaması veya çalışmasının tehlikeye 
+girmesi, 
+• Seansın yapılmasını engelleyecek nitelikte deprem, radyasyon tehlikesi, yangın, su baskını, vb. 
+doğal afetler, enerji kesintileri veya terör olayları gibi durumlar olması,  
+• Veri yayınının Borsadan kaynaklanan nedenlerle yapılamadığının ve yayının başlamasının makul 
+bir süre içerisinde mümkün olamayacağının belirlenmesi, 
+• KAP sunucularında veya genel ağ sistemlerinde oluşan bir arıza nedeniyle, şirketler ve KAP’ı 
+kullanan diğer kurumlar tarafından kamuyu aydınlatma amaçlı olarak gönderilen bildirimlerin 
+KAP’a ulaşmaması veya KAP yayın sitesinin çalışmaması ve arızanın giderilmesinin makul bir 
+süre içerisinde mümkün olamayacağının belirlenmesi hâlinde durum kamuyu aydınlatmanın ne 
+ölçüde gerçekleştirilebildiği dikkate alınarak Genel Müdür veya Genel Müdürün yetkilendirdiği 
+Genel Müdür Yardımcısı tarafından değerlendirilir ve seansın başlayıp başlamayacağına veya 
+seans başlamış ise durdurulup durdurulmayacağına karar verilir. 
+ 

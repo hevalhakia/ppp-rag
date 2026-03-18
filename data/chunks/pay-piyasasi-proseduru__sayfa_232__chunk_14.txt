@@ -1,0 +1,2 @@
+Ekim ayı için hesaplanan normal Borsa payı tutarı ise 200 TL olsun. Bu durumda ABC üyesinin Ekim ayı için indirgenmiş Borsa 
+payı tutarı 200 / (1+0,03) olarak hesaplanır.

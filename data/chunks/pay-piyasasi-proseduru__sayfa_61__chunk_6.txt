@@ -1,0 +1,6 @@
+sürekli işlem bölümünde tekil olarak açılış seansına konu olabilir. Bu tür pay bazında yapılan açılış 
+seansı uygulamalarında açılış seansı kuralları aynen geçerlidir. 
+ 
+Tek fiyat yöntemindeki bir pay, geçici olarak işleme kapalı olduğu için birinci tek fiyat sürecine 
+(açılış seansına) alınmadığı takdirde aynı gün içerisinde tekrar işleme açılırsa, açılışı itibarıyla ilgili 
+saatte devrede olan tek fiyat sürecine girer ve işlemlere devam edilir.

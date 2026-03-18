@@ -1,0 +1,10 @@
+yatırımcılara ihraç edilen sertifikalar ise Nitelikli Yatırımcı İşlem Pazarında (NYİP) 
+işlem görür. 
+(…) 
+4.2.5.1 Emtia Sertifikaları (EMS) 
+(…) 
+Borsa kotuna alınarak “S1” özellik kodu ile Emtia Pazarında, yalnızca nitelikli 
+yatırımcılara ihraç edilen sertifikalar ise GSP’de işlem görür. 
+(…) 
+4.2.7 Nitelikli Yatırımcı İşlem Pazarı (NYİP) 
+NYİP, halka arz edilmeksizin nitelikli yatırımcılara satılmak üzere ihraç edilen ortaklık

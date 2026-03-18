@@ -1,0 +1,6 @@
+iletim sistemlerini kurarak, bu sistemler üzerinde çalışan algoritmalar aracılığıyla emir üreten 
+ve Sisteme ileten üyelerin BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulamasını 
+kullanması zorunludur. Bu kapsam dışında kalan üyeler bu uygulamayı isteğe bağlı olarak 
+kullanabilirler.  
+Üyelerin emir iletiminde kullanacakları (veya hâlen kullandıkları) algoritma yazılımları 
+hakkında Borsaya yazılı olarak bilgi vermeleri gerekmektedir. Bu bilgilendirmede yazılımın

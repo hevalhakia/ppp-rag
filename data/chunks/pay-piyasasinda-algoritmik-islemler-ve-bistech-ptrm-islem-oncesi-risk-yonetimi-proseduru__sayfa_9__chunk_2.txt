@@ -1,0 +1,6 @@
+sisteminde tanımlı olan işlem hesapları ile tutarlı olup olmadıkları da kontrol edilir. 
+6.1.1. Emir Girişi Örnekleri 
+Emir girişlerinde AFK alanının fon işlemleri için doldurulması zorunlu olmakla birlikte AFK 
+alanına yazılan fon kodları için ilgili işlem hesabının tanımlı olup olmadığı kontrol 
+edilmektedir. Bu durumun ilave bir sonucu olarak da fon adına yapılan tüm işlemlerin hesap 
+tipi “F” olarak seçilmelidir. Bununla birlikte; M ve P işlem hesapları ile müşteri ve portföy

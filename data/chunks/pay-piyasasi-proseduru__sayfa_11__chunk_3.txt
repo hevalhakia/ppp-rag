@@ -1,0 +1,12 @@
+MKS 
+: Merkezi Kaydi Sistem 
+ODM 
+: Borsada yaşanacak olağan dışı durumlarda yedek merkez olarak 
+kullanılmak üzere oluşturulan Olağanüstü Durum Merkezi 
+ÖİB 
+: Özelleştirme İdaresi Başkanlığı 
+Özel İşlem Bildirimi 
+: Borsa tarafından belirlenen miktar, tutar ve fiyat sınırları dâhilinde 
+eşleşebilen alım satım emirlerinin, emir defterine girilmeden üye 
+tarafından işleme dönüştürülme talebiyle Sisteme iletilmesi yöntemi  
+Piyasa Yapıcı

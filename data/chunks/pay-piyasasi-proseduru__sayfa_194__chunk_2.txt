@@ -1,0 +1,10 @@
+Örnek: Yukarıdaki tabloda yer alan başlıkların açıklamalarda belirtildiği şekilde doldurulması 
+suretiyle yapılacak CSV formatındaki bir bildirim aşağıdaki gibi olacaktır.  
+ 
+18032010,HSVS,TRAISKUR91N3,USD,10000,1.5,15000,M 
+        a            b                 c                    d       e       f       g      h 
+ 
+Bütün alanların doldurulması gerekmektedir. Doldurulamıyor olması hâlinde gerekçesi e-posta 
+mesajında belirtilmelidir. 
+ 
+Bildirim Şekli

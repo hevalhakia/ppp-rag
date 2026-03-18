@@ -1,0 +1,16 @@
+olacak şekilde) yapılmaktadır. 
+ 
+5.2.2.1 Tek Fiyat İşlem Yöntemi İşleyiş Esasları 
+ 
+(…) 
+• 
+Emtia sertifikaları hariç tutulmak üzere açılış seansı uygulanan işlem 
+sıralarında, emir iptali yapılamaz. Emirlerin fiyatları kötüleştirilemez, miktarları 
+azaltılamaz.  
+(…) 
+ 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve Dengeleyici emirler, emir 
+toplama aşamasında girilebilecek emir türleridir. Açılış seanslarında piyasa ve piyasadan 
+limite emir türleri ile emir girilemez. 
+(…)

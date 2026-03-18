@@ -1,0 +1,8 @@
+sürmektedir. Aynı seans içinde tek fiyat belirleme süreçlerinde işlem görmeyerek kalan ve geçerliliği 
+devam eden emirler bir sonraki tek fiyat sürecine aktarılır. Bu aşamada; 
+• Emir girilemez. 
+• Emirler üzerinde değişiklik yapılamaz. 
+• Emirler iptal edilemez. 
+• Özel işlem bildirimi yapılamaz. 
+• Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde 
+rastlantısal olarak başlar. Devre kesicileri takip eden eşleştirme seansı rastlantısal olarak değil

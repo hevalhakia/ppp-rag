@@ -1,0 +1,5 @@
+sağlama amaçları doğrultusunda ilişkili olduğu bir banka veya aracı kuruma ait olan ve 
+işlemlerinde kullanacağı varantların bulunduğu hesap numarası veya hesap numaralarını 
+önceden yazılı olarak Borsaya bildirir. Piyasa yapıcı üye, piyasa yapıcılık faaliyetleri 
+kapsamında gerçekleştirdiği tüm işlemleri ilgili hesap numaraları ile takip eder. Bu hesapların 
+kullanımı piyasa yapıcılıktan kaynaklanan yükümlülükleri ortadan kaldırmaz.

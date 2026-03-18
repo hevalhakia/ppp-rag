@@ -1,0 +1,35 @@
+Fiyat 
+ 
+ 
+= 5,00 TL 
+Emir Sıra Numarası 
+(1) 
+(2) 
+(3) 
+(4) 
+(5) 
+Yatırımcı MKK Sicil Numarası 
+A 
+B 
+C 
+D 
+E 
+Lot Miktarı 
+6 
+14 
+23 
+6 
+8 
+ 
+Birinci Tur Sonunda Kalan 
+5 
+13 
+22 
+5 
+7 
+İkinci Tur Sonunda Kalan 
+4 
+12 
+21 
+4 
+6

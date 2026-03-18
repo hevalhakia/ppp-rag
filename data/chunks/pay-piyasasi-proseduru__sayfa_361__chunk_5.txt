@@ -1,0 +1,12 @@
+uygulanır. Hareketli fiyat değişme sınırları uygulama esasları EK-3’te yer 
+almaktadır. 
+ 
+(…) 
+ 
+5.3.1.2 Genel Kurallar 
+(…) 
+ 
+• Bir sermaye piyasası aracının işlemlerinin durdurulduğu süre boyunca Sistemde var 
+olan bir kotasyon emri üzerinde herhangi bir değişiklik yapılamaz ve iptal edilemez. 
+• Girilen bir normal emir öncelik kurallarına uygun olarak bir kotasyonla veya 
+kotasyon haricindeki başka bir emirle eşleşerek işlem görebilir.

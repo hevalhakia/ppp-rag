@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 129 ) 
+yatırımcıya yapılması gereken ödemenin yapılmaması, teslim edilmesi gereken dayanak 
+varlıkların teslim edilmemesi, yatırımcıdan alınması gereken dayanak varlıkların satın alınmaması 
+ve benzeri yükümlülük durumlarında ortaya çıkan mağduriyetler Garanti Hesabından karşılanmaz 
+ancak Borsada gerçekleştirilen varant alım satımından doğan takas işlemlerinde paylarda olduğu 
+gibi Garanti Hesabı kullanılabilir. 
+ 
+Türkiye’de ihraç edilen varantlar için ISIN tahsisi Takasbank tarafından yapılır. Yurtdışında 
+yerleşik kurumlar tarafından ihraç edilecek varantlar için yurtdışında tahsis edilmiş ISIN kodu 
+ihraççı tarafından BİAŞ, Takasbank ve MKK’ya bildirilir. 
+ 
+İhraçcının Borsaya başvurusu ile birlikte MKK’ya da başvurması ve varant ile ilgili bilgilerin 
+MKK sisteminde tanımlanması gerekmektedir. 
+ 
+Takas İşlemleri 
+Varantların takas işlemleri, PP takas işlemleri düzenlemeleri ve işleyiş esasları çerçevesinde 
+gerçekleştirilir. 
+ 
+Varant Dönüşümü (Varanttan Kaynaklanan Hakkın Kullanılması) 
+Varantların dönüşümünde ve son bulmasında varantın; 
+ 
+− Dayanağının pay, sepet veya endeks oluşu, 
+− Tipi (Amerikan ya da Avrupa oluşu), 
+− Türü [alım (call) ya da satım (put) oluşu], 
+− Takas şekli (nakit uzlaşı-kaydi teslimat oluşu), 
+− Kârda, zararda veya başabaşta oluşu68F69 
+ 
+önem arz etmektedir. 
+ 
+Varant vadesinde ya da Amerikan tipi varantların vadeden önce dönüşümünde aşağıda yer alan 
+dört durum söz konusu olabilir: 
+ 
+− Nakit uzlaşı olur ve ihraççı varant sahibi hesaplarına para aktarır. 
+− Kaydi teslimat olur ve ihraççı varant sahibi hesaplarına pay aktarır. Diğer taraftan varant 
+sahibi de ihraççı hesabına kullanım (işleme koyma) bedelini aktarır (Call). 
+− Kaydi teslimat olur ve varant sahibi ihraççı hesaplarına pay aktarır. Diğer taraftan ihraççı da 
+işleme koyma bedelini varant sahibi hesabına aktarır (Put). 
+− İhraçcı ve varant sahibi arasında herhangi bir nakit ya da kıymet aktarımı yapılmaz (Varantın 
+başabaşta ya da zararda olması durumu). 
+ 
+Varantta son işlem günü, sirkülerde aksi belirtilmedikçe vade sonu günüdür. İhraççı kuruluş 
+tarafından sirkülerde belirtilmesi şartıyla varantta son işlem günü varantın vade sonundan önceki 
+bir gün olarak belirlenebilir. 
+ 
+69 Alım Hakkı Veren (call tipi) Varantlarda. İşleme koyma fiyatının/seviyesinin dayanak varlık fiyatından/seviyesinden düşük 
+olması dumu “Kârda”, yüksek olması durumu “Zararda”, eşit olması durumu ise “Başabaşta” olarak adlandırılmaktadır. 
+Satım Hakkı Veren (put tipi) Varantlarda. İşleme koyma fiyatının/seviyesinin dayanak varlık fiyatından/seviyesinden yüksek olması 
+dumu “Kârda”, düşük olması durumu “Zararda”, eşit olması durumu ise “Başabaşta” olarak adlandırılmaktadır. 

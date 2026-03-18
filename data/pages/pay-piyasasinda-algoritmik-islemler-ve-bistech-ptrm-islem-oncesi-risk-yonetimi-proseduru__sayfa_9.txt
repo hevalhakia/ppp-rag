@@ -1,0 +1,81 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+9/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.1. 
+Emir Girişinde Hesap Doğrulama 
+Emir girişi/özel işlem bildirimi/piyasa yapıcı kotasyon girişi sırasında hesaplarla ilgili olarak 
+girilmesi gereken zorunlu alanların kontrolü ile birlikte girilen hesap alanlarının, Takasbank 
+sisteminde tanımlı olan işlem hesapları ile tutarlı olup olmadıkları da kontrol edilir. 
+6.1.1. Emir Girişi Örnekleri 
+Emir girişlerinde AFK alanının fon işlemleri için doldurulması zorunlu olmakla birlikte AFK 
+alanına yazılan fon kodları için ilgili işlem hesabının tanımlı olup olmadığı kontrol 
+edilmektedir. Bu durumun ilave bir sonucu olarak da fon adına yapılan tüm işlemlerin hesap 
+tipi “F” olarak seçilmelidir. Bununla birlikte; M ve P işlem hesapları ile müşteri ve portföy 
+nitelikli olan diğer işlem hesapları için de emir gönderiminde aynı kontrol yapılacak ve müşteri 
+ve portföy nitelikli olan bu işlem hesaplarından emir gönderiminde yine AFK alanı kullanılıyor 
+olacaktır. Söz konusu işlem hesapları her üye için tanımlı olmayabilir. Bu hesaplardan bazıları 
+aşağıdaki tabloya çıkartılmıştır. 
+Aşağıda yer alan 1, 2 ve 3 numaralı tablolarda Sistemde emir girişi sırasında doldurulan alanlara 
+ilişkin olarak çeşitli senaryolar yer almakta ve ilgili senaryoların sonucu olarak emirlerin sistem 
+tarafından kabul edilip edilmeyeceğine ilişkin sonuçlar gösterilmektedir: 
+Tablo 1: Müşteri Hesap Tipi Örneği 
+Hesap Tipi 
+Hesap No 
+AFK 
+Emir Girişi 
+Kabul / Red 
+M 
+- 
+- 
+x 
+M 
+123 
+- 
+✓ 
+M 
+123 
+M 
+✓ 
+M 
+123 
+P 
+x 
+M 
+123 
+F 
+x 
+M 
+123 
+789 
+x 
+M 
+123 
+ABC 
+x 
+M 
+123 
+PYP 
+x 
+M 
+123 
+PYM 
+✓ 
+×: Emir reddedilir.         ✓: Emir kabul edilir. 
+Hesap Tipi “M” ise AFK alanına:  
+• “M”, “PYM” veya üyenin varsa “saklama hesabı kodu” yazılabilir. 
+• Boş bırakılabilir. 
+Tablo 2: Portföy Hesap Tipi Örneği 
+Hesap 
+Tipi 
+Hesap No 
+AFK 
+Emir Girişi 
+Kabul / Red 
+P 
+- 
+- 
+x 

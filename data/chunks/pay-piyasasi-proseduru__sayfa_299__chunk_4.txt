@@ -1,0 +1,6 @@
+Asgari İşlem Değeri: İşlem iptali başvurusunun değerlendirmeye alınabilmesi için 
+iptale konu işlemin değerinin en az 20.000 TL olması gerekmektedir. İşlem 
+değerinin tespiti işlem fiyatı veya referans fiyattan yüksek olanı kullanılarak 
+yapılacaktır. Toplam işlem değeri; aynı aracı kurum ve müşteri hesap 
+numarasından aynı işlem sırasında tek emir ve/veya tek seferde gerçekleşmiş 
+işlemlerin toplam değeri bulunarak hesaplanır. Bu kriterin değerlendirilmesinde

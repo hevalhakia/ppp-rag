@@ -1,0 +1,16 @@
+- 
+İptal talebinin kotasyon fiyatının yanlışlığından kaynaklandığı 
+durumlarda son doğru kotasyon fiyatı, 
+- 
+Hatalı işlemlerden önceki işlemlerin fiyatı,  
+- 
+Hatalı işlemlerden sonra gerçekleşen işlemlerin fiyatı,   
+- 
+Önceki işlem gününde oluşan kapanış fiyatı, 
+- 
+Emir defterinde bekleyen en iyi alış - satış fiyatları,  
+- 
+İçsel değer, 
+- 
+İlgili dayanak varlığa bağlı diğer varantların fiyatları 
+Referans fiyat hesaplanırken bulunan değer virgülden sonra 2 haneye (kuruşa)

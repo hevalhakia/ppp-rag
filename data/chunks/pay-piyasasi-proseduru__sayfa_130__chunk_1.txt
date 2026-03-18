@@ -1,0 +1,9 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 130 ) 
+ 
+Vade sonunda (V günü piyasa kapandıktan sonra) varantı elinde tutan hak sahibi, yukarıdaki 
+dönüşüm koşullarında belirtilen şartları dönüşüm tarihinde yerine getirmeyi taahhüt eder. MKS 
+hak sahibi kayıtlarının oluşması için, son işlem gününde gerçekleşen işlemlerin takasının 
+tamamlanması gerekmektedir (V+2 gün sonu). Dolayısıyla varantın son hak sahipleri V+2'de

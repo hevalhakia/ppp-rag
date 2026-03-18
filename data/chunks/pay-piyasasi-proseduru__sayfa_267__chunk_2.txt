@@ -1,0 +1,15 @@
+hâlinde piyasadan limite emir iptal edilir. 
+ 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem 
+sıralarında baz fiyatın oluştuğu seansın sonuna kadar piyasadan limite emri 
+girilemez. 
+ 
+ 
+08.02.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:23, Sürüm 3.3 ile yapılan değişiklikler 
+5.3- ÖZEL UYGULAMALAR 
+(…) 
+5.3.4.2 Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+...

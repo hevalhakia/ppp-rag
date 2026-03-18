@@ -1,0 +1,19 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 171 / 375 
+ 
+ENDEKSE BAĞLI DEVRE KESİCİ SİSTEMİ (EBDKS) SEANS AKIŞLARI: 
+ 
+I) 
+EBDKS’nin 09:55 – 10:00 arasında tetiklenmesi halinde 
+ 
+SI ile işlem gören  “.E”, “.F1”, “F2”, “.G”, “S1” sıraları 
+(Denge bilgisi yayımlanan sıralar) 
+“.E”, “.F1”, “F2”, “.G” , “S1” series trading with Continuous Trading Method (SI) 
+(Series for which equilibrium price is disseminated) 
+  
+EN – only for information 
+TR 
+SAAT

@@ -1,0 +1,7 @@
+durdurulan bir payda açılış seansı yapılmamasına karar verildiği takdirde, bu payda bekleyen emirler 
+ile açılış yapılarak doğrudan sürekli işlem bölümüne geçilebileceği gibi sırada bekleyen tüm emirler 
+Borsa tarafından iptal de edilebilir. Bu tür bir durumda pay açılış seansı yapılmaksızın doğrudan 
+sürekli işlem yönteminde işleme açılabilir. 
+ 
+6) Bültende Açılış İşlemleri 
+Paylara ilişkin olarak açılış seansında gerçekleşen fiyatlar, Günlük Bültende “Açılış Seansı Fiyatı”

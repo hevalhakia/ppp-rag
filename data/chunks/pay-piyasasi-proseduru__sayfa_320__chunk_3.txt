@@ -1,0 +1,32 @@
+8 
+2,51 – 5,00 
+10 
+5,01 ve üzeri 
+16 
+ 
+EK-5 Sahipliğe Dayalı Kira Sertifikalarının Borsa İstanbul Pay Piyasasında İşlem 
+Görme Esasları 
+ 
+Fiyat Adımı 
+ 
+(…) 
+ 
+5.3.1.12 Kotasyon Fiyatı 
+ 
+(…) 
+ 
+Tablo-12: Maksimum Kotasyon Yayılma Aralığı Çizelgesi 
+Fiyat Seviyesi 
+(TL) 
+Maksimum Yayılma Aralığı Adım 
+Sayısı /% Fiyat Aralığı 
+0,01 – 1,00 
+6 
+1,01 – 2,50 
+8 
+2,51 – 10,00 
+10 
+10,01 ve üzeri 
+% 1 
+ 
+EK-5 Sahipliğe Dayalı Kira Sertifikalarının Borsa İstanbul Pay Piyasasında İşlem Görme

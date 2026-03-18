@@ -1,0 +1,6 @@
+yatırımcısına vade tarihine kadar veyahut vade tarihinde dayanak varlığın ya da göstergenin nihai 
+değeri ile daha önceden kamuya açıklanmış kullanım fiyatı arasındaki fark üzerinden hesaplanan 
+tutarda alacak hakkı sağlayan sermaye piyasası araçlarıdır. 
+ 
+İskontolu sertifikalar ise vade tarihine kadar ya da vade tarihinde belirli bir dayanak varlığa ya da 
+göstergeye piyasa değeri üzerinden belirli bir iskonto ile yatırım yapma imkanı sağlayan ve bu iskonto

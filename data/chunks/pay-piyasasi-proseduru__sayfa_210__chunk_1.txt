@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 210 / 375 
+ 
+4- Dengeleyici (Imbalance/IMB) Emirler 
+Açılış ve kapanış seansları da dâhil olmak üzere tek fiyat yöntemi uygulanan seans 
+bölümlerinde, fiyat belirleme sürecinde hesaba katılmayan ancak belirlenen eşleşme fiyatı 
+seviyesindeki karşılanmadan kalan emirler ile işlem yapmak üzere girilen emirlerdir. 
+Eşleşmeden kalan dengeleyici emirler iptal edilirler. 
+ 
+4.1 Dengeleyici Emirlere İlişkin Örnek

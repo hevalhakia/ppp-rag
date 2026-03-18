@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 324 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:39, Sürüm 3.19 ile yapılan değişiklikler 
+*(+) : İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+**   : Bu çizelge sürekli işlem yöntemi ile işlem gören kıymetler içindir, tek fiyat 
+yöntemi ile işlem gören kıymetlerde 13:00-14:00 arasında yapılmakta olan gün ortası 
+tek fiyat bölümü devam etmektedir.

@@ -1,0 +1,9 @@
+fiyat marjı uygulanarak fiyat değişim sınırları hesaplanır.. 
+ 
+b) Platformda işlemlerin başlayacağı ilk gün, ortaklık 
+payları serbest marj ile işlem görmeye başlar, işlem 
+gerçekleşinceye kadar serbest marj uygulanır. İlk işlemin 
+gerçekleşmesini izleyen tek fiyat emir toplama bölümünde, 
+bir önceki işlem fiyatı üzerinden baz fiyat tespit edilir ve 
+fiyat marjı uygulanarak fiyat değişim sınırları hesaplanır. 
+Bununla birlikte, Pay Piyasası Yönergesinin ilgili

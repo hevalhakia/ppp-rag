@@ -1,0 +1,23 @@
+: ISCTR.AOF – Fiyat adımı: 0,10 
+ 
+• 
+Kullanıcı-1, AOF +1 adım ile alış girmiştir. En iyi alıcı konumundadır. 
+• 
+Kullanıcı-2, AOF -1 adım ile alış girmiştir. İkinci en iyi alıcı konumundadır. 
+• 
+Kullanıcı-3, Piyasa Fiyatlı satış girmiştir. 
+ 
+İşlem 
+Sırası 
+Emir 
+İşlem 
+ISCTR.AOF 
+Alış 100 @  0,10  (Kullanıcı-1) 
+- 
+ISCTR.AOF 
+Alış 100 @ -0,10 (Kullanıcı-2) 
+- 
+ISCTR.AOF 
+Satış 150@ Mkt   (Kullanıcı-3) 
+100@0,10 - 50@-0,10 
+Gün sonunda ISCTR.E’de oluşan AOF = 59,78

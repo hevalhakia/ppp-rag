@@ -1,0 +1,11 @@
+günün sonunda iptal edilir. 
+ 
+ 
+Açılış Seansı ve Açılış Fiyatı 
+Açılış seansı, Borsaya iletilen emirlerin seans başlangıcında eşleştirilerek açılış fiyatının tespit 
+edildiği zaman dilimidir. 
+ 
+5.2.2.2.1 
+Açılış Seansı İşleyiş Esasları 
+Açılış Seansı, belirli bir zaman dilimi boyunca emirlerin herhangi bir eşleşme yapılmaksızın Sisteme 
+kabul edildiği ve bu süre sonunda en yüksek miktarda işlemin gerçekleşmesini sağlayan tek bir fiyat

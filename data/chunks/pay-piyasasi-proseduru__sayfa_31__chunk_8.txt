@@ -1,0 +1,3 @@
+için belirtilen işlem esaslarına tabi olur. 
+ 
+GSP’de paylar için işlemlerin başlayacağı ilk gün baz fiyatın tespitinde ihraç fiyatı esas alınır.

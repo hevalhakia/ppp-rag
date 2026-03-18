@@ -1,0 +1,47 @@
+Kısa Kod-1 Formatı (II) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+0 
+1 
+ 
+V 
+- 
+ 
+Yukarıda ABCDE.E’ye ait bir varantın kısa kodu görülmektedir. ABCDE.E’ye ait “A” ve “B” 
+harflerinin devamında 001-999 arası rakamlar yer alır. 
+ 
+Kısa Kod-1 Formatı (III) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+1 
+X 
+ 
+V 
+- 
+ 
+ABCDE.E’ye ait “A” ve “B” harflerinin devamında 01-99 arası rakamlar yer alır. Sonrasında ise 
+ihraççı kurumu belirten bir harf yer alır.

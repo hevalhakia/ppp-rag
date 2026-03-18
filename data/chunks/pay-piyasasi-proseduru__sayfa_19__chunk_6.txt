@@ -1,0 +1,9 @@
+• Referans Numarası: Bu düzenlemenin ilgili bölümünde yer alan kurallar aynen uygulanır. 
+• Emir İptali: Emirler birincil piyasa seans saatleri içerisinde istenildiği anda iptal edilebilir. 
+• Emirler Üzerinde Değişiklik: Emirlerin sadece fiyatları ve miktarları değiştirilebilir. 
+• Hesap Numarası Düzeltmesi: Yapılamaz.  
+• Maksimum Emir Değeri: Maksimum emir değeri PPD tarafından belirlenir. 
+ 
+4.1.1.2.1 
+Sabit Fiyat Yöntemi (SFY) 
+Talep Toplama Aşaması: Sadece bu yönteme özgü olarak;

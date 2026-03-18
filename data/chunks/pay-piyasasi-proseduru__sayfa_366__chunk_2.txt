@@ -1,0 +1,15 @@
+fiyat seviyesinin üstünde emir iletilemez. 
+• Varantlarda özel işlem bildirimi yapılabilir.  
+ 
+(…) 
+ 
+ 
+ 
+ 
+ 
+16) Veri Yayını 
+ 
+Mevcut durumda sürekli işlem yönteminde işlem gören sermaye piyasası araçları için 
+veri yayın kuruluşlarına gönderilen bilgiler ve veri yayın uygulaması, varantlar için 
+de geçerlidir. Varantların yüzeysel veri yayınında, sürekli işlem yönteminde piyasa 
+yapıcılı olarak işlem gören sermaye piyasası araçlarına benzer şekilde “Piyasa Yapıcı

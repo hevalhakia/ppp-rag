@@ -1,0 +1,15 @@
+emirler) katılır. Ancak satış fiyatından daha düşük fiyat seviyelerindeki emirler dikkate alınmaz. 
+Dağıtım en iyi fiyatlı emirden başlanarak fiyat ve zaman önceliğine göre yapılır. 
+ 
+Sorgular ve Veri Yayın 
+Sistemde bulunan sorgular ve veri yayın için bu bölümde yer alan bilgiler her iki yöntem (SFY ve 
+DFY) için de geçerlidir. 
+Tablo-1: Talep Toplama Yöntemlerinde Ekran Sorgusu ve Veri Yayın Bilgileri  
+SORGU/YAYIN 
+EMİR TOPLAMA AŞAMASI 
+DAĞITIM 
+SONRASI 
+Emir Baz 
+Kapalı 
+Açık 
+Fiyat Baz

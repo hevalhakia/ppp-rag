@@ -1,0 +1,15 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 177 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilebilir. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ACS_EMR_TP2_PY_EIY 
+Açılış emir toplama seans durumudur.

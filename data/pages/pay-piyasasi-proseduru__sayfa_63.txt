@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 63 ) 
+ 
+Bu kapsamda; 
+ 
+• Kapanış seansında bir sermaye piyasası aracına girilen emirlerin fiyatları sermaye piyasası 
+aracında gerçekleşen son normal emir işlem fiyatının ±%3’ünden daha fazla farklı olamaz; %3 
+marj uygulanarak bulunan üst fiyat, en yakın aşağı fiyat adımına; alt fiyat ise en yakın yukarı fiyat 
+adımına yuvarlanarak belirlenir. Serbest marjlı paylarda da son işlem fiyatına göre ±%3 fiyat 
+marjı uygulanmaktadır. 
+• Bir sermaye piyasası aracı için o seans hesaplanan baz fiyata göre belirlenmiş fiyat değişim 
+sınırlarının dışında bir fiyattan kapanış seansında emir girilmesine izin verilmemektedir. Marjın 
+±%20 olduğu bir örnekte; bir payda o seans için baz fiyatının 3,00, fiyat değişim sınırlarının ise 
+2,40-3,60 olduğu düşünüldüğünde; bu payın kapanış seansı başlangıcı öncesindeki son işlem 
+fiyatı 3,58 ise ilgili payda kapanış seansında %3 marj kapsamında girilebilecek minimum emir 
+fiyatı 3,48, maksimum emir fiyatı ise 3,60 olabilecektir.  
+• Bir sermaye piyasası aracında kapanış seansının yapıldığı seansın ne açılış seansı bölümünde ne 
+de sürekli işlem bölümünde işlem gerçekleşmişse, bu sermaye piyasası aracına ilgili seans için 
+geçerli olan baz fiyata göre belirlenmiş fiyat marjı sınırları dâhilinde emir girilebilir. Eğer bu 
+durumdaki sermaye piyasası aracı serbest marjlı ise bu sermaye piyasası aracına kapanış 
+seansında herhangi bir fiyat sınırı olmaksızın emir girilebilir. 
+• Bir sermaye piyasası aracının kapanış seansına aktarılan emirleri arasında son işlem fiyatının 
+±%3’ü içerisinde belirlenen kapanış seansı üst fiyat sınırından daha yüksek bir fiyattan alış emri 
+veya kapanış seansı alt fiyat sınırından daha düşük bir fiyattan satış emri bulunuyorsa, bu sermaye 
+piyasası aracında ilgili seansın baz fiyatına göre hesaplanmış o gün için geçerli olan fiyat değişim 
+sınırları uygulanır (son işlem fiyatına göre ±%3 marj uygulanarak hesaplanan fiyat değişim 
+sınırları kullanılmaz). 
+ 
+İletilmiş emirler mevcut kurallar dâhilinde değiştirilebilir, iptal edilebilir. Seansın kapanış seansı emir 
+toplama aşaması öncesindeki bölümlerinde girilmiş emirlerden kapanış seansı için belirlenmiş olan 
+marjın dışında kalan ve kapanış seansına aktarılmış olan emirler iptal edilebilir veya fiyatları kapanış 
+seansı fiyat marjları içine çekilerek bu emirlerde fiyat / miktar değişikliği yapılabilir. 
+ 
+Açılış seansı aşamasında durdurulmuş bir sermaye piyasası aracı, kapanış seansında işleme açılırsa 
+bu sermaye piyasası aracında kapanış seansı emir giriş kuralları uygulanmaktadır (Açığa satış emri 
+girişi mümkündür). 
+ 
+Kapanış Fiyatı Belirleme Aşaması 
+Yukarıda tek fiyat yönteminde belirtilen fiyat belirleme aşamaları, kapanış seansında da geçerlidir. 
+ 
+Bu aşamada, kapanış seansında emir toplanmış olan işlem sıralarında kapanış fiyatı belirlenir. 
+Kapanış fiyatı, bu düzenlemede yer alan açılış fiyatı belirleme sistematiği ile aynıdır. 
+ 
+Belirlenen kapanış seansı fiyatı, ilgili işlem sırasının kapanış fiyatı olmaktadır. Kapanış seansında 
+fiyat belirlenememesi hâlinde ilgili işlem sırasında seansın önceki bölümlerinde gerçekleşen son 
+işlem fiyatı, kapanış fiyatı olarak tescil edilir. Kapanış seansında ve seansın önceki bölümlerinde 
+tescil edilmiş herhangi bir işlem olmaması (sadece açılışta işlem olması) hâlinde, Borsa Bülteninde 
+kapanış fiyatı ve tüm fiyat alanlarında açılış fiyatı bilgisi yer almaktadır. İlgili kıymette açılış fiyatı 
+da yoksa, Bültendeki tüm fiyat alanları sıfır olarak belirtilir. 
+ 

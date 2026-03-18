@@ -1,0 +1,16 @@
+kotasyon verme zorunluluğu ortadan kalkmaktadır. 
+ 
+• 
+Dayanak varlığın sırasının kapalı olması, 
+• 
+Piyasa yapıcının kotasyon girişi için kullandığı FixAPI’de ya da bağlantıda 
+sorun olması, 
+• 
+Dayanak varlıkta fiyat oluşmaması, 
+• 
+İlgili Borsa düzenlemelerinde yer alan olağanüstü durumların ortaya çıkması 
+nedeniyle seansın durdurulması ya da açılamaması, 
+• 
+Dayanak varlığın o seans için marjının serbest olması durumunda fiyat 
+oluşuncaya kadar. 
+•

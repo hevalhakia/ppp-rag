@@ -1,0 +1,9 @@
+• Günlük veya tarihli girilmiş bir emir KİE’ye dönüştürülebilir ve dönüştürüldüğünde 
+önceliğini kaybeder (Emir numarası değişir). 
+ 
+1.3 
+Emirler Üzerinde Değişiklik ve İptal 
+ 
+Aşağıdaki tabloda çeşitli kullanıcı tiplerinin kendi emirleri üzerinde ve kendi kurumlarına ait 
+bir başka kullanıcı tarafından girilen emirler üzerinde değişiklik yapma veya emri iptal etme 
+yetkileri çıkartılmıştır. Söz konusu yetkiler mevcut düzenlemeler uyarınca olup farklı bir

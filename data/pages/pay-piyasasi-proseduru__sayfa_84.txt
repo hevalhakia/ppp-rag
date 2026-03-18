@@ -1,0 +1,56 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 84 ) 
+emir toplama süresi 10 dakikadan 15 dakikaya çıkartılır ve sırada eşleştirme yapılmadan emir 
+toplama süreci izleyen kapanış seansı aşamasında da devam eder. Eşleştirme, kapanış seansının 
+emir toplama aşamasının sona ermesi ile birlikte gerçekleştirilir. 
+İlgili sırada devre kesicinin çalışması hâlinde bu sıraya bağlı yeni pay alma hakkı, varant, temerrüt 
+gibi sıralardaki işlem yöntemi kesintiye uğramadan devam eder. Örneğin GARAN.E sırasında devre 
+kesici çalışıp bu sıra tek fiyat emir toplamaya alındığında GARAN.R ve GADAA.V sıralarında 
+sürekli işlem yöntemi kesintiye uğramadan devam eder.  
+ 
+ 
+Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+BIST 100 Endeksinin gün içerisinde önceki günün kapanışına göre %6 veya daha fazla düşmesi 
+halinde EBDKS devreye girer ve Pay Piyasası’nda işlemler geçici olarak durdurulur. EBDKS 
+uygulaması kapsamında referans olarak alınacak endeks, değişim yönü ve oranları gelişen şartlara 
+göre önceden duyurulmak suretiyle Borsa tarafından değiştirilebilir. 
+ 
+Endekse bağlı devre kesici uygulamasında 
+49F50: 
+ 
+• “.E”, “.F1”, “.F2”, “.G” ve “.S1” sıralarındaki işlemler (paylar, gayrimenkul yatırım fonları, 
+girişim sermayesi yatırım fonları, gayrimenkul sertifikaları ve emtia sertifikaları) 10 dakika 
+boyunca geçici olarak durdurulur. EBDKS’nin devreye girme anında tek fiyat işlem yöntemi 
+kapsamında eşleştirme seansında olan sıralarda, emirlerin eşleştirilip işlemlerin gerçekleşmesinin 
+ardından durdurma olur. Bu aşamada emir iptali veya değişikliği yapılamaz. 
+ 
+• 10 dakikalık durdurmanın ardından; 
+a) Sürekli işlem yöntemiyle işlem gören sıralarda 5 dakika boyunca tek fiyat emir toplama 
+uygulanır ve sonraki 5 dakika içinde eşleştirme yapılarak işlem fiyatları belirlenerek  
+duyurulur. 
+b) Tek fiyat işlem yöntemi ile işlem gören paylarda asgari 10 dakika sürecek tek fiyat emir 
+toplama seansı sonrasında seans akışı kaldığı yerden devam eder. 
+c) Emir toplama süresi eşleştirme seans durumu içerisinde 30 saniyelik zaman aralığında 
+rastlantısal bir anda kesilir. Emir toplama aşamasını takip eden eşleştirme aşaması 30 saniye 
+içinde herhangi bir anda başlayabilir ve eşleştirme başlayıncaya kadar emir girişi devam eder. 
+ 
+• “.V”, “.C”, “F”, “.R” sıraları (varantlar, yatırım kuruluşu sertifikaları, borsa yatırım fonları ve 
+yeni pay alma hakkı kuponları) 20 dakika boyunca geçici olarak durdurulur. Bu aşamada emir 
+iptali yapılabilir, emirlerin fiyatı kötüleştirilebilir ve miktarı azaltılabilir. Bu süre sonrasında 
+seansın bitimine yeterli süre kalması halinde söz konusu işlem sıraları sürekli işlem yöntemi ile 
+yeniden işleme açılacaktır. 
+ 
+• Varantlar, yatırım kuruluşu sertifikaları ve borsa yatırım fonlarında (.V, .C ve .F sıralarında) 20 
+dakikalık geçici durdurma esnasında  emirlere ilave olarak kotasyonlar üzerinde de değişiklik 
+(kotasyon girişi, değişikliği ve iptali) yapılabilir 50F51  
+ 
+• Yeni pay alma hakkından arta kalan payların sürekli işlem yöntemiyle işlem gördüğü birincil 
+piyasada (“.BE” sıraları) işlem saatleri 10:30-13:00 arası olduğundan 10:10’dan sonra 
+uygulamanın devreye girmesi halinde bu işlem sıralarında da işlemler 20 dakika boyunca 
+ 
+50 EBDKS seans akışları için bkz. Pay Piyasasında Pazarlar ve Seans Saatleri Çizelgeleri [Ek-9]. 
+51 Bu aşamada, .V, .C, .F sıralarında temsilci iş istasyonları, veri yayın ekranları ve ITCH üzerinden veri yayını kapatılacak, yapılacak 
+değişiklikler neticesinde alış ve satış fiyatları uyuşsa dahi .V, .C ve .F sıralarında işlem gerçekleşmez, sıraların açılması ile birlikte veri 
+yayını başlar ve işlemler gerçekleştirilir. 

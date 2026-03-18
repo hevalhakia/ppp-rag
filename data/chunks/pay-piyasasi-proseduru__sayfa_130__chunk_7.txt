@@ -1,0 +1,7 @@
+karşılaştırılır. 
+ 
+Alım Hakkı Veren (Call) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit veya 
+fazla olması durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme 
+koyma fiyatının varlığın piyasa fiyatından düşük olması durumunda ise (varantın kârda olması 
+durumu) ilgili senet ya da senetlerin yatırımcının hesabına aktarılabilmesi için işleme koyma 
+bedelinin ödenmesi gerekmektedir.

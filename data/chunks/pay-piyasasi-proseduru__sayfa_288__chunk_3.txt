@@ -1,0 +1,10 @@
+H) 
+ÇAĞRI 
+YOLUYLA 
+TOPLANAN 
+PAYLARIN BORSAYA BİLDİRİMİ 
+0,00 
+ 
+(*)  Baz puan (basis points) uluslararası finans piyasalarında çoğunlukla faiz hesaplamalarında oranların değişimini 
+ifade etmek için kullanılan bir ölçü birimidir, BPS kısaltmasıyla kullanılır. Baz puan, rakamın virgülden 
+sonraki 4. hanesine (0,0001) karşılık gelir ve %1’lik dilimin %1‘ine denk gelen kısmı belirtir. Diğer bir deyişle

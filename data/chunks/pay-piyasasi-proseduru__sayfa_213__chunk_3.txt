@@ -1,0 +1,14 @@
+10,60 TL’den veya daha yüksek bir fiyattan alış emri gelene kadar) girilen emir ilgili payın 
+emir defterine yazılmaz. 
+ 
+2. Adım: İlgili payın sırasına 10 lot ve 10,70 TL Limit fiyatlı alış emri geldiğinde, bir önceki 
+adımda girilmiş olan Durdurma emrinin şartı tetikleneceği için (Alış ≥ 10,60 TL), emir 
+(Piyasa) satış tarafında 11,00 TL fiyattan bekleyen 10 lotluk emir ile eşleşerek işleme 
+dönüşür. İşlem sonrasında emir defteri: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar

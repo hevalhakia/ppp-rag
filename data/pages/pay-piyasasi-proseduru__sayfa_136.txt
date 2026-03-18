@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 136 ) 
+Yönetim Kurulunca kabul edilmesi veya nakavt seviyesine gelmesi nedeniyle işlem sırası kapatılan 
+sertifikalar, herhangi bir ilave işleme tabi olmaksızın otomatik olarak işlem gördüğü pazardan 
+çıkarılır. 
+ 
+Sertifikanın nakavt durumunda Borsa’ya bildirim yükümlülüğü ilgili yatırım kuruluşunun 
+sorumluluğundadır. 
+ 
+5) Genel Kurallar 
+Sertifikaların İşlem Göreceği Pazar: Sertifikalar YÜFP’de veya GSP’de işlem görürler.  
+ 
+Özellik Kodu: “C”dir. Temerrüt sıraları için “TC”, müzayede için “MC” özellik kodları kullanılır. 
+Birincil piyasa için ayrı bir sıra açılmaz. 
+ 
+İşlem Saatleri: Varantlar ile aynı saatlerde işlem görürler. 
+ 
+Fiyat Limitleri: Sertifikalarda, varantlarda olduğu gibi piyasa yapıcının alış kotasyonlarını referans 
+alan, seans içinde geçerli hareketli fiyat değişme sınırları uygulanır. Hareketli fiyat değişme 
+sınırlarının hesaplanması, varantlar için geçerli olan kurallar çerçevesinde gerçekleştirilir.  
+ 
+Fiyat Adımı: Varantlarda olduğu gibi her fiyat kademesinde 1 kuruştur. 
+ 
+Lot: Lot büyüklüğü 1 adettir. 
+ 
+Maksimum TL: Bir seferde Sisteme girilebilecek maksimum emir tutarı, Pay Piyasasında geçerli 
+olan tutardır. 
+ 
+Borsa Payı : Sertifikalarda yapılan işlemlerden varantlarda geçerli olan Borsa payı ve diğer ücretler 
+alınır. Emir iptalinde ya da kötüleştirmelerinde varantlarda geçerli olan kurallar uygulanır. 
+ 
+Takas: Sertifika işlemlerinin takası işlem gününü izleyen ikinci iş günü (T+2) gerçekleştirilir. 
+ 
+Hesap Numarası, Referans Numarası ve AFK (Emir Aracısı/Fon Kodu): Pay Piyasasındaki 
+mevcut kurallar çerçevesinde gerçekleştirilir. 
+ 
+Seansın Açılış ve Kapanış Bölümleri: Sertifikalar seansın bu bölümlerinde işlem görmez. 
+ 
+6) Emir – İşlem Kuralları 
+a) Emir Türleri: 
+• Normal Emirler: Varantlardaki mevcut kurallar çerçevesinde emir girilebilir. 
+• Özel İşlem Bildirimi: Varantlardaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+• Açığa Satış Emirleri. Sertifikalarda açığa satışa izin verilmez. 
+b) Emir Değiştirme: Varantlardaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+c) Emir İptali : Varantlardaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+ç) Emirlerde Geçerlilik Süresi: Varantlardaki mevcut kurallar geçerlidir. 
+d) Müşteri/Portföy/Fon Ayrımı: Pay Piyasasındaki mevcut kurallar çerçevesinde gerçekleştirilir. 

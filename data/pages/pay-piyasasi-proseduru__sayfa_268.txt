@@ -1,0 +1,114 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 268 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:23, Sürüm 3.3 ile yapılan değişiklikler 
+9 – PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+ENDEKSE BAĞLI DEVRE KESİCİ SİSTEMİ (EBDKS) SEANS AKIŞLARI: 
+ 
+I) 
+EBDKS’nin 17:00 – 17:30 arasında tetiklenmesi halinde 
+ 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY 
+HALT_ 
+MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 
+Session will continue with 
+closing 
+session 
+closing 
+auction phases 
+  … 
+Seans 
+kapanış 
+seansı 
+aşamaları ile devam eder 
+18:00:01 
+ 
+II) 
+EBDKS’nin 17:30 sonrasında tetiklenmesi halinde 
+ 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ 
+MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 
+End 
+of 
+the 
+Session 
+(Trading will not restart. 
+End of the day phases 
+continue) 
+  … 
+Seans 
+sona 
+erdirilir 
+(günsonu aşamaları yaşanır) 
+18:10:01 
+9 – PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+ENDEKSE BAĞLI DEVRE KESİCİ SİSTEMİ (EBDKS) SEANS AKIŞLARI: 
+ 
+I) 
+EBDKS’nin 17:00 – 18:00 arasında tetiklenmesi halinde 
+ 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY 
+HALT_ 
+MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 
+Session will continue with 
+closing 
+session 
+closing 
+auction phases 
+  … 
+Seans 
+kapanış 
+seansı 
+aşamaları ile devam eder 
+18:00:10 
+ 
+ 
+ 
+18.03.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:24, Sürüm 3.4 ile yapılan değişiklikler 
+ 4.2 İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ 
+… 
+Pazarları Belirleme Kriterleri 
+… 
+• Alt Pazar’da yer alan FDPD’si 250 milyon TL’nin üstünde ve 
+likiditesi 1,5’ten küçük olanlar diğer kriterlere bakılmaksızın 
+Ana Pazar’a alınır. 
+… 
+ 4.2 İKİNCİL PİYASA İŞLEMLERİ VE SEANS SAATLERİ 
+… 
+Pazarları Belirleme Kriterleri 
+… 
+• Alt Pazar’da yer alan FDPD’si 120 milyon TL’nin üstünde ve 
+likiditesi 3’ten küçük olanlar diğer kriterlere bakılmaksızın Ana 
+Pazar’a alınır. 
+… 

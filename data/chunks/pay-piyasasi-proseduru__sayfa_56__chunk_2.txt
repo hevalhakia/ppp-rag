@@ -1,0 +1,13 @@
+14:00 – 18:00 
+14:00 – 17:55 
+17:55 (+)** 
+5. Tek Fiyat (Kapanış Seansı) 
+18:01 – 18:07 
+18:01 – 18:05 
+18:05 (+)** 
+ 
+6. Kapanış Fiyatından/Tek Fiyattan İşlemler Bölümü 
+18:08 – 18:10 
+(+)*: Emir toplama aşamasını takip eden eşleştirme aşaması 30 saniye içinde herhangi bir anda 
+başlayacak ve bu süreye kadar emir girişi devam edecektir. 
+ (+)**: İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder.

@@ -1,0 +1,13 @@
+esasıyla işleme tabi tutulur. 
+• 
+Emirler sadece zaman önceliğine göre sıralanır (MPM emirlerinin MPL emirlere karşı 
+fiyat önceliği yoktur). 
+• 
+Orta Nokta emirler sadece kendi aralarında eşleşir. 
+• 
+Orta Nokta işlemlerine ait herhangi bir işlem fiyatı bilgisi yayımlanmaz (En yüksek, en 
+düşük, son işlem fiyatı vb.). 
+• 
+Orta Nokta işlemleri, toplam işlem miktarı ve toplam işlem hacmi hesaplamalarına dâhil 
+edilir. 
+•

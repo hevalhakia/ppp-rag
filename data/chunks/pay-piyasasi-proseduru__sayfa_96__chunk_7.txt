@@ -1,0 +1,7 @@
+iptal ve değişiklik bilgilerine hızlı erişim talep eden piyasa katılımcıları tarafından da 
+kullanılmaktadır. 
+ 
+BISTECH sisteminde her üyenin dört gruba (Partition) bağlı işlem sıralarının piyasa bilgilerine ITCH 
+üzerinden erişim sağlayabilmeleri için en az dört ITCH oturumunun kurulması zorunludur. 
+5.8 KREDİLİ MENKUL KIYMET VE AÇIĞA SATIŞ İŞLEMLERİ 
+Açığa satış işlemleri yapmak için SPK’dan faaliyet izni alan kurumlar Borsaya başvurarak Sistemde

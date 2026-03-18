@@ -1,0 +1,6 @@
+Varsayılan Grup: Bir risk grubunun varsayılan grup olarak atanması hâlinde, Borsa tarafından 
+üye namına girilen işlemlerin PTRM tarafından hesaplanan toplam riske yansıtılması sağlanır. 
+6.4. 
+Risk Limitlerine İlişkin Önemli Hususlar 
+Limit Aşımı: Mevcut Risk Limiti Kullanımı ≥ Belirlenen Risk Limiti olması durumunda limit 
+aşımı gerçekleşir. Belirlenmiş olan risk limitinin aşılması ile beraber ilgili risk grubu Sistem

@@ -1,0 +1,32 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+11/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.2. 
+Risk Grubu Kontrolleri (Kullanıcı Limitleri) 
+Uygulama vasıtası ile Sisteme gönderilen emirler, işlem öncesi ve işlem sonrası olmak üzere 
+kontrol edilir. 
+Söz konusu emirlerin ve gerçekleşen işlemlerin kontrolü, risk yönetimi amacı ile üyenin 
+BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması kullanıcısı (PTRM GUI ve/veya 
+PTRM Uygulama Programlama Arayüzü (PTRM API) kullanıcısı) tarafından tanımlanan 
+limitler doğrultusunda yapılır. Gerekli görülmesi durumunda Borsa da üye(ler) için limit(ler) 
+tanımlayabilir. 
+• İşlem Öncesi Risk Kontrolleri 
+o Maksimum alış büyüklüğü ve maksimum satış büyüklüğü 
+o İşlem yapılabilir enstrüman kısıtı 
+o Fiyat toleransı limiti 
+• İşlem Sırasında Risk Kontrolleri 
+o Pozisyon risk limitleri 
+o Emir/sn limiti 
+o Tekrar eden emir süresi ve limiti 
+Bu fonksiyonlara ek olarak üyenin tüm risk gruplarında bulunan tüm kullanıcılarının, bir risk 
+grubu altında bulunan tüm kullanıcıların veya herhangi bir risk grubu içerisinden seçilen bir 
+kullanıcının bekleyen emirlerinin tek seferde iptal edilmesi de mümkündür. 
+Bir üye farklı risk limitleriyle oluşturulmuş birden çok risk grubuna sahip olabilirken bir 
+kullanıcı birden fazla risk grubuna atanamaz. Her risk grubu için farklı limitler tanımlanabilir.  
+Pozisyon risk limitleri ve maksimum alış büyüklüğü ve maksimum satış büyüklüğü 
+kontrollerinde yapılan risk hesaplamasında aşağıdaki farklı risk hesaplama yöntemleri 
+kullanılabilir: 

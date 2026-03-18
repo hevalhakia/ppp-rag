@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 180 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+P_ESLESTIRME_B_H 
+Emir derinliği/fiyat derinliğinin gizli olduğu (emir ve fiyat derinliğinin kapalı olduğu) Tek Taraflı 
+Çağrının emir eşleştirme aşamasına ilişkin seans durumudur (HE sıraları). 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+P_ESLESTIRME_EBDK

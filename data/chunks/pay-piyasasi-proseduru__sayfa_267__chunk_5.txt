@@ -1,0 +1,14 @@
+durdurulur. Kapanış seansına dahil olan işlem sıralarında işlemlere kapanış 
+seansı ile devam edilir. 
+ 
+ 
+ 
+ 
+... 
+EBDKS kapsamında belirlenen eşiklerin (%5 ve %7) gün içinde tekrar aşılması 
+halinde devre kesici aynı aşama için ikinci kez çalışmaz. 
+ 
+EBDKS’nin devreye girmesi halinde açığa satış yapılabilen işlem sıralarında 
+açığa satış işlemlerinde seans sonuna kadar yukarı adım kuralı uygulanır. 
+ 
+EBDKS, sürekli işlem seansının bitişinden sonra (mevcut durumda 18:00’den

@@ -1,0 +1,151 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 205 / 375 
+ 
+ 
+A 
+B 
+C 
+D 
+E 
+F 
+İşlem 
+Terminali 1 
+(Temsilci) 
+İşlem 
+Terminali 1 
+(Baş 
+Temsilci) 
+İşlem 
+Terminali 1 
+(Piyasa 
+Yapıcı) 
+FixAPI 1 
+FixAPI 1 
+(Piyasa 
+Yapıcı) 
+OUCH 1 
+1 
+İşlem Terminali 1 
+(Temsilci) 
+D / İ 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+2 
+İşlem Terminali 2 
+(Temsilci) 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+3 
+İşlem Terminali 1 
+(Baş Temsilci) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+4 
+İşlem Terminali 2 
+(Baş Temsilci) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+5 
+İşlem Terminali 1  
+(Piyasa Yapıcı) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+6 
+İşlem Terminali 2  
+(Piyasa Yapıcı) 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+D / İ 
+7 
+FixAPI 1 
+X / İ 
+X / İ 
+X / İ 
+D / İ 
+X / İ 
+X / İ 
+8 
+FixAPI 2 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+9 
+FixAPI 1 
+(Piyasa Yapıcı) 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+D / İ 
+X / İ 
+10 
+FixAPI 2 
+(Piyasa Yapıcı) 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+11 
+OUCH 1 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+D / İ 
+12 
+OUCH 2 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+ 
+2- Piyasa (Market) Emri 
+Piyasa emri, Borsa tarafından uygun görülen seanslarda piyasadaki en iyi fiyatlardan alım ya 
+da satım yapmak amacı ile fiyat olmaksızın sadece miktar belirtilerek girilen bir emir türüdür. 
+ 
+2.1 Piyasa Emri İşleyiş Esasları 
+ 
+• 
+Karşı taraftaki en iyi fiyattan başlayarak emir tamamen işlem görene kadar tüm fiyat 
+seviyelerinden emirlerle eşleşerek işleme dönüşürler.  
+• 
+Karşı tarafta eşleşecek hiçbir emir yoksa otomatik olarak iptal edilirler. 
+• 
+Piyasa emirleri; Kalanı İptal Et, Gerçekleşmezse İptal Et ve Gün koşulları ile 
+kullanılabilir (BISTECH Sisteminin ilk aşamasında sadece Kalanı İptal Et koşulu ile 
+kullanılmasına izin verilmiştir). 
+1. Piyasa (Kalanı İptal Et): Karşı taraftaki en iyi fiyatlı emirlerden işleme dönüşmekle 
+birlikte karşılanmadan kalan kısım iptal edilir. 

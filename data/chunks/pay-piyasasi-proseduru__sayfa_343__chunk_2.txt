@@ -1,0 +1,9 @@
+uzatılan paylarda seansın kapanış bölümünün başlamasına kalan 20 dakika içerisinde 
+(saat 17:40 – 18:00) devre kesici çalışırsa emir toplama süresi 15 dakikadan 20 dakikaya 
+çıkartılır ve sırada eşleştirme yapılmadan emir toplama süreci izleyen kapanış seansı 
+aşamasında da devam eder. 
+(…) 
+5.3.4.1 
+ Pay Bazında Devre Kesici Sistemi 
+(…) 
+Yıldız Pazar’da devre kesicinin çalışması ile birlikte ilgili sırada 5 dakika emir toplama

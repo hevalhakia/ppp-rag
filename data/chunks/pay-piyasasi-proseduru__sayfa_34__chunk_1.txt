@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 34 ) 
+işlem yapılması ve fiyat riskinin sınırlandırılabilmesi için alım-satım emirlerinin mümkün olduğu 
+kadar limit fiyatlı emir şeklinde iletilmesi hususları önemle dikkatlerinize sunulur.” 
+ 
+YİP’te İşlem Gören Paylar İçin Bilgilendirme Mesajı: 
+ 
+“İşlem yapmak istediğiniz payın yer aldığı Yakın İzleme Pazarı’nda  
+ 
+- Derinliğin/likiditenin sınırlı olabileceği, dolayısıyla aşağı/yukarı yönlü fiyat hareketleri

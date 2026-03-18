@@ -1,0 +1,6 @@
+olarak alınır. İptali talep edilen işlemden önce bir fiyatın bulunmadığı veya son 
+fiyatın enstrümanın gerçek değerini yansıtmadığının değerlendirilmesi 
+durumunda referans fiyat; pasifte bekleyen en iyi alış satış fiyatı, bir önceki 
+kapanış fiyatı, içsel değer (işleme koyma fiyatı – dayanak fiyatı), dayanak 
+varlığın fiyat değişimi veya piyasa yapıcının görüşü de değerlendirilerek PPD 
+tarafından belirlenir. Referans fiyat hesaplanırken bulunan değer virgülden sonra 2

@@ -1,0 +1,22 @@
+10 
+10,40 10,50 
+20 
+20 
+ 
+ 
+ 
+11,00 
+10 
+ 
+ 
+ 
+ 
+11,10 
+10 
+ 
+ 
+6- Orta Nokta Emri 
+Orta Nokta emri, normal emir defterine kıyasla daha büyük miktarlı emirlerin kendi aralarında 
+eşleşmesine imkân sağlayan ve piyasa katılımcılarına daha düşük işlem maliyeti sunan bir 
+emir türüdür. Emirler, normal emir defterinde bekleyen en iyi alış ve en iyi satış emirlerinin 
+aritmetik ortalaması ile hesaplanan fiyattan fiyatlanır, ayrı ve kapalı bir emir defterinde işlem

@@ -1,0 +1,7 @@
+Borsada işlem görmeyen ancak satış işlemleri Özelleştirme İdaresi Başkanlığı (ÖİB) tarafından 
+yürütülen ortaklık paylarının veya bunları temsil eden belgelerin toptan alış satışında asgari işlem 
+tutarı Borsa Genel Müdürlüğünce belirlenir. 
+ 
+İşlem Esasları 
+Toptan alış satış işlemlerinde fiyat adımı 1 (bir) kuruştur. Yapılacak alım satım işlemlerinin diğer 
+esasları Borsa Genel Müdürlüğünce belirlenerek KAP’ta duyurulur. Toptan alış satış işlemlerine

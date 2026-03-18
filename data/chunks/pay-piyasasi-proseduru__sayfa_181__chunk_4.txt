@@ -1,0 +1,9 @@
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DRDURMA_KS2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_GECICI_DURDURMA_KS seans bölümü ile aynıdır. 
+P_GECICI_DURDUR_EBDK 
+ 
+EBDKS çalıştıktan sonra piyasa kapatıldığında kullanılan seans durumudur (varant, sertifika ve BYF 
+dışındaki kıymetlerde kullanılır, saat 17:30 sonrası EBDKS için tüm sıralarda kullanılır). 
+Emir ve kotasyon girilemez, iptal edilemez.

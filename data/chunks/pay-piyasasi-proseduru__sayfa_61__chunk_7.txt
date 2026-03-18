@@ -1,0 +1,5 @@
+Açılış seansında durdurulmuş bir işlem sırasının kapanış seansı sürecinde yeniden işleme açılması 
+durumunda, işlem sırasında kapanış seansı süreci emir ve işlem esasları geçerli olacaktır (Mevzuata 
+uygun olarak açığa satış emri girilebilecek, oluşan fiyat kapanış seansı fiyatı olarak tescil edilecektir). 
+ 
+Sürekli işlem ve tek fiyat yönteminde bir pay geçici olarak işleme kapatıldığında bu paydaki emirler

@@ -1,0 +1,9 @@
+alışından önce gerçekleştirebilir. 
+• 
+Bir sermaye piyasası aracında birden fazla piyasa yapıcı ve birden fazla (farklı piyasa yapıcı 
+kurumlara ait) kotasyon girişi mümkündür. 
+• Kotasyonlar tamamen iptal edilebilir. 
+• Açılış, kapanış seansı gibi tek fiyat yönteminin uygulandığı bölümlerde de kotasyon 
+girilebilmektedir. 
+• Kotasyon girişlerinde piyasa yapıcılar AFK alanına PYM/PYP ibarelerinden uygun olan birini 
+girmek zorundadır.

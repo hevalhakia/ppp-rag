@@ -1,0 +1,16 @@
+AFK Alanı 
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Hesap Numarası 
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Referans Alanı 
+Mevcut uygulama geçerli 
+Mevcut uygulama geçerli 
+Emir İptali 
+Emir Toplama Aşamasında serbest 
+Emir Toplama Aşamasında serbest 
+Emir Üzerinde Değişiklik 
+Emirlerin miktarları değiştirilebilir, geçerlilik süreleri 
+uzatılıp kısaltılamaz. Emir fiyatı değiştirilemez. 
+Emirlerin miktarları değiştirilebilir, geçerlilik süreleri

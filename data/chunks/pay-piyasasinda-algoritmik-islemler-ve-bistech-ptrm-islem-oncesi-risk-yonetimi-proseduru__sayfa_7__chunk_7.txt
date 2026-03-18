@@ -1,0 +1,7 @@
+yükümlüdür.  
+Algoritmik emir iletim sistemleri aracılığı ile iletilen emirlerle gerçekleştirilen işlemler  veya 
+YFİ kullanıcılarının işlemlerinden dolayı piyasa bozucu durumların ortaya çıkması durumunda, 
+Borsa tarafından ilgili kullanıcıların işlemlerine ara verilebilir, bu kullanıcılara ve/veya üyelere 
+verilen hizmetler kısmen veya tamamen durdurulabilir. Verilen hizmetlerin Borsa tarafından 
+durdurulması durumunda üye kâr mahrumiyeti, zarar ve sair tazminat talebinde bulunamaz. 
+5.2.

@@ -1,0 +1,8 @@
+•   Piyasa yapıcı kotasyonları hareketli fiyat değişme sınırlarına tabi değildir.  
+Hareketli fiyat değişme sınırları ve sapma eşiklerine ilişkin örneklere aşağıda 
+yer verilmektedir: 
+ 
+Örnek 1: 
+Emir defterine iletilen ilk alış kotasyonunun 0,20 TL olduğu bir varant sırasında 
+uygulanacak fiyat marjı 0,08 TL olacağından ilk olarak fiyat değişme sınırları 
+0,12 TL ve 0,28 TL olarak belirlenir. Böylelikle 0,12 TL’den daha küçük ve 0,28

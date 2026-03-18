@@ -1,0 +1,75 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 306 / 375 
+ 
+10.07.2023 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:35, Sürüm 3.15 ile yapılan değişiklikler 
+ 
+ 
+5.3.3 Özel İşlem Bildirimi 
+(…) 
+ 
+a) İlk Kademe: Özel işlem bildirimi için aranan minimum tutar 3 milyon TL, 
+maksimum tutar ise 30 milyon TL’dir. Bu değerler parametrik olup önceden 
+duyurularak kıymet bazında veya tüm piyasa için değiştirilebilir. Bu tutar 
+aralığında özel işlem bildirimi, ilgili sermaye piyasası aracının son işlem fiyatı 
+üzerinden ±%6 fiyat limitleri dâhilinde gerçekleştirilebilir (Uygulama, 
+07/03/2016 tarihinden itibaren yürürlüktedir). 
+b) İkinci Kademe: Özel işlem bildirimi için aranan minimum tutar 30.000.001 TL, 
+maksimum tutar ise 150 milyon TL’dir. Bu tutar aralığında özel işlem bildirimi, 
+ilgili sermaye piyasası aracının son işlem fiyatı üzerinden ±%10 fiyat limitleri 
+dâhilinde (ilgili sıradaki günlük fiyat limitlerinin aşılmaması koşuluyla) 
+gerçekleştirilebilir (21/08/2017 tarihinde yürürlüğe girmiştir). 
+ 
+(…) 
+ 
+5.3.3 Özel İşlem Bildirimi 
+(…) 
+ 
+a) İlk Kademe: Özel işlem bildirimi için aranan minimum tutar 10 milyon TL, 
+maksimum tutar ise 50 milyon TL’dir. Bu değerler parametrik olup önceden 
+duyurularak kıymet bazında veya tüm piyasa için değiştirilebilir. Bu tutar 
+aralığında özel işlem bildirimi, ilgili sermaye piyasası aracının son işlem fiyatı 
+üzerinden ±%6 fiyat limitleri dâhilinde (ilgili sıradaki günlük fiyat 
+limitlerinin aşılmaması koşuluyla) gerçekleştirilebilir. 
+b) İkinci Kademe: Özel işlem bildirimi için aranan minimum tutar 50.000.001 
+TL, maksimum tutar ise 250 milyon TL’dir. Bu tutar aralığında özel işlem 
+bildirimi, ilgili sermaye piyasası aracının son işlem fiyatı üzerinden ±%10 fiyat 
+limitleri dâhilinde (ilgili sıradaki günlük fiyat limitlerinin aşılmaması 
+koşuluyla) gerçekleştirilebilir. 
+ 
+(…) 
+ 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+ 
+Özel işlem bildiriminin, Orta nokta ve AOF emirlerinin sınırlarında herhangi bir 
+değişiklik yapılmamıştır. Buna göre ilk kademe özel işlem bildiriminde miktar 
+sınırlaması olmaksızın bir seferde gerçekleşebilecek işlem tutarı alt sınırı 3 milyon 
+TL, üst sınır 30 milyon TL; Orta Nokta emirlerde yine miktar sınırı olmaksızın alt sınır 
+100.000 TL, üst sınır 30 milyon TL; AOF emirlerinde ise herhangi bir TL sınırı olmaksızın 
+miktar bazında alt sınır 100.000 adet, üst sınır 10 milyon adet olarak devam etmektedir. 
+ 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+ 
+Orta Nokta emirlerde miktar sınırı olmaksızın alt sınır 100.000 TL, üst sınır 30 milyon 
+TL; AOF emirlerinde ise herhangi bir TL sınırı olmaksızın miktar bazında alt sınır 
+100.000 adet, üst sınır 10 milyon adettir.  
+ 
+EK-17-ÖZEL İŞLEM BİLDİRİMİ  
+(…) 
+ 
+1.1 Özel İşlem Bildirimi Esasları 
+(…) 
+EK-17-ÖZEL İŞLEM BİLDİRİMİ  
+(…) 
+ 
+1.1 Özel İşlem Bildirimi Esasları 
+(…) 
+d) İlk kademe tutarı (fiyat x miktar) minimum 10 milyon TL, maksimum 50 
+milyon TL olan işlemleri kapsar ve bu kademede özel işlem bildirimi, ilgili 

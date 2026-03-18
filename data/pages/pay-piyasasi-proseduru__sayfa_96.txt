@@ -1,0 +1,50 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 96 ) 
+• 
+Emir İletimi (FixAPI Order Entry): Emir, kotasyon ve ilave olarak özel işlem bildirimi işleri 
+için kullanılır. FixAPI Emir İletimi bağlantısında gruplama (partitioning) yapısı söz konusu 
+değildir. Eşyerleşim (co-location) ve uzak erişim noktalarından kullanılabilir.  
+• 
+Referans Veri (FixAPI Reference Data): Enstrüman bazında referans bilgileri sağlayan FixAPI 
+bağlantısıdır. İlgili enstrümana ait gün başındaki referans bilgileri veren “Security Definition” 
+Mesajı, gün içindeki güncellemeler için gönderilen “Security Definition Update” Mesajı, Seans 
+değişikliklerinin takip edildiği “Security Status” Mesajı, fiyat bilgilerini içeren “Price Reference” 
+Mesajı, Sistem üzerindeki seansların bilgilerini içeren “Trading Session List” Mesajı 
+sağlanmaktadır. FixAPI Emir İletimi bağlantısında olduğu gibi gruplama (partitioning) yapısı 
+söz konusu değildir. Bu nedenle tüm gruplarda yer alan enstrümanlar hakkındaki bilgileri 
+içermektedir. 
+• 
+FixAPI Drop-Copy: Belli bir üyeye ait emir, kotasyon, işlem ve özel işlem bildirimleri akışının 
+sağlandığı FixAPI bağlantısıdır. Kullanıcı filtreleme şeklindeki bu özellik sayesinde üyelere 
+kullanıcıları bazında filtreleme yapma imkanı sağlanmaktadır. Başka bir ifadeyle üye tarafından 
+tüm kullanıcıları içerisinden belli bir kullanıcı grubuna ait bilgilerin alınması yönünde filtreleme 
+gerçekleştirilebilmektedir. Bir üyenin tüm kullanıcılarının ilgili mesajlarının gönderilmesi ile üye 
+riskini ölçmek amacıyla kullanılabileceği gibi ayrıca sponsor olunan kullanıcılara ait emir ve 
+işlem akışının sponsor kullanıcılara gönderilmesi amacıyla da kullanılabilir. Dört grup (partition) 
+için ayrı ayrı FixAPI oturumu açılması zorunludur. Drop-Copy kullanıcı filtreleme özellliği 
+27/06/2016 tarihinden itibaren devreye alınmıştır. 
+5.7.3 OUCH 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı işlemlerin 
+gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni bir emir iletim 
+protokolüdür. OUCH bağlantısında gruplama (partitioning) yapısı söz konusu değildir. Bu emir iletim 
+protokolünde limit emirler ve kotasyon emirleri kullanılabilir. Ouch emir iletim protokolü, 
+27/06/2016 tarihinde devreye alınmıştır. 
+5.7.4 ITCH 
+Emir defteri içinde oluşan tüm kademelerde meydana gelen tüm değişiklikleri yansıtmaya yönelik 
+olarak geliştirilmiş, hızlı ve yoğun veri akışı sağlayan bir veri yayın protokolüdür. Emir defterine 
+ilişkin verilere çok düşük gecikme (latency) değerleri ile ulaşma imkânı sağlamaktadır. Yaygın 
+kullanım alanı yüksek frekanslı işlemler olmakla beraber, özellikle emir defterine ait tüm emir, işlem, 
+iptal ve değişiklik bilgilerine hızlı erişim talep eden piyasa katılımcıları tarafından da 
+kullanılmaktadır. 
+ 
+BISTECH sisteminde her üyenin dört gruba (Partition) bağlı işlem sıralarının piyasa bilgilerine ITCH 
+üzerinden erişim sağlayabilmeleri için en az dört ITCH oturumunun kurulması zorunludur. 
+5.8 KREDİLİ MENKUL KIYMET VE AÇIĞA SATIŞ İŞLEMLERİ 
+Açığa satış işlemleri yapmak için SPK’dan faaliyet izni alan kurumlar Borsaya başvurarak Sistemde 
+kendilerine bu yetkinin verilmesini sağlarlar. Söz konusu başvuru, SPK’nın izin belgesi ile Borsanın 
+ilgili bölümüne yapılır. 
+5.8.1 Kredili Menkul Kıymet ve Açığa Satış İşlemlerine Konu Menkul Kıymet Listeleri 
+“Kredili Menkul Kıymet ve Açığa Satış İşlemlerine Konu Olan Menkul Kıymet Listesi” Alt Pazar, 
+PÖİP ve YİP hariç tutularak BİAŞ Pay Piyasası pazarlarında işlem gören tüm payları ve BYF’leri 

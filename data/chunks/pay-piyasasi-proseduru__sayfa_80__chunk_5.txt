@@ -1,0 +1,5 @@
+Likidite sağlayıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“LSM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “LSP” girilmesi zorunludur.45F46 
+ 
+Likidite sağlayıcılık faaliyeti emir ve/veya gerekli olması hâlinde kotasyonlarla yürütülür. İlgili işlem 
+sırasında brüt takas uygulamasının söz konusu olması hâlinde likidite sağlayıcı üyenin AFK alanına

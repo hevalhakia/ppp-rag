@@ -1,0 +1,4 @@
+düzenlemeye gidilmesi hâlinde bu yetkilerin değiştirilmesi mümkündür. 
+ 
+Tablo okunurken satırda yer alan kullanıcının, sütunda yer alan kullanıcının emirleri üzerinde 
+değişiklik ya da iptal işlemi yapmaya çalıştığı varsayılır. Tablonun orta bölümünde yer alan

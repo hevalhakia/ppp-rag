@@ -1,0 +1,7 @@
+edilmesine ilişkin ayrıntılı düzenlemeler, Endeks Direktörlüğü tarafından çıkarılmış olan 
+düzenlemede yer almaktadır.3F34 
+5.1.9 Fiyat Adımları 
+Her payın fiyatı için bir defada gerçekleşebilecek en küçük fiyat değişimidir. Payların fiyat adımları, 
+fiyat seviyelerine göre belirlenir. Emir girilirken bu fiyat adımlarına uyulması zorunludur. 
+ 
+Pay Piyasası’nın BISTECH işlem platformu üzerinde devreye alınmasıyla birlikte PP’de işlem gören

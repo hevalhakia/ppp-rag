@@ -1,0 +1,55 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 343 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:44, Sürüm 3.24 ile yapılan değişiklikler 
+5.3.4.1 
+ Pay Bazında Devre Kesici Sistemi 
+(…) 
+Yıldız Pazar’da devre kesicinin çalışması ile birlikte ilgili sırada 5 dakika emir toplama 
+aşamasına geçilir, Ana Pazar ve Alt Pazar’da 15 dakika olarak uygulanır. 
+(…) 
+ 
+ 
+• 
+Ana Pazar ve Alt Pazar’da işlem gören paylarda devre kesici emir toplama süresi 
+uzatılan paylarda seansın kapanış bölümünün başlamasına kalan 20 dakika içerisinde 
+(saat 17:40 – 18:00) devre kesici çalışırsa emir toplama süresi 15 dakikadan 20 dakikaya 
+çıkartılır ve sırada eşleştirme yapılmadan emir toplama süreci izleyen kapanış seansı 
+aşamasında da devam eder. 
+(…) 
+5.3.4.1 
+ Pay Bazında Devre Kesici Sistemi 
+(…) 
+Yıldız Pazar’da devre kesicinin çalışması ile birlikte ilgili sırada 5 dakika emir toplama 
+aşamasına geçilir, Ana Pazar, Alt Pazar ve Girişim Sermayesi Pazarında 15 dakika 
+olarak uygulanır. 
+(…) 
+ 
+• 
+Ana Pazar, Alt Pazar ve Girişim Sermayesi Pazarında işlem gören paylarda 
+devre kesici emir toplama süresi uzatılan paylarda seansın kapanış bölümünün 
+başlamasına kalan 20 dakika içerisinde (saat 17:40 – 18:00) devre kesici çalışırsa emir 
+toplama süresi 15 dakikadan 20 dakikaya çıkartılır ve sırada eşleştirme yapılmadan emir 
+toplama süreci izleyen kapanış seansı aşamasında da devam eder. 
+(…) 
+5.8.1 Kredili Menkul Kıymet ve Açığa Satış İşlemlerine Konu Menkul Kıymet Listeleri  
+Buna göre, Yıldız Pazar ve Ana Pazar’da işlem gören paylar, buna ek olarak BYF’ler 
+hem kredili alıma hem de açığa satış işlemine konu olabilir. 
+5.8.1 Kredili Menkul Kıymet ve Açığa Satış İşlemlerine Konu Menkul Kıymet Listeleri  
+Buna göre, Yıldız Pazar, Ana Pazar ve Girişim Sermayesi Pazarında işlem gören paylar, buna 
+ek olarak BYF’ler hem kredili alıma hem de açığa satış işlemine konu olabilir.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

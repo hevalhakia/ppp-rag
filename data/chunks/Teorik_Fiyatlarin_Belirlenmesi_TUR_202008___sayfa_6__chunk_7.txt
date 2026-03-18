@@ -1,0 +1,2 @@
+veri bulunmaması gibi hallerde, payları BIST Pay Endeksleri kapsamında yer almayan
+şirketler için özsermaye halleri sonrasında referans fiyat hesaplanmamasına karar verebilir.

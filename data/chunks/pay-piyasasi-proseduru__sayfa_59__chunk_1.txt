@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 59 ) 
+Bir önceki işlem gününün kapanış fiyatı, baz fiyat olarak belirlenir. Fiyat marjları ise baz fiyat 
+kullanılarak hesaplanır. Baz fiyat ve marjlar, hem açılış seansında hem de bu süreci takip eden tek 
+fiyat aşamasında geçerlidir. 
+ 
+1) Açılış Fiyatının Belirlenmesi ve İşlem Algoritması 
+BISTECH Sistemi’nde açılış fiyatı belirleme algoritmasının işleyişi aşağıda belirtildiği gibidir:

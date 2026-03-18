@@ -1,0 +1,8 @@
+GSP 
+: Girişim Sermayesi Pazarı 
+İhraççı 
+: Sermaye piyasası araçlarını ihraç eden, ihraç etmek üzere Sermaye 
+Piyasası Kuruluna başvuruda bulunan veya sermaye piyasası araçları 
+halka arz edilen tüzel kişiler ve Kanuna tabi yatırım fonları 
+İşlem günü 
+: Piyasanın işlem yapılmak üzere açık olduğu günler

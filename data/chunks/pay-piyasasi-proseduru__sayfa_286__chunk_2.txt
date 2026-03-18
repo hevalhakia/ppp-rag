@@ -1,0 +1,24 @@
+[İşlem miktarı 
+üzerinden 
+Kuruş (***)] 
+A) Pay Piyasasındaki tüm pazarlarda 
+(varant, sertifika ve BYF işlemleri hariç) 
+gerçekleştirilen işlemler 
+0,25 
+ 
+B) BIST endekslerine, yabancı endekslere 
+dayalı olanlar dışındaki tüm varant ve 
+sertifikalardaki işlemler 
+0,30 
+0,010 
+C) BIST endekslerine, yabancı endekslere 
+dayalı varant ve sertifikalardaki işlemler 
+0,40 
+0,013 
+Ç) BYF İşlemleri 
+0,00 
+ 
+D) Piyasa Yapıcı İşlemleri 
+ 
+1. Paylarda 
+a) Piyasa Yapıcı İşlemleri (Kotasyon ile)

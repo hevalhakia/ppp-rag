@@ -1,0 +1,7 @@
+×: Emir reddedilir.       √: Emir kabul edilir. 
+Hesap Tipi “F” ise AFK alanına sadece Takasbank sisteminde tanımlı olan “Fon Kodu” 
+yazılabilir. 
+Not: Tabloda yer alan ABC fon kodunun Takasbank sisteminde tanımlı olduğu 
+varsayılmaktadır. 
+Yukarıda yer alan 1, 2 ve 3 no’lu tabloları incelediğimizde, Sistemin emir girişinde hesaplarla 
+ilgili olarak girilmesi gereken zorunlu alanların kontrolü ile birlikte doldurulan bu alanların,

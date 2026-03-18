@@ -1,0 +1,7 @@
+piyasadan limite emir iptal edilir. 
+ 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem sıralarında baz fiyatın 
+oluştuğu seansın sonuna kadar piyasadan limite emri girilemez. 
+5.4.4 Dengeleyici Emirler 
+Dengeleyici Emirler (Imbalance Orders), açılış ve kapanış seansları da dâhil olmak üzere tek fiyat 
+yöntemi uygulanan tüm seans bölümlerinde, fiyat belirleme sürecinde hesaba katılmayan ancak

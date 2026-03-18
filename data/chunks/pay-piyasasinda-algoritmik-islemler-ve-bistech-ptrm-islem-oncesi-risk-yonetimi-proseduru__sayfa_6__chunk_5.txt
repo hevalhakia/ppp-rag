@@ -1,0 +1,5 @@
+emirleri ve bunun sonucunda gerçekleştirilen işlemleri ile ilgili olarak Sistem tarafından 
+üretilen bilgi/teyit mesajlarına ilişkin kopyaların izleme ve risk kontrolü yapılabilmesi amacıyla 
+ilgili üyenin bu amaçla oluşturulan özel (Drop Copy) kullanıcılarına yönlendirilmesi hizmetidir. 
+OUCH Protokolü: İşlevleri sadeleştirilmek suretiyle daha hızlı emir iletimine imkân sağlamak 
+üzere geliştirilmiş, sadece YFİ kullanıcıları için tahsis edilen özel bir emir iletim protokolüdür.

@@ -1,0 +1,8 @@
+seviyesinde karşılanmadan kalan emirler ile işlem yapmak üzere girilen emirlerdir. 
+ 
+Dengeleyici emirler arasındaki öncelik sıralaması emrin Sisteme giriş zamanına göre belirlenir. Her 
+iki tarafta da açılış fiyatı seviyesindeki limit fiyatlı emirlerin tükenmesinin ardından, alış ve satış 
+tarafındaki dengeleyici emirler birbirleri ile karşılaşarak açılış fiyatından işleme dönüşürler. Herhangi 
+bir eşleşme işlemine konu olmayan dengeleyici emirler iptal edilirler. 
+ 
+3) Veri Yayını

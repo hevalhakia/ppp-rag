@@ -1,0 +1,9 @@
+kullanabilir. 
+ 
+Önceki sistemde 5 kademe verilen birikimli fiyat derinlik (fiyat baz) sorgusu BISTECH Sistemine 
+geçişle birlikte TW’larda 25 kademeye çıkarılmış, veri yayında ise 5’ten 10 kademeye kadar 
+artırılabilir duruma gelmiştir.57F58 
+5.7.2 FixAPI 
+BISTECH sisteminde FixAPI protokolü 3 amaçla kullanılmaktadır: 
+ 
+56 PYM, Piyasa Yapıcı Müşteri hesabı; PYP ise Piyasa Yapıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş

@@ -1,0 +1,7 @@
+5.7.3 OUCH 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı işlemlerin 
+gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni bir emir iletim 
+protokolüdür. OUCH bağlantısında gruplama (partitioning) yapısı söz konusu değildir. Bu emir iletim 
+protokolünde limit emirler ve kotasyon emirleri kullanılabilir. Ouch emir iletim protokolü, 
+27/06/2016 tarihinde devreye alınmıştır. 
+5.7.4 ITCH

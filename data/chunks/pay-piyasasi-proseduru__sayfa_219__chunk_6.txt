@@ -1,0 +1,10 @@
+defterinde beklemeye devam ederler ancak bu sırada yeni bir Orta Nokta emir 
+girilemeyeceği için işleme dönüşemezler. 
+• 
+Fiyat aralığının olmadığı durumlarda, fiyat aralığı var iken girilmiş Orta Nokta emrin 
+değiştirilmesine de izin verilmez. 
+• 
+Normal bir emir Orta Nokta emre, Orta Nokta bir emir de normal emre dönüştürülemez. 
+• 
+Orta Nokta Piyasa (MPM) ve Orta Nokta Limit (MPL) emirler birbirine dönüştürülemez. 
+•

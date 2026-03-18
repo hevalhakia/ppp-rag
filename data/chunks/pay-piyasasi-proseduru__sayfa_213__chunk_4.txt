@@ -1,0 +1,33 @@
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,70 
+11,10 
+10 
+10 
+10,50 
+ 
+ 
+10 
+10,40 
+ 
+ 
+ 
+Örnek 2: Satış Şartı 
+ 
+1. Adım: Bir payda girilmiş olan emirler şu şekildedir (Durdurma emri girilmeden önce): 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,50 
+11,00 
+10 
+10 
+10,40

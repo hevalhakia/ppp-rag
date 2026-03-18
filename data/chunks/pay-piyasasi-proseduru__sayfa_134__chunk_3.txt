@@ -1,0 +1,10 @@
+yitirip geçersiz olma durumudur. 
+ 
+Bariyer 
+Bazı sertifika türlerinin nakavt özelliği nedeniyle ihraççı tarafından dayanak varlık veya dayanak 
+gösterge için belirlenmiş olan fiyat veya değer seviyesidir. Dayanak varlığın fiyatının veya 
+göstergenin değerinin sertifikanın vadesi süresinde bu seviyeye ulaşması veya aşması durumunda 
+ilgili sertifika geçersiz olur. 
+ 
+Turbo Sertifika 
+Turbo Sertifika, dayanak varlık ya da dayanak göstergenin fiyatına bağlı olan ve sahibine vade

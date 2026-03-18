@@ -1,0 +1,11 @@
+miktar 40 lot ve daha fazla olabilir ancak 40 lottan daha az belirlenemez. 
+• 
+Yukarı adım kuralının uygulanmadığı açığa satışa izin verilen sıralarda, açığa satış olarak 
+verilebilirler. 
+• 
+Limit emirlerde geçerli miktar ve tutar sınırlamalarına tabidir. Bu sınırlamaların 
+hesaplanmasında emrin toplam miktarı ve tutarı dikkate alınır. 
+• 
+Kalanı iptal et (KİE) şeklinde girilebilirler (ancak bu durum emrin özelliği ile uyumlu bir 
+kullanım olmaz). 
+•

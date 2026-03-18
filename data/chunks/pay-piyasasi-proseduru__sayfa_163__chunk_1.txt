@@ -1,0 +1,29 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 163 / 375 
+ 
+YARIM GÜNLER 
+ 
+Uyarı: Çizelgelerde yer alan saat ve seans bilgileri, bu düzenleme hazırlandığında geçerli olan son 
+bilgilere göre verilmiştir. Bu bilgilerin değişebileceği hususu göz önünde bulundurulmalıdır. 
+ 
+PAY, EMTİA SERTİFİKASI (Sürekli İşlem) 
+P_STANDRT_YG 
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_ACILIS_EMIR_TPL 
+09:40:00 
+4 
+P_ESLESTIRME 
+09:55:00 
+5 
+P_SUREKLI_ISLEM 
+10:00:00 
+6

@@ -1,0 +1,40 @@
+H: 
+Toplam Alış 
+H= A+C 
+I: 
+Toplam Satış 
+I = B+D 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+ 
+ 
+D: 
+Satış İşlemleri 
+E: 
+Net İşlem 
+E = |C-D| 
+F: 
+Toplam Açık Emirler 
+F = A+B 
+G: 
+Toplam Alış 
+G= A+C 
+H: 
+Toplam Satış 
+H = B+D 
+I: 
+Toplam Açığa Satış2 
+Açığa satış emirleri + 
+Açığa satış işlemleri 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+(2) Açığa satış (short sell) tiki konularak 
+gönderilmiş satış emirlerinin ve

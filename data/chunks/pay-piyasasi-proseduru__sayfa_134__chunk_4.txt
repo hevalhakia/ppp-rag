@@ -1,0 +1,7 @@
+tarihinde dayanağın nihai değeri ile ilgili sirkülerde belirtilen vade tarihinde kullanım fiyatı 
+arasındaki farka denk tutarda bir geri ödeme talep etme hakkı sağlayan bir sermaye piyasası aracıdır. 
+Turbo Sertifikanın vadesi esnasında dayanak varlığın/göstergenin değeri bariyere ulaşır ya da bunu 
+aşarsa, ilgili Turbo Sertifika ihraççı tarafından sıfır veya sıfıra yakın değerde bir Artık Değer 
+ödemesi yapılarak sona erdirilir. 
+ 
+İskontolu Sertifika

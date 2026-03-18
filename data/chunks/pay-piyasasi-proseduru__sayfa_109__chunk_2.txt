@@ -1,0 +1,10 @@
+- 
+C hesabına 4 numaralı emirden 1.000 lot, 
+- 
+D hesabına 5 numaralı emirden 1.000 lot, 
+- 
+E hesabına 6 numaralı emirden 1.000 lot, 
+- 
+F hesabına 6 numaralı emirden 1.000 lot, 
+ 
+dağıtılır.

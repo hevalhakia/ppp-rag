@@ -1,0 +1,73 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 300 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:33, Sürüm 3.13 ile yapılan değişiklikler 
+ 
+EK-4- SERTİFİKALARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL VE 
+ESASLAR 
+ 
+6) Emir – İşlem Kuralları 
+ 
+g) İşlem İptali: Pay Piyasasındaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+ 
+EK-4- SERTİFİKALARIN BORSADA İŞLEM GÖRMESİNE İLİŞKİN USUL VE 
+ESASLAR 
+ 
+6) Emir – İşlem Kuralları 
+ 
+g) İşlem İptali: Varantlar için geçerli mevcut kurallar çerçevesinde gerçekleştirilir. 
+ 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+(…) 
+ 
+ 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+TAM GÜNLER 
+ 
+(…) 
+ 
+VARANT/SERTIFIKA 
+(WARRANT/CERTIFICATE) 
+P_SI_KOT 
+  
+EN 
+TR 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00 
+3  QUOTES ONLY 
+P_SALTKOTASYON 
+10:00:00 
+4 CONTINUOUS TRADING 
+P_SUREKLI_ISLEM 
+10:02:00 
+5 BREAK 
+P_ARA 
+18:00:00 
+6 CALCULATE SETTLEMENT PRICE 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+7 COLLECT DATA SIGNAL READY FOR 
+BASE PRICE CALCULATION 
+P_GUNSONU_ISTATISTIK 18:11:00 
+8 PRICE INFORMATION DISSEMINATION P_MARJ_YAYIN 
+18:13:00 
+9 END OF DAY 
+P_GUNSONU 
+18:19:00 
+ 
+(…) 
+ 
+ 
+YARIM GÜNLER 

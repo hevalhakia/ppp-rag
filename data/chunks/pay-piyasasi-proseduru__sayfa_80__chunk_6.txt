@@ -1,0 +1,6 @@
+“LSM” veya “LSP” ibaresi girdiği kotasyonlar ile gerçekleştirdiği işlemler brüt takas uygulamasında 
+piyasa yapıcılara ve likidite sağlayıcılara sağlanan muafiyet kapsamına alınır. Kotasyon haricindeki 
+emirler ile gerçekleştirilen işlemler bu muafiyet kapsamında değildir. 
+ 
+Likidite sağlayıcılık işlemlerinde portföy hesabı dışında bir hesap kullanılacak ise; likidite 
+sağlayıcılık başvuru dilekçesi ekinde, başvuru sahibi yatırım kuruluşu ile hesap sahibi müşteri

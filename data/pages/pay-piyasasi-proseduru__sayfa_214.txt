@@ -1,0 +1,87 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 214 / 375 
+ 
+Emir defteri yukarıdaki tabloda görüldüğü gibi iken 10 lotluk 10,60 TL limit fiyatlı alış emri, 
+Satış ≤ 10,70 TL şartı ile giriliyor. Emrin bağlı olduğu şart gerçekleşene kadar (ilgili payın 
+sırasına 10,70 TL’den veya daha düşük bir fiyattan satış emri gelene kadar) girilen emir ilgili 
+payın emir defterinde görünmez. 
+ 
+2. Adım: İlgili payın sırasına 10,70 TL Limit fiyatlı satış emri geldiğinde, bir önceki adımda 
+girilmiş olan Limit fiyatlı Durdurma emrinin şartı tetikleneceği için (Satış ≤ 10,70 TL), emir 
+ilgili payın emir defterinde 10,60 TL fiyat seviyesinden alış tarafına pasife yazılır. 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,60 
+10,70 
+10 
+10 
+10,50 
+11,00 
+10 
+10 
+10,40 
+ 
+ 
+ 
+Örnek 3: İşlem Şartı 
+ 
+1. Adım: Bir payda girilmiş olan emirler şu şekildedir: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,70 
+11,00 
+10 
+10 
+10,40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Emir defteri yukarıdaki tablodaki gibi iken 10 lotluk 10,60 TL limit fiyatından alış emri, Son 
+İşlem ≤ 10,70 TL şartı ile giriliyor. Emrin bağlı olduğu şart gerçekleşene kadar (ilgili payda 
+10,70 TL fiyat seviyesinden işlem gerçekleşene kadar) girilen emir ilgili payın emir defterinde 
+görünmez. 
+ 
+2. Adım: İlgili payın sırasına 10 lot Piyasa satış emri geldiğinde bu emir alış tarafında 10,70 
+TL fiyat seviyesinden bekleyen 10 lotluk emir ile eşleşir ve işlem gerçekleşir. Bu durumda 
+bir önceki adımda girilmiş olan Limit fiyatlı Durdurma emrinin şartı tetikleneceği için (Son 
+≤ 10,70 TL), emir ilgili payın emir defterinde 10,60 TL fiyat seviyesinden alış tarafına pasife 
+yazılır. 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+10 
+10,60 
+11,00 
+10 
+10 
+10,40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

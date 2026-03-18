@@ -1,0 +1,9 @@
+Eşleştirme, kapanış seansının emir toplama aşamasının sona 
+ermesi ile birlikte gerçekleştirilir. 
+(…) 
+5.3.4.2 
+ Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+BIST 100 Endeksinin gün içerisinde önceki günün kapanışına göre ilk eşik olarak 
+%5 veya daha fazla ve ikinci eşik olarak %7 veya daha fazla düşmesi halinde 
+EBDKS devreye girer ve Pay Piyasası’nda işlemler geçici olarak durdurulur. EBDKS 
+uygulaması kapsamında referans olarak alınacak endeks, değişim yönü ve oranları

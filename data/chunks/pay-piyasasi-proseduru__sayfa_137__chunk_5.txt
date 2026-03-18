@@ -1,0 +1,7 @@
+Sıra Kapatma Formu”nda yer alan bilgilerin doğruluğu ihraççı kuruluşun sorumluluğundadır. PPD 
+ihraççı kuruluş veya sorumlu piyasa yapıcı tarafından bildirim olmadan ilgili sertifikaların sırasını 
+kapatmaz. 
+ 
+Dayanağın değerinin bariyer seviyesine ulaşması ancak daha sonra bariyer seviyesinden 
+uzaklaşması sertifikanın nakavt olmasını engellemez. Yatırımcıların, nakavt durumunun anlık fiyat 
+hareketlerinden kaynaklanabileceğini dikkate almaları gerekmektedir. Ayrıca, dayanak varlık

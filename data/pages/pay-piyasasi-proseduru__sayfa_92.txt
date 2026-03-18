@@ -1,0 +1,57 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 92 ) 
+Tablo-14: Maksimum Emir Değeri Sınırları 
+No 
+Emir Değeri 
+1. Grup 
+10 milyon TL 
+2. Grup 
+7,5 milyon TL 
+3. Grup 
+5 milyon TL 
+4. Grup 
+2,5 milyon TL 
+5. Grup 
+1 milyon TL 
+6. Grup 
+0,5 milyon TL 
+ 
+İşlem gören tüm paylar 6 ayda bir, son 6 aylık verilerle yeniden değerlendirilmekte, her pay için 
+belirlenen maksimum emir değeri sınırları en az iki gün önceden duyurularak Ocak ve Temmuz 
+aylarında yürürlüğe girmek üzere güncellenmekte, konuya ilişkin gerekli bilgi ve dosyalar Borsanın 
+internet sitesinin Pay Piyasası (http://www.borsaistanbul.com/urunler-ve-piyasalar/piyasalar/pay-
+piyasasi) bölümünde yer almaktadır. 
+ 
+PP’de yeni işlem görmeye başlayacak olan bir pay sırasının maksimum emir değeri, PPD tarafından 
+resen belirlenmektedir. 
+ 
+Varantlar (.V) için maksimum emir değeri 250.000 TL, sertifikalar (.C) için ise 1 milyon TL olarak 
+uygulanmaktadır. 
+ 
+Borsa Yatırım Fonu Katılma Payları, Gayrimenkul Yatırım Fonu Katılma Payları, Girişim Sermayesi 
+Yatırım Fonu Katılma Payları ve Gayrimenkul Sertifikaları için maksimum emir değeri 5 milyon TL 
+olarak uygulanır. 
+ 
+Temerrüt ve Resmi Müzayede sıraları için maksimum emir değeri 2,5 milyon TL, birincil piyasada 
+(.BE sıralarında) 500.000 TL olmakla beraber bu sınırlar, PPD tarafından satışı/alışı talep edilen 
+miktara göre farklı belirlenebilmektedir. 
+ 
+Yeni Pay Alma Hakkı Kuponlarının (.R) maksimum emir değeri ilgili pay sırasının maksimum emir 
+değeri ile aynıdır. 
+ 
+Emtia sertifikaları için maksimum emir değeri 1 milyon TL olarak uygulanır. 
+ 
+Orta Nokta emirlerde miktar sınırı olmaksızın alt sınır 100.000 TL, üst sınır 30 milyon TL; AOF 
+emirlerinde ise herhangi bir TL sınırı olmaksızın miktar bazında alt sınır 100.000 adet, üst sınır 10 
+milyon adettir. 
+ 
+5.6.5 Emirlerde Geçerlilik Süresi 
+Sisteme iletilen emirler, dört farklı geçerlilik süresine sahip olabilir. 
+ 
+ 
+Günlük 
+PP’deki bütün pazarlarda aksi belirtilmedikçe girilen her emir, girildiği gün boyunca geçerlidir ve 
+işlem görmezlerse gün sonunda iptal edilirler. 
+ 

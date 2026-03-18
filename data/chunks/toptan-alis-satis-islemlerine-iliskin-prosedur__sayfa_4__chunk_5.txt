@@ -1,0 +1,6 @@
+Prosedür kapsamında satışında fiyat serbest bir şekilde belirlenir.  
+Payları Borsa’da işlem gören ortaklıkların dahil oldukları aynı grup içinde ve grup içi ortaklar 
+arasında yapılacak işlemler ile şirket yönetiminin el değiştirmesine yol açmayacak işlemlerde; işleme 
+baz alınacak fiyat; 
+- başvuru tarihi itibariyle bir önceki haftanın son iş gününden geriye doğru veya 
+- başvuru tarihinden önceki iş gününden başlamak üzere

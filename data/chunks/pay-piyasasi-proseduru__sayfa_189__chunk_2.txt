@@ -1,0 +1,3 @@
+çıkarılabilir, seans bölümlerine ait özellikler değişebilir. 
+3) Dosyada yer alan özellikler seans durumlarında yer alan tüm özellikler olmayıp genel hatlar verilmeye çalışılmıştır. 
+4) Dokümanda geçen seans durumu ifadesi "session state" yerine kullanılmıştır.

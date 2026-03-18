@@ -1,0 +1,10 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+15/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Girilen emir büyüklüğü ≥ Maksimum alış veya satış büyüklüğü ise Sistem emir girişine izin 
+vermez. Maksimum alış veya satış büyüklüğü enstrüman tipi ve/veya enstrüman bazında 
+tanımlanabilir ve limit sistem tarafından emir girişi ve emir düzeltme sırasında kontrol edilir.

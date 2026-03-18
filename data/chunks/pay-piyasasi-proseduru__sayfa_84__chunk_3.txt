@@ -1,0 +1,8 @@
+uygulaması kapsamında referans olarak alınacak endeks, değişim yönü ve oranları gelişen şartlara 
+göre önceden duyurulmak suretiyle Borsa tarafından değiştirilebilir. 
+ 
+Endekse bağlı devre kesici uygulamasında 
+49F50: 
+ 
+• “.E”, “.F1”, “.F2”, “.G” ve “.S1” sıralarındaki işlemler (paylar, gayrimenkul yatırım fonları, 
+girişim sermayesi yatırım fonları, gayrimenkul sertifikaları ve emtia sertifikaları) 10 dakika

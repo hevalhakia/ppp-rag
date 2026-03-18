@@ -1,0 +1,30 @@
+• 
+Toplam Açık Emirler: Pazar veya 
+enstrüman için Açık Alış Emirleri + 
+Açık 
+Satış 
+Emirleri 
+toplamını 
+göstermektedir. 
+• 
+Toplam Alış: Pazar veya enstrüman 
+için Açık Alış Emirleri + Alım 
+İşlemleri toplamını göstermektedir. 
+Yürürlükteki Mevzuat 
+Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan Değişiklik 
+3.YFİ 
+Kullanıcıları 
+İçin 
+Getirilen Emir/İşlem Oranı 
+(OTR) Bazlı Fazla Kullanım 
+Ücreti 
+ 
+… 
+Borsa 
+eş 
+yerleşim 
+merkezinden 
+OUCH 
+emir 
+iletim protokolü ile emir ileten

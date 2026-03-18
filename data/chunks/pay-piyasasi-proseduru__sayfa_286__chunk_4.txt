@@ -1,0 +1,28 @@
+19- BORSA PAYI VE DİĞER ÜCRETLERE İLİŞKİN TARİFE 
+ 
+PAY PİYASASI İŞLEMLERİ 
+Borsa Payı [ 
+İşlem hacmi 
+üzerinden 
+Baz puan-bps 
+(*) ] 
+Borsa Payı 
+[İşlem 
+miktarı 
+üzerinden 
+Kuruş (**)] 
+A) 
+Pay 
+Piyasasındaki 
+tüm 
+pazarlarda 
+(varant, sertifika ve BYF işlemleri hariç) 
+gerçekleştirilen işlemler 
+0,25 
+ 
+B) BIST endekslerine, yabancı endekslere 
+dayalı olanlar dışındaki tüm varant ve 
+sertifikalardaki işlemler 
+0,30 
+0,010 
+C) BIST endekslerine, yabancı endekslere

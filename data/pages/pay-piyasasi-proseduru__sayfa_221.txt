@@ -1,0 +1,57 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 221 / 375 
+ 
+İşlem sonrası Orta Nokta Emir Defteri (miktar @ fiyat): 
+ 
+ORTA NOKTA EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+ 
+100.000@MPM 
+Örnek 2: 
+ 
+Başlangıçta emir defteri (miktar @ fiyat): 
+ 
+EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+10@14,00 
+10@16,00 
+ 
+ORTA NOKTA  EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+100.000@MPL/14 
+100.000@MPM 
+ 
+Potansiyel Orta Nokta fiyatı (14+16)/2=15,00’tir. 
+ 
+➢ Orta Nokta fiyatı, alışta bekleyen MPL limit fiyatından(14,00) daha kötü olduğundan 
+eşleşme gerçekleşmez. 
+ 
+Piyasa şartlarının değiştiği durumunda: 
+ 
+EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+10@12,00 
+10@16,00 
+ 
+Potansiyel Orta Nokta fiyatı (12+16)/2=14,00’tür. 
+ 
+➢ Orta Nokta fiyatı, alışta bekleyen MPL limit fiyatına eşittir. 
+➢ 14,00 fiyat seviyesinden ve 100.000 lotluk bir Orta Nokta işlemi gerçekleşir. 
+ 
+7- AOF (TAR) Emri 
+AOF (Ağırlıklı Ortalama Fiyat) emirleri, piyasa katılımcılarına işlem günü sonunda pay 
+sırasında oluşacak AOF veya “AOF ± Borsa tarafından belirlenecek en düşük veya en yüksek 
+fiyat adımı seviyesinden” gün içinde işlem yapma imkânı sağlayan bir emir türüdür. Bu tür 
+emirler AOF yerine kapanış fiyatından da işlem görme özelliğine sahip olmaları nedeniyle 
+BISTECH Sisteminde TAR (Trade At Reference) olarak adlandırılmaktadır. 
+ 
+ 
+ 
+ 

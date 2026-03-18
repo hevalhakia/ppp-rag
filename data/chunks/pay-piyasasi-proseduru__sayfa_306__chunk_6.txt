@@ -1,0 +1,9 @@
+TL, üst sınır 30 milyon TL; Orta Nokta emirlerde yine miktar sınırı olmaksızın alt sınır 
+100.000 TL, üst sınır 30 milyon TL; AOF emirlerinde ise herhangi bir TL sınırı olmaksızın 
+miktar bazında alt sınır 100.000 adet, üst sınır 10 milyon adet olarak devam etmektedir. 
+ 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+ 
+Orta Nokta emirlerde miktar sınırı olmaksızın alt sınır 100.000 TL, üst sınır 30 milyon 
+TL; AOF emirlerinde ise herhangi bir TL sınırı olmaksızın miktar bazında alt sınır

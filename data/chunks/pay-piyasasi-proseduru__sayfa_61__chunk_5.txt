@@ -1,0 +1,7 @@
+oluşması vs. nedenlerle açılış seansı öncesinde ya da açılış seansının emir toplama aşaması sırasında 
+durdurulabilir. 
+ 
+Bu durumdaki bir pay, yeterli zaman bulunduğu takdirde, tekrar işleme açılarak diğer paylar ile 
+birlikte işlem görmek üzere seansların başlangıcındaki açılış seanslarına dâhil edilebilir. 
+ 
+Sürekli işlem yöntemindeki bir pay, seansın başında açılış seansına alınmadığı takdirde, seansın

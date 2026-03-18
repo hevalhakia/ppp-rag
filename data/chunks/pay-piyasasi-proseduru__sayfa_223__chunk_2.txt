@@ -1,0 +1,6 @@
+şekilde miktar girişine izin verilmez. 
+• “.AOF” sıralarındaki fiyatlar, ilgili payın “.E” sırasındaki ağırlıklı ortalama fiyatına bağlı 
+olduğundan gün sonunda kesinleşir. Emirlere ait raporlarda fiyatlar girildiği şekilde, 
+fark/delta olarak (-0,02, -0,01, 0, 0,01 ve 0,02 şeklinde) yer alır. İşlem raporları ve 
+Bülten’de ise gerçek değerleri ile (fark/delta + “.E” sırasındaki AOF) yer alır. 
+• Gün sonunda AOF’nin tavan ya da taban fiyattan oluşması hâlinde fark/delta olarak (-

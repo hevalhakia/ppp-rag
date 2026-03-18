@@ -1,0 +1,7 @@
+ifade eder. 
+Risk Limitlerine İlişkin Bildirim ve Uyarı Yüzdeleri: Risk grubuna bağlı enstrüman tipi 
+ve/veya enstrüman için tanımlanan limitlerin aşımına ilişkin olarak tanımlanan alarm 
+yüzdeleridir. 
+Kısıtlanmış Enstrüman: “Seçili olanlar”, “Seçili dışındakiler” veya “Kapalı” olarak 
+işaretlenebilen olan bu alan, ilgili risk grubuna bağlı kullanıcıların hangi enstrüman tipleri veya 
+enstrümanlarda emir girişi ve dolayısıyla işlem yapabileceğinin kısıtlanabilmesini sağlar.

@@ -1,0 +1,5 @@
+kullanıcıları ve üye tarafından özel işlem bildirimi yapmaya yetkilendirilmek üzere 
+Borsa’ya bildirilmiş temsilciler bu yetkiye sahip olacaktır. 
+c) Toptan alış satış (TAS) işlemleri, işleme taraf olan ilgili Borsa kullanıcıları tarafından 
+özel işlem bildirimi yoluyla sisteme iletilir. TAS işlemi kapsamında takasın Takasbank’ta 
+veya dışarıda olmasına göre iki farklı tip işlem yapılabilir. Takası Takasbank’ta

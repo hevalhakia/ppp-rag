@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 51 ) 
+5.1.8 Baz Fiyat 
+Bir sermaye piyasası aracı için baz fiyat, bir seans süresince o sermaye piyasası aracının işlem 
+görebileceği üst ve alt fiyat sınırlarının belirlenmesine esas teşkil eden fiyattır. 
+ 
+BISTECH Sistemi’nde önceki işlem gününün kapanış fiyatı, baz fiyat olarak belirlenmektedir. 
+ 
+Baz fiyat yoksa (önceki kapanış yoksa veya fiyat serbest bırakılmışsa): 
+ 
+•

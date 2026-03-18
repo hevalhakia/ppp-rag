@@ -1,0 +1,9 @@
+İhraççı kuruluş/piyasa yapıcı, ihraç edilecek sertifikalara ilişkin bilgileri Borsa tarafından belirlenen 
+formata ve yönteme uygun olarak Borsaya iletir. 
+ 
+Sertifika ihraçları için yatırım kuruluşu veya ihraççı tarafından imzalanmış olan ve formatı Borsaca 
+belirlenen Ek-3 sonundaki “İhraç Başvuru Formu” manyetik ortamda Borsaya iletilir. 
+ 
+4) Sertifikaların İşlem Gördüğü Pazardan Çıkarılması 
+Borsada işlem gören sertifikalar, 
+a) Vadesinin dolması,

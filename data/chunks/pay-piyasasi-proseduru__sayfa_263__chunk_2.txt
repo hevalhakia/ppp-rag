@@ -1,0 +1,51 @@
+İşlem 
+Görme Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt 
+Pazar 
+Piyasa Değeri (PD) 
+> 500 milyon TL  
+> 60 milyon TL 
+ 
+Fiili 
+Dolaşımdaki 
+Payların Piyasa Değeri 
+(FDPD) 
+> 100 milyon TL  
+> 30 milyon TL 
+ 
+Fiili 
+Dolaşım 
+Oranı 
+(FDO) 
+> %10 
+> %10 
+ 
+Yerli Bireysel Yatırımcı 
+Sayısı 
+> 1000 
+> 500 
+ 
+İmtiyaz 
+İmtiyaz 
+varsa 
+FDO<%90 
+İmtiyaz 
+varsa 
+FDO<%90 
+ 
+Yerli Fon 
+> 3 milyon TL  
+ 
+ 
+Likidite 
+< 2,5 
+< 7,5 
+ 
+(*) 
+ 
+FDPD>750 milyon 
+TL ve 
+Likidite <2,5 
+Temettü >%10 ve

@@ -1,0 +1,34 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 368 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+(…) 
+(…) 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans 
+bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, 
+iptal edilebilir. 
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EK 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…)

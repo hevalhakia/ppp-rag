@@ -1,0 +1,8 @@
+Emir girişi yapılabilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir, emirler 
+iptal edilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Açığa satış emri girilemez. 
+P_TEKFIYAT_EMIR_TPL 
+Tek fiyat işlem yöntemiyle işlem gören kıymetlerde uygulanan emir toplama seans bölümüdür. 
+Limit emir, piyasa emri, piyasadan limite, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir.

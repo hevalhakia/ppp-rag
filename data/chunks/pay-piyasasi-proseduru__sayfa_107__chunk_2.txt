@@ -1,0 +1,32 @@
+4,70 
+500 
+1.000 
+C 
+4,60 
+1.000 
+2.000 
+D 
+4,50 
+1.000 
+3.000 
+E 
+4,40 
+1.000 
+4.000 
+F 
+4,30 
+2.000 
+6.000 
+G 
+4,20 
+5.000 
+11.000 
+H 
+4,10 
+5.000 
+16.000 
+ 
+- 
+Fiyat ve zaman önceliğine göre sıralanan emirlerde arzın tamamının karşılandığı fiyat seviyesi, 
+satış fiyatı olarak belirlenir. Belirlenen bu fiyat seviyesinde talep miktarı arz miktarından yüksek 
+olsa da bu fiyat seviyesi ve üzerindeki MKK sicil numarası kullanılarak yatırımcı bazında

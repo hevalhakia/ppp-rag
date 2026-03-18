@@ -1,0 +1,74 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 218 / 375 
+ 
+Yukarıdaki sıraya girilen 10,50 TL limit fiyat ve 20 lotluk (Gizli miktar = 100 lot) Kısmi 
+Görünme Koşullu satış emri, alış tarafında 10,50 TL fiyatında bekleyen toplam 60 lotluk 
+emirlerle eşleşerek işleme dönüşür ve emir defterinin son görünümü aşağıdaki gibi olur: 
+ 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli  
+Miktar 
+ 
+10 
+10,40 10,50 
+20 
+20 
+ 
+ 
+ 
+11,00 
+10 
+ 
+ 
+ 
+ 
+11,10 
+10 
+ 
+ 
+6- Orta Nokta Emri 
+Orta Nokta emri, normal emir defterine kıyasla daha büyük miktarlı emirlerin kendi aralarında 
+eşleşmesine imkân sağlayan ve piyasa katılımcılarına daha düşük işlem maliyeti sunan bir 
+emir türüdür. Emirler, normal emir defterinde bekleyen en iyi alış ve en iyi satış emirlerinin 
+aritmetik ortalaması ile hesaplanan fiyattan fiyatlanır, ayrı ve kapalı bir emir defterinde işlem 
+görür. BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 tarihinde 
+uygulanmaya başlanmıştır. 
+ 
+6.1 Orta Nokta Emir Türünün Avantajları 
+ 
+• 
+Spread maliyeti avantajı: Bekleyen en iyi alış – satış fiyatlarından daha iyi fiyatla işlem 
+yapılmasına olanak sağlar. 
+• 
+Normal emir defterine kıyasla fiyat önceliği: Özellikle en iyi alış ve satış fiyatı arasındaki 
+farkın bir fiyat adımına eşit olduğu sıralarda piyasada bekleyen en iyi alış ve satış 
+fiyatlarından daha iyi fiyatla emir girme olanağı sağlar. Örneğin en iyi alış satış fiyatları 
+1,91 ve 1,92 TL olan bir sırada bu fiyat aralığında normal emirler ile işlem 
+gerçekleştirmek mümkün olmadığı hâlde Orta Nokta emirler ile 1,915 TL’den işlem 
+gerçekleştirmek mümkündür. 
+• 
+Normal emir defteri ile aynı platform üzerinde ilave bir yatırım yapmadan kapalı bir 
+likidite havuzuna (dark pool) doğrudan erişim imkânı sağlar. 
+• 
+Belirli bir asgari emir büyüklüğü ile işlem yapma imkânı: Özellikle yüksek frekanslı 
+işlemlerin devreye girmesi ile birlikte küçülen sözleşme büyüklükleri nedeniyle büyük 
+tutarlarla işlem yapmak isteyen yatırımcılara piyasa etkisi yaratmadan işlem yapma 
+imkânı sağlar. 
+• 
+Piyasa etkisinden korunma imkânı sağlar.  
+• 
+Normal emir defterine kıyasla hızlı işlem potansiyeli taşır. 
+ 
+6.2 Orta Nokta Emir Türünün İşleyiş Esasları 
+ 
+• 
+Orta Nokta emirler kendi içerisinde Orta Nokta Piyasa (MPM) ve Orta Nokta Limit 
+(MPL) olmak üzere ikiye ayrılır. 

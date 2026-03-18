@@ -1,0 +1,13 @@
+(…) 
+ 
+5.3.4.1 Pay Bazında Devre Kesici Sistemi 
+(…) 
+Pay bazında devre kesici uygulamasında: 
+(…) 
+• 
+Emir toplama ve eşleşmenin ardından sırada normal işlemler devam eder.  
+• 
+Devre kesici uygulamasının başladığı açığa satış yapılabilen işlem 
+sıralarında açığa satış işlemlerinde seans sonuna kadar yukarı adım 
+kuralı uygulanır. 
+(…)

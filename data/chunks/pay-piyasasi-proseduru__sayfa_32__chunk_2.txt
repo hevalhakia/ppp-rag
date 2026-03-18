@@ -1,0 +1,5 @@
+4.2.8 Piyasa Öncesi İşlem Platformu (PÖİP) 
+Piyasa Öncesi İşlem Platformu (PÖİP), SPK’nın 03/06/2011 tarihli ve 17/519 sayılı kararı gereği, 
+Sermaye Piyasası Kanunu’nun 16. maddesinin ikinci fıkrasındaki hüküm çerçevesinde halka açık 
+ortaklık statüsünde bulunan ancak payları Borsada işlem görmeyen ortaklıkların paylarının BİAŞ 
+tarafından belirlenecek Platformda işlem görmesi için Kotasyon Yönergesi’nin 4. maddesinin birinci

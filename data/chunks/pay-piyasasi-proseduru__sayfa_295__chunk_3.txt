@@ -1,0 +1,16 @@
+0,1 
+0,625 
+0,375 
+0,25 
+ 
+(…) 
+ 
+Notlar: 
+… 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesinin dışında kalan fiyat seviyelerinde emrin tamamen iptal 
+edilmesi, fiyatının kötüleştirilmesi veya emir miktarının azaltılması durumlarında her bir emrin 
+azaltılan kısmının ve iptal edilen/fiyatı kötüleştirilen emrin tamamının TL hacmi üzerinden 0,1 bps 
+ücret alınır. 
+• 
+Seansın tek fiyatlı bölümlerinde emrin tamamen iptal edilmesi, fiyatının kötüleştirilmesi veya emir

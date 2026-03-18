@@ -1,0 +1,85 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 126 ) 
+- 30 Aralık 2012 tarihli, 
+- 40 TL işleme koyma fiyatlı, 
+- XCH tarafından çıkartılan, 
+- Dönüşüm oranı “10” olan, 
+- Referansı REF olan 
+ 
+varantın uzun kodu “ SEPET C 301212 0040.00 XCH 010.001 REF” olacaktır. 
+ 
+Kısa Kod-3 (Dayanağı Endeks Olan Varantlar İçin) 
+Endekse dayalı olarak çıkartılan varantlar için de kısa ve uzun olmak üzere iki tür kod kullanılır. 
+ 
+Kısa Kod-3 Formatı (I) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+Y 
+Z 
+X 
+... 
+... 
+ 
+V 
+- 
+ 
+Kısa kod 5 karakterden oluşur ve alfasayısal yapıdadır. Piyasa izleme ekranında bu kod yer alır. 
+İlk iki karakter harflerden oluşur ve dayanak endeksi ifade eder (örneğin XU030 için 27/06/2016 
+tarihinden önce OZ, bu tarihten sonra ise UZ harfleri, XU050 için EL harfleri, XU100 için YZ 
+harfleri kullanılır). Devamında ihraççı kuruluşu temsil eden bir harf yer alır. 
+ 
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir (Ç, İ, Ö, Ğ, Ş, Ü 
+harfleri kullanılmaz). 
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir. 
+ 
+Dördüncü karakter için A-O arası harfler alım hakkı veren (call) varantlar için, P-Z arası harfler 
+satım hakkı veren (put) varantlar için kullanılır. 
+ 
+Alım varantları için son iki harf. AA ile başlar ve OZ ile biter (AB, AC, AD, BA, BB, BC, ..., OA, 
+OB, OC ... OZ). 
+ 
+Satım varantları için son iki harf. PA ile başlar ve ZZ ile biter (PA, PB, PC, ..., ZA, ZP, ZC ... ZZ). 
+ 
+Kısa Kod-3 Formatı (II) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+O 
+Z 
+0 
+0 
+1 
+ 
+V 
+- 
+ 
+Yukarıda BIST 30’a ait bir varantın kısa kodu görülmektedir. “O” ve “Z” harflerinin devamında 
+001-999 arası rakamlar yer alır. 
+ 
+BIST 30 Endeksine dayalı varantların işlem kodunun belirlenmesinde kural değişikliğine 
+gidilmiştir. Bu değişiklik kapsamında daha önceden BIST 30 Endeksine dayalı ihraç edilen 
+varantlar için özellik kodu hariç 5 karakterli işlem kodu “OZXXX.V” şeklinde belirlenirken söz 
+konusu değişiklik sonrasında bu kodlar “UZXXX. V” şeklinde verilmeye başlanmıştır. Bahse 
+konu değişiklik, SPK başvuruları 27/06/2016 tarihinden itibaren yapılan varantlarda uygulanmaya 
+başlanmıştır. 
+ 
+Kısa Kod-3 Formatı (III) 

@@ -1,0 +1,7 @@
+risk grubunu otomatik olarak bloke eder. 
+• Sıfır olarak belirlenmiş enstrüman tipi ya da enstrüman limitlerinin gün içerisinde 
+sıfırdan farklı bir değere çekilmesi durumunda, tanımlanan değer, tanımlamanın geçerli 
+hale getirildiği andaki mevcut tüketimden küçükse bloke meydana gelir. 
+Yukarıdaki durumlardan herhangi birisinin gerçekleşmesi durumunda risk grubu bloke olur. 
+Bloke olan risk grubuna bağlı kullanıcılar; 
+• Sisteme yeni emir giremezler.

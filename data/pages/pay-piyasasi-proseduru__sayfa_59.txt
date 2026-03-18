@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 59 ) 
+Bir önceki işlem gününün kapanış fiyatı, baz fiyat olarak belirlenir. Fiyat marjları ise baz fiyat 
+kullanılarak hesaplanır. Baz fiyat ve marjlar, hem açılış seansında hem de bu süreci takip eden tek 
+fiyat aşamasında geçerlidir. 
+ 
+1) Açılış Fiyatının Belirlenmesi ve İşlem Algoritması 
+BISTECH Sistemi’nde açılış fiyatı belirleme algoritmasının işleyişi aşağıda belirtildiği gibidir: 
+1) En çok işlem miktarının gerçekleşmesini sağlayan fiyat açılış fiyatıdır. 
+2) En fazla işlemi gerçekleştiren birden fazla fiyat seviyesi bulunması hâlinde bu fiyat seviyelerinde 
+arta kalan (işlem görmeyen) miktarın en az olmasını sağlayan fiyat seviyesi açılış fiyatı olarak 
+belirlenir (minimum surplus). 
+3) İlk iki koşulu sağlayan birden fazla fiyat bulunması hâlinde piyasanın yönüne (bekleyen 
+emirlerin içerdiği miktar olarak alış veya satış tarafının ağırlığına bakılır ve piyasa alış ağırlıklı 
+ise söz konusu iki fiyattan yüksek olanı, piyasa satış ağırlıklı ise söz konusu iki fiyattan düşük 
+olanı açılış fiyatı olarak belirlenir (market pressure). 
+4) Hâlâ tüm koşulları sağlayan birden fazla fiyat seviyesinin olması hâlinde referans fiyata bakılır; 
+referans fiyata en yakın fiyat, açılış fiyatı olarak belirlenir. 
+5) Herhangi bir referans fiyatın olmadığı durumda, muhtemel açılış fiyatlarından en yüksek ve en 
+düşüğünün aritmetik ortalamasının en yakın fiyat adımına yuvarlanması ile ulaşılan fiyat, denge 
+fiyatı olarak belirlenir. 
+6) İlgili sıraya gelen en yüksek fiyatlı limit emre bir fiyat adımı ilave edilerek ve en düşük fiyatlı 
+limit emirden bir fiyat adımı çıkarılarak bulunan fiyatların arasında bulunan tüm geçerli fiyatlar 
+kullanılır. Bu fiyatlar arasında olan ancak emir bulunmayan kademeler de hesaplamaya dâhil 
+edilir ve açılış fiyatı bu kademelerden birinde oluşabilir (Emrin bulunduğu iki fiyat seviyesi 
+arasında bulunan tüm fiyat adımları -o adımlarda emir olmasa dahi- kümülatif tutarların ve açılış 
+fiyatının hesaplanmasında dikkate alınır). 
+7) İlgili sıraya gelen en yüksek fiyatlı limit emre bir fiyat adımı ilave edilerek ve en düşük fiyatlı 
+limit emirden bir fiyat adımı çıkarılarak bulunan fiyatların fiyat limitlerini aşması hâlinde 
+oluşacak olan açılış fiyatının fiyat limitlerini geçmesine izin verilmez. Açılış fiyatı taban ya da 
+tavan fiyat olarak belirlenir. 
+8) Limit fiyatlı emirlerin yanı sıra, piyasa emirleri (market orders), piyasadan limite emirler (market 
+to limit orders)37F38, kalanı iptal et emirleri (fill and kill), kısmi görünme koşullu (rezerv) emirler 
+(reserve orders, gösterilen ve gizli miktarları ile) ve kotasyonlar da hesaplamaya dâhil edilir. 
+9) Küsurat emirler, hepsi ya da hiçbiri (AON-All or None) emirleri, gerçekleşmezse iptal et (fill or 
+kill), dengeleyici emirleri (imbalance orders), tetiklenmemiş emirler (untriggered stop ve stop 
+limit orders) açılış fiyatının hesaplanmasında dikkate alınmaz. 
+ 
+Bu algoritma kapanış seansı da dâhil olmak üzere tüm tek fiyat yöntemi uygulamalarında geçerlidir. 
+ 
+Açılış fiyatının hesaplanmasına ilişkin ayrıntılı örnekler düzenleme ekinde yer almaktadır [Ek-16]. 
+ 
+Açılış Referans Fiyatı (ARF) 
+ 
+38 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir. 

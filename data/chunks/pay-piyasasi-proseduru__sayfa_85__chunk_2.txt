@@ -1,0 +1,9 @@
+durumda 18:00’e kadar) geçici olarak durdurulur. Kapanış seansına dahil olan işlem sıralarında 
+işlemlere kapanış seansı ile devam edilir. 
+ 
+EBDKS kapsamında belirlenen eşiğin (%6) gün içinde tekrar aşılması halinde devre kesici ikinci kez 
+çalışmaz. 
+ 
+EBDKS, sürekli işlem seansının bitişinden sonra (mevcut durumda 18:00’den sonra) devreye girmez. 
+ 
+Piyasa koşulları çerçevesinde gerekli görülmesi hâlinde Genel Müdür, sermaye piyasası aracı

@@ -1,0 +1,63 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 215 / 375 
+ 
+ 
+5.3 Zaman Koşullu Emirler 
+ 
+Seansın önceden belirlenen bir bölümünde aktif hâle gelen veya seansın bir bölümünde 
+geçerli olmak üzere girilen emirlerdir (BISTECH Sistemine geçişte devreye alınmamıştır, 
+devreye alınma tarihi ayrıca duyurulacaktır). 
+ 
+5.3.1 
+Kapanış Emirleri (At Close Orders) 
+ 
+• 
+Kapanış seansı öncesinde kapanış seansına katılmak üzere girilen emirlerdir. 
+• 
+Limit fiyatlı, piyasa, piyasadan limite ve dengeleyici emir olarak girilebilirler. 
+• 
+Kapanış seansı kurallarına tabidirler. 
+• 
+Kapanış emirleri, Seans Zamanına Kadar Geçerli (Good till Session Time) koşulu ile 
+girilirler. 
+• 
+Kapanış seansı başlayana kadar emir defterinde yer almazlar. Kapanış seansı başlangıcı 
+ile birlikte tetiklenerek kapanış seansına dâhil edilirler. 
+ 
+5.3.2 
+Açılış Emirleri (At Open Orders) 
+ 
+• 
+Açılış seansına katılmak üzere girilen emirlerdir. 
+• 
+Limit fiyatlı, piyasa, piyasadan limite ve dengeleyici emir olarak girilebilirler. 
+• 
+Açılış seansı kurallarına tabidirler. 
+• 
+Açılış emirleri, Seans Zamanına Kadar Geçerli (Good till Session Time) koşulu ile 
+girilirler. 
+• 
+Açılış seansı başlayana kadar emir defterinde yer almazlar. Açılış seansı başlangıcı ile 
+birlikte tetiklenerek açılış seansına dâhil edilirler. 
+ 
+5.4 Kısmi Görünme Koşullu Emirler (Reserve / Iceberg Orders) 
+ 
+Emir defterinde görünen kısmın tamamı işlem gördüğünde, gizli bölümden, tamamı işlem 
+görmüş olan miktar kadar kısmın emir defterine yeni bir emir olarak yazıldığı emirlerdir 
+(BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 tarihinde 
+uygulanmaya başlanmıştır). 
+ 
+• 
+Limit fiyatlı emirler, kısmen görünme koşulu ile girilebilir. 
+• 
+Emrin görünen kısmının tamamı işlem gördüğünde gizli bölümden tamamı işlem gören 
+miktar kadar kısım - girilmiş olan limit fiyatından - emir defterine yazılır. 
+• 
+Açığa çıkan bu kısım, açığa çıktığı anda girilmiş yeni bir emir gibi fiyat ve zaman 
+önceliğine göre emir defterinde yerini alır. 
+• 
+Bu süreç emrin tamamı karşılanıp bitinceye, geçerlilik süresi sona erinceye veya emir 
+iptal edilinceye kadar devam eder. 

@@ -1,0 +1,7 @@
+• Sisteme bağlanabilir ve sorgulama yapabilir. 
+Emir/saniye limiti ihlalinden kaynaklanan engelleme gün içinde otomatik olarak kaldırılmaz. 
+Ancak üye tarafından manuel olarak kaldırılabilir. Limit ihlalinin gerçekleştiği gün manuel 
+olarak kaldırılmamış engellemeler ertesi işlem gününün başında otomatik olarak kalkar. 
+6.2.3.3. 
+Tekrar Eden Emir Limiti 
+Bir risk grubu içerisindeki kullanıcılar tarafından belirli bir süre (saniye bazında) içerisinde aynı

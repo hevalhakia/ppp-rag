@@ -1,0 +1,6 @@
+kalkar. 
+Emir iletim hızı limiti aşımından dolayı meydana gelen risk grubu bloke durumu manuel olarak 
+kaldırılmalıdır, otomatik olarak ortadan kalkması durumu söz konusu değildir. 
+Bloke durumunun ortadan kaldırılmasına/kalkmasına ilişkin olarak herhangi bir şey 
+yapılmaması durumunda ertesi iş günü başlangıcında bloke durumu otomatik olarak ortadan 
+kalkar.

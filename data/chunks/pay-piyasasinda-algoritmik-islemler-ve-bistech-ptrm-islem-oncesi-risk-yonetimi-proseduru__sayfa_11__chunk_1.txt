@@ -1,0 +1,12 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+11/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.2. 
+Risk Grubu Kontrolleri (Kullanıcı Limitleri) 
+Uygulama vasıtası ile Sisteme gönderilen emirler, işlem öncesi ve işlem sonrası olmak üzere 
+kontrol edilir. 
+Söz konusu emirlerin ve gerçekleşen işlemlerin kontrolü, risk yönetimi amacı ile üyenin

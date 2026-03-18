@@ -1,0 +1,208 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+40/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+ 
+ 
+28/03/2025 tarihinde düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma 
+cetvelinde yer almaktadır: 
+İşleme İlişkin Kurallar: 
+(…) 
+• Hacmi 50 TL’nin altındaki işlemler 
+hesaplamaya 
+dahil 
+edilmez 
+(emir/işlem 
+oranındaki 
+“işlem” 
+sayısına 
+katılmaz). 
+Örneğin 
+bir 
+emirden hacimleri 40, 49, 50, 51, 200 
+ve 250 TL olmak üzere 6 işlem oluştu 
+ise 50 TL ve üzerindeki 4 tane işlem, 
+işlem sayısı olarak kabul edilir. 
+(…) 
+Hesaplama Örnekleri: 
+Günlük 
+Emir 
+Sayısı 
+50 TL ve 
+Üzeri 
+Tutarlı 
+İşlem 
+Sayısı 
+OTR 
+(A/B
+) 
+Ücret 
+Sınırındaki 
+Emir Sayısı 
+Fazla 
+Emir 
+Sayısı 
+(A-C) 
+Günlük 
+OTR Ücreti 
+- TL 
+(A) 
+(B) 
+(5 x B) 
+ 
+(D x 0,25 
+TL) 
+ 
+ 
+(C) 
+(D) 
+ 
+10.000 
+2.500 
+4 
+12.500 
+- 
+- 
+20.000 
+8.000 
+2,50 
+40.000 
+- 
+- 
+50.000 
+9.000 
+5,56 
+45.000 
+5.000 
+1.250,00 
+100.000 
+12.500 
+8 
+62.500 
+37.500 
+9.375,00 
+150.000 
+30.000 
+5 
+150.000 
+- 
+- 
+180.000 
+30.000 
+6 
+150.000 
+30.000 
+7.500,00 
+200.000 
+22.500 
+8,89 
+112.500 
+87.500 
+21.875,00 
+(…) 
+ 
+İşleme İlişkin Kurallar: 
+(…) 
+• Hacmi 500 TL’nin altındaki işlemler 
+hesaplamaya 
+dahil 
+edilmez 
+(emir/işlem 
+oranındaki 
+“işlem” 
+sayısına 
+katılmaz). 
+Örneğin 
+bir 
+emirden hacimleri 400, 490, 500, 
+510, 2000 ve 2500 TL olmak üzere 6 
+işlem oluştu ise 500 TL ve üzerindeki 
+4 tane işlem, işlem sayısı olarak kabul 
+edilir. 
+(…) 
+Hesaplama Örnekleri: 
+Günlük 
+Emir 
+Sayısı 
+500 TL ve 
+Üzeri 
+Tutarlı 
+İşlem 
+Sayısı 
+OTR 
+(A/B
+) 
+Ücret 
+Sınırındaki 
+Emir Sayısı 
+Fazla 
+Emir 
+Sayısı 
+(A-C) 
+Günlük 
+OTR Ücreti 
+- TL 
+(A) 
+(B) 
+(5 x B) 
+ 
+(D x 0,25 
+TL) 
+ 
+ 
+(C) 
+(D) 
+ 
+10.000 
+2.500 
+4 
+12.500 
+- 
+- 
+20.000 
+8.000 
+2,50 
+40.000 
+- 
+- 
+50.000 
+9.000 
+5,56 
+45.000 
+5.000 
+1.250,00 
+100.000 
+12.500 
+8 
+62.500 
+37.500 
+9.375,00 
+150.000 
+30.000 
+5 
+150.000 
+- 
+- 
+180.000 
+30.000 
+6 
+150.000 
+30.000 
+7.500,00 
+200.000 
+22.500 
+8,89 
+112.500 
+87.500 
+21.875,00 
+(…) 
+Yürürlükteki Mevzuat Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan 
+Değişiklik 
+5.3.YFİ Kullanıcıları İçin Getirilen Emir/İşlem 
+Oranı (OTR) Bazlı Fazla Kullanım Ücreti 
+5.3.YFİ Kullanıcıları İçin Getirilen Emir/İşlem 
+Oranı (OTR) Bazlı Fazla Kullanım Ücreti 

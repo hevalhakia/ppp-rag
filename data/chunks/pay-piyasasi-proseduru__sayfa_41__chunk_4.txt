@@ -1,0 +1,6 @@
+seansın yeniden başlatılamaması hâlinde, işlem yapılabilen kısımda gerçekleştirilen tüm işlemler ve 
+girilen tüm emirler geçerlidir ve takas tarafında pozisyonlar, gerçekleşen işlemlere göre oluşturulur. 
+ 
+Yarım işlem günlerinde sadece öğlen 12:40’a kadar seans yapılacaktır.  
+Teknik veya diğer olağanüstü durumlar nedeniyle öğleden önce seansın zamanında yapılamaması 
+durumunda Birincil Piyasa, Resmî Müzayede ve Toptan Alış Satış işlemleri, açılış seansının ardından

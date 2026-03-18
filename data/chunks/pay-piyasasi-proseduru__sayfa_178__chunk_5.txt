@@ -1,0 +1,2 @@
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Emirler iptal edilebilir.

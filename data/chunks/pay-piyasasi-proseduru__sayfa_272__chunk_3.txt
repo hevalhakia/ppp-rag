@@ -1,0 +1,10 @@
+araçlar yoluyla PPOD’ye gönderir. (…) 
+ 
+18.10.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:26, Sürüm 3.6 ile yapılan değişiklikler 
+ 4.2.9.1 Toptan Alış Satış İşlemleri 
+Asgari İşlem Miktarı 
+Payları Borsada işlem gören şirketlerin paylarının asgari tutarı, borsada işlem gören 
+ortaklıkların tahsisli satış ve nitelikli yatırımcıya satış olarak gerçekleştirilecek

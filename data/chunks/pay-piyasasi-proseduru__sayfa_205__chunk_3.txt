@@ -1,0 +1,35 @@
+D / İ 
+X / İ 
+10 
+FixAPI 2 
+(Piyasa Yapıcı) 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+X / İ 
+11 
+OUCH 1 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+D / İ 
+12 
+OUCH 2 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+X / X 
+ 
+2- Piyasa (Market) Emri 
+Piyasa emri, Borsa tarafından uygun görülen seanslarda piyasadaki en iyi fiyatlardan alım ya 
+da satım yapmak amacı ile fiyat olmaksızın sadece miktar belirtilerek girilen bir emir türüdür. 
+ 
+2.1 Piyasa Emri İşleyiş Esasları 
+ 
+•

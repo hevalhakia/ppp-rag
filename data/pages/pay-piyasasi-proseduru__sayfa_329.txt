@@ -1,0 +1,148 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 329 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:40, Sürüm 3.20 ile yapılan değişiklikler 
+7. GAYRİMENKUL YATIRIM FONU (GMF) ve GİRİŞİM SERMAYESİ 
+YATIRIM FONU (GSF) KATILMA PAYLARININ BORSA İSTANBUL PAY 
+PİYASASI’NDA İŞLEM GÖRME ESASLARI 
+(…) 
+ 
+Maksimum Emir Değeri: 
+Fon katılma payları için maksimum emir değeri 3 milyon TL olarak uygulanır. 
+(…) 
+ 
+ 
+7. GAYRİMENKUL YATIRIM FONU (GMF) ve GİRİŞİM SERMAYESİ 
+YATIRIM FONU (GSF) KATILMA PAYLARININ BORSA İSTANBUL PAY 
+PİYASASI’NDA İŞLEM GÖRME ESASLARI 
+(…) 
+ 
+Maksimum Emir Değeri: 
+Fon katılma payları için maksimum emir değeri 5 milyon TL olarak uygulanır. 
+(…) 
+ 
+7.3 MAKSİMUM LOT MİKTARI 
+Emir girişlerinde miktar alanında uygulanan maksimum lot kontrolüne son verilmiştir. 
+Emir girişlerinde tutar olarak maksimum TL kontrolü devam edecektir. Bu tutar, emir 
+başına önceki yapıda olduğu gibi 3 milyon TL’dir. 
+ 
+7.3 MAKSİMUM LOT MİKTARI 
+Emir girişlerinde miktar alanında uygulanan maksimum lot kontrolüne son verilmiştir. 
+Emir girişlerinde tutar olarak maksimum TL kontrolü devam edecektir. 
+ 
+18-EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum 
+TL Sınırı (*) 
+Minimum 
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+Limit 
+Evet 
+Evet 
+0,010 – 4 M 
+1 – 10 M 
+Piyasa 
+Evet 
+(1) 
+(2) 
+Evet (3) 
+0,010 – 4 M 
+1 – 10 M 
+Piyasadan Limite 
+Evet 
+(1) 
+(2) 
+Evet 
+0,010 – 4 M 
+1 – 10 M 
+Dengeleyici 
+Evet 
+(1) 
+(2) 
+Evet (3) 
+0,010 – 4 M 
+1 – 10 M 
+Özel İşlem Bildirimi 
+(1. Kademe) 
+Hayır 
+Hayır 
+10 M – 50 M 
+---  (4) 
+18-EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum ve 
+Maksimum 
+Miktar Sınırı 
+(*) 
+Limit 
+Evet 
+Evet 
+0,010 – 10 M 
+1 – 10 M 
+Piyasa 
+Evet (1) (2) 
+Evet (3) 
+0,010 – 10 M 
+1 – 10 M 
+Piyasadan Limite 
+Evet (1) (2) 
+Evet 
+0,010 – 10 M 
+1 – 10 M 
+Dengeleyici 
+Evet (1) (2) 
+Evet (3) 
+0,010 – 10 M 
+1 – 10 M 
+Özel İşlem Bildirimi  
+(1. Kademe) 
+Hayır 
+Hayır 
+10 M – 50 M 
+---  (4) 
+Özel İşlem Bildirimi    
+(2. Kademe) 
+Hayır 
+Hayır 
+50.000.001 – 
+250 M 
+---  (4) 

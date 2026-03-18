@@ -1,0 +1,20 @@
+23-29 
+ENDEKS ÇARPANI67F68 
+7 
+Endeks çarpanı 
+30-32 
+REF 
+3 
+Referans alanı (kullanımı zorunlu değildir) 
+ 
+ 
+Örnek: 
+ 
+- BIST 30 Endeksine ait, 
+- Alım hakkı veren, 
+- 30 Aralık 2012 tarihli, 
+- 56.890 işleme koyma seviyeli, 
+- Çarpanı “0,001” olan, 
+ 
+68 Endekse dayalı varantın işleme konulmasında varant sahibine ödenecek tutarın hesaplanmasında kullanılan rakamdır. İhraçcı 
+tarafından belirlenir.

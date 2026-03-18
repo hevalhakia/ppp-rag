@@ -1,0 +1,8 @@
+gerçekleşir. Ödeme tarihi, varantın sirkülerinde aksi belirtilmedikce, ihraççının nakdi MKK 
+hesabına ödediği tarih olacaktır (en erken V+3 günü). 
+ 
+Dayanağı sepetten ya da bir endeksten oluşan varantların dönüşümü sadece nakit uzlaşı ile yapılır.  
+ 
+Dayanağın endeks olması durumunda hesaplamaya esas olacak endeks değeri (işleme koyma 
+seviyesi), sirkülerinde aksi belirtilmedikce, varantın vade sonunda dayanak endeksin kapanış 
+değeridir.

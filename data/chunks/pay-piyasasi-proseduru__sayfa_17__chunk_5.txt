@@ -1,0 +1,4 @@
+Borsada satış yöntemiyle yapılan ilk halka arzların birincil piyasadaki ilk işlem gününde uygulanacak 
+baz fiyat, izahnamede yer alan halka arz fiyatının en yakın fiyat adımına yuvarlanmasıyla bulunan 
+fiyattır. Halka arz öncesi satış süresi olarak 2 gün talep edilmişse alt ve üst fiyat sınırlarının tespitinde 
+PP’de ikincil piyasa işlemlerinde geçerli olan oranlar uygulanır. 2 günden daha uzun süreli bir satış

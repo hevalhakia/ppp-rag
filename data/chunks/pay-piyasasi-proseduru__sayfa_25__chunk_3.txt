@@ -1,0 +1,5 @@
+Dönemsel değerlendirme çalışmalarında, hesaplamanın yapıldığı dönem içinde gerçekleşen birleşme 
+ve bölünme işlemlerinde, pay dağıtım işleminin tamamlandığı tarihten sonraki veriler dikkate alınır. 
+Borsada ilk defa işlem görmeye başlayan paylardan, değerlendirme tarihi itibarıyla hesaplama yapılan 
+dönemdeki toplam işlem gününden daha az süre işlem görmüş olanlar, işlem gördüğü gün sayısı 
+dikkate alınarak değerlendirilir. Birden fazla pay grubu işlem gören ortaklıkların fiili dolaşımdaki

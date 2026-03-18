@@ -1,0 +1,78 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 309 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:36, Sürüm 3.16 ile yapılan değişiklikler 
+(…) 
+ 
+(…) 
+ 
+5.7.2 FixAPI 
+ 
+BISTECH sisteminde FixAPI protokolü 3 amaçla kullanılmaktadır: 
+•             Emir İletimi (FixAPI Order Entry): Emir, kotasyon ve ilave olarak özel işlem 
+bildirimi işleri için kullanılır. Her üyenin iki gruba (Partition) bağlı tüm işlem 
+sıralarına ulaşması için en az iki FixAPI oturumu açması zorunludur. Eşyerleşim (co-
+location) ve uzak erişim noktalarından kullanılabilir. FixAPI kapasiteleri ve bunların 
+değişimine ilişkin kurallar gruplama bazında yapılmaktadır. Örneğin 12 emir/saniye 
+kapasitesine sahip 1 kullanıcı sahibi olan yatırım kuruluşuna BISTECH sisteminde 
+her bir grup oturumu için 12 emir/saniye kapasiteli bir FixAPI kullanıcısı (toplamda 
+2) tahsis edilir. 
+ 
+•             Referans Veri (FixAPI Reference Data): 
+(…) 
+ 
+FixAPI Emir İletimi bağlantısından farklı olarak gruplama (partitioning) yapısı söz 
+konusu değildir. Bu nedenle hem birinci hem de ikinci grup enstrümanları hakkındaki 
+bilgileri içermektedir. 
+ 
+•            FixAPI Drop-Copy:      
+(…) 
+ 
+Emir iletiminde olduğu gibi iki grup (partition) için en az iki FixAPI oturumu açılması 
+zorunludur. Drop-Copy kullanıcı filtreleme özellliği 27/06/2016 tarihinden itibaren 
+devreye alınmıştır. 
+5.7.2 FixAPI 
+ 
+ 
+BISTECH sisteminde FixAPI protokolü 3 amaçla kullanılmaktadır: 
+ 
+•             Emir, kotasyon ve ilave olarak özel işlem bildirimi işleri için kullanılır. FixAPI 
+Emir İletimi bağlantısında gruplama (partitioning) yapısı söz konusu değildir. 
+Eşyerleşim (co-location) ve uzak erişim noktalarından kullanılabilir. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+•             Referans Veri (FixAPI Reference Data):  
+ 
+(…) 
+ 
+FixAPI Emir İletimi bağlantısında olduğu gibi gruplama (partitioning) yapısı söz 
+konusu değildir. Bu nedenle tüm gruplarda yer alan enstrümanlar hakkındaki bilgileri 
+içermektedir. 
+ 
+•            FixAPI Drop-Copy:        
+ 
+(…) 
+ 
+FixAPI Drop-Copy: Dört grup (partition) için ayrı ayrı FixAPI oturumu açılması 
+zorunludur. Drop-Copy kullanıcı filtreleme özellliği 27/06/2016 tarihinden itibaren 
+devreye alınmıştır. 
+5.7.3 OUCH 
+ 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı işlemlerin 
+gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni bir emir iletim 
+protokolüdür. Bu emir iletim protokolünde limit emirler ve kotasyon emirleri 
+5.7.3 OUCH 
+ 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı işlemlerin 
+gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni bir emir iletim 
+protokolüdür. OUCH bağlantısında gruplama (partitioning) yapısı söz konusu 

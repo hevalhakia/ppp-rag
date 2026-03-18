@@ -1,0 +1,11 @@
+emrini girer. FixAPI ile gönderilen açığa satış emirlerinde de emre ilişkin olarak ayırt edici kodlar 
+kullanılır. 
+ 
+Özel işlem bildirimi ile kotasyon, Orta Nokta ve AOF (TAR) emirleriyle açığa satış yapılamaz. 
+5.8.4 Açığa Satış İşlemlerinin Bültende İlanı 
+Açığa satış işlemleri Bültende pay bazında aşağıdaki sütun başlıklarıyla ilan edilir. 
+• En Düşük Açığa Satış Fiyatı 
+• En Yüksek Açığa Satış Fiyatı,  
+• Açığa Satış A.O.F. 
+• Açığa Satış İşlem Hacmi 
+• Açığa Satış İşlem Adedi

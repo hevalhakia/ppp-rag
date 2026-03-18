@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 209 / 375 
+ 
+Alış tarafında yer alan piyasadan limite (MTL) emri eşleştirme sırasında fiyat önceliğine sahip 
+olarak alış tarafının diğer fiyat kademelerinde yer alan limit fiyatlı emirlerden ve verilen 
+örnekte zaman önceliğine sahip olduğu piyasa (MKT) emirlerinden önce eşleştirme fiyatı olan 
+20,20 fiyatından işleme dönüşürler. 
+ 
+3.2.2 
+Sürekli İşlem Yönteminde Piyasadan Limite Emirler

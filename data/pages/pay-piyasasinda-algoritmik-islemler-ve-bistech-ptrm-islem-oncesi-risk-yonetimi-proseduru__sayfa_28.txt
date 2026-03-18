@@ -1,0 +1,91 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+28/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+D: 
+Satış İşlemleri 
+ 
+ 
+E: 
+Net İşlem 
+  E = |C-D| 
+ 
+ 
+ 
+F: 
+Toplam Alış  
+F = A+C 
+G: 
+Toplam Satış 
+G = B+D 
+H: 
+Toplam Net Alış 
+H = C-D+A 
+I: 
+Toplam Net Satış 
+I = D-C+B 
+D: 
+Satış İşlemleri 
+E:  
+Toplam Açığa Satış 
+F: 
+Net İşlem 
+F = |C-D| 
+G: 
+Toplam Açık Emirler 
+G = A+B 
+H: 
+Toplam Alış  
+H = A+C 
+I: 
+Toplam Satış 
+I = B+D 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+ 
+ 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri)  
+… 
+ 2.2.3 Tekrar Eden Emir Limiti 
+Bir risk grubu içerisindeki kullanıcılar 
+tarafından belirli bir süre (saniye bazında) 
+içerisinde aynı enstrümana iletilen aynı 
+miktarlı, aynı fiyatlı ve aynı yönlü 
+(alış/satış) emirlerin sayısına sınırlama 
+getirilebilir. Sınırlama pazar ve/veya 
+enstrüman bazında tanımlanabilir. Bir 
+enstrümanda tekrar eden emir limitine 
+ulaşılması halinde ilgili risk grubu, limitin 
+tanımlı olduğu pazar ve/veya enstrüman 
+bazında engellenir ve risk grubunda 
+tanımlı kullanıcılar tarafından söz konusu 
+pazar ve/veya enstrümana yeni emir 
+girişine izin verilmez. 
+Tekrar 
+eden 
+emir 
+limiti 
+ihlalinden 
+kaynaklanan 
+engelleme 
+gün 
+içinde 
+otomatik olarak kaldırılmaz. Ancak üye 
+tarafından manuel olarak kaldırılabilir. 
+Limit ihlalinin gerçekleştiği gün manuel 
+olarak kaldırılmamış engellemeler ertesi 
+işlem gününün başında otomatik olarak 
+kalkar. 

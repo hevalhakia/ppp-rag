@@ -1,0 +1,5 @@
+• PP’de hizmet vermek üzere oluşturulan ODM’de alternatif bir işlem salonu bulunmaz, Sisteme 
+tüm bağlantılar uzak erişim ağı üzerinden gerçekleştirilir. 
+• BİAŞ Merkezinde yaşanan kesinti dolayısıyla ODM’ye geçilmesi söz konusu olduğunda; 
+ODM’de işlemler kaldığı yerden devam eder. Gün sonunda tüm raporlar, merkezde ve ODM’de 
+yapılan işlemleri kapsayacak şekilde verilir. İşlemlerin ODM’de devamı için yeterli zaman

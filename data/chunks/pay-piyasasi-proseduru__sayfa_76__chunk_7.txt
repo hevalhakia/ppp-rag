@@ -1,0 +1,6 @@
+uygulanması hâlinde eski piyasa yapıcı üye, talep etmesi hâlinde faaliyetine devam edebilir. Bu 
+üyenin yeniden talip olmaması hâlinde yedek piyasa yapıcı üyeye faaliyet hakkı verilir. 
+ 
+Bir sermaye piyasası aracının pazarının değişmesi hâlinde geçilen yeni pazarda sürekli işlem yöntemi 
+uygulanıyor ve piyasa yapıcılığa izin veriliyor ise piyasa yapıcı üye faaliyetini yeni pazarda da 
+sürdürebilir. Geçilen pazarda sürekli işlem yöntemi ile işlem yapılmaması veya piyasa yapıcılık

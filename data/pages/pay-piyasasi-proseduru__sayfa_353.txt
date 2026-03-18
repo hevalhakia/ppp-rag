@@ -1,0 +1,84 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 353 / 375 
+ 
+Alt Pazar ve Girişim Sermayesi Pazarında 15 dakika olarak 
+uygulanır. 
+(…) 
+ 
+• 
+Yıldız Pazar’da işlem görmekte olan paylarda seansın 
+kapanış bölümünün başlamasına kalan 10 dakika içerisinde 
+(saat 17:50 – 18:00) devre kesici çalışırsa emir toplama 
+süresi 5 dakikadan 10 dakikaya çıkartılır ve sırada 
+eşleştirme yapılmadan emir toplama süreci izleyen kapanış 
+seansı aşamasında da devam eder. Eşleştirme, kapanış 
+seansının emir toplama aşamasının sona ermesi ile birlikte 
+gerçekleştirilir. 
+• 
+Ana Pazar, Alt Pazar ve Girişim Sermayesi Pazarında işlem 
+gören paylarda seansın kapanış bölümünün başlamasına 
+kalan 20 dakika içerisinde (saat 17:40 – 18:00) devre kesici 
+çalışırsa emir toplama süresi 15 dakikadan 20 dakikaya 
+çıkartılır ve sırada eşleştirme yapılmadan emir toplama 
+süreci izleyen kapanış seansı aşamasında da devam eder. 
+Eşleştirme, kapanış seansının emir toplama aşamasının sona 
+ermesi ile birlikte gerçekleştirilir. 
+(…) 
+5.3.4.2 
+ Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+BIST 100 Endeksinin gün içerisinde önceki günün kapanışına göre ilk eşik olarak 
+%5 veya daha fazla ve ikinci eşik olarak %7 veya daha fazla düşmesi halinde 
+EBDKS devreye girer ve Pay Piyasası’nda işlemler geçici olarak durdurulur. EBDKS 
+uygulaması kapsamında referans olarak alınacak endeks, değişim yönü ve oranları 
+gelişen şartlara göre önceden duyurulmak suretiyle Borsa tarafından değiştirilebilir. 
+ 
+(…) 
+ 
+•  “.E”, “.F1”, “.F2”, “.G” ve “.S1” sıralarındaki işlemler (paylar, gayrimenkul yatırım 
+fonları, girişim sermayesi yatırım fonları, gayrimenkul sertifikaları ve emtia 
+sertifikaları) 20 dakika boyunca geçici olarak durdurulur. 
+ 
+(…) 
+ 
+• 20 dakikalık durdurmanın ardından; 
+(…) 
+ 
+• 
+Yıldız Pazar, Ana Pazar, Alt Pazar ve Girişim Sermayesi 
+Pazarında işlem gören paylarda seansın kapanış bölümünün 
+başlamasına kalan 15 dakika içerisinde (17:45 – 18:00) devre 
+kesici çalışırsa emir toplama süresi 10 dakikadan 15 
+dakikaya çıkartılır ve sırada eşleştirme yapılmadan emir 
+toplama süreci izleyen kapanış seansı aşamasında da devam 
+eder. Eşleştirme, kapanış seansının emir toplama aşamasının 
+sona ermesi ile birlikte gerçekleştirilir. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(…) 
+5.3.4.2 
+ Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+BIST 100 Endeksinin gün içerisinde önceki günün kapanışına göre %6 veya daha 
+fazla düşmesi halinde EBDKS devreye girer ve Pay Piyasası’nda işlemler geçici 
+olarak durdurulur. EBDKS uygulaması kapsamında referans olarak alınacak endeks, 
+değişim yönü ve oranları gelişen şartlara göre önceden duyurulmak suretiyle Borsa 
+tarafından değiştirilebilir. 
+ 
+(…) 
+ 
+•  “.E”, “.F1”, “.F2”, “.G” ve “.S1” sıralarındaki işlemler (paylar, gayrimenkul yatırım 
+fonları, girişim sermayesi yatırım fonları, gayrimenkul sertifikaları ve emtia 
+sertifikaları) 10 dakika boyunca geçici olarak durdurulur. 
+ 
+(…) 
+ 
+• 10 dakikalık durdurmanın ardından; 
+ 
+(…) 

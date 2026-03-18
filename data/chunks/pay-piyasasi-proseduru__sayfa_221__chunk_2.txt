@@ -1,0 +1,17 @@
+➢ Orta Nokta fiyatı, alışta bekleyen MPL limit fiyatından(14,00) daha kötü olduğundan 
+eşleşme gerçekleşmez. 
+ 
+Piyasa şartlarının değiştiği durumunda: 
+ 
+EMİR DEFTERİ 
+ALIŞ 
+SATIŞ 
+10@12,00 
+10@16,00 
+ 
+Potansiyel Orta Nokta fiyatı (12+16)/2=14,00’tür. 
+ 
+➢ Orta Nokta fiyatı, alışta bekleyen MPL limit fiyatına eşittir. 
+➢ 14,00 fiyat seviyesinden ve 100.000 lotluk bir Orta Nokta işlemi gerçekleşir. 
+ 
+7- AOF (TAR) Emri

@@ -1,0 +1,9 @@
+emir girişinde kullanılmak üzere yeni açılacak bu hesap/hesaplar yukarıda belirtilen amaç dışında 
+kullanılamaz. Piyasa yapıcı üye, kotasyon emri girişinde “hesap numarası” alanına sadece bildirmiş 
+olduğu, onaylanmış hesap numaralarından birini girebilir ve bu hesap numarası seans boyunca 
+değiştirilemez. 
+ 
+Başvuru formu ekinde, başvuru sahibi üye ile kotasyon verilmesinde portföy hesabı dışında 
+kullanılacak hesaplar için hesap sahibi müşteri tarafından da imzalanmış ve 
+ 
+•

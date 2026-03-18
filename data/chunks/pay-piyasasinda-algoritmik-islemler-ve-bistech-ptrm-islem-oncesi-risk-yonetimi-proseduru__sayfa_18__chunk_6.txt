@@ -1,0 +1,6 @@
+• Toplam Net Alış: Enstrüman tipi ve/veya enstrüman  için Alış İşlemleri- Satış İşlemleri 
++ Açık Alış Emirlerini göstermektedir. 
+• Toplam Net Satış: Enstrüman tipi ve/veya enstrüman  için Satış İşlemleri – Alış 
+İşlemleri + Açık Satış Emirlerini göstermektedir. 
+• Maksimum Alış ve Maksimum Satış Büyüklüğü: Sisteme gönderilebilecek emrin 
+maksimum büyüklüğüne ilişkin olarak tanımlanan bir limittir.

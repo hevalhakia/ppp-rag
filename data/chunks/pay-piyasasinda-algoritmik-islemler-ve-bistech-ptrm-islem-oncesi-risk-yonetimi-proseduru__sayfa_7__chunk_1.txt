@@ -1,0 +1,12 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+7/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+5. Pay Piyasasında Algoritmik Emir İletimi, Yüksek Frekanslı İşlem Kullancıları ve 
+Ücret Sistemi 
+5.1. 
+Algoritmik Emir İletimi Sistemlerinin Kullanımı 
+Kendi yerleşkelerinde veya Borsa eş yerleşim merkezinde kendisine veya müşterilerine ait emir

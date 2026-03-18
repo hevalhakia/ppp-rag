@@ -1,0 +1,11 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+14/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.2.1. İşlem Öncesi Risk Yönetimi Uygulama Yapısı 
+Uygulama parametrelerinin hiyerarşik yapısına ilişkin genel tablo aşağıda yer almaktadır. 
+6.2.2. İşlem Öncesi Risk Kontrolleri 
+BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması, sisteme gönderilen emirler emir

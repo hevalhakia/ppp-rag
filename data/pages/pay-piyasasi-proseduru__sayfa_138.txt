@@ -1,0 +1,94 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 138 ) 
+10) İşlem Kodu 
+Sertifikalarda kısa ve uzun olmak üzere iki tür kod kullanılır. Söz konusu kodlar BİAŞ tarafından 
+belirlenir ve duyurulur. 
+ 
+Kısa Kod Formatı (I) 
+Kısa kod, alfasayısal yapıdadır ve 5 karakterden oluşur. İlk karakter harftir ve ihraççıyı ifade eder. 
+Sonraki iki karakter de harflerden oluşur ve dayanağı ifade eder. 
+ 
+İŞLEM KODU 
+ ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+X 
+A 
+B 
+... 
+... 
+ 
+C 
+- 
+ 
+Yukarıda dayanağı ABCDE olan bir sertifikanın kısa kodu görülmektedir. İlk sırada ihraççı 
+kuruluşu temsil eden bir harf yer alır ardından dayanak olan ABCDE’ye ait “A” ve “B” harfleri yer 
+alır. Dayanak varlığın birden fazla paydan, bir sepetten oluşması durumunda ilk iki karakter “SP” 
+harflerinden oluşur. Endekse dayalı olarak çıkartılan sertifikalarda, ilk iki karakter XU030 için OZ, 
+XU050 için EL, XU100 için YZ olarak belirlenir. 
+ 
+Sonraki iki karakter A-Z arası harflerden oluşur (Ç, İ, Ö, Ğ, Ş, Ü harfleri kullanılmaz). İlk karakterde 
+A-O arası harfler “uzun” (long) sertifikalar için, P-Z arası harfler “kısa” (short) sertifikalar için 
+kullanılır. 
+ 
+“Uzun” sertifikalar için son iki harf. AA ile başlar ve OZ ile biter. AB, AC, AD, BA, BB, BC, ..., 
+OA, OB, OC ... OZ. 
+ 
+“Kısa” sertifikalar için son iki harf. PA ile başlar ve ZZ ile biter. PA, PB, PC, ..., ZA, ZB, ZC ... ZZ. 
+ 
+Kısa Kod Formatı (II) 
+SERTİFİKA KODU  
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+0 
+1 
+ 
+C 
+- 
+ 
+Yukarıda ABCDE.E’ye ait bir sertifikanın kısa kodu görülmektedir. ABCDE.E’ye ait “A” ve “B” 
+harflerinin devamında 001-999 arası rakamlar yer alır.  
+ 
+Kısa Kod Formatı (III) 
+SERTİFİKA KODU  
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+A 
+B 
+0 
+1 
+X 
+ 
+C 
+- 
+ 
+ABCDE.E’ye ait “A” ve “B” harflerinin devamında 01-99 arası rakamlar yer alır. Sonrasında ise 
+ihraççı kurumu belirten bir harf yer alır. 
+ 
+ 
+ 

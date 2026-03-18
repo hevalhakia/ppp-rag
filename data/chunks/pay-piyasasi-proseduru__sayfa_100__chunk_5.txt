@@ -1,0 +1,14 @@
+Bu muafiyetten yararlanılabilmesi için; 
+a) Piyasa yapıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“PYM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “PYP” girilmesi, 61F62 
+b) Likidite sağlayıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“LSM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “LSP” girilmesi62F63 
+zorunludur. 
+ 
+7. 
+ BISTECH 
+GEÇİŞİYLE 
+BİRLİKTE 
+YÜRÜRLÜKTEN 
+KALDIRILAN 
+UYGULAMALAR

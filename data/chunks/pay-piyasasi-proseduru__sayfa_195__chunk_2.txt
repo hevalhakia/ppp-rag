@@ -1,0 +1,13 @@
+açılış fiyatı olarak belirlenir. Bu iki koşulu sağlayan birden fazla fiyat seviyesi varsa; 
+3) Piyasa yönüne bakılır. Alış ağırlıklı ise yüksek olan fiyat, satış ağırlıklı ise düşük olan fiyat açılış 
+fiyatı olarak belirlenir. Bu üç koşulu sağlayan birden fazla fiyat seviyesi varsa; 
+4) Referans fiyata en yakın olan fiyat açılış fiyatı olarak belirlenir. 
+ 
+Referans Fiyat: 
+ 
+- 
+Son işlem fiyatı, 
+- 
+Kapanış fiyatı, 
+- 
+Borsa tarafından belirlenen fiyattan en son belirlenendir.

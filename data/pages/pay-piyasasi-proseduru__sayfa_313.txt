@@ -1,0 +1,111 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 313 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:37, Sürüm 3.17 ile yapılan değişiklikler 
+Dipnot:(33): ISKUR payında fiyat gösterimi kuruş hassasiyetinde (virgülden sonra 2 hane 
+olacak şekilde) yapılmaktadır. 
+5.1.5 Fiyat İlanı 
+(…) 
+ 
+5.1.5 Fiyat İlanı 
+(…) 
+ 
+Dipnot:(34): ISKUR payında fiyat gösterimi kuruş hassasiyetinde (virgülden sonra 2 hane 
+olacak şekilde) yapılmaktadır. 
+ 
+5.2.2.1 Tek Fiyat İşlem Yöntemi İşleyiş Esasları 
+ 
+(…) 
+• 
+Emtia sertifikaları hariç tutulmak üzere açılış seansı uygulanan işlem 
+sıralarında, emir iptali yapılamaz. Emirlerin fiyatları kötüleştirilemez, miktarları 
+azaltılamaz.  
+(…) 
+ 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve Dengeleyici emirler, emir 
+toplama aşamasında girilebilecek emir türleridir. Açılış seanslarında piyasa ve piyasadan 
+limite emir türleri ile emir girilemez. 
+(…) 
+ 
+5.2.2.1 Tek Fiyat İşlem Yöntemi İşleyiş Esasları 
+ 
+(…) 
+• 
+Paylarda açılış seansının emir toplama aşamasının son 5 dakikalık 
+bölümünde emirler iptal edilemez, emirlerin fiyatı kötüleştirilemez ve miktarı 
+azaltılamaz. Emir toplamanın rastlantısal olarak kesildiği maksimum 30 saniyelik 
+süre söz konusu beş dakikalık süreye ilave edilir.  
+(…) 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve Dengeleyici emirler, emir 
+toplama aşamasında girilebilecek emir türleridir. Yıldız Pazar ve Ana Pazar’da yer 
+almayan paylarda açılış seansında piyasa ve piyasadan limite emir türleri ile emir 
+girilemez. 
+(…) 
+ 
+EK: 10 – PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+(…) 
+ 
+PAY (Sürekli İşlem) 
+(EQUITIES – Continuous Trading) 
+P_STNDRT_APY  
+(Açılış seansında piyasa ve piyasadan limite emir kullanılmayan ve açılış seansında emir iptali, miktar 
+azaltması ve fiyat kötüleştirmesi yapılamayan işlem sıraları için) 
+ 
+ENGLISH (EN) 
+TÜRKÇE (TR) 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION 
+P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00 
+4 OPENING AUCTION ORDER COLLECTION 
+P_ACS_EMR_TP_PY_EIY 
+09:40:00 
+5 UNCROSSING 
+P_ESLESTIRME 
+09:55:00 
+(…) 
+ 
+ 
+ 
+EK: 10 – PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+(…) 
+ 
+PAY (Sürekli İşlem) 
+(EQUITIES – Continuous Trading) 
+P_STNDRT_APY  
+(Açılış seansının emir toplama bölümünün son 5 dakikasında emir iptali, miktar azaltması ve fiyat 
+kötüleştirmesi yapılamayan işlem sıraları için) 
+ 
+ENGLISH (EN) 
+TÜRKÇE (TR) 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION 
+P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00 
+3 OPENING AUCTION ORDER COLLECTION 
+P_ACILIS_EMIR_TPL 
+09:40:00 
+4 OPENING AUCTION ORDER COLLECTION 
+P_ACS_EMR_TP_EIY 
+09:50:00 
+5 UNCROSSING 
+P_ESLESTIRME 
+09:55:00 
+(…) 
+ 
+ 

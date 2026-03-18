@@ -1,0 +1,7 @@
+hesaplanmasında kullanılacak fiyat marjı % 10’dur.  
+c) Pay Piyasası için uygulanan “Özsermaye Hâllerinde Payların Teorik/Referans Fiyatlarının 
+Belirlenmesi” hakkındaki düzenleme hükümleri Platform’da işlem görecek paylar için de 
+geçerlidir.  
+ç) Platform’daki paylar, brüt takas uygulamasına tabidir.  
+d) Platform’daki paylar açığa satışa ve kredili menkul kıymet işlemlerine konu edilmezler.  
+e) Payları Platform’da işlem gören ortaklıkların, sermaye artırımı, yeni pay alma hakkı

@@ -1,0 +1,3 @@
+fiyatının oluştuğu durumlarda açığa satış fiyatı, açılış seansında oluşan fiyatın bir kademe üstünden 
+verilebilir; açılış fiyatının oluşmadığı durumlarda ise bir önceki günün kapanış fiyatının bir kademe 
+üstünden açığa satış fiyatı girilebilir.

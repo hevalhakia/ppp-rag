@@ -1,0 +1,7 @@
+Kapanış Fiyatı Belirleme Aşaması 
+Yukarıda tek fiyat yönteminde belirtilen fiyat belirleme aşamaları, kapanış seansında da geçerlidir. 
+ 
+Bu aşamada, kapanış seansında emir toplanmış olan işlem sıralarında kapanış fiyatı belirlenir. 
+Kapanış fiyatı, bu düzenlemede yer alan açılış fiyatı belirleme sistematiği ile aynıdır. 
+ 
+Belirlenen kapanış seansı fiyatı, ilgili işlem sırasının kapanış fiyatı olmaktadır. Kapanış seansında

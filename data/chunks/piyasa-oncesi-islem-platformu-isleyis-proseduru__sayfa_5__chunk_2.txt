@@ -1,0 +1,5 @@
+Platform’da payları işlem gören ortaklıkların işlem sıralarında geçici durdurma yapılması ve 
+geçici durdurmaya konu olan sebebin ortadan kalkması durumunda işlem sırasının yeniden 
+açılması sürecini Borsa kendi mevzuatı çerçevesinde yürütür.   
+İşlem sırası geçici olarak durdurulan ortaklık Borsa tarafından tanınan süreler dahilinde geçici 
+durdurma halini ortadan kaldıracak şekilde yükümlülüğünü yerine getiremezse bu durum

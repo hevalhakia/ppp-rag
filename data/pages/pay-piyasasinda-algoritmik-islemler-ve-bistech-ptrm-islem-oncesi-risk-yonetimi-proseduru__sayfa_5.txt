@@ -1,0 +1,64 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+5/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+değişiklik 
+düzenlemenin 
+ilgili 
+bölümlerine yansıtılmış ve karşılaştırma 
+cetvelinde detayları verilmiştir. 
+29/08/2023 
+6.2. Risk Grubu Kontrolleri (Kullanıcı 
+Limitleri) 
+6.2.3.1. Risk Limitleri 
+6.3. Uygulama Parametreleri 
+6.5. Risk Grubunun Bloke Olması 
+25/01/2021 
+tarihli 
+ve 
+9280 
+sayılı 
+BISTECH 3.0 versiyon geçişi duyurusu 
+çerçevesinde 
+gelen 
+değişiklik 
+düzenlemeye 
+yansıtılmıştır 
+ve 
+sair 
+değişiklikler 
+yapılarak 
+karşılaştırma 
+cetvelinde 
+değişikliklerin 
+detayları 
+verilmiştir. 
+1.2. 
+Karşılaştırma Cetveli 
+Bu belgenin karşılaştırma cetveli EK-2’de yer almaktadır. 
+2. Amaç, Kapsam ve Dayanak 
+2.1. 
+Amaç ve Kapsam 
+Bu düzenlemenin amacı, Borsa İstanbul Anonim Şirketi bünyesinde eş yerleşim merkezinde 
+veya üye merkezlerinde, üyelerin kendilerine veya müşterilerine ait elektronik emir iletim 
+sistemlerini kurarak, bu sistemler üzerinde çalışan algoritmik yazılımlar vasıtasıyla tamamen 
+elektronik ortamda üretilen emirleri, Sistem’e ileten üye ve kullanıcıların uymaları gereken 
+esasları belirlemektir. 
+2.2. 
+Dayanak 
+Bu düzenleme, Borsa İstanbul Anonim Şirketi Pay Piyasası Yönergesi’ne dayanılarak 
+çıkarılmıştır. 
+3. Tanımlar ve Kısaltmalar 
+Bu düzenlemede geçen tanımların ve kısaltmaların anlamları aşağıda yer almaktadır. 
+Algoritmik Emir İletim Sistemleri: Belirlenmiş stratejiler doğrultusunda insan müdahalesi 
+olmadan, bilgisayar yazılımları ile oluşturulan algoritmalar kullanılarak sermaye piyasası 
+araçlarına yönelik alım-satım emirleri üreten sistemlerdir. 
+Algoritmik Emirler: Algoritmik Emir İletim Sistemleri tarafından kullanılan stratejiler 
+çerçevesinde oluşturulan kâr amaçlı emirleri, piyasa yapıcı kotasyonlarını ve sisteme 
+gönderilecek büyük emirlerin piyasa şartlarına göre belirli stratejiler doğrultusunda küçük 
+parçalara bölünmesi ile oluşturulan emirleri kapsamaktadır. 
+Algoritmik İşlemler: Algoritmik Emir İletim Sistemleri tarafından üretilen emirler ile 
+gerçekleştirilen tüm işlemlerdir. 

@@ -1,0 +1,10 @@
+sonraki çeyrekte %5 oranında borsa payı iadesi yapılır. 
+ 
+Gelişim Kriteri: Her bir üyenin çeyrek dönem gelişimi üzerine kurulan bu kriter 
+üyelerin çeyrek dönemler bazında ödemiş oldukları borsa paylarını göz önüne alır. Eğer 
+bir üye herhangi bir çeyreğin toplamında bir önceki çeyreğe göre daha fazla borsa 
+payı ödemiş ise aradaki farkın %30’u üyeye iade edilir. 
+ 
+(…) 
+ 
+Üye herhangi bir çeyreğin toplamında bir önceki çeyreğe göre daha fazla borsa payı

@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 208 / 375 
+ 
+1. Piyasadan Limite (Kalanı İptal Et): Karşı taraftaki sadece en iyi fiyat 
+kademesindeki emirlerle işleme dönüşürler. Karşılanmadan kalan kısım ise iptal 
+edilir. 
+2. Piyasadan Limite (Gerçekleşmezse İptal Et): Girilen emir miktarının tamamının 
+karşı taraftaki en iyi fiyat kademesindeki emirlerle karşılanması esas olup, 
+tamamının karşılanmaması durumunda emrin tümü iptal edilir.

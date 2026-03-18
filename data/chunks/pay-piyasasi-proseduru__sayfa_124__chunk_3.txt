@@ -1,0 +1,26 @@
+Kısa kod PPD tarafından verilir ve kodun belirlenmesinde aşağıdaki üç yöntemlerden uygun olan 
+kullanılır. İlk iki karakter “SP” harflerinden oluşur ve dayanak paylardan bir sepetten oluştuğunu 
+ifade eder. 
+ 
+Kısa Kod-2 Formatı (I) 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+S 
+P 
+X 
+... 
+... 
+ 
+V 
+- 
+ 
+Yukarıda birden fazla paydan oluşturulan bir sepete ait bir varantın kısa kodu görülmektedir.

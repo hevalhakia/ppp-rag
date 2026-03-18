@@ -1,0 +1,6 @@
+• Varant ihraççısının herhangi bir varantta yükümlülüklerini yerine getirememesi, ihraççı ile ilgili 
+iflas, konkordato talebinde bulunulması durumunda, ihraççının tüm varantları işleme kapatılır. 
+ 
+16) Veri Yayını 
+Mevcut durumda sürekli işlem yönteminde işlem gören sermaye piyasası araçları için veri yayın 
+kuruluşlarına gönderilen bilgiler ve veri yayın uygulaması, varantlar için de geçerlidir. Varantların

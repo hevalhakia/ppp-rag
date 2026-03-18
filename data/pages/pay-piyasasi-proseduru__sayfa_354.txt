@@ -1,0 +1,81 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 354 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:51, Sürüm 3.31 ile yapılan değişiklikler 
+ 
+(…) 
+ 
+• “.V”, “.C”, “F”, “.R” sıraları (varantlar, yatırım kuruluşu sertifikaları, borsa yatırım 
+fonları ve yeni pay alma hakkı kuponları) 30 dakika boyunca geçici olarak durdurulur. 
+ 
+(…) 
+ 
+• Varantlar, yatırım kuruluşu sertifikaları ve borsa yatırım fonlarında (.V, .C ve .F 
+sıralarında) 30 dakikalık geçici durdurma esnasında  emirlere ilave olarak kotasyonlar 
+üzerinde de değişiklik (kotasyon girişi, değişikliği ve iptali) yapılabilir. 
+ 
+• Yeni pay alma hakkından arta kalan payların sürekli işlem yöntemiyle işlem 
+gördüğü birincil piyasada (“.BE” sıraları) işlem saatleri 10:30-13:00 arası olduğundan 
+10:00’dan sonra uygulamanın devreye girmesi halinde bu işlem sıralarında da 
+işlemler 30 dakika boyunca durdurulur. Piyasanın açılması ile birlikte sürekli işlem 
+yöntemi ile yeniden işleme açılacak olan birincil piyasa seansı 15:00’te bitirilir. 
+ 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 60 
+dakika içerisinde (17:00-18:00 arasında) devreye girmesi halinde, işlemler kapanış 
+seansı başlangıcına kadar (mevcut durumda 18:00’e kadar) geçici olarak durdurulur. 
+ 
+(…) 
+ 
+EBDKS kapsamında belirlenen eşiklerin (%5 ve %7) gün içinde tekrar aşılması 
+halinde devre kesici aynı aşama için ikinci kez çalışmaz. 
+EBDKS’nin devreye girmesi halinde açığa satış yapılabilen işlem sıralarında 
+açığa satış işlemlerinde seans sonuna kadar yukarı adım kuralı uygulanır. 
+ 
+(…) 
+ 
+5.8.2 Açığa Satışta Fiyat Sınırı 
+ 
+(…) 
+ 
+ 
+• “.V”, “.C”, “.F”, “.R” sıraları (varantlar, yatırım kuruluşu sertifikaları, borsa yatırım 
+fonları ve yeni pay alma hakkı kuponları) 20 dakika boyunca geçici olarak durdurulur. 
+ 
+(…) 
+ 
+• Varantlar, yatırım kuruluşu sertifikaları ve borsa yatırım fonlarında (.V, .C ve .F 
+sıralarında) 20 dakikalık geçici durdurma esnasında  emirlere ilave olarak kotasyonlar 
+üzerinde de değişiklik (kotasyon girişi, değişikliği ve iptali) yapılabilir. 
+ 
+• Yeni pay alma hakkından arta kalan payların sürekli işlem yöntemiyle işlem 
+gördüğü birincil piyasada (“.BE” sıraları) işlem saatleri 10:30-13:00 arası olduğundan 
+10:10’dan sonra uygulamanın devreye girmesi halinde bu işlem sıralarında da 
+işlemler 20 dakika boyunca durdurulur. Piyasanın açılması ile birlikte sürekli işlem 
+yöntemi ile yeniden işleme açılacak olan birincil piyasa seansı 15:00’te bitirilir. 
+ 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 30 
+dakika içerisinde (17:30-18:00 arasında) devreye girmesi halinde, işlemler kapanış 
+seansı başlangıcına kadar (mevcut durumda 18:00’e kadar) geçici olarak durdurulur. 
+ 
+(…) 
+ 
+EBDKS kapsamında belirlenen eşiğin (%6) gün içinde tekrar aşılması halinde devre 
+kesici ikinci kez çalışmaz. 
+ 
+ 
+ 
+(…) 
+ 
+5.8.2 Açığa Satışta Fiyat Sınırı 
+ 
+(…) 
+ 
+BIST 100 Endeksinin gün içerisinde önceki gün kapanış değerine oranla %2 veya 
+üzerinde düşmesi durumunda açığa satış yapılabilen işlem sıralarında yukarı adım 
+kuralı seans sonuna kadar otomatik olarak uygulanır. 
+ 

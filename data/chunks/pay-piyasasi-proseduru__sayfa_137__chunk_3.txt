@@ -1,0 +1,5 @@
+önceden ilan edilen nakavt seviyesine ulaşması veya bu seviyeyi aşması hâlinde, söz konusu 
+sermaye piyasası aracı geçersiz olur ve herhangi bir ilave işleme tabi olmaksızın otomatik olarak 
+Borsa kotundan çıkartılır. Bu durumda piyasa yapıcı kuruluş Ek-4 sonunda yer alan 
+“Varant/Sertifika Sıra Kapatma Formu”nu ivedilikle doldurup, PPD'ye gönderir. Sıra kapatma 
+formunda yer alan işlem sıraları PPD tarafından durdurulur.

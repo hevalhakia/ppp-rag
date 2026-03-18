@@ -1,0 +1,6 @@
+olarak BİAŞ dışında işlem gören bir kıymettin belirlenmiş olması durumunda nakavt durumu BİAŞ 
+işlem saatleri dışında da oluşabilir. Böyle bir durumda piyasa yapıcı veya ihraççı kuruluş nakavt 
+durumunu PPD’ye en hızlı şekilde bildirir. 
+ 
+9) Sermaye Artırımı, Temettü Ödemeleri, İşleme Koyma ve Bariyer Fiyatı Ayarlamaları 
+Sermaye artırımı, temettü ödemeleri, şirket devralma/birleşmelerinde işleme koyma fiyatı, nakavt,

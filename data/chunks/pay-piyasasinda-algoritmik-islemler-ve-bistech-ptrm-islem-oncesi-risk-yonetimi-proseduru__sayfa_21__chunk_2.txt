@@ -1,0 +1,6 @@
+gerekli durumlarda doğrudan PTRM uygulaması üzerinden üye ve/veya hesap seviyesinde 
+durdurma işlemi gerçekleştirebilir. 
+Üyeler gerçekleşen durdurmanın, zamanına, hangi seviyede (üye ve/veya hesap seviyesinde) 
+yapıldığına, hangi kaynak (Takasbank risk kontrol Sistemleri veya PTRM) tarafından 
+gerçekleştirildiğine ve nedenine ilişkin bilgileri PTRM uygulaması üzerinden takip edebilir. 
+Durdurulan üyenin ve/veya hesabın bekleyen tüm emirleri, durdurma işleminin nedeni ve

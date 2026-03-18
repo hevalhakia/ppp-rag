@@ -1,0 +1,7 @@
+yuvarlanarak dikkate alınır (referans fiyat 1 kuruş ve katları olabilir).   
+ 
+v. 
+İşlem İptaline Konu Olan İşlem/İşlemler Dolayısıyla Karşılaşılan 
+Minimum Zarar Tutarı: İşlem iptali başvurusunun değerlendirmeye 
+alınabilmesi için referans fiyat ile işlem iptaline konu olan 
+işlemin/işlemlerin fiyatları karşılaştırılarak hesaplanan zarar tutarının

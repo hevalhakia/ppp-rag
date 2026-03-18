@@ -1,0 +1,43 @@
+Sertifikalarda Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat 
+Adımı 
+(TL) 
+0,010 
+- 
+19,999 
+0,010 
+20,000 
+- 
+49,999 
+0,020 
+50,000 
+- 
+99,999 
+0,050 
+100,000 
+- 
+249,999 
+0,100 
+250,000 
+- 
+499,999 
+0,250 
+500,000 
+- 
+999,999 
+0,500 
+1000,000 
+- 
+2499,999 
+1,000 
+2500,000 
+- 
+üzeri 
+2,500 
+ 
+İşlem Kodu 
+Her bir ihraç için ihraççı ve proje bilgileri dikkate alınarak 5 karakterli kısa kod verilir. 
+ 
+Özellik Kodu

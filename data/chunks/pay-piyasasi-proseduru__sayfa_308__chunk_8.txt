@@ -1,0 +1,10 @@
+5.7.1 İşlem Terminalleri (TW, Omnet API) 
+(…) 
+ 
+Bu rakam parametrik olup Borsa tarafından önceden duyurularak değiştirilebilir. İşlem 
+terminallerinde iki ayrı gruba (Partition) iki ayrı bağlantı yapılmasına gerek yoktur, bir 
+kullanıcı tek bağlantı ile her iki gruba da bağlantı sağlayabilir.  
+5.7.1 İşlem Terminalleri (TW, Omnet API) 
+(…) 
+ 
+Bu rakam parametrik olup Borsa tarafından önceden duyurularak değiştirilebilir. İşlem

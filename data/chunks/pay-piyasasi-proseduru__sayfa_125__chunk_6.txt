@@ -1,0 +1,9 @@
+10 adet varant olmalı). 
+30-32 
+REF 
+3 
+Referans alanı (kullanımı zorunlu değildir). 
+ 
+Örnek: 
+- İçerisinde ABCDE, TEST1 ve TEST2 payları bulunan, 
+- Alım hakkı veren,

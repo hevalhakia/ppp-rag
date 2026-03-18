@@ -1,0 +1,6 @@
+Bu yöntemin uygulamasında ilgili enstrümanda, üyelerin alış ve satış emirlerinin ve gerçekleşen 
+işlemlerin ilgililerin izleyebileceği biçimde gösterilmesi esastır. Sürekli işlem yönteminde alım satım 
+emirlerinin Sisteme girişi, eşleştirilmesi ile emir ve işlem bilgilerinin gösterilmesine ilişkin uygulama 
+aşağıdaki esaslar çerçevesinde yürütülür: 
+ 
+a) Alım satım emirleri belirlenmiş kurallar çerçevesinde Sisteme iletilir.

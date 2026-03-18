@@ -1,0 +1,1 @@
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir.

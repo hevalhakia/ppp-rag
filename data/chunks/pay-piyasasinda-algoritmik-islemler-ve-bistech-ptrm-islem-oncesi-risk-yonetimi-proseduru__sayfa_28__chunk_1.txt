@@ -1,0 +1,37 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+28/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+D: 
+Satış İşlemleri 
+ 
+ 
+E: 
+Net İşlem 
+  E = |C-D| 
+ 
+ 
+ 
+F: 
+Toplam Alış  
+F = A+C 
+G: 
+Toplam Satış 
+G = B+D 
+H: 
+Toplam Net Alış 
+H = C-D+A 
+I: 
+Toplam Net Satış 
+I = D-C+B 
+D: 
+Satış İşlemleri 
+E:  
+Toplam Açığa Satış 
+F: 
+Net İşlem 
+F = |C-D| 
+G:

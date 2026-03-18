@@ -1,0 +1,7 @@
+söz konusu değildir. Bu nedenle tüm gruplarda yer alan enstrümanlar hakkındaki bilgileri 
+içermektedir. 
+• 
+FixAPI Drop-Copy: Belli bir üyeye ait emir, kotasyon, işlem ve özel işlem bildirimleri akışının 
+sağlandığı FixAPI bağlantısıdır. Kullanıcı filtreleme şeklindeki bu özellik sayesinde üyelere 
+kullanıcıları bazında filtreleme yapma imkanı sağlanmaktadır. Başka bir ifadeyle üye tarafından 
+tüm kullanıcıları içerisinden belli bir kullanıcı grubuna ait bilgilerin alınması yönünde filtreleme

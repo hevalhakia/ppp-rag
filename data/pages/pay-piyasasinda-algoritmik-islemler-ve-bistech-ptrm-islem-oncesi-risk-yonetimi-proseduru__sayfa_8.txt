@@ -1,0 +1,45 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+8/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Yüksek frekanslı işlemlerin normal müşteri emirlerinden farklılaştırılmasını ve takibini 
+sağlamak amacıyla bu işlemler için üye başvurusu ile farklı kullanıcılar tahsis edilecektir. YFİ 
+amaçlı algoritmaların emir iletiminde, her bir farklı algoritmik emir iletim sistemi için ayrı birer 
+kullanıcı tanımlanması zorunludur. 
+OUCH  Protokolü kullanarak emir iletecek kullanıcılar da YFİ kapsamında değerlendirilirler 
+ve bu düzenlemede yer alan esaslara tabi olurlar. 
+5.3. 
+YFİ Kullanıcıları İçin Getirilen Emir/İşlem Oranı (OTR) Bazlı Fazla 
+Kullanım Ücreti 
+YFİ kullanıcıları emir iptali, fiyat kötüleştirme ve miktar azaltma ücretlendirmesinden muaftır. 
+Bu tarifenin yerine emir/işlem oranını baz alan, fazla kullanımı ücretlendirmeyi hedefleyen bir 
+uygulamaya tabidirler. Sisteme girilen, düzeltilen ve iptal edilen toplam emir sayısının 
+gerçekleştirilen toplam işlem sayısına oranının 5:1’i aşması durumunda; bu oranın aşılmasına 
+neden olan emir girme/düzeltme/iptal operasyonlarının her birinden 0,50 TL maktu ücret alınır. 
+Hesaplamalar günlük bazda yapılır, ücretler ise aylık bazda Borsa payları ile birlikte tahakkuk 
+ettirilir. Borsa payı ücretlerinde bu kullanıcılar için herhangi bir değişiklik söz konusu değildir. 
+Borsa eş yerleşim merkezinden OUCH  Protokolü ile emir ileten kullanıcılar YFİ kullanıcıları 
+olarak kabul edilirler ve YFİ kullanıcıları için geçerli olan ücret tarifesine tabi olurlar. 
+YFİ kullanıcılarının OTR yöntemi ile ücretlendirilmesine ilişkin hesaplama ekte (EK-1) yer 
+alan esaslara göre yapılır.  
+6. İşlem Öncesi Risk Yönetimi 
+Üyelerin kullanımına sunulan “İşlem öncesi risk yönetimi” aracı, BISTECH İşlem 
+Platformunda girilen emirler ve gerçekleştirilen işlemlerden dolayı karşılaşılabilecek olası 
+riskleri kontrol etmeye ve söz konusu riskleri izlemeye yönelik olarak BISTECH İşlem 
+Platformuna bütünleşik olarak geliştirilmiş bir risk yönetimi uygulamasıdır. 
+Bu uygulamada Pay Piyasası kapsamında; emir girişinde hesap doğrulama ve risk grubu 
+kontrolleri gerçekleştirilir. Borsa veya Takasbank tarafından gerekli durumlarda üye ve/veya 
+hesap durdurma işlemleri yapılabilir, aynı zamanda durdurma işlemlerine ilişkin bilgiler takip 
+edilebilir.  
+Emir gönderen ve işlem yapan kullanıcıların neden olabileceği risklerin yönetimine imkân 
+sağlayan risk grubu kontrolleri üye tarafından tanımlanan limitler doğrultusunda; emirler 
+sisteme kabul edilmeden önce, kabul edildikten sonra ve işlem sonrasında olmak üzere farklı 
+aşamalarda yapılabilir. Gerekli görülmesi durumunda Borsa da üyeler için genel veya 
+enstrüman bazında limitler belirleyebilir. 
+Üyenin Pay Piyasası BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması kapsamında 
+oluşturacağı her bir risk grubu için belirleyeceği risk limitlerinin hangi yöntem ve 
+hesaplamalarla oluşturulduğunu dokümante etmesi ve Borsa tarafından talep edilmesi 
+durumunda aynı gün içinde Borsaya bildirmesi zorunludur. 

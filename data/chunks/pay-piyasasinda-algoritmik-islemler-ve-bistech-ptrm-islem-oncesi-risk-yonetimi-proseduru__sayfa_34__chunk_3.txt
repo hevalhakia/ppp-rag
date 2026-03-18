@@ -1,0 +1,27 @@
+İşlem Öncesi Risk Yönetimi Uygulama 
+Yapısı 
+ 
+6.2.1. İşlem Öncesi Risk Yönetimi 
+Uygulama Yapısı 
+ 
+6.2.2.1. 
+Maksimum Emir Büyüklüğü 
+ 
+Sisteme 
+gönderilebilecek 
+emrin 
+maksimum büyüklüğüne ilişkin olarak 
+tanımlanan bir limittir. Seçilmiş olan limit 
+hesaplama 
+yöntemine 
+göre 
+maksimum 
+büyüklük hacim, miktar veya değer 
+cinsinden hesaplanır. 
+ 
+6.2.2.1. 
+Maksimum Alış ve Maksimum 
+Satış Büyüklüğü 
+Maksimum alış büyüklüğü sisteme bir 
+seferde gönderilebilecek maksimum alış 
+emri

@@ -1,0 +1,10 @@
+kalan konvertibl döviz, kıymetli maden, emtia, geçerliliği uluslararası alanda genel kabul görmüş 
+endeksler gibi diğer varlık ve göstergeler de varanta dayanak teşkil edebilirler. 
+ 
+İtibari Değer 
+Her bir varantın 1 kuruştan az olmamak üzere ihraççı tarafından belirlenmiş olan itibari değerini 
+ifade eder.  
+ 
+İhraç Fiyatı ve Tarihi 
+İhraç fiyatı, varantın sirkülerde ilan edilen Borsada işleme başlama fiyatını; ihraç tarihi ise varantın 
+Borsada işleme başlama tarihini ifade eder.

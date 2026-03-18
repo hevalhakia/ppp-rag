@@ -1,0 +1,4 @@
+fiyatı üzerinden hesaplanır. Eğer “.AOF” sırasına girilen emirler fiyata belirli bir sayıda fiyat 
+adımı uzaklıkta girilmiş ise bu fiyat farkı dikkate alınarak hesaplama yapılır. “.AOF” sırasına 
+girilen piyasa emirleri emir defterine yazılmadığı için emir ile ilgili sayaçlar değişmez. Emir 
+gerçekleştiğinde ise hesaplamalar “.AOF” işleminin gerçekleştiği fiyat dikkate alınarak yapılır.

@@ -1,0 +1,5 @@
+İşleme konu payların toptan alış satış işlemi sonrasında Borsa’da satılabilmesi talep ediliyorsa, 
+satılacak payların toptan alış satış işlemi öncesinde Borsa’da işlem gören niteliğe dönüştürülmesi 
+gerekir. Ancak, paylar toptan alış satış işleminin gerçekleşeceği tarihte Borsada işlem gören niteliğe 
+dönüştürülmek isteniyorsa, “satışa konu payların işlemin yapılacağı tarihte Borsa’da işlem gören 
+nitelikteki paya dönüştürüleceğine” dair MKK duyurusunun KAP’ta yayımlanmış olması

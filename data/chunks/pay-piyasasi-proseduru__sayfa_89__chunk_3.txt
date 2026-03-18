@@ -1,0 +1,5 @@
+miktar girilir, fiyat yazılmaz ve küsurat işlemi o anda ilgili sermaye piyasası aracının “.E” sırasındaki 
+son işlem fiyatından gerçekleştirilir. Küsurat emirler, karşı küsurat emirlerle kısmen eşleşebilir. 
+ 
+Ayrı bir işlem sırasında bir adedin altındaki miktarlarla gerçekleştirilecek küsurat işlemler aynı paya 
+ait normal emir defterinde oluşan en son işlem fiyatı ile fiyatlandırılacaktır. Örneğin ABCDE.KE

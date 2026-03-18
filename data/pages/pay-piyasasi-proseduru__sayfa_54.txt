@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 54 ) 
+BİAŞ Yönetmeliğinin 33/b maddesi uyarınca Borsa personeli tarafından alım satım sistemine iletilen 
+hatalı emir veya emirler sonucunda gerçekleşen işlemler Genel Müdür, görevlendirilen Genel Müdür 
+Yardımcısı veya PPD Direktörü tarafından resen iptal edilir. 
+5.2 İŞLEM YÖNTEMLERİ 
+Payların ve/veya sermaye piyasası araçlarının alım satımında temel olarak "sürekli işlem" ve "tek 
+fiyat" yöntemleri kullanılmaktadır. Söz konusu yöntemler, bu düzenlemede yer alan ve Genel Müdür 
+tarafından belirlenen esaslar çerçevesinde uygulanır. 
+5.2.1 Sürekli İşlem Yöntemi 
+Bir sermaye piyasası aracı için Sisteme iletilen emirlerin Borsa tarafından belirlenen işlem süreleri 
+boyunca sürekli bir şekilde, öncelik ve işlem kurallarına uygun olarak farklı fiyat seviyelerinden 
+eşleştirilmesi yöntemidir. Sürekli işlem yöntemi, “Çok Fiyat Yöntemi” olarak da adlandırılmaktadır. 
+ 
+Bu yöntemin uygulamasında ilgili enstrümanda, üyelerin alış ve satış emirlerinin ve gerçekleşen 
+işlemlerin ilgililerin izleyebileceği biçimde gösterilmesi esastır. Sürekli işlem yönteminde alım satım 
+emirlerinin Sisteme girişi, eşleştirilmesi ile emir ve işlem bilgilerinin gösterilmesine ilişkin uygulama 
+aşağıdaki esaslar çerçevesinde yürütülür: 
+ 
+a) Alım satım emirleri belirlenmiş kurallar çerçevesinde Sisteme iletilir. 
+b) Emir girişlerinde miktar veya tutar olarak Yönetim Kurulunca getirilen azami sınırlara uyulur. 
+c) Emirler, Sisteme iletildikleri andan itibaren öncelik kurallarına göre işlem görebilir. 
+ç) Üyeler, daha önce başka üyeler tarafından Sisteme girilmiş olan emirler üzerinde tamamen veya 
+kısmen işlem gerçekleştirebilir. 
+ 
+Süreli Olarak Açılan Sıralardaki İşlem Yöntemi 
+Bir sermaye piyasası aracının ana işlem sırasına bağlı ve geçici olarak, belirli bir süre için açılan işlem 
+sıralarında tek fiyat yöntemi uygulanmaz. 
+ 
+ 
+ 
+ 
+ 
+Tablo-9: Geçici ve Süreli İşlemlerde Kullanılan İşlem Yöntemi 
+GEÇİCİ ve  SÜRELİ İŞLEMLER 
+İŞLEM YÖNTEMİ 
+Resmî Müzayede İşlemleri 
+(ME, MR, MF, MV, MF1, MF2, MG, 
+MC, MS, MS1) 
+Sürekli İşlem  
+Birincil Piyasa – Yeni pay alma hakkı 
+kullanımından kalan payların satışı 
+Sürekli İşlem 
+Temerrüt işlemleri 
+Sürekli İşlem 
+Yeni Pay Alma Hakkı işlemleri 
+Sürekli İşlem 
+Toptan Alış Satış işlemleri 
+Özel işlem bildirimi yoluyla Pay Piyasası uzmanları 
+tarafından gerçekleştirilir. 

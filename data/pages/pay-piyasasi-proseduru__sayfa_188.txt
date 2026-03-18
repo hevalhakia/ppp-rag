@@ -1,0 +1,41 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 188 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTRF_IPMO_CAG_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Tek Taraflı Çağrıda üyeler tarafından emir girişinin olmadığı 
+Borsa tarafından alış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TEKTRF_IPMO_CAG_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Tek Taraflı Çağrıda üyeler tarafından emir girişinin olmadığı, 
+Borsa tarafından alış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TEKTRF_IPMO_HLA_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Halka Arz Birincil Piyasasının üyeler tarafından emir 
+girişinin olmadığı Borsa tarafından satış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TEKTRF_IPMO_HLA_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Halka Arz Birincil Piyasasının üyeler tarafından emir 
+girişinin olmadığı Borsa Tarafından satış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TF_EMIR_TPL_EBDK 
+EBDKS çalıştıktan sonra durdurmanın ardından yapılacak emir toplama aşamasında aktif olan seans 
+durumudur. 
+Emir girilebilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+Emirler iptal edilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+P_TF_EMIR_TPL2_EBDK 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_TF_EMIR_TPL_EBDK seans bölümü ile aynıdır. 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emir girilemez. 

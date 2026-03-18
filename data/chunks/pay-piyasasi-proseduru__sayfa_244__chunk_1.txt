@@ -1,0 +1,33 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 244 / 375 
+ 
+Rev 
+No: 
+Revizyon 
+Tarihi 
+Revizyon Maddeleri 
+ 
+Revizyon Açıklaması 
+27 
+17/11/2022 
+2. İŞLEM GÖRECEK SERMAYE 
+PİYASASI ARAÇLARI 
+ 
+4.2 İKİNCİL PİYASA 
+İŞLEMLERİ VE SEANS 
+SAATLERİ 
+ 
+4.2.5 Emtia Pazarı 
+4.2.5.1. Emtia Sertifikaları (EMS) 
+ 
+4.2.7.1 NYİP İşleyiş Esasları 
+ 
+Tablo-6: BISTECH Sisteminde 
+Geçerli Özellik Kodları 
+ 
+5.1.9 Fiyat Adımları 
+ 
+5.1.11 Fiyat Değişme Sınırları

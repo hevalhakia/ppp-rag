@@ -1,0 +1,60 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 153 / 375 
+ 
+9 – PAY PİYASASI’NDA PAZARLAR ve SEANS SAATLERİ ÇİZELGELERİ 
+TAM İŞ GÜNLERİNDE 
+PAZARLAR 
+SAATLER 
+Yıldız Pazar 
+Ana Pazar 
+Alt Pazar 
+Yapılandırılmış Ürünler ve Fon Pazarı (YÜFP)* 
+Yakın İzleme Pazarı (YİP) 
+Girişim Sermayesi Pazarı (GSP) 
+Piyasa Öncesi İşlem Platformu (PÖİP) 
+Emtia Pazarı (EP) 
+09:40 – 18:10 
+SEANSIN BÖLÜMLERİ 
+SAATLER 
+a) Açılış 
+(Varant, Sertifika ve YPAH’ler hariç tüm yatırım araçları ile tüm pazarlar dâhil) 
+09:40 – 10:00 
+i) Emir Toplama Süreci 
+09:40 – 09:55 
+ii) Açılış Fiyatının Belirlenmesi 
+09:55 (+)** 
+b) Sürekli İşlem Bölümü  
+10:00 – 18:00 
+c) 
+Kapanış 
+(Varant, Sertifika ve YPAH’ler hariç tüm yatırım araçları ile tüm pazarlar dâhil) 
+18:00 – 18:07 
+i) Kapanış Marj Yayını 
+18:00 – 18:01 
+ii) Emir Toplama 
+18:01 – 18:05 
+iii) Kapanış Fiyatının Belirlenmesi 
+18:05 (+)** 
+ç) 
+Kapanış Fiyatından / Tek Fiyattan İşlemler Bölümü 
+18:07 – 18:10 
+i) Marj Yayını 
+18:07 – 18:08 
+ii) Kapanış Fiyatından / Tek Fiyattan İşlemler 
+18:08 – 18:10 
+Temerrüt İşlemleri ve Resmî Müzayede İşlemleri (***) 
+10:00 – 13:00 
+14:00 – 18:00 
+Birincil Piyasa İşlemleri 
+10:30 – 13:00 
+*      :  BYF’ler için açılış emir toplama süreci 09:40 - 09:56 (+) arasındadır. Varantlar ve sertifikalar için 
+seans başlangıç saati 10:00:10’dur. 
+** : (+) İşlemlerin tamamlanmasına bağlı olarak değişebilecek bir saati ifade eder. 
+***  : ME, MR, MF, MV, MF1, MF2, MG, MC, MS, MS1 koduyla yapılan resmî müzayede işlemleri için 
+geçerli olan seans saatlerini ifade eder. 
+ 
+ 
+ 

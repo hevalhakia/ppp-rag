@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 86 ) 
+ 
+Paylar ve BYF’ler için: 
+• 
+Grup 1: A-D 
+• 
+Grup 2: D-I 
+• 
+Grup 3: J-S 
+• 
+Grup 4: S-Z 
+Varantlar/Sertifikalar ise dayanak varlığın işlem gördüğü grupta işlem görür. 
+ 
+Örneğin AKBNK.E sırası birinci, YKBNK.E sırası dördüncü grupta (partition’da) yer alacaktır. 
+ 
+Bu alfabetik yapıya dayalı bölümlendirmenin gruplardaki yoğunluğa göre değişmesi mümkündür. 
+Örneğin birinci grupta yer alan ABCD.E sırası ikinci gruba alınabilir. Söz konusu değişikliklerin sık 
+olmamakla birlikte zaman zaman önceden duyurulmak suretiyle yük dengeleme maksatlı olarak 
+yapılabileceği göz önünde bulundurulmalıdır. 
+ 
+Pay Piyasası enstrümanlarına emir iletimi sırasında emir iletim kanalları üzerinden (TW, FIXAPI-
+OE, OUCH) gruplara ayrı ayrı bağlantı kurulması gerekli değildir. Herhangi bir emir iletim kanalı 
+üzerinden tüm gruplarda yer alan işlem sıralarına emir iletimi yapılabilir. FixAPI-DC (Drop Copy) 
+kullanımı için ise her dört gruba ayrı ayrı bağlantı kurulması gereklidir. Enstrümanların grup 
+(partition) bilgisi FixAPI-RD (Reference Data – Referans Veri) kanalındaki “SecurityDefinition 
+Report” mesajlarında yer almaktadır.  
+5.4 EMİR TİPLERİ 
+BISTECH Sistemi’nde Pay Piyasası’na iletilebilecek emir tiplerine aşağıda yer verilmektedir. Emir 
+tiplerine ilişkin örnekler düzenleme sonundaki Ek-18’de, seansın bölümlerine göre girilebilecek emir 
+tiplerine ilişkin toplu çizelge ise Ek-19’da yer almaktadır. 
+ 
+Aksi belirtilmedikçe girilen her emir, girildiği gün boyunca geçerlidir. Ancak emirler geçerli 
+oldukları süre veya son tarih belirtilerek verilebilir. 
+5.4.1 Limit Fiyatlı Emirler (LFE) 
+Fiyatın ve miktarın belirtildiği emirlerdir. Emrin gerçekleşmeyen bölümü işlem görmedikçe Sistemde 
+pasif olarak geçerlilik süresi sonuna kadar (KİE olarak girilmediği sürece) bekletilir. 
+5.4.2 Piyasa Emirleri 
+Piyasa emirleri (market order), fiyat olmaksızın sadece miktar belirtilerek girilen emirlerdir. Karşı 
+taraftaki en iyi fiyatlı emirlerle eşleşerek işleme dönüşürler. Bu emir tipi, sadece KİE olarak 
+girilebildiğinden karşı tarafta eşleşecek hiçbir emir yoksa otomatik olarak iptal edilirler. Kapanış 
+bölümü ve tek fiyat yönteminde emir toplama aşamasında girilen piyasa emirleri, eşleştirme 
+başlayana kadar emir defterinde bekletilir, eşleştirme başladığında ise işleme dönüşür51F52. İşleme 
+dönüşmeyen piyasa emirleri seansın sürekli işlem veya takip eden tek fiyat bölümüne aktarılmaz, 
+ 
+52 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir. 
+ 

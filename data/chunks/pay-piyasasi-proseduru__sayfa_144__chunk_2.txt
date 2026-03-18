@@ -1,0 +1,10 @@
+Yapılandırılmış Ürünler ve Fon Pazarı’nda (YÜFP) işlem görür. Nitelikli yatırımcıya ihraç edilmesi 
+durumunda ise sertifikalar GSP’de işlem görür. 
+ 
+İşlem Yöntemi 
+Gayrimenkul sertifikaları sürekli işlem yöntemi ile işlem görür. Seansın açılış ve kapanış 
+bölümlerine dâhil edilir. İsteğe bağlı olarak piyasa yapıcılık veya likidite sağlayıcılık faaliyeti 
+yürütülebilir. 
+ 
+İşlem Birimi 
+Gayrimenkul sertifikasının işlem birimi lottur. 1 lotun karşılığı olan sertifika sayısı ve/veya tutarı

@@ -1,0 +1,11 @@
+Sonraki iki karakter A-Z arası harflerden oluşur (Ç, İ, Ö, Ğ, Ş, Ü harfleri kullanılmaz). İlk karakterde 
+A-O arası harfler “uzun” (long) sertifikalar için, P-Z arası harfler “kısa” (short) sertifikalar için 
+kullanılır. 
+ 
+“Uzun” sertifikalar için son iki harf. AA ile başlar ve OZ ile biter. AB, AC, AD, BA, BB, BC, ..., 
+OA, OB, OC ... OZ. 
+ 
+“Kısa” sertifikalar için son iki harf. PA ile başlar ve ZZ ile biter. PA, PB, PC, ..., ZA, ZB, ZC ... ZZ. 
+ 
+Kısa Kod Formatı (II) 
+SERTİFİKA KODU

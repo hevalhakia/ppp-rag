@@ -1,0 +1,7 @@
+uygulanmaya başlanmıştır. 
+5.4.6 Kotasyon Emirleri 
+Limit fiyatlı alış ve satış emrinden oluşan ve sadece piyasa yapıcı/likidite sağlayıcı üyeler tarafından 
+girilebilen bir emir tipidir. Kotasyonu oluşturan alış ve satış emrine kotasyon emri denir. Kotasyon 
+emri bir bütün olarak iptal edilebileceği gibi sadece alış veya satış tarafı da iptal edilebilir. 
+5.4.7 Orta Nokta Emirleri 
+Orta Nokta emri (Mid-Point order), normal emir defterine kıyasla daha büyük miktarlı emirlerin kendi

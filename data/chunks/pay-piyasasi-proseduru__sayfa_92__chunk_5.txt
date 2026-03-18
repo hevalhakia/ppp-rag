@@ -1,0 +1,7 @@
+5.6.5 Emirlerde Geçerlilik Süresi 
+Sisteme iletilen emirler, dört farklı geçerlilik süresine sahip olabilir. 
+ 
+ 
+Günlük 
+PP’deki bütün pazarlarda aksi belirtilmedikçe girilen her emir, girildiği gün boyunca geçerlidir ve 
+işlem görmezlerse gün sonunda iptal edilirler.

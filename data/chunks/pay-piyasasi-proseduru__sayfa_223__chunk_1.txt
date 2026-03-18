@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 223 / 375 
+ 
+• 
+Ağırlıklı ortalama fiyattan gerçekleşen işlemlerin takas pozisyonları, işlem bazında 
+virgülden sonra iki haneye yuvarlanarak oluşturulur. 
+• AOF sıralarına iletilen emirlerde miktar, bu sıralarda minimum adet olan 100.000 lot ve 
+üzerinde, 1.000’in katları olarak girilir. Girilebilecek rakamlar 101.000, 102.000 ve 
+benzeri şekilde olabilir. Ancak 100.001 veya 100.999 gibi 1.000’in katları olmayan

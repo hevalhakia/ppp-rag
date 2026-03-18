@@ -1,0 +1,102 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 202 / 375 
+ 
+18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+1- Emirlere İlişkin Genel Bilgiler 
+Bu bölümde ilk olarak emirlerde öncelik kurallarına değinilecektir. Öncelik kurallarında 
+değişen fazla bir husus olmamakla birlikte bu tekrarın yararlı olacağı düşünülmektedir. 
+Aşağıda verilen kurallar aksi belirtilmedikçe limit fiyatlı emirlere ilişkindir. Bu kurallar 
+BISTECH sistemi üzerinde parametrik olup önceden duyurularak Borsa tarafından 
+değiştirilebilir. Hâlihazırda devrede olmayan uygulamalar bu nedenle paylaşılmıştır. 
+ 
+Bu bölümde ikinci olarak ise çeşitli kullanıcı tiplerinin emirler üzerinde yapacakları değişiklik 
+ve iptal bilgilerine yer verilmiştir. 
+ 
+Sonrasında sistemde mevcut olan (başlangıçta kullanılacak olan ve ilerleyen aşamalarda 
+kullanılma potansiyeli bulunan) emir türleri ve işleyişleri örneklerle anlatılmıştır. 
+ 
+1.1 
+BISTECH Pay Piyasasındaki Emir Tipleri 
+ 
+Geçerli olan emir tipleri ve özel işlem bildirimine ilişkin özet bilgi aşağıdaki tabloda 
+çıkartılmıştır. Bu değerler ilgili emirlerin girilebildiği tüm sıralarda aşağıdaki şekilde 
+belirlenmiştir ancak bunlar parametrik olup önceden duyurularak işlem sırası bazında ya da 
+tüm piyasa için değiştirilebilir. 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM BİLDİRİMİ/ 
+KOTASYON 
+Açığa Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum ve 
+Maksimum 
+Miktar Sınırı (*) 
+Limit 
+Evet 
+Evet 
+0,010 – 10 M 
+1 – 10 M 
+Piyasa 
+Evet (1) (2) 
+Evet (3) 
+0,010 – 10 M 
+1 – 10 M 
+Piyasadan Limite 
+Evet (1) (2) 
+Evet 
+0,010 – 10 M 
+1 – 10 M 
+Dengeleyici 
+Evet (1) (2) 
+Evet (3) 
+0,010 – 10 M 
+1 – 10 M 
+Özel İşlem Bildirimi (1. 
+Kademe) 
+Hayır 
+Hayır 
+10 M – 50 M 
+---  (4) 
+Özel İşlem Bildirimi (2. 
+Kademe) 
+Hayır 
+Hayır 
+50.000.001 – 
+250 M 
+---  (4) 
+Kısmi Görünme Koşullu 
+Evet 
+Evet 
+0,010 – 10 M (5) 
+1 – 10 M (5) 
+Kotasyon 
+Hayır 
+Hayır 
+ 0,010 – 10 M 
+1 – 10 M 
+Orta Nokta  
+Hayır 
+Evet 
+100.000 – 30 M 
+--- 
+AOF (TAR) 
+Hayır 
+Evet 
+--- 
+100.000 – 10 M 
+(1) Sadece yukarı adım (up-tick) kuralı uygulanmayanlarda açığa satış olarak verilebilir. 
+(2)Piyasa, piyasadan limite ve dengeleyici emirler yalnızca açığa satışa izin verilen seans 
+bölümlerinde “açığa satış” olarak girilebilir. 
+(3) Sadece KİE olabilir. 
+(4) Sınır tanımlanmamıştır ancak sistemde mevcuttur, önceden duyurularak tanımlanabilir. 

@@ -1,0 +1,167 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 295 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:32, Sürüm 3.12 ile yapılan değişiklikler 
+Emir/Piyasa/Pazar/ 
+Seans Tipleri 
+Emir İptali/Miktar 
+Azaltımı/Fiyat 
+Kötüleştirme 
+Cari Fiyat Seviyesinde Emir İptali/Miktar 
+Azaltımı/Fiyat Kötüleştirme 
+(Baz Puan–bps) 
+0-5 Saniye 
+6-10 saniye 
+11. saniye ve 
+sonrası (Baz 
+Puan–bps) 
+  
+(Baz Puan–
+bps) 
+(Baz Puan–
+bps) 
+Sürekli İşlem Yönteminde 
+Limit 
+Fiyatlı 
+Normal 
+Emir 
+0,1 
+0,625 
+0,375 
+0,25 
+KİE (Sistem tarafından 
+iptal edilen) 
+0 
+0 
+0 
+0 
+Birincil Piyasa (Sabit veya 
+Değişken Fiyattan Talep 
+Toplama) 
+0,125 
+0,125 
+0,125 
+0,125 
+Birincil Piyasa (Sürekli 
+İşlem) 
+0,1 
+0,625 
+0,375 
+0,25 
+Seansın 
+Tek 
+Fiyatlı 
+Bölümleri 
+0,125 
+0,125 
+0,125 
+0,125 
+Kapanış 
+Fiyatından 
+İşlemler Aşaması 
+0,1 
+0,625 
+0,375 
+0,25 
+ 
+(…) 
+ 
+Notlar: 
+… 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesinin dışında kalan fiyat seviyelerinde emrin tamamen iptal 
+edilmesi, fiyatının kötüleştirilmesi veya emir miktarının azaltılması durumlarında her bir emrin 
+azaltılan kısmının ve iptal edilen/fiyatı kötüleştirilen emrin tamamının TL hacmi üzerinden 0,1 bps 
+ücret alınır. 
+• 
+Seansın tek fiyatlı bölümlerinde emrin tamamen iptal edilmesi, fiyatının kötüleştirilmesi veya emir 
+miktarının azaltılması durumlarında her bir emrin azaltılan kısmının ve iptal edilen/fiyatı 
+kötüleştirilen emrin tamamının TL hacmi üzerinden 0,125 bps ücret alınır. 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesindeki emirlerde fiyat kötüleştirme, miktar azaltma ve 
+iptal ücretleri gerçekleştirildikleri sürelere göre farklı hesaplanmaktadır. Üç kademede yapılan 
+hesaplamada emirlerin sisteme iletilmesini veya emir üzerinde yapılan en son değişikliği takiben; 
+Emir/Piyasa/Pazar/ 
+Seans Tipleri 
+Emir İptali/Miktar 
+Azaltımı/Fiyat 
+Kötüleştirme 
+Cari Fiyat Seviyesinde Emir İptali/Miktar 
+Azaltımı/Fiyat Kötüleştirme 
+(Baz Puan–bps) 
+0-5 Saniye 
+6-10 saniye 
+11. saniye ve 
+sonrası (Baz 
+Puan–bps) 
+  
+(Baz Puan–
+bps) 
+(Baz Puan–
+bps) 
+Sürekli İşlem Yönteminde 
+Limit 
+Fiyatlı 
+Normal 
+Emir 
+0,120 
+0,750 
+0,450 
+0,300 
+KİE (Sistem tarafından 
+iptal edilen) 
+0 
+0 
+0 
+0 
+Birincil Piyasa (Sabit veya 
+Değişken Fiyattan Talep 
+Toplama) 
+0,150 
+0,150 
+0,150 
+0,150 
+Birincil Piyasa (Sürekli 
+İşlem) 
+0,120 
+0,750 
+0,450 
+0,300 
+Seansın 
+Tek 
+Fiyatlı 
+Bölümleri 
+0,150 
+0,150 
+0,150 
+0,150 
+Kapanış 
+Fiyatından 
+İşlemler Aşaması 
+0,120 
+0,750 
+0,450 
+0,300 
+ 
+(…) 
+ 
+Notlar: 
+… 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesinin dışında kalan fiyat seviyelerinde emrin tamamen 
+iptal edilmesi, fiyatının kötüleştirilmesi veya emir miktarının azaltılması durumlarında her bir 
+emrin azaltılan kısmının ve iptal edilen/fiyatı kötüleştirilen emrin tamamının TL hacmi üzerinden 
+0,120 bps ücret alınır. 
+• 
+Seansın tek fiyatlı bölümlerinde emrin tamamen iptal edilmesi, fiyatının kötüleştirilmesi veya emir 
+miktarının azaltılması durumlarında her bir emrin azaltılan kısmının ve iptal edilen/fiyatı 
+kötüleştirilen emrin tamamının TL hacmi üzerinden 0,150 bps ücret alınır. 
+• 
+Sürekli işlem yönteminde cari fiyat seviyesindeki emirlerde fiyat kötüleştirme, miktar azaltma ve 
+iptal ücretleri gerçekleştirildikleri sürelere göre farklı hesaplanmaktadır. Üç kademede yapılan 
+hesaplamada emirlerin sisteme iletilmesini veya emir üzerinde yapılan en son değişikliği takiben; 

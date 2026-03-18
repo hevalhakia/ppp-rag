@@ -1,0 +1,81 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 328 / 375 
+ 
+02.01.2024 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:40, Sürüm 3.20 ile yapılan değişiklikler 
+5.4.3 Piyasadan Limite Emirler 
+(…) 
+Maksimum 3 milyon TL sınırına tabidir. Bu tutar piyasa emirlerinde olduğu gibi 
+belirlenir. 
+5.4.3 Piyasadan Limite Emirler 
+(…) 
+Maksimum emir değeri sınırına tabidir. Bu tutar piyasa emirlerinde olduğu gibi 
+belirlenir. 
+ 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+Tablo-14: Maksimum Emir Değeri Sınırları 
+No 
+Emir Değeri 
+1. Grup 
+4 milyon TL 
+2. Grup 
+3 milyon TL 
+3. Grup 
+2 milyon TL 
+4. Grup 
+1 milyon TL 
+5. Grup 
+0,5 milyon TL 
+6. Grup 
+0,1 milyon TL 
+(…) 
+ 
+Tüm Borsa Yatırım Fonları (.F) için maksimum emir değeri, önceki uygulamada 
+olduğu gibi 3 milyon TL olarak korunmuştur. 
+(…) 
+ 
+Temerrüt ve Resmi Müzayede sıraları için maksimum emir değeri 1 milyon TL, birincil 
+piyasada (.BE sıralarında) 100.000 TL olmakla beraber bu sınırlar, PPOD tarafından 
+satışı/alışı talep edilen miktara göre farklı belirlenebilmektedir. 
+(…) 
+Pay Piyasası Direktörü piyasanın gerektirdiği durumlarda, maksimum emir değeri 
+sınırlarını resen sermaye piyasası aracı bazında iki katına kadar genişletebilir. 
+(…) 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+(…) 
+Tablo-14: Maksimum Emir Değeri Sınırları 
+No 
+Emir Değeri 
+1. Grup 
+10 milyon TL 
+2. Grup 
+7,5 milyon TL 
+3. Grup 
+5 milyon TL 
+4. Grup 
+2,5 milyon TL 
+5. Grup 
+1 milyon TL 
+6. Grup 
+0,5 milyon TL 
+(…) 
+ 
+Borsa Yatırım Fonu Katılma Payları, Gayrimenkul Yatırım Fonu Katılma Payları, 
+Girişim Sermayesi Yatırım Fonu Katılma Payları ve Gayrimenkul Sertifikaları 
+için maksimum emir değeri 5 milyon TL olarak uygulanır. 
+(…) 
+Temerrüt ve Resmi Müzayede sıraları için maksimum emir değeri 2,5 milyon TL, 
+birincil piyasada (.BE sıralarında) 500.000 TL olmakla beraber bu sınırlar, PPOD 
+tarafından satışı/alışı talep edilen miktara göre farklı belirlenebilmektedir. 
+(…) 
+ 
+ 
+ 
+ 
+ 

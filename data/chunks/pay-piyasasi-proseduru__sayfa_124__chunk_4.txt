@@ -1,0 +1,8 @@
+SEPET kelimesine ait “S” ve “P” harflerinin devamında ihraççı kuruluşu temsil eden bir harf yer 
+alır. Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir (Ç, İ, Ö, Ğ, 
+Ş, Ü harfleri kullanılmaz). 
+ 
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir. 
+ 
+Dördüncü karakter için A-O arası harfler alım hakkı veren (call) varantlar için, P-Z arası harfler 
+satım hakkı veren (put) varantlar için kullanılır.

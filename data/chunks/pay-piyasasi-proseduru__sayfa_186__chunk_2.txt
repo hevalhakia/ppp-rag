@@ -1,0 +1,9 @@
+Özel işlem bildirimi yapılabilir. 
+Açığa satış yapılabilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emirler iptal edilebilir. 
+P_SUREKLI_ISLEM_HFL 
+Varant ve sertifikalarda uygulanan hareketli fiyat değişme sınırlarının hesaplandığı ve emirlerin 
+girildiği anda sürekli işlem yöntemiyle eşleşerek işleme dönüştüğü seans durumudur. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Alış kotasyonu girilmeden önce emir girilemez.

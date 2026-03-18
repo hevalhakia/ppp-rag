@@ -1,0 +1,7 @@
+üyelere yapılacak iade vb. hususlar Takasbank düzenlemelerinde yer almaktadır. 
+ 
+Diğer taraftan, önceki yapıda Takasbank tarafından T+3 sabahı Borsaya yapılan bildirim sonrasında 
+Borsa tarafından XCH özel üye kodu ile yürütülmekte olan temerrüt işlemleri, BISTECH Sistemiyle 
+birlikte temerrüde düşen üye adına (on behalf) doğrudan Takasbank tarafından gerçekleştirilmektedir. 
+ 
+Takasbank tarafından, temerrüt nedeniyle oluşan pozisyon açığını kapatmak ve aynı gün valörlü

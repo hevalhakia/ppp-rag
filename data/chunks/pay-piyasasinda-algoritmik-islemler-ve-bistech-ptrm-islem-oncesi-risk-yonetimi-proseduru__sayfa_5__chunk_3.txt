@@ -1,0 +1,10 @@
+2. Amaç, Kapsam ve Dayanak 
+2.1. 
+Amaç ve Kapsam 
+Bu düzenlemenin amacı, Borsa İstanbul Anonim Şirketi bünyesinde eş yerleşim merkezinde 
+veya üye merkezlerinde, üyelerin kendilerine veya müşterilerine ait elektronik emir iletim 
+sistemlerini kurarak, bu sistemler üzerinde çalışan algoritmik yazılımlar vasıtasıyla tamamen 
+elektronik ortamda üretilen emirleri, Sistem’e ileten üye ve kullanıcıların uymaları gereken 
+esasları belirlemektir. 
+2.2. 
+Dayanak

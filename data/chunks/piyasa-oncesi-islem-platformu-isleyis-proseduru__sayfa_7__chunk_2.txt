@@ -1,0 +1,16 @@
+kıymet işlemlerine konu edilmezler.   
+d) Platformda işlem gören paylar otomatik sıra 
+durdurma uygulamasına tabi değildir.   
+e) Platformda gerçekleştirilen işlemlere ait veriler 
+Borsa Bülteni’nde ayrı bir Pay Piyasası bölümü 
+olarak PÖİP işlemleri altında gösterilir.   
+ 
+  
+ 
+4-İşlem Görme Esasları  
+  
+.... işlem görecektir.  
+  
+a) Platformda “tek fiyat yöntemi” uygulanır ve bir 
+gün içerisinde 5 kez fiyat belirlenir. İşlemler Pay 
+Piyasası pazarlarında uygulanan seans saatleri

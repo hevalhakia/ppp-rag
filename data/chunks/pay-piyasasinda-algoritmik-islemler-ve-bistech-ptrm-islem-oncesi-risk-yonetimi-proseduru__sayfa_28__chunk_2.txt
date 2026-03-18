@@ -1,0 +1,34 @@
+Toplam Açığa Satış 
+F: 
+Net İşlem 
+F = |C-D| 
+G: 
+Toplam Açık Emirler 
+G = A+B 
+H: 
+Toplam Alış  
+H = A+C 
+I: 
+Toplam Satış 
+I = B+D 
+J: 
+Toplam Net Alış 
+J = C-D+A 
+K: 
+Toplam Net Satış 
+K = D-C+B 
+ 
+ 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri)  
+… 
+ 2.2.3 Tekrar Eden Emir Limiti 
+Bir risk grubu içerisindeki kullanıcılar 
+tarafından belirli bir süre (saniye bazında) 
+içerisinde aynı enstrümana iletilen aynı 
+miktarlı, aynı fiyatlı ve aynı yönlü

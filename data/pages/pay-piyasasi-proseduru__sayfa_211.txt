@@ -1,0 +1,115 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 211 / 375 
+ 
+Örnek: 
+ 
+1. Adım: Bir payda girilmiş olan emirler şu şekildedir (Hepsi ya da hiçbiri emri girilmeden 
+önce): 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,50 
+11,00 
+100 
+ 
+ 
+100 
+10,50 
+11,10 
+100 
+ 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+Emir defteri yukarıdaki tabloda görüldüğü gibi iken satış tarafına 10,50 TL’den 400 lotluk 
+“Hepsi ya da Hiçbiri” (AON) koşullu emir girilmesi durumda emir defteri aşağıdaki gibi 
+olmaktadır: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,50 
+10,50 
+- 
+400 
+ 
+100 
+10,50 
+11,00 
+100 
+ 
+ 
+100 
+10,40 
+11,10 
+100 
+ 
+ 
+Alış tarafında 10,50 TL fiyat seviyesinde, girilen Hepsi ya da Hiçbiri koşullu emrin tamamını 
+(400 adet) karşılamaya yetecek miktarda emir bulunmadığından (alış tarafında 10,50 TL fiyat 
+seviyesinde toplam 200 lotluk emirler bulunmaktadır) emir (AON) pasife yazılır. 
+ 
+2. Adım: Sıraya 100 lot, alış, piyasa (Kalanı İptal Et) emri gönderildiğinde girilen piyasa emir 
+miktarı pasifte bekleyen 400 lotluk Hepsi ya da Hiçbiri koşullu emrin tamamını karşılayacak 
+miktarda olmadığı için ilgili Piyasa emri, emir defterinde 2. kademede bekleyen 11,00 TL 
+fiyatlı 100 lotluk emirle eşleşir ve emir defteri aşağıdaki gibi olur: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,50 
+10,50 
+- 
+400 
+ 
+100 
+10,50 
+11,10 
+100 
+ 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+3. Adım: Sıraya 200 lot, alış, piyasa emri (Kalanı İptal Et) gönderildiğinde girilen piyasa emir 
+miktarı pasifte bekleyen 400 lotluk Hepsi ya da Hiçbiri koşullu emrin tamamını karşılayacak 
+miktarda olmadığı için ilgili Piyasa emri, emir defterinde 2. kademede bekleyen 11,10 TL 
+fiyatlı 100 lotluk emirle eşleşir (Eşleşmeden kalan 100 lot iptal edilir). 
+ 

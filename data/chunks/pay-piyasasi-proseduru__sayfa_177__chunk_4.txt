@@ -1,0 +1,6 @@
+Özel işlem bildirimi yapılamaz. 
+P_BP_SUREKLI_ISLEM 
+Yeni alma haklarından arta kalan payların birincil piyasada satılması için oluşturulan sürekli işlem seans 
+durumudur (BE sıraları). 
+Limit emir, piyasa emri, piyasadan limite, KİE girilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir.

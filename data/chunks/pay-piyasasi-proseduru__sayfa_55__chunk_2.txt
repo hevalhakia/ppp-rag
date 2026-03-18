@@ -1,0 +1,6 @@
+Tek Fiyat İşlem Yöntemi İşleyiş Esasları 
+Tek fiyat yöntemi, belirli bir zaman dilimi boyunca emirlerin eşleştirme yapılmaksızın Sisteme kabul 
+edilip, bu süre sonunda en yüksek miktarda işlemin gerçekleşmesini sağlayan fiyat seviyesinin 
+hesaplandığı, tüm işlemlerin bu fiyat seviyesinden gerçekleştiği işlem yöntemidir. 
+ 
+Tek fiyat yönteminde alım satım emirlerinin Sisteme girişi, eşleştirilmesi ile emir ve işlem bilgilerinin

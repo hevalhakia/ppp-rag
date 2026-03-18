@@ -1,0 +1,22 @@
+07:30:00 
+4 OPENING AUCTION ORDER COLLECTION 
+P_ACS_EMR_TP2_PY_EIY 
+09:40:00 
+5 UNCROSSING 
+P_ESLESTIRME 
+09:55:00 
+(…) 
+ 
+ 
+ 
+PAY (Tek Fiyat) 
+(EQUITIES - SINGLE PRICE - CONTINUOUS AUCTIONS) 
+P_TF2_APY_YG 
+(Tek fiyat emir toplama süresi boyunca bilgi yayını kısıtlanan, açılış seansında piyasa ve piyasadan limite 
+emir kullanılmayan ve açılış seansında emir iptali, miktar azaltması ve fiyat kötüleştirmesi yapılamayan 
+işlem sıraları için) 
+  
+EN 
+TR 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION

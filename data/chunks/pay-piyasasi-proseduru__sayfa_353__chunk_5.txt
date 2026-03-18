@@ -1,0 +1,17 @@
+başlamasına kalan 15 dakika içerisinde (17:45 – 18:00) devre 
+kesici çalışırsa emir toplama süresi 10 dakikadan 15 
+dakikaya çıkartılır ve sırada eşleştirme yapılmadan emir 
+toplama süreci izleyen kapanış seansı aşamasında da devam 
+eder. Eşleştirme, kapanış seansının emir toplama aşamasının 
+sona ermesi ile birlikte gerçekleştirilir. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(…) 
+5.3.4.2 
+ Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+BIST 100 Endeksinin gün içerisinde önceki günün kapanışına göre %6 veya daha

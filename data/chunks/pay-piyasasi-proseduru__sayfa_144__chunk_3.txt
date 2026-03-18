@@ -1,0 +1,11 @@
+izahnamede yer alan bilgiler dikkate alınarak PPD tarafından belirlenir ve ilan edilir. 
+ 
+Baz Fiyat 
+Sertifikaların halka arz (nitelikli yatırımcıya ihraç) fiyatı Borsa’da ilk işlem gününde baz fiyat olarak 
+alınır. Sonraki günlerde baz fiyat paylarda geçerli yöntem ile belirlenir. 
+ 
+Fiyat Marjı 
+Gayrimenkul sertifikalarında fiyat marjı %5 olarak uygulanır. 
+ 
+Fiyat Adımı 
+Paylarda uygulanan fiyat seviyeleri ve fiyat adımları gayrimenkul sertifikaları için de geçerlidir.

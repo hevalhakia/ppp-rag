@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 131 ) 
+Satım Hakkı Veren (Put) Varantlarda: İşleme koyma fiyatının varlığın piyasa fiyatına eşit ve az 
+olması durumunda işlem yapılmaz (varantın başabaşta ya da zararda olması durumu). İşleme 
+koyma fiyatının varlığın piyasa fiyatından yüksek olması durumunda ise (varantın kârda olması 
+durumu) senetler ihraççı hesabına aktarılır ve ihraççı söz konusu işlemin karşılığı olan tutarı 
+yatırımcının hesabına aktarır. 
+ 
+Temerrüt İşlemleri 
+Vade sonuna kadar olan dönemde Borsada gerçekleştirilen varant işlemlerinden kaynaklanan 
+yükümlülüklerini takas günü belirlenen süreler içerisinde yerine getiremeyen Borsa üyesi, herhangi 
+bir ihbara gerek kalmaksızın temerrüde düşmüş sayılır ve PP için belirlenmiş temerrüt esasları 
+çerçevesinde işlem yapılır. 
+ 
+Borsada gerçekleştirilen temerrüt alış ve satış işlemlerinde “TV” özellik kodu kullanılır. 
+ 
+Vadeye kadar olan dönem içerisinde oluşan temerrütlerde vade sonunda: 
+− Alım (Call) Varantlarda işleme koyma fiyatının varlığın piyasa fiyatına eşit veya fazla olması 
+durumunda, Satım (Put) Varantlarda ise işleme koyma fiyatının varlığın piyasa fiyatına eşit 
+veya az olması durumunda (varantın başabaşta ya da zararda olması durumu) kayden 
+temerrüt kapatma işlemi (alım satım işlemi yapılmaz) yapılarak temerrüde düşen kurum için 
+temerrüt hükümleri uygulanır. 
+− Alım (Call) Varantlarda İşleme koyma fiyatının varlığın piyasa fiyatından düşük olması, 
+Satım (Put) Varantlarda işleme koyma fiyatının varlığın piyasa fiyatından yüksek olması 
+durumunda ise (varantın kârda olması durumu) aradaki fark (nakit uzlaşı tutarı) temerrüde 
+düşen üye/üyelerden tahsil edilerek alacaklı üye/üyelerin Takasbank nezdindeki serbest cari 
+hesaplarına aktarılır. Temerrüde düşen kurumun nakit uzlaşı tutarını belirlenen sürede 
+yatırmaması durumunda PP temerrüt işlemleri esasları çerçevesinde işlem yapılır. 
+ 
+Varant vadesinde ve vade sonundan önceki iki işlem gününde yapılan işlemlerden dolayı kıymet 
+temerrüdüne düşen taraf, oluşan kıymet açığı nedeniyle hak kaybına uğrayan tarafların temerrüde 
+konu varant ile ilgili kayıplarını karşılamak durumundadır çünkü vade gününde ve vade sonundan 
+önceki iki işlem gününde yapılan işlemlerden dolayı oluşan kıymet açıkları için vade tarihi içinde 
+temerrüt sırası açılarak kıymetleri temin etmek mümkün değildir. Böyle olunca hak sahipleri 
+açısından gerek alım (call) gerekse satım (put) varantlarında varantın kârda olması durumunda, 
+hakkın kullanılamaması nedeniyle bir mağduriyet oluşmaktadır. Bu nedenle söz konusu süre içinde 
+temerrüde düşen taraf, varant kârda ise hak sahibinin varanttan doğan haklarını karşılamak 
+durumundadır. Temerrüt matrahını nakit uzlaşı sonucu hak sahibinin alacak olduğu tutar oluşturur, 
+temerrüt faizi bu tutar üzerinden işletilir. 
+ 
+18) Diğer Konular 
+Özellik Kodu 
+Varantlarda özellik kodu “V” olacaktır. Temerrüt işlemleri için “TV”, resmî müzayede işlemleri 
+için “MV” özellik kodu kullanılacaktır. 
+ 
+Sermaye Artırımı, Temettü Ödemelerinde Fiyat Ayarlamaları 
+Sermaye artırımı, temettü ödemeleri, şirket devralma/birleşmelerinde fiyat/dönüşüm oranını 
+ayarlama görevi, ihraççı kuruluşa/piyasa yapıcıya aittir. İhraçcı kuruluş/piyasa yapıcı, hesapladığı 
+işleme koyma fiyatını/dönüşüm oranını en geç seansın olağan başlangıç saatinden 1 saat öncesinde 

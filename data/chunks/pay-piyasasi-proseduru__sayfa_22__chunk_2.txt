@@ -1,0 +1,8 @@
+Borsada halka arz edilebilir. 
+ 
+Borsada payları işlem gören ortaklıkların sermaye artırım sürecinde, yeni pay alma hakkı 
+kullanımından sonra kalan payların Borsada satışında, satış duyurusu satış başlangıcından en az bir 
+işlem günü önce KAP’ta ilan edilir. 
+ 
+Birincil piyasada, yalnız halka arza aracılık eden üye, satışa konu paylar için satış emri verebilir.  
+Buradan satın alınan paylar, birincil piyasada yeniden satışa sunulamaz.

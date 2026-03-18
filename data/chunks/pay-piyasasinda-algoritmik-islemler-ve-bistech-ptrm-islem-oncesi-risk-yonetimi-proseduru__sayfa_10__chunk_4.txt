@@ -1,0 +1,2 @@
+Takasbank sisteminde tanımlı olan işlem hesapları ile tutarlı olup olmadıklarını da kontrol ettiği 
+görülmektedir.

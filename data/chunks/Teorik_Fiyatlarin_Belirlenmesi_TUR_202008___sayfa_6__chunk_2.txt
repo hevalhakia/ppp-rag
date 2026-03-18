@@ -1,0 +1,8 @@
+halka arzına başlandığı veya TSİ’ne konu edildiği gün teorik fiyat, brüt temettü
+ödeme tarihine göre madde 7.1.’deki formülde n2=0 varsayılarak belirlenir.
+8.
+Sermaye Azaltımlarında Teorik Fiyatın Belirlenmesi
+Payların sermaye azaltımı sonrası teorik fiyatı aşağıdaki yöntemle hesaplanır:
+(Şirketin Sermaye Azaltımı Öncesi Piyasa Değeri) = (Şirketin Sermaye Azaltımı Sonrası
+Piyasa Değeri)
+(Azaltım Öncesi Pay Sayısı X Azaltım Öncesi Fk ) = (Azaltım Sonrası Pay Sayısı X

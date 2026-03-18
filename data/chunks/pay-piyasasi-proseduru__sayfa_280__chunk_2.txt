@@ -1,0 +1,13 @@
+5.3.1.1 Tanımlar 
+ 
+Kotasyon Miktarı Üst Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği maksimum emir değeri olan 3 milyon TL 
+sınırına karşılık gelen kotasyon miktarıdır. 
+ 
+5.3.1.1 Tanımlar 
+ 
+Kotasyon Miktarı Üst Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği maksimum emir değeri sınırına karşılık 
+gelen kotasyon miktarıdır. 
+5.3.1.10.1 Farklılaştırılmış Borsa Payı Oranları 
+Piyasa yapıcı üyenin, Sisteme girdiği kotasyon emirleri ile gerçekleştirdiği işlemlerine

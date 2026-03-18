@@ -1,0 +1,19 @@
+açısından geçerli olma niteliğini yitirecektir. 
+• 
+Kotasyonun fiyatları ve miktarları bu düzenlemede yer alan kurallar dâhilinde serbestçe 
+değiştirilebilir. 
+• 
+Alış-satış kotasyonlarına ait miktarlar, ayrı ayrı ya da birlikte, piyasa yapıcı üye tarafından 
+yükseltilebilir ya da düşürülebilir. Miktarı değiştirilen kotasyonlar önceliğini yitirir. 
+Fiyat Seviyesi 
+(TL) 
+Maksimum Yayılma Aralığı 
+Adım Sayısı/% Fiyat Aralığı 
+0,01 – 1,00 
+6 
+1,01 – 2,50 
+8 
+2,51 – 10,00 
+10 
+10,01 ve üzeri 
+%1

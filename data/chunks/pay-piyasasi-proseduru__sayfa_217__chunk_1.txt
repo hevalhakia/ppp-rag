@@ -1,0 +1,19 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 217 / 375 
+ 
+• Kısmi görünme koşullu emirler OUCH kullancıları tarafından iletilemez. 
+ 
+Örnek 1: Pasifte Bekleyen Kısmi Görünme Koşullu Emirler 
+ 
+Bir payda girilmiş olan emirler sonrasında bekleyen emirlerin durumu şu şekildedir: 
+ 
+(İlk sırada bekleyen emir 100 lotluk kısmi görünme koşullu emir olup bu emrin 20 lotu 
+görünecek şekilde sisteme gönderilmiştir.) 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar

@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 60 ) 
+Bilindiği üzere Pay Piyasası Yönergesi’nin 17. maddesinde tanımlanmış olan bir referans fiyat kuralı 
+mevcuttur. Bundan ayrı olarak bu düzenlemeyle sadece açılış seansına özgü bir referans fiyat kavramı 
+oluşturulmuş ve bu kavram “Açılış Referans Fiyatı–ARF” olarak adlandırılmıştır. Aşağıdaki 
+fiyatlardan en son güncellenen fiyat, ARF olarak seçilir: 
+ 
+1. Kapanış fiyatı 
+2. Baz fiyat 
+3. Son işlem fiyatı 
+4. Borsa tarafından belirlenen referans fiyat 
+ 
+Borsa Yönetim Kurulu, önceden ilan etmek koşuluyla, ARF’nin yukarıda belirtilen yöntemlerden 
+farklı bir şekilde belirlenmesine karar verebilir. 
+ 
+2) Emirlerin İşlem Görme Sırası 38F39 
+1. Piyasa emirleri 
+2. Piyasadan limite emirler (*) 
+3. Limit fiyatlı emirler 
+4. Dengeleyici emirler 
+(*) Piyasa emirleri ile piyasadan limite emirler arasında zaman önceliğine bakılır. 
+ 
+Tek fiyat yönteminde girilen piyasa emirlerinin limit fiyatlı emirlere göre fiyat öncelikleri 
+bulunmakla beraber piyasa emirleri kendi aralarında zaman önceliğine göre değerlendirilirler. Piyasa 
+emirleri, belirlenen denge fiyatı üzerinden eşleştikten sonra varsa pasifte kalan piyasa emirleri limit 
+fiyatlı emirler ile yine denge fiyatı üzerinden eşleşirler. Piyasa emirleri eşleştikten sonra pasifte kalan 
+limit fiyatlı emirlerin bulunması durumunda, bu limit fiyatlı emirler kendi aralarında eşleşirler.  
+ 
+Açılış fiyatından daha “iyi” fiyat seviyelerindeki limit fiyatlı emirler (alışta daha yüksek, satışta daha 
+düşük fiyatlı emirler) ve açılış fiyatı seviyesindeki limit fiyatlı emirler, önce fiyat sonra zaman 
+önceliği dikkate alınarak açılış fiyatından eşleşerek işlem görür. Bir tarafta açılış fiyatı seviyesinde 
+bekleyen limit fiyatlı emirler kalmasına rağmen karşı tarafta eşleşebilecek fiyat seviyesinde limit 
+fiyatlı emrin bulunmadığı durumda, bu limit fiyatlı emirler karşı taraftaki dengeleyici emirler ile 
+eşleşerek işlem görür. 
+ 
+Dengeleyici emirler, açılış ve kapanış seansları da dâhil olmak üzere tek fiyat yöntemi uygulanan tüm 
+seans bölümlerinde, fiyat belirleme sürecinde hesaba katılmayan ancak belirlenen eşleşme fiyatı 
+seviyesinde karşılanmadan kalan emirler ile işlem yapmak üzere girilen emirlerdir. 
+ 
+Dengeleyici emirler arasındaki öncelik sıralaması emrin Sisteme giriş zamanına göre belirlenir. Her 
+iki tarafta da açılış fiyatı seviyesindeki limit fiyatlı emirlerin tükenmesinin ardından, alış ve satış 
+tarafındaki dengeleyici emirler birbirleri ile karşılaşarak açılış fiyatından işleme dönüşürler. Herhangi 
+bir eşleşme işlemine konu olmayan dengeleyici emirler iptal edilirler. 
+ 
+3) Veri Yayını 
+ 
+39 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir. 

@@ -1,0 +1,8 @@
+sıralarına ulaşması için en az iki FixAPI oturumu açması zorunludur. Eşyerleşim (co-
+location) ve uzak erişim noktalarından kullanılabilir. FixAPI kapasiteleri ve bunların 
+değişimine ilişkin kurallar gruplama bazında yapılmaktadır. Örneğin 12 emir/saniye 
+kapasitesine sahip 1 kullanıcı sahibi olan yatırım kuruluşuna BISTECH sisteminde 
+her bir grup oturumu için 12 emir/saniye kapasiteli bir FixAPI kullanıcısı (toplamda 
+2) tahsis edilir. 
+ 
+•             Referans Veri (FixAPI Reference Data):

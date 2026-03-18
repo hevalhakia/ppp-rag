@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 67 ) 
+• 
+Bir sermaye piyasası aracının işlemlerinin durdurulduğu süre boyunca Sistemde var olan bir 
+kotasyon emri üzerinde herhangi bir değişiklik yapılamaz ve iptal edilemez. 
+• 
+Girilen bir normal emir öncelik kurallarına uygun olarak bir kotasyonla veya kotasyon 
+haricindeki başka bir emirle eşleşerek işlem görebilir. 
+• 
+Piyasa yapıcı üye, portföyünde karşılığı bulunmayan miktardaki kotasyon satışını kotasyon

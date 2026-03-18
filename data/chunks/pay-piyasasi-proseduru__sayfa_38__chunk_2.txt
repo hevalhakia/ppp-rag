@@ -1,0 +1,9 @@
+piyasası aracı, işlem türü veya işlem yöntemi bazında farklı sürelerde farklı seanslar yapılmasına 
+karar verebilir. 
+ 
+Bir İşlem Gününde Tek Seans Uygulaması 
+BISTECH geçişi ile birlikte tüm güne yayılan tek bir seans yapılmaktadır. Resmî/idari tatil veya 
+yarım iş günü olması nedeniyle yarım seans yapılacak günlerde işlemler, kapanış bölümü ile 
+bitirilecektir. 
+ 
+Tam gün ve yarım günler için seansın işleyişine ait detaylı bilgileri içeren ve aşağıda belirtilen iki

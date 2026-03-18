@@ -1,0 +1,12 @@
+mümkündür. Örneğin birinci grupta yer alan ABCD.E sırası ikinci gruba alınabilir. Söz 
+konusu değişikliklerin sık olmamakla birlikte zaman zaman önceden duyurulmak suretiyle 
+yük dengeleme maksatlı olarak yapılabileceği göz önünde bulundurulmalıdır. 
+ 
+FixAPI-OE (OrderEntry – Emir Giriş) ve OUCH kanallarında her iki gruba ayrı 
+ayrı bağlantı kurulması gerekmektedir. Enstrümanların grup (partition) bilgisi FixAPI-
+RD 
+(ReferenceData–Referans 
+Veri) 
+kanalındaki 
+“SecurityDefinition 
+Report”

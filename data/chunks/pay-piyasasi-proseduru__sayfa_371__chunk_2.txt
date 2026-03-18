@@ -1,0 +1,6 @@
+büyük fiyatlı emirler emir defterine kabul edilmez. Sonrasında iletilen 0,98 TL, 
+0,99 TL, 1,00 TL, 1,01 TL ve 1,02 TL fiyatlı alış kotasyonları 1 TL fiyat seviyesi 
+için %3 olarak belirlenmiş olan sapma eşiğine ulaşmadığından fiyat değişme 
+sınırlarını değiştirmeyecektir. Fakat 0,97 TL seviyesinden alış kotasyonu 
+iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 0,97 TL seviyesi üzerine 
+uygulanacak %10’luk fiyat marjıyla yeniden hesaplanan fiyat değişme sınırları

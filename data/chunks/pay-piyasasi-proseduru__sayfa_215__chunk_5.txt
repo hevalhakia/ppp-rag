@@ -1,0 +1,7 @@
+miktar kadar kısım - girilmiş olan limit fiyatından - emir defterine yazılır. 
+• 
+Açığa çıkan bu kısım, açığa çıktığı anda girilmiş yeni bir emir gibi fiyat ve zaman 
+önceliğine göre emir defterinde yerini alır. 
+• 
+Bu süreç emrin tamamı karşılanıp bitinceye, geçerlilik süresi sona erinceye veya emir 
+iptal edilinceye kadar devam eder.

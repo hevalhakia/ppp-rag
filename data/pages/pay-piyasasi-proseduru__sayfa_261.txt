@@ -1,0 +1,117 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 261 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:19, Sürüm 2.9 ile yapılan değişiklikler 
+b) Platformda işlemlerin başlayacağı ilk gün, ortaklık 
+payları serbest marj ile işlem görmeye başlar, işlem 
+gerçekleşinceye kadar serbest marj uygulanır. İlk işlemin 
+gerçekleşmesini izleyen tek fiyat emir toplama bölümünde, 
+bir önceki işlem fiyatı üzerinden baz fiyat tespit edilir ve 
+fiyat marjı uygulanarak fiyat değişim sınırları hesaplanır.. 
+ 
+b) Platformda işlemlerin başlayacağı ilk gün, ortaklık 
+payları serbest marj ile işlem görmeye başlar, işlem 
+gerçekleşinceye kadar serbest marj uygulanır. İlk işlemin 
+gerçekleşmesini izleyen tek fiyat emir toplama bölümünde, 
+bir önceki işlem fiyatı üzerinden baz fiyat tespit edilir ve 
+fiyat marjı uygulanarak fiyat değişim sınırları hesaplanır. 
+Bununla birlikte, Pay Piyasası Yönergesinin ilgili 
+maddesi uyarınca fiili dolaşım oranı %5’in altında 
+kalan ve diğer pazarlardan PÖİP’e alınan paylar, varsa 
+PÖİP’te işlem görmeye başlamadan önceki son işlem 
+fiyatlarına göre oluşmuş baz fiyat ve PÖİP fiyat 
+marjlarına göre hesaplanacak fiyat limitleriyle işlem 
+görmeye başlar.  
+ 
+ 
+4.3.4.1 Ortaklıkların İşlem Sıralarının Geçici Olarak 
+Kapatılması Taleplerinin Borsaya İletilme Yöntemi 
+Ortaklıkların işlem sıralarının geçici olarak kapatılması 
+taleplerinin aşağıda belirlenen yöntemle Borsaya iletilmesi 
+gerekmektedir:  
+a) Sermaye piyasası araçları Borsamızda işlem görmeye 
+başlayacak tüm ortaklıklar tarafından işlem sırası kapatma 
+talebinde bulunabilecek kişilere ilişkin Ek-11’de yer alan 
+“İşlem 
+Sırasının 
+Geçici 
+Kapatılması 
+Talebinde 
+Bulunabilecek Ortaklık Yetkilileri Listesi”nin (Ortaklık 
+Yetkilileri Listesi) Borsamız Kotasyon Direktörlüğü’ne 
+iletilmesi ve bu kişilerde değişiklik olması hâlinde 
+değişikliğin oluştuğu tarihte güncellenerek imzalı ve kaşeli 
+olarak Borsamız Kotasyon Direktörlüğü’ne yeniden 
+gönderilmesi gerekmektedir. Borsamızca sadece, Ortaklık 
+Yetkilileri Listesi ile Borsamıza bildirilmiş olan kişiler 
+tarafından imzalı olarak gönderilecek sıra kapatma talepleri 
+dikkate alınacağından, söz konusu tabloda yer alan 
+bilgilerin doğruluğu ve güncelliği önem arz etmekte olup, 
+ortaklıkların sorumluluğundadır. 
+ 
+ 
+4.3.4.1 Ortaklıkların İşlem Sıralarının Geçici Olarak 
+Kapatılması Taleplerinin Borsaya İletilme Yöntemi 
+Ortaklıkların işlem sıralarının geçici olarak kapatılması 
+taleplerinin aşağıda belirlenen yöntemle Borsaya iletilmesi 
+gerekmektedir: 
+a) Sermaye piyasası araçları Borsamızda işlem görmeye 
+başlayacak tüm ortaklıklar tarafından işlem sırası kapatma 
+talebinde bulunabilecek kişilere ilişkin Ek-11’de yer alan 
+“İşlem 
+Sırasının 
+Geçici 
+Kapatılması 
+Talebinde 
+Bulunabilecek Ortaklık Yetkilileri Listesi”nin (Ortaklık 
+Yetkilileri Listesi) PPOD’a iletilmesi ve bu kişilerde 
+değişiklik olması hâlinde değişikliğin oluştuğu tarihte 
+güncellenerek imzalı ve kaşeli olarak PPOD’a yeniden 
+gönderilmesi gerekmektedir. Borsamızca sadece, Ortaklık 
+Yetkilileri Listesi ile Borsamıza bildirilmiş olan kişiler 
+tarafından imzalı olarak gönderilecek sıra kapatma talepleri 
+dikkate alınacağından, söz konusu tabloda yer alan 
+bilgilerin doğruluğu ve güncelliği önem arz etmekte olup, 
+ortaklıkların sorumluluğundadır. 
+(PPOD: Pay Piyasası Operasyon Direktörlüğü) 
+ 
+5.2.2.3.1 Kapanış Seansı İşleyiş Esasları 
+(…) 
+Pay Piyasası pazarlarında sürekli işlem ve tek fiyat yöntemi 
+ile işlem görmekte olan E (Eski) özellik kodlu sermaye 
+piyasası araçlarında, sadece seansın son bölümünde 
+uygulanmaktadır. Varant, sertifika, borsa yatırım fonları, 
+temerrüt ve yeni pay alma hakkı işlem sıraları kapanış 
+seansına dâhil değildir. 
+ 
+ 
+5.2.2.3.1 Kapanış Seansı İşleyiş Esasları 
+(…) 
+Pay Piyasası pazarlarında sürekli işlem ve tek fiyat yöntemi 
+ile işlem görmekte olan E (Eski) ve F (BYF) özellik kodlu 
+sermaye 
+piyasası 
+araçlarında, 
+sadece 
+seansın 
+son 
+bölümünde uygulanmaktadır. Varant, sertifika, temerrüt ve 
+yeni pay alma hakkı işlem sıraları kapanış seansına dâhil 
+değildir. 
+ 
+26/03/2020 tarihli ve 2020/25 sayılı Duyuru ile beraber 
+30/03/2020 tarihi itibarıyla geçerli olmak üzere, Genel 
+Müdürlük tarafından alınan karar uyarınca BYF’ler kapanış 
+seansına dahil edilmiştir (15 nolu dipnot olarak). 
+ 
+ 
+8- PAY PİYASASI’NDA PAZARLAR ve SEANS 
+SAATLERİ ÇİZELGELERİ 
+ 
+8- PAY PİYASASI’NDA PAZARLAR ve SEANS 
+SAATLERİ ÇİZELGELERİ 

@@ -1,0 +1,10 @@
+ya da fonun Borsa işlemlerine aracılık edecek üye tarafından yapılablilir. 
+PPOD’ye iletilecek başvuruda kod talep edildiği belirtilen bir dilekçe ile ekinde 
+SPK’nın kuruluş izin belgesi örneğinin yer alması gereklidir. 
+(…) 
+ 5.6.6 Emirlerde Müşteri/Portföy/Fon Ayrımı 
+(…) 
+Yatırım fonunun yeni kurulması, mevcut bir kodunun bulunmaması veya 
+kodunun değişmesinin gerektiği hâllerde, fon kurucusunun Takasbank’a 
+başvurarak kod alması gerekmektedir. 
+(…)

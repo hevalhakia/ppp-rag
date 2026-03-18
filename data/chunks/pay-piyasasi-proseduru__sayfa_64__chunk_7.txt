@@ -1,0 +1,9 @@
+emir ve fiyat derinliği bilgisi yayımlanmaya devam eder. 
+ 
+1) Gerçekleşen İşlemler ve İşlem Defterleri 
+Üyeler, kapanış seansı ile kapanış/son işlem fiyatından işlemler aşamasındaki ilgili sonuç raporlarını 
+(açılış seansından başlayarak seansın tüm bölümlerini de içerecek şekilde) BISTECH Sistemi 
+VERDA uygulaması üzerinden gün sonunda temin edebilirler. 
+ 
+2) Bültende Kapanış Seansı İşlemleri 
+Payların kapanış seansında gerçekleşen fiyatları, Günlük Bültende “Kapanış Seansı Fiyatı”

@@ -1,0 +1,10 @@
+Emirler iptal edilemez. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ARA 
+Hiçbir emir girişinin yapılamadığı ve işlemin gerçekleşmediği ara seans durumudur. 
+Emir girilemez. 
+Emirler iptal edilemez. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılamaz. 
+Özel işlem bildirimi yapılamaz.

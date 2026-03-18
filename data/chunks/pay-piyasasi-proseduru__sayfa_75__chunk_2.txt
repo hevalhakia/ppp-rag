@@ -1,0 +1,6 @@
+miktar ve fiyat koşullarını sağlayan geçerli kotasyon bulundurmaları gereklidir. İlgili sıradaki fiyatın 
+taban veya tavan olduğu sürelerde (ilgili sıranın tavan fiyattan alıcılı ve satıcısız olması veya taban 
+fiyattan satıcılı ve alıcısız olması hâllerinde) piyasa yapıcının geçerli bir kotasyonunun olmaması 
+hâlinde dahi piyasa yapıcı yükümlülüğünü yerine getirmiş sayılır. 
+ 
+Başarılı addedilen piyasa yapıcılar, atanmış oldukları sermaye piyasası araçlarında kotasyon ile

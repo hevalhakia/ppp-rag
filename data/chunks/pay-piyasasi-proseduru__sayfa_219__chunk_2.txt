@@ -1,0 +1,9 @@
+verilen limit fiyattan daha kötü olması hâlinde işleme dönüşmez. Emir defterinde yerini 
+alır. 
+• 
+Bu emirlerin girişi ve miktarlarının değiştirilmesi sırasında minimum ve maksimum tutar 
+kontrolü yapılır. Orta Nokta emirlerin değerinin minimum 100.000 TL, maksimum 30 
+milyon TL olması gerekir. Ancak kısmi işlem görme durumunda arta kalan miktarda 
+değişiklik yapılmadığı sürece bu kısıt aranmaz. 
+• 
+Orta Nokta emir defterine ilişkin bilgi yayını yapılmaz ve burada emirler sürekli işlem

@@ -1,0 +1,142 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 237 / 375 
+ 
+Yürürlük 
+Tarihi 
+Önemli Gelişmeler 
+Düzenlemenin 
+Kaynağı 
+Yayım 
+Tarihi 
+30.11.2015 Borsa Dışı Lot Altı İşlemlerinin Sona Ermesi 
+Borsa Yönetim Kurulu 
+Kararı 
+19.11.2015 
+04/01/2016 ABCD Düzenlemesinin Uygulama Esaslarında 
+Değişiklik Yapılması 
+Dış Duyuru: 2015/130 
+21/12/2015 
+07.03.2016 Pay Piyasasında Özel İşlem Bildirimi Fiyat Limitlerinin 
+Değiştirilmesi 
+Dış Duyuru: 2016/10 
+16.02.2016 
+03.03.2016 Pay Piyasası İşleyişine İlişkin Uygulama Usulü ve 
+Esasları başlıklı düzenlemenin oluşturulması 
+Dış Duyuru: 2016/16 
+01.03.2016 
+ 
+ 
+ 
+ 
+ 
+ 
+27.06.2016 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+30.09.2016 
+ 
+BISTECH İşlem Platformu Üzerinde Pay Piyasası’na 
+İlişkin Olarak Devreye Alınan Yeni Uygulamalar 
+• 
+İşlem Öncesi Risk Yönetimi Uygulaması 
+• 
+OUCH Emir İletim Protokolü 
+• 
+Kısmi Görünme Koşullu Emirler (Reserve / 
+Iceberg Orders) 
+• 
+Orta Nokta Emirleri 
+• 
+Drop-Copy (DC) servisinde yeni filtre 
+tanımlarının yapılabilmesi 
+• 
+BIST 30 Endeksine dayalı varant 
+isimlendirmesinde değişiklik 
+ 
+ 
+• 
+Ağırlıklı Ortalama Fiyat (AOF) Emirleri 
+ 
+Dış Duyuru: 2016/58 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dış Duyuru: 2016/76 
+ 
+17.06.2016 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+26.09.2016 
+ 
+01.11.2016 
+Ülkemizde Yaz Saati Uygulamasının 30/10/2016 
+Tarihinden İtibaren Kalıcı Hâle Gelmesi Nedeniyle Pay 
+Piyasası Seans Saatlerinin Değiştirilmesi 
+Dış Duyuru: 2016/85 
+01.11.2016 
+02.01.2017 Pay Piyasası İşlemlerinde Uygulanan Borsa Payına 
+İlişkin Olarak Değişiklikler Yapılması 
+Dış Duyuru: 2016/91 
+14.11.2016 
+14.11.2016 Sahipliğe Dayalı Kira Sertifikalarının Pay Piyasası 
+Bünyesinde İşlem Görmesine İlişkin Düzenleme 
+Dış Duyuru: 2016/92 
+14.11.2016 
+02.01.2017 
+Borsa Yatırım Fonlarında Emir İptallerinden, Miktar 
+Azaltımlarından ve Fiyat Kötüleştirmelerinden (1 Yıl 
+Süreyle) Ücret Alınmaması 
+Dış Duyuru: 2016/104 
+09.12.2016 
+01.06.2017 
+Pay Sırası Bazında Emirlerde Maksimum Emir Değeri 
+Sınırlarının Belirlenmesi ve Devreye Alınma Tarihindeki 
+Değişiklik 
+Dış Duyuru: 2017/1 
+Dış Duyuru: 2017/4 
+Dış Duyuru: 2017/41 
+02.01.2017 
+05.01.2017 
+30.03.2017 
+01.03.2017 Pay Piyasasında Emir İptal, Kötüleştirme ve Miktar 
+Azaltım (İKA) Ücretlerinde Değişiklik Yapılması 
+Dış Duyuru: 2017/10 
+27.01.2017 
+01.01.2017 Pay Piyasasında 2017 Yılında Yeni Borsa Payı İade 
+Modeli Uygulanması 
+Dış Duyuru: 2017/23 
+17.02.2017 

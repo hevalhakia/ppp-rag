@@ -1,0 +1,13 @@
+... 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 60 ila 
+30 dakika arasında (17:00-17:30 arasında) devreye girmesi halinde: 
+ 
+• 
+Durdurulmasının ardından işlemler Pay Piyasasında kapanış seansı ile 
+(saat 18:00’de) yeniden başlatılır. 
+ 
+• 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden 
+önceki 30 dakika içerisinde devreye girmesi halinde (17:30’dan sonra) 
+ilgili seanslar sonlandırılır. 
+...

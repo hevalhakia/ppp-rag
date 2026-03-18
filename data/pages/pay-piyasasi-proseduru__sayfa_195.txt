@@ -1,0 +1,68 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 195 / 375 
+ 
+16 – AÇILIŞ FİYATI ÖRNEKLERİ 
+ 
+1- Açılış Fiyatı Hesaplaması Algoritması 
+ 
+1) En çok işlem miktarının gerçekleşmesini sağlayan fiyat açılış fiyatıdır. En fazla işlemi 
+gerçekleştirecek birden fazla fiyat seviyesi varsa; 
+2) İşlem sonrası açılış fiyatı seviyesinde arta kalan emir miktarının en az olmasını sağlayan fiyat 
+açılış fiyatı olarak belirlenir. Bu iki koşulu sağlayan birden fazla fiyat seviyesi varsa; 
+3) Piyasa yönüne bakılır. Alış ağırlıklı ise yüksek olan fiyat, satış ağırlıklı ise düşük olan fiyat açılış 
+fiyatı olarak belirlenir. Bu üç koşulu sağlayan birden fazla fiyat seviyesi varsa; 
+4) Referans fiyata en yakın olan fiyat açılış fiyatı olarak belirlenir. 
+ 
+Referans Fiyat: 
+ 
+- 
+Son işlem fiyatı, 
+- 
+Kapanış fiyatı, 
+- 
+Borsa tarafından belirlenen fiyattan en son belirlenendir. 
+ 
+Açılış fiyatı hesaplamasında: 
+ 
+- 
+limit emirler 
+- 
+piyasa emirler, 
+- 
+piyasadan limite emirler, 
+- 
+kalanı iptal et (KİE) emirler, 
+- 
+rezerv emirler ve 
+- 
+kotasyonlar  
+ 
+dikkate alınır 70F71. 
+ 
+- 
+küsurat,  
+- 
+hepsi ya da hiçbiri (*), 
+- 
+gerçekleşmezse iptal et, 
+- 
+gösterge emirler (*), 
+- 
+dengeleyici emirler, 
+- 
+tetiklenmemiş stop ve stop limit emirler (*) 
+ 
+hesaplamaya dâhil edilmez [ (*) BISTECH Sistemine geçişte devreye alınmamıştır, devreye alınma 
+tarihi ayrıca duyurulacaktır]. 
+ 
+Sırada fiyatları uyuşan emirler olmadığında ya da sadece piyasa emirleri bulunduğunda açılış fiyatı 
+hesaplanmaz. 
+ 
+Hiç emir olmayan, fiyat adımına uygun bir fiyat kademesi de açılış fiyatı olabilir. 
+ 
+71 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir. 

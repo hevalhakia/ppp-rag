@@ -1,0 +1,13 @@
+hesap numarası veya müşteri hesap numarası/numaraları belirleyip Borsaya bildirir ve işlemleri bu 
+hesap/hesaplar 
+ile 
+gerçekleştirir. 
+Likidite 
+sağlayıcı 
+yatırım 
+kuruluşu 
+bu 
+hesap 
+numarasını/numaralarını Borsanın izni olmadan değiştiremez ve bu hesabı/hesapları başka işlemlerde 
+kullanamaz. Likidite sağlayıcı yatırım kuruluşu, birden fazla işlem sırasında söz konusu işlemleri 
+yapacak ise her işlem sırası için ayrı bir portföy/müşteri hesabı belirler.

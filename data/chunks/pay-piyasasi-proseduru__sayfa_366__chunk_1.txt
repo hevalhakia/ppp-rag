@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 366 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+•    Seansın açılış ve kapanış bölümlerinde varant sıralarına emir girilmez. 
+• Kotasyon girilmeyen varant sırasına emir iletilebilir. 
+•    Varant sıralarına piyasa ve piyasadan limite emir türleri iletilemez. 
+•    Varantlara iletilecek emirlerin fiyatı 50 TL fiyat seviyesi ile sınırlandırılmıştır. Bu

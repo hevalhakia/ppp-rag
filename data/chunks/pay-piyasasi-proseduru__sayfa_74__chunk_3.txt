@@ -1,0 +1,6 @@
+Atanmış piyasa yapıcının bu faaliyetten çekilmesi nedeniyle sıradaki yedek piyasa yapıcı üyeye 
+yapılan çağrının üye tarafından kabul edilmesi hâlinde, yeni piyasa yapıcı olarak atanan üye, 
+duyuruda belirtilen günden itibaren piyasa yapıcılık faaliyetine başlar. 
+ 
+Yedek piyasa yapıcı üyenin, Borsa tarafından bir sermaye piyasası aracında piyasa yapıcı olarak 
+faaliyete başlamasına ilişkin yapılan çağrıya en geç takip eden iş günü içinde cevap vermemesi ya da

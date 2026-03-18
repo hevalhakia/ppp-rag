@@ -1,0 +1,6 @@
+• Adet (Quantity): Emir/İşlem Miktarı 
+Tanımlanan risk limitinin hesaplama yönteminin adet olarak belirlendiği durumda girilen 
+emrin/gerçekleşen işlemin miktarı esas alınır. 
+• Miktar (Volume): Emir/İşlem Miktarı * Lot büyüklüğü 
+Tanımlanan risk limitinin hesaplama yönteminin miktar olarak belirlendiği durumda girilen 
+emrin/gerçekleşen işlemin miktarının lot büyüklüğü ile çarpılması sonucu ortaya çıkan değer

@@ -1,0 +1,10 @@
+devreye alınmıştır. 
+5.7.3 OUCH 
+ 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı işlemlerin 
+gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni bir emir iletim 
+protokolüdür. Bu emir iletim protokolünde limit emirler ve kotasyon emirleri 
+5.7.3 OUCH 
+ 
+Hızlı emir iletimine yönelik olarak tasarlanmış ve böylece Yüksek Frekanslı işlemlerin 
+gerçekleştirilmesine imkân sağlayan, BISTECH sisteminin getirdiği yeni bir emir iletim

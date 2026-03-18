@@ -1,0 +1,59 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+39/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+03/10/2024 tarihinde düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma 
+cetvelinde yer almaktadır: 
+çekilmesi 
+durumunda 
+sistemin 
+limit 
+hesaplamalarında 
+beklenmeyen 
+sonuçlarla karşılaşılabilir. Dolayısıyla gün 
+içerisinde risk limitleri sıfır iken limitler 
+farklı değerlere çekilmemelidir. 
+içerisinde sıfırdan farklı bir değere 
+çekilmesi durumunda ise gün başından 
+itibaren gerçekleşen işlemleri dikkate 
+alarak tüketim verilerini yayınlamaya 
+başlar. Gün içinde tanımlanan sıfırdan 
+farklı değer, tanımlamanın geçerli hale 
+getirildiği andaki mevcut tüketimden 
+küçükse bloke meydana gelir. 
+6.3. Uygulama Parametreleri 
+(…) 
+Kullanıcı: Riski gözlemleyen üye 
+temsilcisidir. 
+(…) 
+ 
+6.3. Uygulama Parametreleri 
+(…) 
+Kullanıcı: Riski gözlemleyen (PTRM 
+kullanıcısı) veya riski gözlemlenen üye 
+temsilcisidir. 
+(…) 
+ 
+6.5. Risk Grubunun Bloke Olması 
+(…) 
+ 
+6.5. Risk Grubunun Bloke Olması 
+(…) 
+• 
+Sıfır olarak belirlenmiş enstrüman tipi 
+ya da enstrüman limitlerinin gün 
+içerisinde sıfırdan farklı bir değere 
+çekilmesi durumunda, tanımlanan değer, 
+tanımlamanın geçerli hale getirildiği 
+andaki mevcut tüketimden küçükse bloke 
+meydana gelir. 
+Yürürlükteki Mevzuat Belgesi 
+Yürürlükteki Mevzuat Belgesine Yapılan 
+Değişiklik 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi 
+ile Ücretlendirilmesi 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi 
+ile Ücretlendirilmesi 

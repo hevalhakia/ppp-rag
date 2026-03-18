@@ -1,0 +1,10 @@
+ve/veya Borsa terminallerinden yapılır. 
+ 
+FixAPI terminallerinden yapılan kotasyon girişleri, piyasa yapıcı üye tarafından 
+edinilen veya geliştirilen arayüz yazılımı ile gerçekleştirilir. Yazılım, BİAŞ’ın 
+yayımladığı kurallar doğrultusunda yapılır. 
+ 
+FixAPI terminallerinden kotasyon girişi yetkilendirmesi piyasa yapıcı üyenin 
+kontrolündedir. Kotasyon belirlenmesi ve girişi sadece piyasa yapıcı üye 
+yetkililerince yapılabilir... 
+5.3.1.11 Kotasyon Girme Yetkisi

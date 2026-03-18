@@ -1,0 +1,11 @@
+gibi iptal de edebilir. 
+ 
+FixAPI ve OUCH kullanıcılarına ilişkin önemli bir husus, bu kullanıcıların sadece 
+bağlı bulundukları “partition”da işlem yapabilmeleridir. Bir FixAPI kullanıcısının 
+aynı kurumdan bir başka FixAPI kullanıcısının emirlerini iptal etmesi için her iki 
+kullanıcının aynı “partition”da olması gerekir. Aşağıdaki tablo okunurken bu 
+hususun göz önünde bulundurulması önem arz etmektedir.  
+ 
+(…) 
+ 
+EK-18- EMİR TİPLERİNE İLİŞKİN ÖRNEKLER

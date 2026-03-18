@@ -1,0 +1,24 @@
+Bir payda sürekli seans sırasında girilmiş olan emirler şu şekildedir (Piyasadan limite emri 
+girilmeden önce): 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+100 
+10,50 
+11,00 
+80 
+90 
+10,45 
+11,05 
+90 
+80 
+10,40 
+11,10 
+100 
+ 
+Emir defteri yukarıdaki tabloda görüldüğü gibi iken 150 lot (adet) piyasadan limite alış emri 
+girilmesi durumunda, girilen 150 lotluk piyasa emrinin 80 adedi satış tarafındaki 11,00 TL

@@ -1,0 +1,2 @@
+işlem sayısına oranının [5:1]’i aşması durumunda; bu oranın aşılmasına neden olan emir 
+girme/düzeltme/iptal operasyonlarının her birinden 0,25 TL maktu ücret alınmaktadır.

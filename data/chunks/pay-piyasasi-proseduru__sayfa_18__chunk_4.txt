@@ -1,0 +1,7 @@
+çizelgede özetlenmiştir [Ek-2]. 
+ 
+İşlem Yöntemi: Borsa birincil piyasadaki talep toplama yöntemleri iki aşamadan oluşmaktadır. 
+ 
+• Talep Toplama Aşaması: Bu aşamada alım emirleri toplanır. Emir toplama süresi en az bir iş 
+günü, en fazla üç iş günüdür. Süre şirketin talebi üzerine BİAŞ Yönetim Kurulu tarafından 
+belirlenir. SPK’nın veya Borsanın aksi yönde alınmış bir kararının olmaması ve satıştan önce

@@ -1,0 +1,7 @@
+uygulanır. 
+1 ) Fiyat Önceliği: Daha düşük fiyatlı satım emirleri, daha yüksek fiyatlı satım emirlerinden; daha 
+yüksek fiyatlı alım emirleri, daha düşük fiyatlı alım emirlerinden önce karşılanır. 
+2 ) Zaman Önceliği: Fiyat eşitliği hâlinde, Sisteme zaman açısından daha önce kaydedilen emirler 
+öncelikle karşılanır. 
+5.6.2 Fiyat Değişme Sınırları 
+Fiyat değişme sınırları, baz fiyata sermaye piyasası aracında geçerli olan fiyat marjı uygulanarak

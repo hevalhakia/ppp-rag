@@ -1,0 +1,7 @@
+sıralarında) 20 dakikalık geçici durdurma esnasında  emirlere ilave olarak kotasyonlar 
+üzerinde de değişiklik (kotasyon girişi, değişikliği ve iptali) yapılabilir. 
+ 
+• Yeni pay alma hakkından arta kalan payların sürekli işlem yöntemiyle işlem 
+gördüğü birincil piyasada (“.BE” sıraları) işlem saatleri 10:30-13:00 arası olduğundan 
+10:10’dan sonra uygulamanın devreye girmesi halinde bu işlem sıralarında da 
+işlemler 20 dakika boyunca durdurulur. Piyasanın açılması ile birlikte sürekli işlem

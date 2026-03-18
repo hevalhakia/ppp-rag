@@ -1,0 +1,9 @@
+Tek Taraflı Çağrı / Halka Arz Birincil Piyasasının Borsa tarafından başlatılması aşamasıdır (HE sıraları 
+için). 
+Emir girilemez. 
+Emirlerde değişiklik yapılamaz. 
+P_BP_TEK_TARAFLI_CAG 
+Borsa dışında yapılan çağrı yoluyla ortaklık paylarının toplanması işleminin Borsa içinde yapılmasına 
+imkân vermek ve birincil halka arz işlemlerinin yapılabilmesi için oluşturulmuş seansın ikinci aşamasıdır. 
+Emir girilemez. 
+Daha önce girilmiş emir olmayacağı için emirlerde değişiklik yapılamaz.

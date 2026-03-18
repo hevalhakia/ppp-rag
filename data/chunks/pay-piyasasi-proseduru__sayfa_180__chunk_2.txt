@@ -1,0 +1,9 @@
+P_ESLESTIRME_EBDK 
+EBDKS emir toplama bölümünde toplanan emirlerin sistem tarafından eşleştirildiği seans durumudur. 
+Emir ve kotasyon girilemez. 
+Emirler ve kotasyonlar üzerinde değişiklik yapılamaz. 
+Emirler ve kotasyonlar iptal edilemez. 
+Özel işlem bildirimi yapılamaz. 
+Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde rastgele bir 
+anda başlar. 
+P_ESLESTIRME_B_O

@@ -1,0 +1,6 @@
+Ana Pazar’da işlem gören paylar ile borsa yatırım fonu katılma belgelerinde ise yukarı adım kuralı 
+uygulaması geçerlidir. 
+ 
+Seansın açılışında, en son gerçekleşen fiyat bir önceki seansın kapanış fiyatıdır ve açığa satış emri bu 
+fiyatın bir adım üzerinden verilebilir. Baz fiyat, serbest ise açığa satış emri işlem gerçekleştikten sonra 
+verilebilir. Eğer baz fiyat seans içinde değiştirilmişse ve değişimden sonra herhangi bir işlem

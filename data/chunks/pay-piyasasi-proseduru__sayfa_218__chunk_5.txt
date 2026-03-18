@@ -1,0 +1,13 @@
+• 
+Belirli bir asgari emir büyüklüğü ile işlem yapma imkânı: Özellikle yüksek frekanslı 
+işlemlerin devreye girmesi ile birlikte küçülen sözleşme büyüklükleri nedeniyle büyük 
+tutarlarla işlem yapmak isteyen yatırımcılara piyasa etkisi yaratmadan işlem yapma 
+imkânı sağlar. 
+• 
+Piyasa etkisinden korunma imkânı sağlar.  
+• 
+Normal emir defterine kıyasla hızlı işlem potansiyeli taşır. 
+ 
+6.2 Orta Nokta Emir Türünün İşleyiş Esasları 
+ 
+•

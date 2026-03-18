@@ -1,0 +1,68 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 267 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:22, Sürüm 3.2 ile yapılan değişiklikler 
+seansın sürekli işlem bölümünde girildikleri anda hiç işleme dönüşmemiş olmaları 
+hâlinde piyasadan limite emir iptal edilir. 
+ 
+seansın sürekli işlem bölümünde girildikleri anda hiç işleme dönüşmemiş olmaları 
+hâlinde piyasadan limite emir iptal edilir. 
+ 
+Serbest marj uygulanan ve ilk işlem fiyatının baz fiyatı oluşturduğu işlem 
+sıralarında baz fiyatın oluştuğu seansın sonuna kadar piyasadan limite emri 
+girilemez. 
+ 
+ 
+08.02.2022 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:23, Sürüm 3.3 ile yapılan değişiklikler 
+5.3- ÖZEL UYGULAMALAR 
+(…) 
+5.3.4.2 Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+... 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 60 ila 
+30 dakika arasında (17:00-17:30 arasında) devreye girmesi halinde: 
+ 
+• 
+Durdurulmasının ardından işlemler Pay Piyasasında kapanış seansı ile 
+(saat 18:00’de) yeniden başlatılır. 
+ 
+• 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden 
+önceki 30 dakika içerisinde devreye girmesi halinde (17:30’dan sonra) 
+ilgili seanslar sonlandırılır. 
+... 
+EBDKS kapsamında belirlenen eşiklerin (%5 ve %7) gün içinde tekrar aşılması 
+halinde devre kesici aynı aşama için ikinci kez çalışmaz. 
+ 
+... 
+5.3- ÖZEL UYGULAMALAR 
+(…) 
+5.3.4.2   Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+... 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 60 
+dakika içerisinde (17:00-18:00 arasında) devreye girmesi halinde, işlemler kapanış 
+seansı başlangıcına kadar (mevcut durumda 18:00’e kadar) geçici olarak 
+durdurulur. Kapanış seansına dahil olan işlem sıralarında işlemlere kapanış 
+seansı ile devam edilir. 
+ 
+ 
+ 
+ 
+... 
+EBDKS kapsamında belirlenen eşiklerin (%5 ve %7) gün içinde tekrar aşılması 
+halinde devre kesici aynı aşama için ikinci kez çalışmaz. 
+ 
+EBDKS’nin devreye girmesi halinde açığa satış yapılabilen işlem sıralarında 
+açığa satış işlemlerinde seans sonuna kadar yukarı adım kuralı uygulanır. 
+ 
+EBDKS, sürekli işlem seansının bitişinden sonra (mevcut durumda 18:00’den 
+sonra) devreye girmez.  
+... 
+ 

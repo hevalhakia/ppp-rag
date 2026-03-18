@@ -1,0 +1,9 @@
+Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 tarihinde uygulanmaya başlanmıştır. 
+ 
+Orta Nokta işlemlere ilişkin detaylı bilgi Ek-18’de “Emir Tiplerine İlişkin Örnekler” başlığı altında 
+yer almaktadır. 
+ 
+Orta Nokta emirler yalnızca BIST 30 kapsamındaki paylarda kullanılır. 
+ 
+5.4.8 Ağırlıklı Ortalama Fiyat (AOF) Emirleri 
+Gün sonunda ilgili sırada oluşan AOF ya da kapanış fiyatı gibi bir fiyatı referans alarak işlem

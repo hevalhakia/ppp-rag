@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 198 / 375 
+ 
+En fazla işlem ve en az arta kalan miktar şartlarını sağlayan iki fiyat seviyesi bulunduğundan denge 
+fiyat belirlenirken piyasanın yönüne (alış veya satış tarafının ağırlığına) bakılmaktadır. Piyasada satış 
+tarafında ağırlık olduğundan düşük olan 19,90 fiyatı denge fiyatı olarak belirlenir ve 800 lot işlem 
+gerçekleşir. 
+ 
+Örnek 3-B (Fiyat adımı 0,10 TL olarak kabul edilmiştir):

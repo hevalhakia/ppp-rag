@@ -1,0 +1,28 @@
+SONRASI 
+Emir Baz 
+Kapalı 
+Açık 
+Fiyat Baz 
+Kapalı 
+Açık 
+Gerçekleşen İşlemler 
+Kapalı 
+Açık 
+Emir Defteri 
+Açık 
+Açık 
+Emir Geçmişi 
+Açık 
+Açık 
+ 
+Emir toplama aşaması bir günden fazla sürebilir, bu durumda kapalı/açık olan ekranlar bu süre 
+boyunca durumlarını korur. 
+ 
+Takas 
+Takas, dağıtım işleminin yapıldığı günü (T) takip eden 2. iş günü içinde gerçekleşir (T+2). 
+ 
+Seans Saatleri 
+Tablo-2: Birincil Piyasada İşlem Yöntemleri ve Seans Saatleri 
+BİRİNCİL PİYASA 
+UYGULAMALARI 
+SATIŞ YÖNTEMİ

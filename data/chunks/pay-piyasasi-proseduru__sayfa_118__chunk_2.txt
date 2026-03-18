@@ -1,0 +1,8 @@
+yapıcının verdiği kotasyonla fiyat ve zaman önceliği kuralları çerçevesinde eşleşerek işleme 
+dönüşür. 
+• Dayanak payın işlem sırasının geçici olarak işleme kapatılması durumunda dayanak varantların 
+da işlem sıraları geçici kapatılır ve dayanak payın işlem sırasının yeniden işleme açılması 
+durumunda ise dayanak varantlar da yeniden işleme açılır. 
+ 
+11) Piyasa Yapıcının Alım Satım Kotasyonları ve Performans Değerlendirmesi 
+Kotasyon Giriş Kuralları

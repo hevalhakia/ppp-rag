@@ -1,0 +1,28 @@
+3 trading continues in its regular course 
+Seans kaldığı yerden devam eder 
+10:20:00 
+ 
+“.V”, “.C”, “F” sıraları 
+“.V”, “.C”, “F” Series 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ 
+MWCB_Quotation 
+P_GECICI_DUR_EBDK_KT 
+00:00:00 
+2 trading continues in its regular course 
+Seans kaldığı yerden devam eder 
+10:20:00 
+ 
+“.R” sıraları 
+“.R”  Series 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ 
+MWCB__Continuous Trading 
+P_GECICI_DUR_EBDK_SI 
+00:00:00

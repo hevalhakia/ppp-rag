@@ -1,0 +1,6 @@
+olarak uygulanır. 
+5.1.12 Fiyat Tescili 
+Borsada alım satımı gerçekleştirilen bir sermaye piyasası aracının fiyatı; işlem gördüğü miktar bir lot 
+veya bunun üstünde ise Borsa kaydına alınır (tescil edilir). Borsa Genel Müdürlüğü işlem fiyatlarının 
+Borsa kaydına alınabilmesi için gereken asgari işlem miktarını önceden KAP’ta ilan ederek 
+değiştirebilir. Sadece normal emir defterine iletilen emirlerin karşılaştırılmasıyla gerçekleşen

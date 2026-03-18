@@ -1,0 +1,44 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 89 ) 
+• 
+Merkezi emir defterinden ayrı bir sırada işlem görürler (Örneğin GARAN.AOF sırasında). 
+• 
+İşlem gerçekleşmesinin ardından piyasaya bilgi verilmez ancak işlem bilgileri Günlük Bültende 
+yer alır. 
+Bu emirlerin girişi ve miktarlarının değiştirilmesi sırasında minimum ve maksimum miktar kontrolü 
+yapılır. AOF (TAR) emirlerin içereceği miktarın yapılan düzenleme uyarınca minimum 100.000 lot 
+maksimum 10 milyon lot olması gerekir. 
+ 
+AOF’den işlemlere ilişkin detaylı bilgi Ek-18’deki “Emir Tiplerine İlişkin Örnekler”de AOF (TAR) 
+Emri başlığı altında yer almaktadır. Bu emir türü, 30/09/2016 tarihinden itibaren devreye alınmıştır. 
+ 
+AOF’den (TAR) emirler yalnızca BIST 30 kapsamındaki paylarda kullanılır. 
+5.4.9 Küsurat Emirler 
+İşlem biriminin içerdiği miktardan daha az miktarda verilmiş emirlerdir. Küsurat emirlerde; sadece 
+miktar girilir, fiyat yazılmaz ve küsurat işlemi o anda ilgili sermaye piyasası aracının “.E” sırasındaki 
+son işlem fiyatından gerçekleştirilir. Küsurat emirler, karşı küsurat emirlerle kısmen eşleşebilir. 
+ 
+Ayrı bir işlem sırasında bir adedin altındaki miktarlarla gerçekleştirilecek küsurat işlemler aynı paya 
+ait normal emir defterinde oluşan en son işlem fiyatı ile fiyatlandırılacaktır. Örneğin ABCDE.KE 
+(Kesir) sırasında gerçekleşen 0,3 adetlik bir işlem ABCDE.E sırasında gerçekleşen son işlemin 
+fiyatını alacaktır. Devreye alınma zamanı ayrıca duyurulacaktır. 
+5.4.10 Açığa Satış Emirleri 
+Açığa satış emirleri, SPK ve Borsa düzenlemeleri uyarınca yapılan açığa satış işlemlerine ilişkin 
+emirlerdir. Bu emirlerde SPK ve Borsa düzenlemeleri ile belirlenen fiyat sınırlamalarına uyulur. 
+5.5 EMİRLERDE DEĞİŞTİRME ve İPTAL 
+Sisteme girilmiş ve henüz işleme dönüşmemiş emirlerin üyeler tarafından değiştirilmesine ve iptal 
+edilmesine ilişkin usul ve esaslar Yönetim Kurulu tarafından belirlenir. 
+5.5.1 Emrin İyileştirilmesi veya Kötüleştirilmesi 
+Emir iptalinin koşulsuz olarak serbest bırakılması uygulamasıyla birlikte Sisteme girilmiş olan 
+emirlerin miktarları azaltılıp artırılabilir (miktar artırıldığında emir Sisteme yeni girilmiş bir emir 
+olarak değerlendirildiği için zaman önceliğini kaybeder); emrin fiyatı düşürülüp yükseltilebilir (fiyat 
+değiştirildiğinde de emir, Sisteme yeni girilmiş bir emir olarak değerlendirildiği için zaman önceliğini 
+kaybeder). Emir iyileştirilmesi, alış emri için fiyatı yükseltmek, satış emri için fiyatı düşürmek; emir 
+kötüleştirilmesi ise alış emri için fiyatı düşürmek, satış emri için fiyatı yükseltmek anlamındadır. 
+5.5.2 Emir İptali 
+Emirlerin işlem görmeyen kısmı istenildiği an iptal edilebilir. 
+5.5.3 Emrin Değiştirilmesinde ve İptalinde Ücretlendirme 
+Cari fiyat kademesinde yer alan emirlerde emir iptali, emir miktarını azaltma ve emir fiyatını 
+kötüleştirme uygulamalarına süre esas alınarak üç aşamalı bir ücretlendirme modeli uygulanmaktadır. 

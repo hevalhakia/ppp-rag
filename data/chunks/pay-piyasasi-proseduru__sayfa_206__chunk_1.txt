@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 206 / 375 
+ 
+2. Piyasa (Gerçekleşmezse İptal Et): Girilen emir miktarının tamamının karşılanması 
+esas olup, tamamının karşılanmaması durumunda emrin tümü iptal edilir. 
+3. Piyasa (Gün): Kesir Sürekli İşlem ve Kesir Kapanış Fiyatından İşlem seansında 
+kullanılabilecektir. Emir gün sonuna kadar geçerlidir. 
+ 
+• 
+Tek fiyat yönteminde emir toplama aşamasında72F73 girilen piyasa emirleri, eşleştirme

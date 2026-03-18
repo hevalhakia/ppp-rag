@@ -1,0 +1,61 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 100 ) 
+ile payların piyasasında üçüncü kişiler nezdinde yanlış intiba uyandırabilecek ve piyasaya net katkı 
+sağlamayan nitelikteki alım satım işlemleri ile olağan dışı fiyat-miktar hareketlerinin önüne geçilmesi 
+amaçlanmaktadır. BT uygulaması, sadece takas işlemleri ile ilgili olup uygulamanın yatırım 
+kararlarını etkileyecek ve yatırım yapmayı engelleyecek hiçbir olumsuz yönü bulunmamaktadır. Öte 
+yandan BT uygulaması, yatırımcıların ve pay piyasasının risklerini azaltabilecek etkiye sahiptir. 
+6.1.2 Brüt Takas Uygulamasında Piyasa Yapıcılara ve Likidite Sağlayıcılara Sağlanan 
+Muafiyet 
+PP’de takas işlemleri üye bazında netleştirme yapılarak sonuçlandırılmaktadır. Ancak istisnai 
+durumlarda bazı payların takasında netleştirme kaldırılarak BT uygulaması devreye alınmaktadır. 
+ 
+Piyasa yapıcısının zorunlu olduğu payların BT uygulamasına tabi tutulması durumunda ilgili payda 
+piyasa yapıcılık/likidite sağlayıcılık faaliyetinin koşullarının ağırlaştığı ve sağlıklı olarak 
+yürütülemeyeceği düşünüldüğünden 17/03/2014 tarihli ve 448 sayılı genelge ile BT kapsamına alınan 
+paylarda piyasa yapıcı/likidite sağlayıcı bulunuyorsa, bu kurumların piyasa yapıcılık/likidite 
+sağlayıcılık faaliyetleri kapsamında gerçekleştirdikleri işlemlerin takasında netleştirme uygulamasına 
+devam edilmesine karar verilmiştir. 
+ 
+Bu doğrultuda BT kapsamına alınan paylarda, piyasa yapıcıların/likidite sağlayıcıların kotasyon 
+emirlerinde veya likidite sağlayıcılık kapsamındaki emirlerde bulunan ve Borsaya bildirilmiş olan 
+hesap 
+numaraları 
+ile 
+gerçekleştirilen 
+işlemler, 
+Takasbank 
+tarafından 
+BT 
+kapsamında 
+değerlendirilmemekte, netleştirmeye tabi tutulmaktadır. 
+ 
+Bu muafiyetten yararlanılabilmesi için; 
+a) Piyasa yapıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“PYM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “PYP” girilmesi, 61F62 
+b) Likidite sağlayıcılar tarafından müşteri hesabı kullanılarak girilen kotasyonlarda AFK alanına 
+“LSM”, portföy hesabı kullanılarak girilen kotasyonlarda ise “LSP” girilmesi62F63 
+zorunludur. 
+ 
+7. 
+ BISTECH 
+GEÇİŞİYLE 
+BİRLİKTE 
+YÜRÜRLÜKTEN 
+KALDIRILAN 
+UYGULAMALAR 
+Borsa İstanbul A.Ş. ile NASDAQ arasında 20/01/2014 tarihinde imzalanan stratejik işbirliği 
+anlaşması sonrasında başlatılan çalışmalar neticesinde Borsa İstanbul bünyesinde yer alan tüm 
+piyasaların tek bir işlem platformu üzerinden hizmet vermesi planlanmıştır. Bu hedef doğrultusunda 
+ilk aşama olarak Pay Piyasası, Nasdaq Genium INET (BISTECH) olarak adlandırılan yeni işlem 
+platformu üzerine 30/11/2015 tarihinde taşınmıştır. 
+ 
+Bunun sonucunda gerek piyasa işleyişine gerekse piyasa kurallarına ilişkin yeni uygulamalar 
+getirilmekle beraber BISTECH sistemi öncesindeki uygulamaların bir kısmına son verilmiştir. 
+ 
+62 PYM, Piyasa Yapıcı Müşteri hesabı; PYP ise Piyasa Yapıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır. 
+63 LSM, Likidite Sağlayıcı Müşteri hesabı; LSP ise Likidite Sağlayıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır. 

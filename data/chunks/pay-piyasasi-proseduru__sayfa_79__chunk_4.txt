@@ -1,0 +1,6 @@
+şirketlerin her bir grup payı ayrı ayrı değerlendirilir. Örneğin bir şirketin üç ayrı grup payı işlem 
+görürken, bunlardan sadece bir grup payda likidite sağlayıcılık faaliyeti yapılabilir. 
+ 
+Paylarında likidite sağlayıcılık yapılan bir şirketin, yeni pay alma haklarında likidite sağlayıcılık 
+yapılması/yapılmaması hususu, likidite sağlayıcı yatırım kuruluşunun şirketle yapacağı sözleşme 
+kapsamında belirlenir.

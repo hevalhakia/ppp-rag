@@ -1,0 +1,48 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 65 ) 
+ise “Kapanış Fiyatı” sütununda ilan edilir. Kapanış seansında gerçekleşen işlem miktarı, işlem hacmi, 
+sözleşme sayısı bilgileri pay bazında ayrı olarak yayımlanır. 
+ 
+3) Ücretler 
+Kapanış seansında, kapanış fiyatından işlemlerde emir iptalinde, fiyat kötüleştirmede ve miktar 
+azaltımında uygulanan ücretler Borsa Payı ve Diğer Ücretlere İlişkin Tarifede yer almaktadır [Ek-
+20]. 
+ 
+4) Diğer Hususlar 
+Yarım iş günlerinde yapılacak seansın son bölümünde kapanış seansı ve kapanış/son işlem fiyatından 
+ve tek fiyattan işlemler aşamaları aynı sürelerle uygulanacaktır.40F41 
+ 
+5.3 ÖZEL UYGULAMALAR 
+5.3.1 Piyasa Yapıcılık 
+Piyasa yapıcılık, Yönetim Kurulunca oluşturulan kriterlere uygun olarak Borsa Genel Müdürlüğü 
+tarafından yetkilendirilmiş üyelerin sorumlu oldukları sermaye piyasası araçlarındaki alım satım 
+faaliyetinin dürüst, düzenli ve etkin çalışmasını sağlamak ve likiditeye katkıda bulunmak amacıyla, 
+belirlenen ilke ve esaslar çerçevesinde sürekli işlem yönteminde yürüttükleri özellikli bir alım satım 
+faaliyetidir. 
+ 
+Piyasa yapıcılık faaliyetinin bulunduğu sürekli işlem yönteminde alım satım emirlerinin Sisteme 
+girişi, eşleştirilmesi ile emir ve işlem bilgilerinin gösterilmesine ilişkin uygulama aşağıdaki esaslara 
+uygun olarak Yönetim Kurulu tarafından belirlenir. 
+ 
+a) Piyasa yapıcı, sorumlu olduğu sermaye piyasası araçlarında kendi namına ve hesabına alış-satış 
+şeklinde çift taraflı kotasyon veya tek taraflı alış, satış emri vererek piyasa oluşmasına ve işlem 
+gerçekleşmesine katkıda bulunur. Piyasa yapıcı, söz konusu işlemler için önceden Borsaya 
+bildirdiği kendisine ait olmayan belirli hesapları da kullanabilir. Bu hesaplara ve bunların kullanım 
+esaslarına ilişkin hususlar Borsa Genel Müdürlüğü tarafından belirlenir. Bu hesapların kullanımı 
+piyasa yapıcılıktan kaynaklanan yükümlülükleri ortadan kaldırmaz. İlgili sermaye piyasası 
+aracında Sisteme girilen tüm alım satım emirleri öncelik kurallarına uygun olarak kendi aralarında 
+ve/veya piyasa yapıcı kotasyonları veya emirleri ile eşleşerek kısmen veya tamamen işleme 
+dönüşebilir. 
+b) Piyasa yapıcılığının uygulanacağı sermaye piyasası araçları Borsa Genel Müdürlüğü tarafından 
+belirlenir. 
+c) Piyasa yapıcı tarafından verilen kotasyonlara ilişkin usul ve esaslar ile piyasa yapıcılı ortamda 
+uygulanacak emir ve işlem kuralları Yönetim Kurulu tarafından belirlenir. 
+ 
+Bununla birlikte Piyasa yapıcılığa ilişkin olarak Yönetim Kurulunun yetkisinde olan tüm süreçlerde 
+karar alma yetkisi, Borsa Yönetim Kurulunun 26/06/2014 tarihli ve 2014/27 sayılı toplantısında 
+alınan kararla Borsa Genel Müdürlüğüne devredilmiştir. 
+ 
+ 
+41 Bkz. Pay Piyasasında Pazarlar ve Seans Saatleri Çizelgeleri [Ek-9]. 

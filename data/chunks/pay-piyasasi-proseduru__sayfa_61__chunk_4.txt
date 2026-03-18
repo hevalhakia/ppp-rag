@@ -1,0 +1,9 @@
+yayını yapılmaktadır. 
+ 
+4) Gerçekleşen İşlemler ve İşlem Defterleri 
+BISTECH ile birlikte gün sonunda üyeler ve veri yayın kuruluşları için üretilen tüm dosyalar 
+(emir/işlem defterleri, bültenler vs.) VERDA (Veri Dağıtımı) dosya paylaşım uygulaması üzerinden 
+alınabilmektedir. 
+ 
+5) Açılış Seansında Bir Payın İşlemlerinin Geçici/Sürekli Olarak Durdurulması 
+Bir payın işlem sırası şirketle ilgili bir haberin duyurulması, şirketle ilgili bir belirsizlik hâlinin

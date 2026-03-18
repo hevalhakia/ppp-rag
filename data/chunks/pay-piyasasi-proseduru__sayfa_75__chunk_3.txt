@@ -1,0 +1,8 @@
+gerçekleştirdikleri işlemler üzerinden %50 oranında indirimli borsa payı öderler. 
+ 
+Piyasa yapıcılar, miktar ve yayılma aralığı kriterlerine uymayan bir kotasyon girdiklerinde veya 
+mevcut kotasyonlarını değiştirerek veya bu kotasyonların işlem görmesi sonucunda bu kriterleri 
+karşılayamaz duruma geldiklerini üye işlem terminali üzerinde sorgulayarak öğrenebilir. 
+ 
+Piyasa yapıcı kullanıcılar işlem terminali ile yapılacak sorgulama ile piyasa yapıcı olduğu her bir 
+enstrüman için ayrı olarak;

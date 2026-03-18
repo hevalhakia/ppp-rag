@@ -1,0 +1,31 @@
+7.3 MAKSİMUM LOT MİKTARI 
+Emir girişlerinde miktar alanında uygulanan maksimum lot kontrolüne son verilmiştir. 
+Emir girişlerinde tutar olarak maksimum TL kontrolü devam edecektir. 
+ 
+18-EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum 
+TL Sınırı (*) 
+Minimum 
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+Limit 
+Evet 
+Evet

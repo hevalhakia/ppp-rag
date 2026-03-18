@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 128 ) 
+- XCH tarafından çıkartılan, 
+- Referansı ISE olan 
+ 
+varantın kodu “XU030 C 301212 0056890 XCH 00.0010 ISE” olacaktır.  
+ 
+Söz konusu uzun kod pay sorgu ekranı içerisinde yer alacaktır. 
+ 
+15) Varant Sıralarının Geçici Olarak İşleme Kapatılması 
+• Dayanağı pay olan varantlarda, ilgili payın sırasının işleme kapatılması durumunda, bu pay ile 
+ilgili tüm varant sıraları da işleme kapatılır.

@@ -1,0 +1,47 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 118 ) 
+• Piyasa yapıcı alış kotasyonu varant sırasında o anda geçerli olan hareketli fiyat değişme 
+sınırlarının dışında bir fiyata çekilebilir. Bu durumda işlemler, defterde bekleyen emirlerin 
+fiyatından gerçekleşebilir. Bu işlemlerin fiyatı yeni oluşan fiyat limitlerinin dışında kalabilir. 
+• Bir üyenin girdiği emir, kendisinin ya da diğer üyelerin girdikleri emirlerle veya piyasa 
+yapıcının verdiği kotasyonla fiyat ve zaman önceliği kuralları çerçevesinde eşleşerek işleme 
+dönüşür. 
+• Dayanak payın işlem sırasının geçici olarak işleme kapatılması durumunda dayanak varantların 
+da işlem sıraları geçici kapatılır ve dayanak payın işlem sırasının yeniden işleme açılması 
+durumunda ise dayanak varantlar da yeniden işleme açılır. 
+ 
+11) Piyasa Yapıcının Alım Satım Kotasyonları ve Performans Değerlendirmesi 
+Kotasyon Giriş Kuralları 
+• Piyasa yapıcı normal piyasa koşulları altında, kotasyon vererek piyasa yapıcılık faaliyetini 
+yerine getirmek zorundadır. Kotasyon, sadece varantın piyasa yapıcısının baş temsilcileri ve 
+FixAPI ile OUCH kullanıcıları tarafından girilebilir. 
+• Bir varantta seans içinde belirli bir anda birden fazla kotasyon bulunabilir. 
+• Kotasyonlar Sisteme lot olarak girilir. KİE, açığa satış emri veya özel işlem bildirimi şeklinde 
+kotasyon verilemez. 
+• Kotasyon, normal emirlerle birlikte fiyat ve zaman önceliği kuralına uygun olarak emir 
+defterinde yer alır. 
+• Kotasyon girişlerinde bir seferde girilebilecek en fazla kotasyon miktarı sınırına (maksimum 
+kotasyon miktarı) uyulur. 
+• Kotasyon girişinde kotasyonun müşteri tipi piyasa yapıcı tarafından belirlenir. Piyasa yapıcı, 
+piyasa yapıcılık işlemleri için ihraççı kuruluşa veya risk hesaplamada ve operasyonda etkinlik 
+sağlama amaçları doğrultusunda ilişkili olduğu bir banka veya aracı kuruma ait olan ve 
+işlemlerinde kullanacağı varantların bulunduğu hesap numarası veya hesap numaralarını 
+önceden yazılı olarak Borsaya bildirir. Piyasa yapıcı üye, piyasa yapıcılık faaliyetleri 
+kapsamında gerçekleştirdiği tüm işlemleri ilgili hesap numaraları ile takip eder. Bu hesapların 
+kullanımı piyasa yapıcılıktan kaynaklanan yükümlülükleri ortadan kaldırmaz. 
+Piyasa yapıcı üye, kotasyon verilmesinde kaynak hesap olarak kullanılacak hesaba ilişkin 
+olarak hesap sahibi kuruluş tarafından da imzalanmış ve 
+− ihraç edilen varantların bulunduğu hesabın numarası, 
+− kullanıma konu varantın işlem kodu, 
+− ihraç miktarından farklı ise kullanıma izin verilen miktar, 
+− söz konusu miktarın kullanım süresi 
+bilgilerinin yer aldığı yazıyı Borsaya gönderir. 
+• Kotasyon fiyatları, herhangi bir fiyat değişim sınırına tabi değildir (serbest marjlıdır). 
+• Alış ve satış fiyat kotasyonları birbirine eşit olamaz. Alış kotasyonu satış kotasyonundan 
+yüksek olamaz. 
+• Kotasyonun alış tarafının fiyatı satış tarafının fiyatından en az 1 fiyat adımı (1 kuruş) düşük 
+olmalıdır (minimum yayılma aralığı limiti).  
+ 
+Minimum ve Maksimum Kotasyon Miktarı 

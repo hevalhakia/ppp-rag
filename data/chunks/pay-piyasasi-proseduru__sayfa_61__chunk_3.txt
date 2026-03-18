@@ -1,0 +1,8 @@
+aşaması süresince de söz konusu paya ilişkin olarak denge fiyatının ve miktarının veri yayını yapılır. 
+Paydaki eşleştirme işlemlerinin başlamasıyla birlikte veriler hemen yayına gönderilir. 
+ 
+Sürekli işlem seanslarında emir defteri değişikleri, gerçekleşen işlemler ve buna bağlı değişen 
+istatistiklere ilişkin bilgiler gönderilmektedir.  
+ 
+Aynı zamanda, gün boyunca tanımlanan zaman aralığına göre hesaplanan endeks değerlerinin de veri 
+yayını yapılmaktadır.

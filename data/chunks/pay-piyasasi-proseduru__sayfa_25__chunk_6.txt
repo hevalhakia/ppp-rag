@@ -1,0 +1,3 @@
+gelen günlük fiyat değişiminin (yüzde olarak) mutlak değerinin, ilgili payın ilgili gündeki işlem hacmine oranlarının aritmetik ortalama 
+değerinin 1.000.000 ile çarpılması suretiyle bulunur (işlem hacmine özel işlem bildirimleri dahil edilmez). 
+8 Sermaye Piyasası Kurulunun (SPK) 19/09/2019 tarihli ve 52 sayılı kararları çerçevesinde, 04/11/2019 itibarıyla ABCD gruplandırma

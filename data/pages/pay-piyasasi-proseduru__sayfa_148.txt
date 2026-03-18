@@ -1,0 +1,83 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 148 ) 
+Fon Katılma Paylarında Geçerli Fiyat Seviyeleri ve Fiyat Adımları 
+ 
+Fiyat Seviyesi 
+(TL) 
+Fiyat 
+Adımı 
+(TL) 
+0,010 
+- 
+49,999 
+0,010 
+50,000 
+- 
+99,999 
+0,020 
+100,000 
+- 
+249,999 
+0,050 
+250,000 
+- 
+499,999 
+0,100 
+500,000 
+- 
+999,999 
+0,250 
+1000,000 
+- 
+2499,999 
+0,500 
+2500,000 
+- 
+üzeri 
+1,000 
+ 
+ 
+İşlem Kodu: 
+Fon katılma payları için 5 karakterli kısa kod verilir.  
+ 
+Özellik Kodu: 
+Fon katılma payları için belirlenen özellik kodları aşağıdaki tabloda gösterilmektedir:  
+ 
+Gayrimenkul yatırım fonu (GMF) katılma payları için kullanılacak özellik kodları aşağıda 
+belirtilmiştir: 
+ 
+ÖZELLİK KODU 
+AÇIKLAMA 
+.F1 
+Gayrimenkul Yatırım Fonu Katılma Payları 
+.HF1 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar  
+.BF1 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TF1 
+Yatırım Fonları Katılma Payları İçin Temerrüt 
+.MF1 
+Yatırım Fonları Katılma Payları için Resmi Müzayede 
+ 
+Girişim sermayesi yatırım fonu (GSF) katılma payları özellik kodları aşağıda belirtilmiştir: 
+ 
+ÖZELLİK KODU 
+AÇIKLAMA 
+.F2 
+Girişim Sermayesi Yatırım Fonu Katılma Payları 
+.HF2 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka Arzlar  
+.BF2 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TF2 
+Yatırım Fonları Katılma Payları İçin Temerrüt 
+.MF2 
+Yatırım Fonları Katılma Payları için Resmi Müzayede 
+ 
+Maksimum Emir Değeri: 
+Fon katılma payları için maksimum emir değeri 5 milyon TL olarak uygulanır. 
+ 
+Kredili Alım ve Açığa Satış: 
+Fon katılma payları kredili alım ve açığa satış işlemlerine konu edilemez.  

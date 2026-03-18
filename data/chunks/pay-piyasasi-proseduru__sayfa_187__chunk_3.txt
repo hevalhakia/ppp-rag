@@ -1,0 +1,9 @@
+Emirler iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTARAF_CAGRI_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Tek Taraflı Çağrının emir girme aşamasına ilişkin seans 
+durumudur (HE sıraları). 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı satış emirleri girilebilir. 
+Emirler iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTARAF_HLKARZ_AC

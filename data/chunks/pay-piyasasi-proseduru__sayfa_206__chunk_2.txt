@@ -1,0 +1,12 @@
+başlayana kadar emir defterinde bekletilir, eşleştirme başladığında ise belirlenen 
+eşleştirme fiyatından işleme dönüşür. İşleme dönüşmeyen piyasa emirleri seansın sürekli 
+işlem bölümüne aktarılmaz, iptal edilir. 
+• 
+Tek fiyat yönteminde girilen piyasa emirlerinin limit fiyatlı emirlere göre fiyat öncelikleri 
+bulunmakla beraber piyasa emirleri kendi aralarında zaman önceliğine göre 
+değerlendirilirler. 
+ 
+2.2 Piyasa Emirlerine İlişkin Örnekler 
+ 
+2.2.1 
+Tek Fiyat Yönteminde Piyasa Emirleri

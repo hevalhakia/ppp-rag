@@ -1,0 +1,18 @@
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+(…) 
+(…) 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans 
+bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, 
+iptal edilebilir. 
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz. 
+P_SUREKLI_ISLEM_HFL 
+Varant ve sertifikalarda uygulanan hareketli 
+fiyat değişme sınırlarının hesaplandığı ve 
+emirlerin girildiği anda sürekli işlem 
+yöntemiyle eşleşerek işleme dönüştüğü 
+seans durumudur. 
+Kotasyon emirleri girilebilir, değiştirilebilir,

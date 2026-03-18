@@ -1,0 +1,54 @@
+1  
+ 
+2  
+ 
+3  
+ 
+4  
+ 
+5  
+ 
+6  
+ 
+7  
+ 
+ 
+II) 
+NAKAVT NEDENİYLE KAPATMA TALEBİ 
+Aşağıda kodları belirtilen varantlar/sertifikalar nakavt olması nedeniyle işleme kapatılsın. 
+ 
+Kısa Kod 
+Uzun Kod 
+1  
+ 
+2  
+ 
+3  
+ 
+4  
+ 
+5  
+ 
+6  
+ 
+7  
+ 
+ 
+Sıra kapatma talebinde bulunan yetkililerin: 
+ 
+Adı, Soyadı 
+: 
+Adı, Soyadı 
+: 
+Unvanı 
+: 
+Unvanı 
+: 
+İmzası 
+: 
+İmzası 
+: 
+ 
+Gönderilecek e-posta adresi 
+pay@borsaistanbul.com 
+İrtibat için telefon numaraları

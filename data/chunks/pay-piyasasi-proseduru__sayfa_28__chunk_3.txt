@@ -1,0 +1,22 @@
+Lot büyüklüğü 1 adet katılma payı olarak belirlenmiştir. BYF’lerde %20 fiyat marjı uygulanır. 
+Küsurat emir iletilemez. Özel işlem bildirimleri PP’deki mevcut kurallar çerçevesinde gerçekleştirilir. 
+ 
+Fiyat adımları 
+BISTECH ile birlikte BYF katılma belgelerinde uygulanacak fiyat adımları aşağıdaki tabloda yer 
+almaktadır: 
+ 
+Tablo-5: BYF Katılma Belgelerinde Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat Adımı 
+(TL) 
+0,010 
+- 
+49,999 
+0,010 
+50,000 
+- 
+99,999 
+0,020 
+100,000 
+-

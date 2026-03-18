@@ -1,0 +1,44 @@
+KOTASYON 
+Açığa Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum ve 
+Maksimum 
+Miktar Sınırı 
+(*) 
+Limit 
+Evet 
+Evet 
+0,010 – 10 M 
+1 – 10 M 
+Piyasa 
+Evet (1) (2) 
+Evet (3) 
+0,010 – 10 M 
+1 – 10 M 
+Piyasadan Limite 
+Evet (1) (2) 
+Evet 
+0,010 – 10 M 
+1 – 10 M 
+Dengeleyici 
+Evet (1) (2) 
+Evet (3) 
+0,010 – 10 M 
+1 – 10 M 
+Özel İşlem Bildirimi  
+(1. Kademe) 
+Hayır 
+Hayır 
+10 M – 50 M 
+---  (4) 
+Özel İşlem Bildirimi    
+(2. Kademe) 
+Hayır

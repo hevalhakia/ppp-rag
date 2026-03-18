@@ -1,0 +1,62 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 73 ) 
+• 
+Alış ve satış kotasyonlarının fiyatı birbirine eşit olamaz. 
+• 
+Alış kotasyon fiyatı satış kotasyon fiyatından yüksek olamaz. 
+• 
+Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan minimum farkı 
+(minimum kotasyon yayılma aralığı) 1 fiyat adımıdır. 
+• 
+Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan maksimum 
+farkı (maksimum kotasyon yayılma aralığı) aşağıdaki tabloda yer alan fiyat adımı sayısına göre 
+belirlenir. Piyasa yapıcı üyelerin değerlendirilmesinde dikkate alınacak olan geçerli 
+kotasyonların maksimum kotasyon yayılma aralığına uygun olması gereklidir. Varant ve 
+sertifikalarda maksimum kotasyon yayılma aralığı varant işlem esaslarının yer aldığı EK-3’te 
+ayrıca belirlenmiştir. 
+ 
+Tablo-12: Maksimum Kotasyon Yayılma Aralığı Çizelgesi 
+ 
+ 
+• 
+Piyasa yapıcılı sermaye piyasası araçlarında, geçerli olan fiyat aralığı (tavan-taban) dâhilindeki 
+fiyatlardan pasif emir girilebilir. Arz ve talep koşullarına bağlı olarak kotasyon fiyatlarının 
+dışında kalan fiyat seviyelerinden de işlem gerçekleşebilir. 
+• 
+Alış-satış kotasyonlarının fiyatı, ayrı ayrı ya da birlikte, piyasa yapıcı üye tarafından serbestçe 
+yükseltilebilir ya da düşürülebilir. Ancak fiyatı değişen kotasyon emri önceliğini yitirir ve girilen 
+yeni kotasyon Sistem tarafından öncelik kurallarına göre emir defterine yeniden yerleştirilir. 
+• 
+Piyasa yapıcı üyenin talebi üzerine maksimum kotasyon yayılma aralığı sınırlarının 
+genişletilerek iki katına çıkarılması konusunda PPD Direktörü, maksimum yayılma aralığı 
+sınırlarının kaldırılarak serbest bırakılmasında Borsa Genel Müdürü yetkilidir. 
+ 
+ Kotasyon Miktarı 
+• 
+Kotasyon girişinde piyasa yapıcı üyenin bir kerede girebileceği ve değerlendirmede geçerli 
+kotasyon olarak kabul edilebilecek en düşük miktar, “kotasyon miktarı alt sınırı” olarak ifade 
+edilir. Piyasa yapıcı üye, kotasyon olarak belirlediği fiyatlara en az kotasyon miktarı alt sınırı 
+kadar miktar girmek suretiyle değerlendirme açısından geçerli bir kotasyon ilan etmiş olur. 
+Kotasyon miktarı alt sınırı, tüm sermaye piyasası araçları için 250 lot olarak uygulanır. Sisteme 
+girilen kotasyon miktarının, 250 lotun altına düşmesi hâlinde söz konusu kotasyon değerlendirme 
+açısından geçerli olma niteliğini yitirecektir. 
+• 
+Kotasyonun fiyatları ve miktarları bu düzenlemede yer alan kurallar dâhilinde serbestçe 
+değiştirilebilir. 
+• 
+Alış-satış kotasyonlarına ait miktarlar, ayrı ayrı ya da birlikte, piyasa yapıcı üye tarafından 
+yükseltilebilir ya da düşürülebilir. Miktarı değiştirilen kotasyonlar önceliğini yitirir. 
+Fiyat Seviyesi 
+(TL) 
+Maksimum Yayılma Aralığı 
+Adım Sayısı/% Fiyat Aralığı 
+0,01 – 1,00 
+6 
+1,01 – 2,50 
+8 
+2,51 – 10,00 
+10 
+10,01 ve üzeri 
+%1 

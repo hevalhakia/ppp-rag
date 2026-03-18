@@ -1,0 +1,22 @@
+KARAKTER 
+SAYISI 
+AÇIKLAMA 
+1-5 
+DAYANAK 
+5 
+Varanta dayanak pay senedi işlem kodu. 
+6 
+CALL - PUT 
+1 
+Varant Türü. Alım ya da satım hakkı veren varant olduğunu 
+belirtmeye yönelik “C” (call) ya da “P” (put) harfi kullanılır. 
+7-12 
+VADE 
+6 
+Vade. GGAAYY şeklinde ve rakamla yer alır. 
+13-19 
+İŞLEME KOYMA 
+FİYATI 
+7 
+İşleme koyma fiyatı. İlk 4 karakter tam bölümü sonraki 2 
+karakter kuruş bölümünü ifade eder (Örneğin. 102 lira 15 kuruş

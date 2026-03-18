@@ -1,0 +1,6 @@
+gerçekleştirilmemiş olsa dahi açığa satış emri girilebilir. Sistem, fiyat sınırı ile ilgili kontrolleri yapar, 
+söz konusu düzenlemeye uymayan emir girişlerine ise izin vermez. 
+ 
+Seansın tüm bölümlerinde ve devre kesici emir toplama aşamasında açığa satış emri girilebilirken 
+sadece açılış seanslarında açığa satış emri iletimi mümkün değildir. Bu kapsamda seans içinde 
+sermaye piyasası aracının ilk açığa satış emri açılış seansından sonra verilebilecek olup, açılış

@@ -1,0 +1,10 @@
+Kotasyon emri değiştirildiğinde eskisi iptal edilip yenisi girilir, bu nedenle önceliğini 
+kaybeder. 
+ 
+Seansın sürekli işlem bölümünde: 
+• Günlük ya da tarihli gönderilen bir emir KİE’ye dönüştürülemez. 
+• Günlük ya da tarihli gönderilen bir Orta Nokta-Limit emir KİE’ye dönüştürülemez. 
+ 
+Açılış/kapanış ya da tek fiyat bölümünde: 
+• KİE olarak girilen bir emir tarihli ya da günlük emre dönüştürülebilir ve 
+dönüştürüldüğünde önceliğini kaybeder (Emir numarası değişmez).

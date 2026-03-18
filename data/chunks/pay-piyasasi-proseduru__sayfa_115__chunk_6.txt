@@ -1,0 +1,6 @@
+değiştirebilir. 
+Hareketli fiyat değişme sınırları ve sapma eşiklerine ilişkin örneklere aşağıda yer verilmektedir: 
+Örnek 1: 
+Emir defterine iletilen ilk alış kotasyonunun 0,57 TL olduğu bir varant sırasında uygulanacak alt 
+fiyat marjı 0,04 TL, üst fiyat marjı 0,06 TL olacağından ilk olarak fiyat değişme sınırları 0,53 TL 
+ve 0,63 TL olarak belirlenir. Böylelikle 0,53 TL’den daha küçük ve 0,63 TL’den daha büyük fiyatlı

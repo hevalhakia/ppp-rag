@@ -1,0 +1,16 @@
+değerden yüksek oranda sapan fiyatlı 
+emirlerin 
+reddedilmesi 
+için 
+üyeler 
+tarafından tanımlanabilir. Eğer emir 
+gönderilen enstrüman için fiyat tolerans 
+limiti tanımlanmışsa, risk grubuna dahil 
+kullanıcıların gönderdiği bir emir sisteme 
+kabul edilmeden ya da emir düzeltme 
+öncesinde, aşağıda yer alan fiyat limiti 
+kontrollerinden geçer:  
+• Emir Fiyatı ≤ Kontrol Fiyatı - | 
+Fiyat Toleransı Limiti * Kontrol 
+Fiyatı| ---> reddedilir  
+• Emir Fiyatı ≥Kontrol Fiyatı + |

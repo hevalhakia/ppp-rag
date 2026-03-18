@@ -1,0 +1,9 @@
+iptali yapılamayacağı gibi kotasyon emir girişi, düzeltmesi ve iptali de mümkün değildir. 
+ 
+ Diğer Hususlar 
+• 
+Piyasa yapıcı üyenin başvurusunun Borsa Genel Müdürlüğünce uygun görülmesi hâlinde, 
+sermaye piyasası aracında geçici süre ile alternatif işlem yöntemi devreye alınabilir veya sermaye 
+piyasası aracının sırası geçici süre ile işleme kapatılabilir. 
+• 
+Alış ve satış kotasyonları, sadece limit fiyatlı bir emir olarak fiyat ve miktar belirtilerek girilir;

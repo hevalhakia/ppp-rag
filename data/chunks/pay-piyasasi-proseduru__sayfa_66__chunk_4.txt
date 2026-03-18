@@ -1,0 +1,11 @@
+Piyasa yapıcı üyelerin değerlendirilmesinde dikkate alınacak olan geçerli kotasyonların maksimum 
+kotasyon yayılma aralığına uygun olması gereklidir. 
+ 
+ 
+ 
+Kotasyon Miktarı Alt Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği en düşük kotasyon miktarıdır. Piyasa yapıcı üyelerin 
+değerlendirilmesinde dikkate alınacak olan geçerli kotasyonların miktar alt sınırına uygun olması 
+gereklidir. Hâlihazırda bu alt sınır, 250 lot olarak belirlenmiştir. 
+ 
+Kotasyon Miktarı Üst Sınırı

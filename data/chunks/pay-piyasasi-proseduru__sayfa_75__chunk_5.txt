@@ -1,0 +1,6 @@
+herhangi bir nedenle sona eren üye, piyasa yapıcılık sıralamasındaki önceliğini kaybeder. 
+ 
+5.3.1.16.1 Üyenin Piyasa Yapıcılıktan Kendi İsteği ile Ayrılması 
+Piyasa yapıcı üye, görevli olduğu sermaye piyasası aracının piyasa yapıcılığından ayrılmak istemesi 
+hâlinde bu talebini yazılı olarak Borsa Genel Müdürlüğüne iletir. Başvuruda, piyasa yapıcı üye bu 
+faaliyetini yürüteceği son iş gününün tarihini açıkça bildirir. Ayrılma başvurusu en az faaliyetin sona

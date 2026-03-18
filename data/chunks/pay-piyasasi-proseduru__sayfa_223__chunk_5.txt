@@ -1,0 +1,30 @@
+Örnek 1: 
+ 
+BISTECH sisteminde aynı anda bir paya ait iki farklı işlem sırası bulunmaktadır. 
+➢ İlgili payın işlem sırası  : GARAN.E 
+➢ AOF işlem sırası 
+ 
+: GARAN.AOF 
+ 
+İşlem 
+Sırası 
+Emir 
+İşlem 
+GARAN.E 
+Alış 40@8,50   
+- 
+GARAN.E 
+Satış 20@8,50   
+GARAN.E 20@8,50 
+GARAN.E 
+Alış 40@8,60   
+- 
+GARAN.E 
+Satış 10@8,60   
+GARAN.E 10@8,60 
+GARAN.AOF 
+Alış  150.000@0,00  (Kullanıcı 1) 
+- 
+GARAN.AOF 
+Satış 100.000@0,00  (Kullanıcı 2) 
+GARAN.AOF 100.000@0.00

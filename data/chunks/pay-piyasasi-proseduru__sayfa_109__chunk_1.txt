@@ -1,0 +1,49 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 109 ) 
+E 
+4,80 
+1.000 
+1.000 
+0 
+F 
+4,80 
+1.500 
+1.000 
+500 
+Toplam 
+7.000 
+6.000 
+1.000 
+ 
+Gerçekleşen İşlemler: 
+MKK Sicil No İşlem Fiyatı İşlem Miktarı 
+A 
+4,80 
+1.000 
+B 
+4,80 
+1.000 
+C 
+4,80 
+1000 
+D 
+4,80 
+1.000 
+E 
+4,80 
+1.000 
+F 
+4,80 
+1.000 
+Toplam 
+6.000 
+ 
+- 
+A hesabına 1 numaralı emirden 1.000 lot, 
+- 
+B hesabına 2 numaralı emirden 1.000 lot, 
+- 
+C hesabına 4 numaralı emirden 1.000 lot, 
+-

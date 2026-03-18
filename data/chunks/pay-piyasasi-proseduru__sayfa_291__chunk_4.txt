@@ -1,0 +1,32 @@
+(…) 
+ 
+İşlem Esasları 
+(…) 
+ 
+Tablo - 4: Pazarlarda Uygulanacak İşlem Esasları 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt 
+Pazar 
+YİP 
+PÖİP 
+Açılış Seansında Emir 
+İptal, 
+Emir 
+Kötüleştirme 
+ve 
+Miktar Azaltım  
+YOK 
+YOK 
+YOK 
+YOK 
+YOK 
+ 
+(…) 
+ 
+Dipnot-14: 
+14/02/2023 tarihli ve 2023/15151 sayılı Duyuru ile beraber 15/02/2023 tarihi itibarıyla 
+geçerli olmak üzere emtia sertifikaları hariç tutulmak üzere, Pay Piyasasında açılış

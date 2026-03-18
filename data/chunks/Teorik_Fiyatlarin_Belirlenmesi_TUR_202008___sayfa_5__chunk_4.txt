@@ -1,0 +1,8 @@
+Temettünün nakit olarak dağıtılan kısmı temettü ödemesi, pay olarak dağıtılan kısmı 
+da bedelsiz sermaye artırımı olarak dikkate alınır. 
+6.4. Temettünün taksitli olarak dağıtılması durumunda 
+Her bir taksit ödemesi ayrı bir temettü ödemesi olarak dikkate alınır. 
+6.5. Temettü avansı dağıtılması durumunda 
+Temettü avansı dağıtılması nakit temettü ödemesi olarak dikkate alınır. 
+7.
+Sermaye Artırımlarında Teorik Fiyatın Belirlenmesi

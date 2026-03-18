@@ -1,0 +1,41 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+İÇİNDEKİLER 
+( iii ) 
+ Kotasyon Yönergesi’nde Düzenlenen Konular ............................................................... 33 
+ Alt Pazar, Yakın İzleme Pazarı ve Piyasa Öncesi İşlem Platformunda İşlem Gören 
+Paylarda Yatırımcıların Olası Riskler Açısından Bilgilendirilmesi2F .............................. 33 
+4.2.10 Özellikli İşlemler ........................................................................................................... 34 
+ Toptan Alış Satış İşlemleri .............................................................................................. 34 
+ Yeni Pay Alma Hakları ................................................................................................... 35 
+ Resmî Müzayede İşlemleri .............................................................................................. 36 
+4.2.11 Seans Saatleri ................................................................................................................ 38 
+4.3 OLAĞAN DIŞI DURUMLAR ......................................................................................... 38 
+4.3.1 Piyasaların, Pazarların, Platformların ve Sistemlerin Geçici Olarak Kapatılması ........ 38 
+4.3.2 Bir Sermaye Piyasası Aracına İlişkin Seansın Geçici Olarak Durdurulması ................ 39 
+4.3.3 Seansların Uzama ve İptal Esasları ile Seansların ODM’de Yapılması........................ 40 
+ Seans Öncesinde ya da Sırasında Ortaya Çıkabilecek ve Seansın Sağlıklı Olarak 
+Yapılmasını Engelleyebilecek Olağan Dışı Durumlar .................................................... 40 
+ Seans Saatlerinin ve Süresinin Belirlenmesi ................................................................... 41 
+ Seansların ODM’de Yapılması ....................................................................................... 42 
+4.3.4 Ortaklıkların İşlem Sırasını Geçici Durdurma Taleplerinin Borsaya İletilmesi ........... 42 
+ Ortaklıkların İşlem Sıralarının Geçici Olarak Kapatılması Taleplerinin Borsaya İletilme 
+Yöntemi ........................................................................................................................... 43 
+ Ortaklıkların Borsaya Sıra Kapatma Talebinde Bulunabilecekleri Bazı Durumlar ........ 43 
+ Ortaklıkların Sorumluluğu .............................................................................................. 44 
+ Kamu Kurumlarının Sıra Kapatma Talepleri .................................................................. 44 
+ Özel Durum Açıklamalarının, Finansal Raporların ve Diğer Bildirimlerin Süresi İçinde 
+Kamuya Duyurulmaması................................................................................................. 45 
+4.4 BORSA DIŞINDA YAPILAN PAY İŞLEMLERİ......................................................... 45 
+4.4.1 Üye Müşteri Hesaplarındaki Küsurat (Lottan Küçük) Miktarların Nakde 
+Dönüştürülmesi ............................................................................................................. 45 
+4.4.2 Pay Tescil İşlemleri ....................................................................................................... 46 
+4.4.3 PP’de İşlem Gören Kıymetler Üzerine BİAŞ Dışında Yapılan ve Fiziki Teslimle 
+Sonuçlanan Tezgâhüstü Türev İşlemlerin BİAŞ’a Bildirimi ........................................ 47 
+5. EMİR-İŞLEM ESASLARI ve İŞLEM YÖNTEMLERİ .............................................. 48 
+5.1 İŞLEMLERİN YÜRÜTÜLMESİNDE ESAS ALINAN KAVRAM VE KURALLAR
+ 
+48 
+5.1.1 İşlem Birimi (Lot) ......................................................................................................... 48 
+5.1.2 İşlem ve Özellik Kodu ................................................................................................... 48 
+5.1.3 BISTECH’te Emir ve İşlem (Sözleşme) Numaralarının Sistematiği ............................ 49 

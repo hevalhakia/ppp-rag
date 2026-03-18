@@ -1,0 +1,13 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 93 ) 
+ 
+Kalanı İptal Et (KİE) 
+Fiyat ve miktar belirtilerek girilen ve emrin girildiği anda karşılanmayan bölümünün otomatik olarak 
+iptal edildiği emir türüdür. 
+ 
+ 
+İptale Kadar Geçerli (İKG) 
+Borsa Birincil Piyasada Değişken ve Sabit Fiyatla Talep Toplama yöntemlerinde halka arz süresinin 
+sonuna kadar geçerli emir girişi mümkündür. Bu geçerlilik türü, talep toplama yöntemiyle halka

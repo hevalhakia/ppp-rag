@@ -1,0 +1,9 @@
+aylarında yürürlüğe girmek üzere güncellenmekte, konuya ilişkin gerekli bilgi ve dosyalar Borsanın 
+internet sitesinin Pay Piyasası (http://www.borsaistanbul.com/urunler-ve-piyasalar/piyasalar/pay-
+piyasasi) bölümünde yer almaktadır. 
+ 
+PP’de yeni işlem görmeye başlayacak olan bir pay sırasının maksimum emir değeri, PPD tarafından 
+resen belirlenmektedir. 
+ 
+Varantlar (.V) için maksimum emir değeri 250.000 TL, sertifikalar (.C) için ise 1 milyon TL olarak 
+uygulanmaktadır.

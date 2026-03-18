@@ -1,0 +1,19 @@
+• Kalanı İptal Et (KİE) emirlerin girişi yeni bir 
+emir olarak OTR’ye dahil edilir. İşleme 
+dönüşmeden iptal olan KİE emirleri ya da KİE 
+emirlerinin kısmi işlem görme sonrasında arda 
+kalan ve iptal olan kısımları “iptal” anlamında 
+hesaplamaya 
+dahil 
+edilmez, 
+tek 
+fiyat 
+seanslarında (açılış, kapanış, öğle arası ve devre 
+kesici) 
+yapılan 
+KİE 
+emirleri 
+iptali 
+ve 
+değişiklikleri dahil edilir. 
+• Borsa’nın ya da sistemin iptal ettiği (süresi dolan

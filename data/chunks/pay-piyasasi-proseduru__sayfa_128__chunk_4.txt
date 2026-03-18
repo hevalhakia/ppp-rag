@@ -1,0 +1,5 @@
+onaylanacak haklı gerekçeler nedeniyle piyasa yapıcısında değişiklik olması durumlarında 
+Kurul tarafından yeni bir piyasa yapıcısı atanıncaya kadar ilgili varantların işlem sırası geçici 
+olarak durdurulur. İşlem sırası durdurulduktan sonra Tebliğde belirtilen süre içerisinde yeni bir 
+piyasa yapıcısı belirlenemezse (Kurul tarafından yeni piyasa yapıcısı atanmasına ilişkin yeni 
+bir karar alınmadığı sürece) varantın işlem sırası vade sonuna kadar kapalı kalır.

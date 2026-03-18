@@ -1,0 +1,5 @@
+durumdaki sermaye piyasası aracı serbest marjlı ise bu sermaye piyasası aracına kapanış 
+seansında herhangi bir fiyat sınırı olmaksızın emir girilebilir. 
+• Bir sermaye piyasası aracının kapanış seansına aktarılan emirleri arasında son işlem fiyatının 
+±%3’ü içerisinde belirlenen kapanış seansı üst fiyat sınırından daha yüksek bir fiyattan alış emri 
+veya kapanış seansı alt fiyat sınırından daha düşük bir fiyattan satış emri bulunuyorsa, bu sermaye

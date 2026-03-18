@@ -1,0 +1,8 @@
+uygulanmaktadır. Bu kurala göre bir sıraya bir seferde girilen emrin veya kotasyonun TL değeri 
+belirlenen sınırı geçememektedir. 
+ 
+3 milyon TL olarak uygulanmakta olan maksimum emir değeri sınırı pay bazında, payların likidite 
+durumlarına göre farklılaştırılarak yeniden belirlenmiş ve yeni belirlenen maksimum emir değeri 
+sınırları 01/06/2017 tarihinden itibaren uygulamaya konulmuştur. 
+ 
+Yeni uygulama çerçevesinde (Orta Nokta ve AOF hariç olmak üzere) piyasa genelinde emirlerde ve

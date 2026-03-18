@@ -1,0 +1,7 @@
+fiyatını geçen seviyelerden de (fiyat limitlerinin içerisinde kalmak kaydıyla) 
+işlem yapılabilmektedir. 
+ç) Kotasyonlar tamamen iptal edilebilmektedir. 
+d) Sistem tarafından otomatik olarak gerçekleştirilen ilk kotasyon atama ve 
+kotasyon yenileme işlevleri uygulanmayacaktır. 
+Yatırım kuruluşu varant ve sertifikalarında piyasa yapıcının seans boyunca 
+ilettiği alış kotasyonlarını referans alan hareketli fiyat değişme sınırları

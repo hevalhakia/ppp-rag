@@ -1,0 +1,5 @@
+mevcut Orta Nokta fiyatından yüksekse tutar hesaplamasında Orta Nokta fiyat kullanılır. 
+- MPL Satış Emri: Girilen limit fiyat, “E” sırasındaki mevcut orta nokta fiyatından 
+yüksekse tutar hesaplamasında limit fiyat kullanılır. Girilen limit fiyat, “E” sırasındaki 
+mevcut orta nokta fiyatından düşükse tutar hesaplamasında Orta Nokta fiyat kullanılır. 
+- MPM: Tutar hesaplamasında Orta Nokta fiyatı kullanılır.

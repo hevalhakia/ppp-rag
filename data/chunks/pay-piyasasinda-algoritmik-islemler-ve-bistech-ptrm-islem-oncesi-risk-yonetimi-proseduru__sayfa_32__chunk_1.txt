@@ -1,0 +1,22 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+32/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+ 
+ 
+ 
+ 
+ 
+miktar azaltma ve iptal (10 sn içinde) emir 
+hareketi olarak hesaplamaya dahil edilir. 
+İşleme İlişkin Kurallar: 
+• Hacmi 50 TL’nin altındaki işlemler hesaplamaya 
+dahil edilmez (emir/işlem oranındaki “işlem” 
+sayısına 
+katılmaz). 
+Örneğin 
+bir 
+emirden

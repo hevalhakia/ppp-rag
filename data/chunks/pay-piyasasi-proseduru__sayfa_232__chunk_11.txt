@@ -1,0 +1,3 @@
+dönem için tahakkuk ettirilen en yüksek Borsa payı tutarının farkının  %30’u iade edilir. 
+• Yapılacak borsa payı karşılaştırmasında; Özel İşlem Bildirimleri, Toptan Alış Satış işlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa (BP) 
+işlemleri için ödenen borsa payları, OTR ve İAK’den (emir iptali, miktar azaltımı, emir kötüleştirme) alınan ücretler hariç tutulur.

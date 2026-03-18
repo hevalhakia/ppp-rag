@@ -1,0 +1,5 @@
+0,02, -0,01, 0, 0,01 ve 0,02) şeklinde girilen fiyatın eklenmesi (ya da çıkartılması) 
+durumunda fiyat “.E” sırasındaki limitlerin dışında oluşabilir. Örneğin: GARAN.E 
+sırasında baz fiyatın 10,00 TL; fiyat limitlerinin ise 8,00 – 12,00 TL olduğu ve bu sırada 
+gün sonunda AOF’nin 12,00 TL olduğu durumda “.AOF” sırasında 0,02 fiyatla 
+gerçekleşmiş bir işlemin fiyatı 12,02 TL olacaktır. “.AOF” sırasındaki işlemler “.E”

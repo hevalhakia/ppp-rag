@@ -1,0 +1,8 @@
+• Sabit Fiyatla Talep Toplama ve Satış Yöntemi (Sabit Fiyat Yöntemi-SFY) 
+• Değişken Fiyatla Talep Toplama ve Satış Yöntemi (Değişken-Çoklu Fiyat Yöntemi-DFY) 
+ 
+Sabit fiyat ve değişken fiyatla talep toplama ve satış yöntemlerine ilişkin ayrıntılı örnekler ekte yer 
+almaktadır [Ek-1]. 
+ 
+Diğer taraftan, talep toplama yöntemlerinin işleyişi, düzenlemenin sonunda yer alan eklerde ayrı bir 
+çizelgede özetlenmiştir [Ek-2].

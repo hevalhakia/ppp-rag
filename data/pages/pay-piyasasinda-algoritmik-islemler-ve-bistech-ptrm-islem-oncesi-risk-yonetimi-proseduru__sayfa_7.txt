@@ -1,0 +1,48 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+7/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+5. Pay Piyasasında Algoritmik Emir İletimi, Yüksek Frekanslı İşlem Kullancıları ve 
+Ücret Sistemi 
+5.1. 
+Algoritmik Emir İletimi Sistemlerinin Kullanımı 
+Kendi yerleşkelerinde veya Borsa eş yerleşim merkezinde kendisine veya müşterilerine ait emir 
+iletim sistemlerini kurarak, bu sistemler üzerinde çalışan algoritmalar aracılığıyla emir üreten 
+ve Sisteme ileten üyelerin BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulamasını 
+kullanması zorunludur. Bu kapsam dışında kalan üyeler bu uygulamayı isteğe bağlı olarak 
+kullanabilirler.  
+Üyelerin emir iletiminde kullanacakları (veya hâlen kullandıkları) algoritma yazılımları 
+hakkında Borsaya yazılı olarak bilgi vermeleri gerekmektedir. Bu bilgilendirmede yazılımın 
+çalıştırılacağı sunucuların lokasyonu, yazılımın kime ait olduğu, emir iletiminde hangi 
+protokolün kullanılacağı (FIX, OUCH), yazılımın hangi tarihler arasında kimler tarafından test 
+edildiği, üyenin test sonuçları hakkındaki değerlendirmesi, yazılımın hangi tarihten itibaren 
+kullanılmaya başlanacağı bilgileri yer almalıdır. 
+Üye kendisine veya müşterilerine ait emirleri Borsaya iletmek için kullandığı algoritmik emir 
+iletim sistemlerinden dolayı Borsaya karşı doğrudan sorumludur. Bu sistemlerin piyasada 
+yaratacağı etkiler ve sonuçları hakkında kullanan/aracılık eden üyenin devredilemez bir 
+sorumluluğu bulunmaktadır. Algoritmik emir iletim sistemleri ile Sisteme emir iletiminde 
+kullanılacak yazılımlar ile ilgili gerekli kontrolleri ve testleri yapmış olmak, devreye aldıktan 
+sonra ise oluşabilecek riskleri gerçek zamanlı olarak izleyip, bu riskleri sınırlandırmak ve 
+gerekli durumlarda en kısa sürede yazılımların üzerinde çalıştığı sunucuları durdurarak emir 
+iletimini sonlandırmak üyelerin sorumluluğundadır.  
+Üye, piyasaların işletildiği Sisteme algoritmik emir iletim sistemleri aracılığıyla emir 
+göndermeye başlamadan önce bu sistemlerin performans ve fonksiyon açısından Borsa test 
+ortamında test edildiğini, yapılan testler sonucunda Sisteme gönderilecek emirlerin piyasaların 
+işleyişini engellemeyecek, bozmayacak, riske atmayacak ve yanlış yönlendirilmesine neden 
+olmayacak şekilde sonuçlarının öngörülebilir olduğunu ve bu koşulları sağlamak amacı ile 
+kontrol uygulamalarının oluşturulacağını Borsaya yazılı olarak taahhüt etmek zorundadır. 
+Bunların yanısıra üye, algoritmik emir iletim sistemlerinin neden olduğu problemleri veya 
+aksaklıkları gerçekleştiği andan itibaren en hızlı iletişim kanalı ile Borsaya bildirmekle 
+yükümlüdür.  
+Algoritmik emir iletim sistemleri aracılığı ile iletilen emirlerle gerçekleştirilen işlemler  veya 
+YFİ kullanıcılarının işlemlerinden dolayı piyasa bozucu durumların ortaya çıkması durumunda, 
+Borsa tarafından ilgili kullanıcıların işlemlerine ara verilebilir, bu kullanıcılara ve/veya üyelere 
+verilen hizmetler kısmen veya tamamen durdurulabilir. Verilen hizmetlerin Borsa tarafından 
+durdurulması durumunda üye kâr mahrumiyeti, zarar ve sair tazminat talebinde bulunamaz. 
+5.2. 
+Yüksek Frekanslı İşlem Kullanıcıları 
+Kendileri ya da müşterilerine tahsis edilecek YFİ kullanıcıları ile işlem yapmak isteyen üyeler 
+Borsa tarafından belirlenecek uygulama ve esaslara tabi olacaktır.  

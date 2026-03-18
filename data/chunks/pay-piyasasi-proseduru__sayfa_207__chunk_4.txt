@@ -1,0 +1,10 @@
+piyasadan limite emir, karşı tarafta bekleyen bir emir olmaması durumunda hemen iptal edilir. 
+ 
+3.1 Piyasadan Limite Emri İşleyiş Esasları 
+• 
+Karşı taraftaki sadece en iyi fiyat kademesindeki emirlerle eşleşerek işleme dönüşürler. 
+• 
+Eğer girilen emir kısmi olarak gerçekleşirse girilen emrin eşleşmeden kalan kısmı işlemin 
+kısmi olarak gerçekleştiği fiyattan limit fiyatlı olarak pasife yazılır. 
+• 
+Piyasadan Limite emirleri Kalanı İptal Et, Gerçekleşmezse İptal Et, Gün ve Tarih

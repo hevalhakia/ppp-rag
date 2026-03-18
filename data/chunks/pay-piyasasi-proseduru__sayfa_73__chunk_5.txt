@@ -1,0 +1,5 @@
+kotasyon olarak kabul edilebilecek en düşük miktar, “kotasyon miktarı alt sınırı” olarak ifade 
+edilir. Piyasa yapıcı üye, kotasyon olarak belirlediği fiyatlara en az kotasyon miktarı alt sınırı 
+kadar miktar girmek suretiyle değerlendirme açısından geçerli bir kotasyon ilan etmiş olur. 
+Kotasyon miktarı alt sınırı, tüm sermaye piyasası araçları için 250 lot olarak uygulanır. Sisteme 
+girilen kotasyon miktarının, 250 lotun altına düşmesi hâlinde söz konusu kotasyon değerlendirme

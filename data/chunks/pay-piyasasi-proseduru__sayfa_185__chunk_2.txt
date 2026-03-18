@@ -1,0 +1,10 @@
+Açığa satış yapılamaz. 
+Emirler iptal edilebilir. 
+P_MAKBUZ_YAYINI_YOK 
+Bu seans durumu makbuzlara özel olup; makbuzların işlem görmemesinden hareketle sadece Borsa ve 
+Takas sistemlerinde gözlemlenebilir. 
+P_MARJ_YAYIN 
+İşlem sıralarında geçerli olacak alt ve üst fiyat limitlerinin yayımlandığı seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_MARJ_YAYIN_KAPANIS

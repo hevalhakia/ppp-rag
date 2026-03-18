@@ -1,0 +1,12 @@
+“Seçili olanlar” seçeneği seçilmişse, risk 
+grubunda yer alan kullanıcılar sadece üye 
+tarafından risk limitleri tanımlanmış 
+enstrümanlarda işlem yapabilir, bu 
+kullanıcıların diğer enstrümanlarda emir 
+girişine izin verilmez. Üye tarafından 
+herhangi bir risk limiti tanımlanmamış 
+enstrümanlarda Borsa tarafından risk 
+limiti tanımlanmış olsa dahi bu seçeneğin 
+seçili olduğu durumlarda söz konusu 
+enstrümanlara emir girilemez. 
+“Seçili dışındakiler” seçeneği seçilmişse,

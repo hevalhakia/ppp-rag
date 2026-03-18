@@ -1,0 +1,6 @@
+şirket veya halka arza aracılık eden kurum tarafından duyurulmuş olması şartıyla, talep toplama 
+süresinin sonu beklenmeden (örneğin birinci gün seansın sonunda veya ikinci gün seansın 
+sonunda) dağıtım yapılabilir. 
+SFY ve DFY ile yapılan birincil piyasa talep toplama aşamalarında derinlik bilgileri kapalı 
+olacaktır ancak ilgili sıraya gelen talep hakkında ihraççının bilgilendirilmesi süreci ihraççı 
+üyeye yalnızca bu amaca (gelen talebi izlemeye) yönelik, geçici olarak verilecek bir işlem

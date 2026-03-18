@@ -1,0 +1,8 @@
+Borsa terminallerinden kotasyon girme yetkisi, Sistemde baş temsilci (şef broker) olarak tanımlı, 
+Borsanın düzenlediği piyasa yapıcılığı eğitimini tamamlamış olan üye temsilcilerine verilir. Bu 
+şartların yerine getirilmesindeki sorumluluk piyasa yapıcı üyeye aittir. 
+ 
+ Kotasyon Fiyatı 
+• 
+Piyasa yapıcı üye, kotasyon fiyatlarını, sermaye piyasası aracına ait marj içinde kalacak şekilde, 
+belirlenmiş kotasyon fiyat yayılma aralığı sınırları dâhilinde serbestçe belirler. Piyasa yapıcı

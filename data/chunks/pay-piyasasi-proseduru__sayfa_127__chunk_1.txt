@@ -1,0 +1,27 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 127 ) 
+İlk iki karakter harflerden oluşur ve dayanak endeksi ifade eder (örneğin BIST 30 için OZ harfleri, 
+XU050 için EL harfleri, XU100 için YZ harfleri kullanılır). Sonraki iki karakter (3. ve 4. 
+karakterler) 01-99 arası rakamdan oluşur. Son karakter ise ihraççıyı temsil eden bir harftir. 
+ 
+VARANT KODU 
+ 
+ÖZELLİK 
+1 
+2 
+3 
+4 
+5 
+ 
+6 
+7 
+O 
+Z 
+0 
+1 
+X 
+ 
+V 
+-

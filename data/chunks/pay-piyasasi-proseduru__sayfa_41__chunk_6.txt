@@ -1,0 +1,7 @@
+Kapanış seansının başlayamaması ya da kesintiye uğraması durumunda, kapanış seansı en geç saat 
+18:10’a kadar başlatılamazsa seans, kapanış seansı ve kapanış fiyatından/tek fiyattan işlemler 
+gerçekleştirilmeden bitirilir. 
+ 
+Kapanış fiyatından/tek fiyattan işlemler aşamasının başlayamaması ya da kesintiye uğraması 
+durumunda, işlemler yeniden saat 18:10’a kadar başlatılabilirse, kapanış fiyatından/tek fiyattan 
+işlemler aşaması yapılarak seans bitirilir.

@@ -1,0 +1,4 @@
+4.3.3 Seansların Uzama ve İptal Esasları ile Seansların ODM’de Yapılması........................ 40 
+ Seans Öncesinde ya da Sırasında Ortaya Çıkabilecek ve Seansın Sağlıklı Olarak 
+Yapılmasını Engelleyebilecek Olağan Dışı Durumlar .................................................... 40 
+ Seans Saatlerinin ve Süresinin Belirlenmesi ................................................................... 41

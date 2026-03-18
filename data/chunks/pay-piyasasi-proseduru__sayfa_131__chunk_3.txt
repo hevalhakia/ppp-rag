@@ -1,0 +1,6 @@
+Vadeye kadar olan dönem içerisinde oluşan temerrütlerde vade sonunda: 
+− Alım (Call) Varantlarda işleme koyma fiyatının varlığın piyasa fiyatına eşit veya fazla olması 
+durumunda, Satım (Put) Varantlarda ise işleme koyma fiyatının varlığın piyasa fiyatına eşit 
+veya az olması durumunda (varantın başabaşta ya da zararda olması durumu) kayden 
+temerrüt kapatma işlemi (alım satım işlemi yapılmaz) yapılarak temerrüde düşen kurum için 
+temerrüt hükümleri uygulanır.

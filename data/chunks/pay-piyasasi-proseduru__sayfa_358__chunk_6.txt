@@ -1,0 +1,17 @@
+eder 
+00:20:00 
+ 
+ 
+TF ile işlem gören sıralar 
+(Denge bilgisi yayımlanmayan sıralar) 
+Series Traded with Single Price Trading Method (TF)  
+(Series for which equilibrium price is not disseminated) 
+  
+EN– only for information 
+TR 
+SAAT 
+1 
+TEMPORARILY HALT_ 
+MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00

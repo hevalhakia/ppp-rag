@@ -1,0 +1,100 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 247 / 375 
+ 
+Rev 
+No: 
+Revizyon 
+Tarihi 
+Revizyon Maddeleri 
+ 
+Revizyon Açıklaması 
+34 
+26/04/2023 
+4.3.2  Bir Sermaye Piyasası 
+Aracına İlişkin Seansın Geçici 
+Olarak Durdurulması 
+Borsamızın 02/02/2023 tarihli ve 2023/03 
+sayılı Yönetim Kurulu Kararı ve 
+13/04/2023 tarihli SPK Onayı 
+çerçevesinde düzenlemenin ilgili bölümü 
+güncellenmiştir. 
+35 
+10/07/2023 
+5.3.3 Özel İşlem Bildirimi 
+5.6.4 Emirlerde Uygulanan Diğer 
+Sınırlar 
+Ek-17-Özel İşlem Bildirimi 
+Ek-18-Emir Tiplerine İlişkin 
+Örnekler 
+Borsamızın 31/05/2023 tarihli, 
+2023/17538 sayılı ve “Pay Piyasası 
+Özel İşlem Bildirimi Sınırları 
+Değişikliği Hk.” başlıklı Duyurusunda 
+yer alan hususlar düzenlemenin ilgili 
+bölümleri güncellenerek eklenmiştir. 
+36 
+07/08/2023 
+5.3.6 Gruplama Uygulaması 
+5.7.1 İşlem Terminalleri (TW, 
+Omnet API) 
+5.7.2 FixAPI 
+5.7.3 OUCH 
+5.7.4 ITCH 
+Ek-18-Emir Tiplerine İlişkin 
+Örnekler 
+Borsamızın 04/08/2023 tarihli, 2023/ 
+sayılı ve “BISTECH 3.0 Geçişi 
+Kapsamında Yapılan Prosedür 
+Değişiklikleri Hk.” başlıklı 
+Duyurusunda yer alan hususlar 
+düzenlemenin ilgili bölümleri 
+güncellenerek eklenmiştir. 
+37 
+22/09/2023 
+4.2 
+İKİNCİL PİYASA 
+İŞLEMLERİ VE SEANS 
+SAATLERİ 
+ 
+5.2.2.1 
+Tek Fiyat İşlem 
+Yöntemi İşleyiş Esasları 
+ 
+5.2.2.2.1 
+Açılış Seansı İşleyiş 
+Esasları 
+ 
+5.4.2 Piyasa Emirleri 
+ 
+EK:10 – PAY PİYASASI’NDA 
+SEANS AKIŞ ÇİZELGELERİ 
+ 
+EK:11 – SEANS BÖLÜMLERİ 
+VE AÇIKLAMALARI 
+ 
+EK:18 – EMİR TİPLERİNE 
+İLİŞKİN ÖRNEKLER 
+ 
+EK:19 – SEANSIN 
+BÖLÜMLERİNE GÖRE 
+GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+5.1.4 Fiyat Gösterimi 
+5.1.5 Fiyat İlanı 
+Borsamızın 15/09/2023 tarihli, 
+2023/19885 sayılı “Pay Piyasası ve 
+VİOP’ta Açılış Seansı İşleyiş 
+Esaslarında Değişiklik Yapılması” 
+başlıklı ve 21/09/2023 tarihli, 
+2023/20030 sayılı “Pay Piyasasında 
+Pazar Belirleme Kriterlerinde Yapılan 
+Değişiklikler” başlıklı duyurularında 
+yer alan hususlar düzenlemenin ilgili 
+bölümleri güncellenerek eklenmiştir. 
+ 
+5.1.4 ve 5.1.5 maddelerine dipnotlar 
+eklenmiştir. 

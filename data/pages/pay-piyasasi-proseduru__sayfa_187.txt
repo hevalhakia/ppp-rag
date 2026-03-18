@@ -1,0 +1,39 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 187 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılabilir. 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+İlgili sırada kısıtlama olmaması hâlinde açığa satış girilebilir. 
+Emirler iptal edilebilir. 
+P_TEKFIYAT_EMIR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_TEKFIYAT_EMIR_TPL seans bölümü ile aynıdır. 
+P_TEKTARAF_CAGRI_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Tek Taraflı Çağrının emir girme aşamasına ilişkin seans 
+durumudur (HE sıraları). 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı satış emirleri girilebilir. 
+Emirler iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTARAF_CAGRI_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Tek Taraflı Çağrının emir girme aşamasına ilişkin seans 
+durumudur (HE sıraları). 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı satış emirleri girilebilir. 
+Emirler iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTARAF_HLKARZ_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Halka Arz Birincil Piyasasının emir girme aşamasına ilişkin 
+seans durumudur (HE sıraları). 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı alış emirleri girilebilir. 
+Emirler iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir. 
+P_TEKTARAF_HLKARZ_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Halka Arz Birincil Piyasasının emir girme aşamasına ilişkin 
+seans durumudur (HE sıraları). 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı alış emirleri girilebilir. 
+Emirler iptal edilebilir. 

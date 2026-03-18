@@ -1,0 +1,23 @@
+✓ … 
+✓ Fiyat toleransı limiti 
+ 
+• İşlem Sırasında Risk Kontrolleri 
+✓ … 
+✓ Tekrar eden emir limiti 
+Bu fonksiyonlara ek olarak risk grubu altında 
+bulunan tüm kullanıcıların veya seçilen 
+kullanıcıların bekleyen emirlerinin tek 
+seferde iptal edilmesi de mümkündür. 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+… 
+2.1.2 Kısıtlanmış Enstrüman 
+Risk grubuna ait kısıtlanmış enstrüman 
+kutucuğunun 
+işaretlenmesi 
+durumunda,

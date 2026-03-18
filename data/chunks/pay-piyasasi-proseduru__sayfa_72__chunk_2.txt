@@ -1,0 +1,9 @@
+aşağıdaki teşviklerden faydalanır; 
+5.3.1.9.1 
+Farklılaştırılmış Borsa Payı Oranları 
+Piyasa yapıcı üyenin, Sisteme girdiği kotasyon emirleri ile gerçekleştirdiği işlemlerine tahakkuk 
+edecek borsa payına piyasa yapıcının performansına göre %50 oranında indirim uygulanır. Yedek 
+piyasa yapıcısı olma durumu indirim hakkı sağlamaz. 
+5.3.1.9.2 
+Kotasyon Emri Fiyat ve Miktar Düzeltme Hakkı 
+Piyasa yapıcı üye, girmiş olduğu kotasyonun fiyatını ve miktarını bu düzenlemede yer alan kurallar

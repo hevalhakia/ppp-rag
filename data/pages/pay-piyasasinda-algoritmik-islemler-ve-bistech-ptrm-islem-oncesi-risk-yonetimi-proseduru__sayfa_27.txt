@@ -1,0 +1,82 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+27/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+Kontrol 
+fiyatı 
+olarak 
+sistemde 
+var 
+olmalarına 
+göre 
+sırasıyla 
+aşağıdaki 
+fiyatlar dikkate alınır: 
+• Son İşlem Fiyatı 
+• Baz Fiyat 
+• En İyi Emir Fiyatı 
+• Referans Fiyat 
+ 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri)  
+… 
+2.2.1 Risk Limitleri 
+… 
+Emir sisteme kabul edildikten sonra risk 
+grubuna dâhil edilmiş kullanıcıların gün 
+başından itibaren gerçekleştirdikleri işlemleri 
+ve emir defterinde bulunan emirleri dikkate 
+alınarak kullanılan risk hesaplama yöntemine 
+göre dokuz farklı risk hesaplaması yapılır. 
+ 
+Hesaplanan 
+risklerin 
+aşağıda 
+belirtilen 
+limitler ile karşılaştırılmasıyla pozisyon risk 
+limiti kontrolleri yapılır: 
+A: 
+Açık Alış Emirleri  
+ 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri)  
+… 
+2.2.1 Risk Limitleri 
+… 
+Emir sisteme kabul edildikten sonra risk 
+grubuna dâhil edilmiş kullanıcıların gün 
+başından itibaren gerçekleştirdikleri işlemleri 
+ve emir defterinde bulunan emirleri dikkate 
+alınarak kullanılan risk hesaplama yöntemine 
+göre 11 farklı risk hesaplaması yapılır. 
+ 
+Hesaplanan 
+risklerin 
+aşağıda 
+belirtilen 
+limitler ile karşılaştırılmasıyla pozisyon risk 
+limiti kontrolleri yapılır: 
+A: 
+Açık Alış Emirleri  
+ 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri 

@@ -1,0 +1,20 @@
+Tutar 
+Müşteri 
+Tipi 
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+ 
+• İşlem Tarihi (a): Tezgâhüstü türev işlemi sonucu pay alımının-satımının gerçekleştiği tarihtir. 
+• Türev Ürün Türü (b): Aşağıdakilerden biri olmalıdır. 
+- PVS     (Pay Vadeli Sözleşmesi), 
+- POS     (Pay Opsiyon Sözleşmesi), 
+- PSS      (Pay Swap Sözleşmesi),  
+- PVRS   (Pay Varant Sözleşmesi), 
+Not: Bildirime konu türev ürün türünün yukarıda yer alanlardan farklı olması hâlinde bildirim 
+öncesinde PPD ile iletişim kurulmalıdır.

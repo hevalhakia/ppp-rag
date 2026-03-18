@@ -1,0 +1,11 @@
+MKK: Merkezi Kayıt Kuruluşu A.Ş.’yi
+SPK: Sermaye Piyasası Kurulu’nu
+TCMB: Türkiye Cumhuriyet Merkez Bankası’nı
+ifade eder.
+4.
+Tanımlar ve Genel Kurallar
+4.1. Teorik Fiyat
+Özsermaye halleri sonucunda, şirket paylarının bu düzenleme kapsamında belirtilen 
+esaslara ve yöntemlere göre hesaplanan ve payların bir gün içinde işlem görebileceği 
+en üst ve en alt fiyat limitlerinin belirlenmesinde kullanılan fiyatını ifade eder. 
+4.2. Referans Fiyat

@@ -1,0 +1,5 @@
+5.7.1 İşlem Terminalleri (TW, Omnet API) 
+Borsa işlem salonunda ve üye ofislerinde işlem terminali (TW) kullanımına devam edilmektedir. Bu 
+kullanıcıların emir iletim kapasitesi (değişiklik ve iptal de dâhil olmak üzere) saniyede 10 adet olarak 
+belirlenmiştir. Bu rakam parametrik olup Borsa tarafından önceden duyurularak değiştirilebilir. İşlem 
+terminallerinde her gruba (Partition) ayrı bağlantı yapılmasına gerek yoktur, bir kullanıcı tek bağlantı

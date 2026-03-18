@@ -1,0 +1,8 @@
+satış işlemleri ise hesaplamaya dâhil edilmez. 
+ 
+Likidite sağlayıcılık işlemlerinin 6 aylık dönem içerisinde başlaması durumunda (6 aydan daha kısa 
+bir süreyi kapsaması hâlinde) hesaplamalarda kıstelyevm esası uygulanır. 
+ 
+Likidite sağlayıcının ilgili işlem sıralarında sürekli alım ve/veya satım emri verme zorunluluğu 
+bulunmamaktadır. Piyasa şartlarına göre ilgili işlem sırasında seans boyunca hiç emir girmeyebileceği 
+gibi yalnızca alım veya satım emirleri de girebilir.

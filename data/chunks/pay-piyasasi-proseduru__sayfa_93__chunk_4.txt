@@ -1,0 +1,6 @@
+belirlenen zaman içinde marj dışına çıktığında veya fiyat adımlarına uymadığında da ilgili emir iptal 
+edilir. Ayrıca ilgili payın baz fiyatında sermaye artırımı ve/veya diğer nedenlerle bir değişme 
+olmuşsa, emrin sahibi olan üyenin kodu değişmişse bütün tarihli ve süreli emirler iptal edilir. 
+ 
+Geçici Kapatılan Üyelere Ait Tarihli Girilen Emirler 
+PP’de işlem yapma yetkileri geçici olarak kaldırılan veya kapatılan üyelere ait tarihli girilen emirler,

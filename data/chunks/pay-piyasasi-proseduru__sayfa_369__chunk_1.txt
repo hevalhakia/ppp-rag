@@ -1,0 +1,35 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 369 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+• E (eski), F (borsa yatırım fonu), V (varant), C (sertifika) ve R (yeni pay alma 
+hakkı) özellik kodlu sıralarda girilebilirler. 
+(…) 
+ 
+EK 19 – SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR 
+TİPLERİ ÇİZELGESİ 
+ 
+Seansın Bölümü 
+Emir Tipleri 
+A 
+B 
+C 
+D 
+E 
+F 
+G 
+H 
+I 
+J 
+K 
+L 
+M 
+N 
+O 
+P 
+(…)

@@ -1,0 +1,12 @@
+ilgili sermaye piyasası aracının son işlem fiyatı üzerinden ±%10 fiyat limitleri 
+dâhilinde (ilgili sıradaki günlük fiyat limitlerinin aşılmaması koşuluyla) 
+gerçekleştirilebilir (21/08/2017 tarihinde yürürlüğe girmiştir). 
+ 
+(…) 
+ 
+5.3.3 Özel İşlem Bildirimi 
+(…) 
+ 
+a) İlk Kademe: Özel işlem bildirimi için aranan minimum tutar 10 milyon TL, 
+maksimum tutar ise 50 milyon TL’dir. Bu değerler parametrik olup önceden 
+duyurularak kıymet bazında veya tüm piyasa için değiştirilebilir. Bu tutar

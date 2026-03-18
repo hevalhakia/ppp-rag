@@ -1,0 +1,103 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 317 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:37, Sürüm 3.17 ile yapılan değişiklikler 
+ 
+ 
+EK: 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+ 
+(2) Piyasa, piyasadan limite ve dengeleyici emirler “açığa satış” olarak verilebilir fakat 
+seansın P_ACILIS_EMIR_TPL veya P_ACILIS_EMIR_TPL2 bölümünde 
+girilemez çünkü bu bölümde açığa satış emri girilemez. 
+ 
+EK: 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+ 
+(2) Piyasa, piyasadan limite ve dengeleyici emirler yalnızca açığa satışa izin verilen 
+seans bölümlerinde “açığa satış” olarak girilebilir. 
+ 
+EK: 19 – SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+ 
+ 
+EK: 19 – SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİ 
+ 
+Seansın Bölümü 
+Emir Tipleri 
+A 
+B 
+C 
+D 
+E 
+F 
+G 
+H 
+I 
+J 
+K 
+L 
+M 
+N 
+O 
+P 
+(…) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+P_ACS_EMR_TP_EIY 
+1 
+1 
+1 
+1 
+0 
+1 
+1 
+0 
+0 
+1 
+0 
+1 
+0 
+0 
+0 
+0 
+(…) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

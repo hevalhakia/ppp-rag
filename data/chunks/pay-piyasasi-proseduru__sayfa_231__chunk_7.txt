@@ -1,0 +1,7 @@
+emirlerden ve PTRM uygulaması üzerinden yapılan toplu emir iptallerinden (mass cancel) seansın hangi bölümünde gerçekleştiği göz önünde 
+bulundurularak seansın ilgili bölümü için geçerli olan iptal ücreti alınır. 
+• 
+Orta Nokta ve kotasyon emirlerinden emir iptal/değişiklik ücreti alınmaz. 
+• 
+Kesir (.KE) ve Ağırlıklı Ortalama Fiyat (.AOF) sıralarında emir iptal/değişiklik ücreti alınmaz. 
+•

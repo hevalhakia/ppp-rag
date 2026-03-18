@@ -1,0 +1,3 @@
+4 Dağıtım aşaması, Pay Piyasası seansının tamamlanmasının ardından  gerçekleşir. Mevcut durumda saat 18:15’te başlayan dağıtım, 
+gelen emirlerin sayısı, emir büyüklüğü, hesap sayısı, halka arz edilen payların miktarı gibi faktörlerin etkilerine göre belirlenen 
+sürelerde gerçekleşerek sonlanır.

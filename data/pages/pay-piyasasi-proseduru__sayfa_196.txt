@@ -1,0 +1,137 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 196 / 375 
+ 
+2- Örnekler 
+ 
+Aşağıdaki örneklerde açılış fiyatı hesaplanırken: 
+ 
+“Alış Tarafı Toplam Miktar” ve “Satış Tarafı Toplam Miktar” sütunlarındaki rakamlar her bir fiyat 
+seviyesindeki toplam emir miktarlarının en iyi fiyattan en kötü fiyata doğru, diğer bir ifadeyle alış 
+tarafı için en yüksek fiyattan en düşük fiyata; satış tarafı için ise en düşük fiyattan en yüksek fiyata 
+doğru toplanması sonucu bulunmaktadır. Bu sütunların işlevi, açılış fiyatı olarak seçilen herhangi bir 
+fiyat seviyesinden kaç lot işlem olabileceğinin hesaplanabilmesini sağlamaktır. Alış tarafı için, 
+seçilen fiyat ve daha yüksek fiyatlardaki emirlerin miktarlarının, satış tarafı için ise seçilen fiyat ve 
+daha düşük fiyatlardaki emir miktarlarının toplanması suretiyle hesaplanır. MKT (Market Order) 
+“piyasa emri”ni ifade etmektedir 71F72. 
+ 
+ 
+Örnek 1: En Çok İşlemin Gerçekleşebileceği Tek Bir Fiyat Seviyesi Bulunması Durumu: 
+ 
+Bir payda açılış seansında girilen emirler şu şekildedir: 
+ 
+Alış Tarafı 
+ 
+Satış Tarafı 
+ 
+İşlem 
+Kalan 
+Toplam 
+Miktar 
+Emir 
+Miktarı 
+Fiyat 
+Emir 
+Miktarı 
+Toplam 
+Miktar 
+ 
+Miktar Miktar Taraf 
+10 
+10 
+MKT 
+  
+150 
+10 
+140 
+Satış 
+10 
+ 
+20,50 
+10 
+150 
+ 
+10 
+140 
+Satış 
+10 
+20,40 
+20 
+140 
+10 
+130 
+Satış 
+40 
+30 
+20,30 
+40 
+120 
+40 
+80 
+Satış 
+55 
+15 
+20,20 
+15 
+80 
+55 
+25 
+Satış 
+60 
+5 
+20,10 
+20 
+65 
+60 
+5 
+Satış 
+80 
+20 
+20,00 
+5 
+45 
+45 
+35 
+Alış 
+105 
+25 
+19,90 
+30 
+40 
+40 
+65 
+Alış 
+125 
+20 
+19,80 
+  
+10 
+10 
+115 
+Alış 
+135 
+10 
+19,70 
+  
+10 
+10 
+125 
+Alış 
+135 
+MKT 
+10 
+10 
+10 
+125 
+Alış 
+ 
+En çok işlemin gerçekleşebileceği tek fiyat seviyesi olduğundan, eşleşme sonrası 60 lot 20,10 fiyat 
+seviyesinde işleme dönüşecektir. 
+ 
+ 
+ 
+72 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir. 

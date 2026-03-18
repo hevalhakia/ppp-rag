@@ -1,0 +1,11 @@
+kurulması zorunludur. 
+EK-18- EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+ 
+1.3 Emirler Üzerinde Değişiklik ve İptal 
+ 
+(…) 
+ 
+Ancak normal temsilci ya da baş temsilci tarafından işlem terminali kullanılarak girilen 
+bir emir, aynı kuruma ait diğer bir baş temsilci tarafından değiştirildiğinde aynı durum söz 
+konusu olmaz. Emri giren kullanıcı değişikliğe uğratılan emirini tekrar değiştirebileceği 
+gibi iptal de edebilir.

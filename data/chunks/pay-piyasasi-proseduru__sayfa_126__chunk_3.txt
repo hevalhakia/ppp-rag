@@ -1,0 +1,9 @@
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir (Ç, İ, Ö, Ğ, Ş, Ü 
+harfleri kullanılmaz). 
+Sonraki iki karakter A-Z arası harflerden oluşur ve her varant için ayrı belirlenir. 
+ 
+Dördüncü karakter için A-O arası harfler alım hakkı veren (call) varantlar için, P-Z arası harfler 
+satım hakkı veren (put) varantlar için kullanılır. 
+ 
+Alım varantları için son iki harf. AA ile başlar ve OZ ile biter (AB, AC, AD, BA, BB, BC, ..., OA, 
+OB, OC ... OZ).

@@ -1,0 +1,19 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 86 ) 
+ 
+Paylar ve BYF’ler için: 
+• 
+Grup 1: A-D 
+• 
+Grup 2: D-I 
+• 
+Grup 3: J-S 
+• 
+Grup 4: S-Z 
+Varantlar/Sertifikalar ise dayanak varlığın işlem gördüğü grupta işlem görür. 
+ 
+Örneğin AKBNK.E sırası birinci, YKBNK.E sırası dördüncü grupta (partition’da) yer alacaktır. 
+ 
+Bu alfabetik yapıya dayalı bölümlendirmenin gruplardaki yoğunluğa göre değişmesi mümkündür.

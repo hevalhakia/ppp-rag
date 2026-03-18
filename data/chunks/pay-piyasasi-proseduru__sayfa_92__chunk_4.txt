@@ -1,0 +1,12 @@
+miktara göre farklı belirlenebilmektedir. 
+ 
+Yeni Pay Alma Hakkı Kuponlarının (.R) maksimum emir değeri ilgili pay sırasının maksimum emir 
+değeri ile aynıdır. 
+ 
+Emtia sertifikaları için maksimum emir değeri 1 milyon TL olarak uygulanır. 
+ 
+Orta Nokta emirlerde miktar sınırı olmaksızın alt sınır 100.000 TL, üst sınır 30 milyon TL; AOF 
+emirlerinde ise herhangi bir TL sınırı olmaksızın miktar bazında alt sınır 100.000 adet, üst sınır 10 
+milyon adettir. 
+ 
+5.6.5 Emirlerde Geçerlilik Süresi

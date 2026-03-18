@@ -1,0 +1,7 @@
+(…) 
+5.4.3 Piyasadan Limite Emirler 
+Piyasadan Limite Emirler (Market To Limit Order), piyasa emirleri gibi fiyatsız 
+olarak girilen emirlerdir. Karşı taraftaki sadece en iyi fiyat kademesinde bekleyen 
+emirlerle eşleşerek işleme dönüşürler. Ancak işleme dönüşmeyen kısım, gerçekleştiği 
+son işlem fiyatını alarak limit fiyatlı emre dönüşür ve emir defterinde pasif olarak 
+yazılır (ancak KİE olarak girilirse pasife yazılmaz). Maksimum 3 milyon TL sınırına

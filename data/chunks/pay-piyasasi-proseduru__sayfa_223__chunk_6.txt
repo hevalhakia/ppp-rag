@@ -1,0 +1,2 @@
+GARAN.AOF 100.000@0.00 
+Gün sonunda GARAN.E’de oluşan AOF = (20 * 8,50 + 10 * 8,60)/(20 + 10) = 8,533

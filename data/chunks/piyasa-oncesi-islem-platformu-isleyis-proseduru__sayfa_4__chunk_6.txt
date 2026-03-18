@@ -1,0 +1,7 @@
+düzenlemelerine uymakla yükümlüdürler.   
+ 
+7.Ücretler 
+Payları Platform’da işlem görecek ortaklıklara kotasyon ücret tarifesi uygulanır.  
+Platform’da gerçekleştirilen işlemlerden Pay Piyasasında geçerli olan oranda borsa payı alınır.  
+Platform’a iletilen emirler üzerinde yapılan “Hatalı Emir Bilgisi Düzeltme Bildirimleri”nden, 
+yapılan emir iptallerinden ve bu kapsama giren miktar azaltma, fiyat kötüleştirme gibi

@@ -1,0 +1,11 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 57 ) 
+• 
+Emirler iptal edilebilir. 
+• 
+Paylarda açılış seansının emir toplama aşamasının son 5 dakikalık bölümünde emirler iptal 
+edilemez, emirlerin fiyatı kötüleştirilemez ve miktarı azaltılamaz. Emir toplamanın rastlantısal 
+olarak kesildiği maksimum 30 saniyelik süre söz konusu beş dakikalık süreye ilave edilir. 
+• Açığa satış yapılmasına izin verilen işlem sıralarında açılış seansları haricinde açığa satış emri

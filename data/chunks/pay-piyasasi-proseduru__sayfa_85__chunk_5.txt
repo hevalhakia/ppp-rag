@@ -1,0 +1,7 @@
+limitlerini resen değiştirebilir. 
+ 
+BISTECH İşlem Platformu ile entegre bir yapıda geliştirilen ve üyelere Sisteme emir girişinde risk 
+yönetimi yapma imkanı veren BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması Pay 
+Piyasası işlemleri için 27/06/2016 itibarıyla devreye alınmıştır. Konuyla ilgili olarak 2016/48 sayılı 
+Duyuru yayımlanmış, “BISTECH PTRM/İşlem Öncesi Risk Yönetimi Prosedürü” bu duyurunun 
+ekinde sunulmuştur.

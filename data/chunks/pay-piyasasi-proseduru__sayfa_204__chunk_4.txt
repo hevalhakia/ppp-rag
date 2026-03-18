@@ -1,0 +1,8 @@
+iptal edebilir (İşlem Terminali 1 - Piyasa Yapıcı, kendi kurumuna ait tüm kullanıcıların 
+emirlerini değiştirebilir ve iptal edebilir). 
+• 
+7A: FixAPI 1 kullanıcısı kendi kurumuna ait İşlem Terminali 1’in (Temsilci) emirlerini 
+değiştiremez ancak iptal edebilir. FixAPI kullanıcıları kendi kurumuna ait diğer 
+kullanıcıların emirlerini değiştiremez ancak iptal edebilir. 
+• 
+11A: OUCH 1 kullanıcısı İşlem Terminali 1’in (Temsilci) emirlerini değiştiremez ve iptal

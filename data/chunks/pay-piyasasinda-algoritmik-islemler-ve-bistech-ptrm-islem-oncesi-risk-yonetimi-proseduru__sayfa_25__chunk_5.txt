@@ -1,0 +1,15 @@
+seçeneğinin 
+“seçili 
+olanlar” 
+olarak 
+işaretlenmesi durumunda, ilgili risk grubuna 
+bağlı kullanıcılar sadece bağlı oldukları risk 
+grubuna atanmış pazar(lar)-enstrüman(lar) 
+için 
+sisteme 
+emir 
+girip, 
+işlem 
+gerçekleştirebilirler. 
+Risk 
+grubuna

@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 85 ) 
+durdurulur. Piyasanın açılması ile birlikte sürekli işlem yöntemi ile yeniden işleme açılacak olan 
+birincil piyasa seansı 15:00’te bitirilir. 
+ 
+EBDKS’nin Pay Piyasasında sürekli işlem seansının sona ermesinden önceki 30 dakika içerisinde 
+(17:30-18:00 arasında) devreye girmesi halinde, işlemler kapanış seansı başlangıcına kadar (mevcut 
+durumda 18:00’e kadar) geçici olarak durdurulur. Kapanış seansına dahil olan işlem sıralarında 
+işlemlere kapanış seansı ile devam edilir. 
+ 
+EBDKS kapsamında belirlenen eşiğin (%6) gün içinde tekrar aşılması halinde devre kesici ikinci kez 
+çalışmaz. 
+ 
+EBDKS, sürekli işlem seansının bitişinden sonra (mevcut durumda 18:00’den sonra) devreye girmez. 
+ 
+Piyasa koşulları çerçevesinde gerekli görülmesi hâlinde Genel Müdür, sermaye piyasası aracı 
+bazında, Pazar bazında veya piyasa genelinde devre kesiciyi tetikleyecek fiyat değişim oranlarını, 
+referans olarak kullanılan endeksi ve/veya devre kesiciyi tetikleyecek olan endeks değişim oranlarını 
+resen kaldırabilir veya değiştirebilir. 
+5.3.5 İşlem Öncesi Risk Yönetimi Uygulaması 
+Borsa, piyasa işleyişi üzerinde belirli kullanıcılara (özellikle sponsor olunan kullanıcılara) yönelik 
+olarak risk kontrolü sağlamak amacıyla; işlem yapılabilecek sermaye piyasası araçlarına, iletilen 
+emirlere ve gerçekleştirilecek işlemlere kapasite, miktar ve/veya tutar olarak sınırlamalar getirebilir 
+veya bu sınırlamaları üye ve/veya kullanıcının belirleyip uygulamasını talep edebilir. 
+ 
+Kullanılacak risk ölçütleri ve uygulanacak sınırlar Borsa tarafından belirlenir. Piyasada olağandışı 
+durumların ortaya çıkması hâlinde Borsa üye, kullanıcı ve/veya sermaye piyasası aracı bazında risk 
+limitlerini resen değiştirebilir. 
+ 
+BISTECH İşlem Platformu ile entegre bir yapıda geliştirilen ve üyelere Sisteme emir girişinde risk 
+yönetimi yapma imkanı veren BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulaması Pay 
+Piyasası işlemleri için 27/06/2016 itibarıyla devreye alınmıştır. Konuyla ilgili olarak 2016/48 sayılı 
+Duyuru yayımlanmış, “BISTECH PTRM/İşlem Öncesi Risk Yönetimi Prosedürü” bu duyurunun 
+ekinde sunulmuştur. 
+ 
+BISTECH İşlem Platformunda 06/03/2017 tarihinde gerçekleştirilen Faz-2 geçişi ile birlikte PTRM 
+uygulamasında da bazı değişiklikler devreye alınmış; bu değişiklikler 06/03/2017 tarihli ve 2017/34 
+sayılı Duyuru ile yayımlanmış ve Pay Piyasası BISTECH PTRM/İşlem Öncesi Risk Yönetimi 
+Uygulama Usulü ve Esasları düzenlemesi bu doğrultuda güncellenmiştir. Bunun ardından gelen 
+üçüncü ve dördüncü sürümde söz konusu prosedür, içerik ve şekil olarak yeniden düzenlenmiş ve son 
+durumda adı “Pay Piyasasında Algoritmik İşlemler ve BISTECH PTRM/İşlem Öncesi Risk Yönetimi 
+Prosedürü” olarak değiştirilmiştir. 
+ 
+Bahse konu prosedür, son sürümüyle Borsa internet sitesinin “Düzenlemeler” bölümünde yer 
+almaktadır. 
+5.3.6 Gruplama Uygulaması 
+BISTECH Alım Satım Sistemi altı adet gruptan (partition) oluşmaktadır. Pay Piyasasında işlem gören 
+enstrümanlar ilk dört gruba alfabetik olarak dağıtılmıştır. Alfabetik dağılım zaman içinde her grubun 
+kapasite kullanımına (yoğunluğuna) bakılarak önceden duyurularak değiştirilebilir. 

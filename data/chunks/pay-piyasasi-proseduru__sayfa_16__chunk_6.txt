@@ -1,0 +1,7 @@
+işlemin yapılacağı tarihten en az iki iş günü önce KAP’ta ilan edilir. 
+ 
+Borsada payları işlem gören şirketlerin sermaye artırım sürecinde, yeni pay alma hakkı kullanımından 
+sonra arta kalan payların Borsada satışında, satış duyurusu satış başlangıcından en az bir işlem günü 
+önce KAP’ta ilan edilir. 
+ 
+PP Sistemi aracılığıyla Borsada talep toplama yöntemleri kullanılarak halka arz edilecek paylar

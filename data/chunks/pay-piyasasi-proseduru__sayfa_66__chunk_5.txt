@@ -1,0 +1,11 @@
+Kotasyon Miktarı Üst Sınırı 
+Piyasa yapıcı üyenin bir kerede girebileceği en yüksek emir değeri sınırına karşılık gelen kotasyon 
+miktarıdır. 
+ 
+ 
+Genel Kurallar 
+• 
+PP’de sürekli işlem yöntemi için geçerli olan emir ve işlem kuralları aksi belirtilmedikçe piyasa 
+yapıcılı sürekli işlem uygulanan sermaye piyasası araçları için de geçerlidir. 
+• 
+Piyasa yapıcılı sürekli işlem uygulanan sermaye piyasası araçlarında sürekli işlem bölümü

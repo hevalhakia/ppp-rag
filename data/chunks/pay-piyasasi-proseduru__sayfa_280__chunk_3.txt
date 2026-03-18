@@ -1,0 +1,7 @@
+tahakkuk edecek borsa payına piyasa yapıcının performansına göre %50 oranında 
+indirim uygulanır. Yatırım kuruluşu varantlarında ve sertifikalarda da herhangi 
+bir performans değerlendirmesi yapılmaksızın piyasa yapıcılık faaliyetlerine 
+ilişkin yukarıda belirtilen indirim oranı geçerlidir. Yedek piyasa yapıcısı olma 
+durumu indirim hakkı sağlamaz. 
+5.3.1.10.1 Farklılaştırılmış Borsa Payı Oranları 
+Piyasa yapıcı üyenin, Sisteme girdiği kotasyon emirleri ile gerçekleştirdiği

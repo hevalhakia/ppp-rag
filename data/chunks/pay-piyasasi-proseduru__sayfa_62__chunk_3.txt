@@ -1,0 +1,8 @@
+sütununda; gün içinde gerçekleşen ilk işlemin fiyatı ise “Açılış Fiyatı” sütununda ilan edilir. Açılış 
+seansında gerçekleşen işlem miktarı, işlem hacmi, sözleşme sayısı bilgileri pay bazında ayrı olarak 
+yayımlanır. 
+ 
+ 
+Kapanış Seansı ve Kapanış Fiyatı 
+Kapanış seansı, bu seansın başladığı ana kadar gerçekleşmemiş emirler ile bu bölümde girilen yeni 
+emirlerin kapanış fiyatını belirlemeye yönelik olarak eşleştirildiği zaman dilimidir. Seans kapanış

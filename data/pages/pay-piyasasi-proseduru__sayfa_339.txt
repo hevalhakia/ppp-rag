@@ -1,0 +1,67 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 339 / 375 
+ 
+04.06.2024 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:43, Sürüm 3.23 ile yapılan değişiklikler 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+(…) 
+TAM GÜNLER 
+(…) 
+11 P_GUNSONU_ISLEMLERI 
+18:10:00 
+12 P_GUNSONU_ISTATISTIK 
+18:11:00 
+13 P_MARJ_YAYIN 
+18:13:00 
+14 P_GUNSONU 
+18:19:00 
+ 
+(…) 
+YARIM GÜNLER 
+(…) 
+ 
+11 P_GUNSONU_ISLEMLERI 
+12:40:00 
+12 P_GUNSONU_ISTATISTIK 
+12:41:00 
+13 P_MARJ_YAYIN 
+12:43:00 
+14 P_GUNSONU 
+12:44:00 
+ 
+EK-10- PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ 
+ 
+(…) 
+TAM GÜNLER 
+(…) 
+11 P_GUNSONU_ISLEMLERI 
+18:10:00 
+12 P_GUNSONU_ISTATISTIK 
+18:13:00 
+13 P_MARJ_YAYIN 
+18:15:00 
+14 P_GUNSONU 
+18:19:00 
+ 
+(…) 
+YARIM GÜNLER 
+(…) 
+ 
+11 P_GUNSONU_ISLEMLERI 
+12:40:00 
+12 P_GUNSONU_ISTATISTIK 
+12:43:00 
+13 P_MARJ_YAYIN 
+12:45:00 
+14 P_GUNSONU 
+12:49:00 
+ 
+ 
+ 

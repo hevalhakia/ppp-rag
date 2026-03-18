@@ -1,0 +1,56 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 20 ) 
+• Fiyat: Emirler, payları halk arz edilen ortaklık tarafından belirlenen ve duyurulan tek bir fiyat 
+ile Sisteme gönderilir (fiyat alanı boş geçilmez). Bu tek fiyat Sistemde yer alır. Farklı bir 
+fiyattan gelen emirler Sistem tarafından reddedilir. Emrin fiyatı değiştirilemez. 
+• Emir Önceliği: SFY’de tek bir fiyat girilebileceği için “fiyat önceliği” söz konusu değildir. 
+“Zaman önceliği” kuralı geçerlidir. 
+ 
+Dağıtım Aşaması: Dağıtım, birincil piyasa süresinin bitişini takiben Borsa tarafından belirlenen 
+zamanda, otomatik olarak yapılır. Dağıtım sırasında üç durum söz konusudur: 
+ 
+• Denge 
+ 
+: MKK sicil numarası kullanılarak yatırımcı bazında tekleştirilme esasına 
+göre dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talebin satılacak miktara 
+eşit olması. 
+• Az Talep  
+: MKK sicil numarası kullanılarak yatırımcı bazında tekleştirilme esasına 
+göre dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talebin satılacak 
+miktardan az olması. 
+• Fazla Talep 
+: MKK sicil numarası kullanılarak yatırımcı bazında tekleştirilme esasına 
+göre dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talebin satılacak 
+miktardan fazla olması. 
+ 
+• Denge ve az talep durumlarında dağıtıma konu her emir tam olarak karşılanır. Fazla talep 
+durumunda ise,  dağıtıma, dağıtıma konu olduğu tespit edilen emirlerden zaman önceliğine 
+sahip ilk emirden başlanır. Dağıtım, zaman önceliğine göre sıralanmış her emre sırayla birer lot 
+dağıtılarak satılacak miktar tamamlanana kadar devam eder. İşlemler, dağıtım tamamen 
+bittikten sonra gerçekleşir. Dağıtımın yapıldığı her bir emir ne kadar karşılanmışsa, ona ilişkin 
+sözleşme büyüklüğü de o kadar olur. 
+  
+4.1.1.2.2 
+Değişken Fiyat Yöntemi (DFY) 
+Talep Toplama Aşaması: Sadece bu yönteme özgü olarak; 
+ 
+• Fiyat: Emirler, payları halka arz edilen ortaklık tarafından belirlenen ve duyurulan fiyat 
+aralığında Sisteme gönderilir. Bu aralık, Borsa Pay Piyasası uzmanları tarafından, minimum ve 
+maksimum fiyatlar şeklinde Sisteme girilir (bazı özel durumlarda maksimum sınırın serbest 
+bırakılması amacıyla üst sınır olarak yüksek bir fiyat girilir). Belirlenen bu fiyat aralığı dışında 
+kalan bir fiyattan gelen emirler Sisteme kabul edilmez. Emrin fiyatı verilen aralık dâhilinde 
+(aralık fiyatları dâhil) değiştirilebilir. 
+ 
+Satış Fiyatı ve Dağıtım: Dağıtım sırasında üç durum söz konusudur: 
+ 
+• Denge: Dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talep miktarının 
+toplam arz miktarına eşit olması durumunda en düşük alış fiyat seviyesi halka arz fiyatı olarak 
+belirlenir ve tüm alış emirleri bu fiyat seviyesinden karşılanır. 
+• Az Talep: Dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talep miktarının 
+toplam arz miktarından düşük olması durumunda en düşük alış fiyat seviyesi halka arz fiyatı 
+olarak belirlenir ve tüm alış emirleri bu fiyat seviyesinden karşılanır. 
+• Fazla Talep: Dağıtıma konu edilmeyecek emirler çıkarıldıktan sonra mevcut talep 
+miktarının toplam arz miktarından fazla olması durumunda fiyat ve zaman önceliğine göre 
+arzın tamamının karşılandığı fiyat seviyesi halka arz fiyatı olarak belirlenir ve talebin tamamı 

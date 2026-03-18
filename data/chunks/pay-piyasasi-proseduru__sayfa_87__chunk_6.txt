@@ -1,0 +1,6 @@
+belirlenen eşleşme fiyatı seviyesinde karşılanmadan kalan emirler ile işlem yapmak üzere girilen 
+emirlerdir. Bu tip emirler, eşleşme fiyatından kalan emirler bittiğinde veya eşleşme fiyatından kalan 
+emir yoksa birbirleri ile de eşleşme fiyatından işleme dönüşebilirler. Eşleşmeden kalan dengeleyici 
+emirler iptal edilirler. 
+5.4.5 Koşullu Emirler 
+Koşullu Emirler, girilen emrin aktif hâle gelmesi veya işleme dönüşebilmesi için bazı koşulların

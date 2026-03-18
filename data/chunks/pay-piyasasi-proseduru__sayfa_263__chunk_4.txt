@@ -1,0 +1,35 @@
+bakılmaksızın Ana Pazar’a alınır. 
+ 
+ 
+(…) 
+4.Pazarlar,Olağan Dışı Durumlar ve Borsa Dışı İşlemler 
+4.2 İkincil Piyasa İşlemleri ve Seans Saatleri 
+Tablo-3: Pazarları Belirleme Kriterleri 
+Pazarlarda 
+İşlem 
+Görme Kriterleri 
+Yıldız Pazar 
+Ana Pazar 
+Alt 
+Pazar 
+Piyasa Değeri (PD) 
+> 1 milyar TL  
+> 150 milyon TL 
+ 
+Fiili 
+Dolaşımdaki 
+Payların Piyasa Değeri 
+(FDPD) 
+> 150 milyon TL  
+> 60 milyon TL 
+ 
+Fiili 
+Dolaşım 
+Oranı 
+(FDO) 
+> %10 
+> %10 
+ 
+Yerli Bireysel Yatırımcı 
+Sayısı 
+> 1.500

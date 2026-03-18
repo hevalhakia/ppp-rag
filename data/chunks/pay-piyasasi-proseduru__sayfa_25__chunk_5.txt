@@ -1,0 +1,37 @@
+PÖİP 
+İşlem Yöntemi9F10 
+Sürekli 
+İşlem 
+Sürekli 
+İşlem 
+Sürekli 
+İşlem 
+5 Kez Tek Fiyat 
+5 Kez Tek Fiyat 
+Açığa Satış ve Kredili İşlem 
+VAR 
+VAR 
+YOK 
+YOK 
+YOK 
+Brüt Takas 
+YOK 
+YOK 
+VAR 
+VAR 
+VAR 
+Özkaynak Oranı10F11 
+%90 
+%75 
+%0 
+%0 
+%0 
+Açık Takas Pozisyonu / 
+Özkaynak Oranı1F12 
+%20 
+%50 
+%100 
+%100 
+%100 
+ 
+7 Bu değerin hesaplanmasında Amihud İllikidite Ölçümü yöntemi kullanılmaktadır. Değerlendirme dönemi süresince payda meydana

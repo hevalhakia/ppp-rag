@@ -1,0 +1,5 @@
+• İçsel değer, 
+• İlgili dayanak varlığa bağlı diğer varantların fiyatları 
+ 
+Referans fiyat hesaplanırken bulunan değer virgülden sonra 2 haneye (kuruşa) yuvarlanarak 
+dikkate alınır (referans fiyat 1 kuruş ve katları olabilir).

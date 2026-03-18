@@ -1,0 +1,8 @@
+API) ve/veya yazılı, elektronik iletişim kanalları vb. araçlar yoluyla PPD’ye gönderir. Normal fiyat 
+oluşumunun dışında; 
+• 
+İşlem fiyatı ile aynı fiyattan farklı üyeler arasında başka işlem yapılmamışsa ve/veya 
+• 
+Hatalı işlem/işlemlere ait fiyatlara %3’ten daha yakın fiyatlardan işlem/işlemler 
+oluşmamışsa 
+bahse konu olan ve iptal isteği gönderilen işlem/işlemler, PPD tarafından değerlendirilir.

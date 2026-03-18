@@ -1,0 +1,8 @@
+f) 
+Son iki dakika olarak bilinen kapanıştan işlemler aşamasında son işlem fiyatından özel 
+işlem bildirimi yapılabilir. 
+g) İşlem sıralarında gün içerisinde işlem olmaması hâlinde özel işlem bildirimi mümkün 
+olmaz. İlk işlemi takiben özel işlem bildirimi yapılabilir. 
+ğ) İlgili sermaye piyasası aracının fiyat limitleri dışında kalan bir özel işlem bildirimi fiyatı 
+belirlenemez. 
+h) Özel İşlem bildirimlerine ilişkin fiyat istatistikleri piyasadaki diğer işlemlerin

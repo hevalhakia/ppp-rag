@@ -1,0 +1,51 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 77 ) 
+ Olağan Dışı Durumlarda Piyasa Yapıcılık Uygulaması 
+ 
+5.3.1.17.1 İşlemleri Geçici Durdurulan Sermaye Piyasası Araçlarında Kotasyon Girişi ve 
+Değişiklik Kuralları 
+Piyasa yapıcılı sürekli işlem yöntemiyle işlem gören bir sermaye piyasası aracının işlemlerinin geçici 
+olarak durdurulması durumunda, bu sermaye piyasası aracına ait işlem sırasında bekleyen limit fiyatlı 
+pasif emirlerin iptal edilmesine, fiyatlarının kötüleştirilip, miktarlarının azaltılabilmesine, geçerlilik 
+sürelerinin kısaltılabilmesine izin verilir. Ancak yeni emir girişine, fiyatlarının iyileştirilmesine, 
+miktarlarının arttırılmasına, geçerlilik sürelerinin uzatılmasına izin verilmez. 
+ 
+Piyasa yapıcılı olarak işlem gören sermaye piyasası araçlarının işlem sırasının durdurulması 
+durumunda bu sermaye piyasası aracının işlemlerinin durdurulduğu süre boyunca Sistemde var olan 
+bir kotasyon emri üzerinde herhangi bir değişiklik yapılamaz ve iptal edilemez. 
+ 
+Durdurmanın seansın hangi bölümünde yapıldığına bağlı olmaksızın işlemler başlatılmadan önce 
+sermaye piyasası aracında kotasyon girişine izin verilmez. 
+ 
+5.3.1.17.2 Seansın Durdurulması veya Kesintiye Uğraması Durumunda Kotasyon Girişi veya 
+Değişiklik Kuralları 
+Seansın durdurulması veya kesintiye uğraması durumunda herhangi bir emir girişi, düzeltmesi veya 
+iptali yapılamayacağı gibi kotasyon emir girişi, düzeltmesi ve iptali de mümkün değildir. 
+ 
+ Diğer Hususlar 
+• 
+Piyasa yapıcı üyenin başvurusunun Borsa Genel Müdürlüğünce uygun görülmesi hâlinde, 
+sermaye piyasası aracında geçici süre ile alternatif işlem yöntemi devreye alınabilir veya sermaye 
+piyasası aracının sırası geçici süre ile işleme kapatılabilir. 
+• 
+Alış ve satış kotasyonları, sadece limit fiyatlı bir emir olarak fiyat ve miktar belirtilerek girilir; 
+diğer emir tipleri kullanılarak kotasyon girilemez. Ancak piyasa yapıcı üye, atandığı sermaye 
+piyasası aracında piyasa yapıcı olarak kullandığı hesaplara piyasa yapıcılık faaliyeti kapsamında 
+özel işlem bildirimi yoluyla alış ve/veya satış yapabilir. 
+• 
+Mevcut özel işlem bildirimi kuralları piyasa yapıcılı sermaye piyasası araçları için de geçerlidir. 
+• 
+Sürekli işlem yöntemindeki piyasa yapıcılı sermaye piyasası araçlarına ait birincil piyasa, 
+temerrüt, resmî müzayede, yeni pay alma hakkı sırasında piyasa yapıcı olmadan, sürekli işlem 
+yöntemiyle işlem yapılır. 
+ 
+ Piyasa Yapıcılık için Temsilci Eğitimi 
+Piyasa yapıcılık için atanmak amacıyla başvuruda bulunacak üyelerin BİAŞ tarafından verilen 
+BISTECH Üye Temsilciliği eğitimini tamamlamış, Sisteme girişte baş temsilci (şef broker) 
+yetkisinde tanımlanmış, en az bir üye temsilcisine sahip olmaları zorunludur. 
+ 
+Eğitimi tamamlamış baş temsilci yetkisinde üye temsilcisi bulunmayan üyelerin piyasa yapıcısı 
+atanma başvuruları değerlendirmeye alınmaz. 
+ 

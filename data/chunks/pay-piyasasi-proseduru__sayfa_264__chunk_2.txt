@@ -1,0 +1,12 @@
+içinde 1.000 TL ve üzeri piyasa değerine sahip olan ortalama yerli bireysel 
+yatırımcı sayısını, 
+ 
+ 
+ 
+03.12.2021 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır:  
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:21, Sürüm 3.1 ile yapılan değişiklikler 
+5.3.1.11 Kotasyon Girme Yetkisi 
+Kotasyon girişleri piyasa yapıcı olarak atanmış üyelerin FixAPI terminallerinden 
+ve/veya Borsa terminallerinden yapılır.

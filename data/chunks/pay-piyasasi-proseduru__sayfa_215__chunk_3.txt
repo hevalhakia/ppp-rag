@@ -1,0 +1,12 @@
+• 
+Limit fiyatlı, piyasa, piyasadan limite ve dengeleyici emir olarak girilebilirler. 
+• 
+Açılış seansı kurallarına tabidirler. 
+• 
+Açılış emirleri, Seans Zamanına Kadar Geçerli (Good till Session Time) koşulu ile 
+girilirler. 
+• 
+Açılış seansı başlayana kadar emir defterinde yer almazlar. Açılış seansı başlangıcı ile 
+birlikte tetiklenerek açılış seansına dâhil edilirler. 
+ 
+5.4 Kısmi Görünme Koşullu Emirler (Reserve / Iceberg Orders)

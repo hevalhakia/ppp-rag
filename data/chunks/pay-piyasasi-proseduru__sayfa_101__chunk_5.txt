@@ -1,0 +1,9 @@
+günü gerçekleştirilen hatalı emir düzeltme bildirimlerine ilişkin süreç, BISTECH Sisteminin devreye 
+alınmasıyla birlikte getirilen bazı yeni esaslarla 30/11/2015 tarihinden itibaren farklılaştırılmış, 
+BISTECH Sisteminde Faz-2 geçişiyle birlikte devreye alınan son bir değişiklikle 06/03/2017 
+tarihinden itibaren geçerli olmak üzere aşağıdaki gibi yürütülmeye başlanmıştır: 
+ 
+• 
+Düzeltmeler, aynı gün (T+0) ve ertesi gün (T+1) gün sonuna kadar Takasbank sisteminde 
+yapılacaktır. 
+•

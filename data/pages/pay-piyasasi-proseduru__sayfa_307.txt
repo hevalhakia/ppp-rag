@@ -1,0 +1,131 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 307 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:35, Sürüm 3.15 ile yapılan değişiklikler 
+ 
+d)  İlk kademe tutarı (fiyat x miktar) minimum 3 milyon TL, maksimum 30 milyon 
+TL olan işlemleri kapsar ve bu kademede özel işlem bildirimi, ilgili sermaye 
+piyasası aracının son işlem fiyatının ±%6 limitleri dâhilinde gerçekleştirilebilir. 
+ 
+e) İkinci kademe ise tutarı (fiyat x miktar) minimum 30.000.001 TL, maksimum 
+150 milyon TL olan işlemleri kapsar ve bu kademede özel işlem bildirimi, ilgili 
+sermaye piyasası aracının son işlem fiyatının ±%10 limitleri dâhilinde 
+gerçekleştirilebilir. 
+(…) 
+sermaye piyasası aracının son işlem fiyatının ±%6 limitleri dâhilinde (ilgili 
+sıradaki günlük fiyat limitlerinin aşılmaması koşuluyla) gerçekleştirilebilir. 
+e) İkinci kademe ise tutarı (fiyat x miktar) minimum 50.000.001 TL, maksimum 
+250 milyon TL olan işlemleri kapsar ve bu kademede özel işlem bildirimi, ilgili 
+sermaye piyasası aracının son işlem fiyatının ±%10 limitleri dâhilinde (ilgili 
+sıradaki günlük fiyat limitlerinin aşılmaması koşuluyla) gerçekleştirilebilir. 
+(…) 
+EK-18- EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+ 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+ 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa 
+Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum 
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+(…) 
+ 
+ 
+ 
+ 
+Özel İşlem Bildirimi 
+(1. Kademe) 
+Hayır 
+Hayır 
+3 M – 30 M 
+---  (4) 
+Özel İşlem Bildirimi 
+(2. Kademe) 
+Hayır 
+Hayır 
+30.000.001 – 150 
+M 
+---  (4) 
+(…) 
+ 
+ 
+ 
+ 
+(…) 
+ 
+EK-18- EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+ 
+1.1 BISTECH Pay Piyasasındaki Emir Tipleri 
+(…) 
+ 
+EMİR TÜRÜ/ 
+ÖZEL İŞLEM 
+BİLDİRİMİ/ 
+KOTASYON 
+Açığa 
+Satış 
+Olarak 
+Verilebilir 
+mi? 
+KİE 
+Olarak 
+Girilebilir 
+mi? 
+Minimum ve 
+Maksimum TL 
+Sınırı (*) 
+Minimum 
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+(…) 
+ 
+ 
+ 
+ 
+Özel İşlem Bildirimi 
+(1. Kademe) 
+Hayır 
+Hayır 
+10 M – 50 M 
+---  (4) 
+Özel İşlem Bildirimi 
+(2. Kademe) 
+Hayır 
+Hayır 
+50.000.001 – 
+250 M 
+---  (4) 
+(…) 
+ 
+ 
+ 
+ 
+(…) 
+ 
+ 

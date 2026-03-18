@@ -1,0 +1,5 @@
+kullanılır. Bu fiyatlar arasında olan ancak emir bulunmayan kademeler de hesaplamaya dâhil 
+edilir ve açılış fiyatı bu kademelerden birinde oluşabilir (Emrin bulunduğu iki fiyat seviyesi 
+arasında bulunan tüm fiyat adımları -o adımlarda emir olmasa dahi- kümülatif tutarların ve açılış 
+fiyatının hesaplanmasında dikkate alınır). 
+7) İlgili sıraya gelen en yüksek fiyatlı limit emre bir fiyat adımı ilave edilerek ve en düşük fiyatlı

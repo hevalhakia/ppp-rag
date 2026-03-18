@@ -1,0 +1,16 @@
+•Varantlar için seans açılışında yalnızca piyasa yapıcı kotasyonlarının girilebileceği 
+bir seans bölümü bulunur. 
+(…) 
+ 
+12) Emirler 
+ 
+Emir Girişi ve Emir Türleri 
+(…) 
+• Kotasyon girilmeyen varant sırasına emir iletilebilir. 
+• Varantlar için işlem gördüğü seansın bölümlerinde geçerli olan tüm emir tipleri 
+kullanılabilir. 
+12) Emirler 
+ 
+Emir Girişi ve Emir Türleri 
+(…) 
+• Kotasyon girilmeyen varant sırasına emir iletilebilir.

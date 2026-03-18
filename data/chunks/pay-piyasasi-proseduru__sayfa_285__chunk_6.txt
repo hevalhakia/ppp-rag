@@ -1,0 +1,4 @@
+sonraki 4. hanesine (0,0001) karşılık gelir ve %1’lik dilimin %1‘ine denk gelen kısmı belirtir. Diğer bir deyişle 
+1/10.000 değerinde bir finansal ölçü birimidir. 1 baz puan %0,01’e eşit iken 100 baz puan %1’lik dilime karşılık 
+gelmektedir. 
+(***) İşlem bazında hacim ve miktar oranları ile hesaplanan borsa payı tutarları arasından büyük olan alınır.

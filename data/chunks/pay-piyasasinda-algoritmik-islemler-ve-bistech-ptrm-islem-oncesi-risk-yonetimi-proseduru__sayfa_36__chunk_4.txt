@@ -1,0 +1,21 @@
+veya enstrüman için sisteme emir girip, 
+işlem gerçekleştirebilirler. 
+(…) 
+6.3. Uygulama Parametreleri 
+(…) 
+• Maksimum Alış ve Maksimum 
+Satış 
+Büyüklüğü: 
+Sisteme 
+gönderilebilecek emrin maksimum 
+büyüklüğüne 
+ilişkin 
+olarak 
+tanımlanan bir limittir. 
+(…) 
+Kısıtlanmış Enstrüman: “Seçili olanlar”, 
+“Seçili dışındakiler” veya “Kapalı” 
+olarak işaretlenebilen olan bu alan, ilgili 
+risk grubuna bağlı kullanıcıların hangi 
+enstrüman tipleri veya enstrümanlarda 
+emir girişi ve dolayısıyla işlem

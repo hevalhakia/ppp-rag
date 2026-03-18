@@ -1,0 +1,5 @@
+Fiyat Belirleme Aşaması 
+Emir toplama sonrasında, Sisteme iletilmiş alım satım emirlerinin değerlendirilip hesaplamaların 
+yapılarak işlem fiyatının belirlenmesi ve uygun emirlerin eşleştirilmesi sonucu işlemlerin 
+gerçekleştirilmesiyle sonuçlanan aşamadır. Bu aşama için ayrılan maksimum süre 5 dakika olup, 
+eşleştirme süresi fiilen işlem yoğunluğuna bağlı olarak değişmekte ve fiilen yaklaşık olarak 1 dakika

@@ -1,0 +1,8 @@
+aralığının maksimum ne olabileceğine ilişkin bir sınır yoktur. Piyasa yapıcı, 
+kotasyonunun genişliğini dayanak kıymetteki fiyat hareketlerine ve piyasa 
+koşularına göre kendisi belirler. 
+… 
+Minimum ve Maksimum Yayılma Aralığı 
+Kotasyon yayılma aralığı, piyasa yapıcı üye tarafından verilen alış satış kotasyon 
+fiyatları arasındaki farktır. Minimum yayılma aralığı 1 fiyat adımından oluşur. 
+Piyasa yapıcı üyelerin performans değerlendirmesinde dikkate alınacak

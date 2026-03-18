@@ -1,0 +1,21 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 145 ) 
+ 
+ÖZELLİK 
+KODU 
+AÇIKLAMA 
+.G 
+Gayrimenkul Sertifikası 
+.HG 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka 
+Arzlar ve Gayrimenkul Sertifikaları Geri Alım Çağrıları  
+.BG 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TG 
+Gayrimenkul Sertifikaları için Temerrüt 
+.MG 
+Gayrimenkul Sertifikaları için Resmi Müzayede 
+ 
+Kredili Alım ve Açığa Satış

@@ -1,0 +1,18 @@
+Hayır 
+Evet 
+100.000 – 30 M 
+--- 
+AOF (TAR) 
+Hayır 
+Evet 
+--- 
+100.000 – 10 
+M 
+(…) 
+18-EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+5.4 Kısmi Görünme Koşullu Emirler (Reserve/Iceberg Orders) 
+(…) 
+Limit emirlerde geçerli miktar ve tutar sınırlamalarına tabidir. Bu sınırlamaların 
+hesaplanmasında emrin toplam miktarı ve tutarı dikkate alınır. 
+(…)

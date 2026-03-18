@@ -1,0 +1,6 @@
+açık kalır. Ancak endeks hesaplamasında bir kesinti yaşanması durumunda sıra işleme 
+kapatılabilir. 
+• Yaşanan bir aksaklık neticesinde ya da yatırımcı çıkarlarının korunmasına yönelik olarak piyasa 
+yapıcı Borsa Genel Müdürlüğünden ilgili olduğu sertifika sıralarının geçici olarak işleme 
+kapatılmasını talep edebilir. Söz konusu talep Borsa Genel Müdürlüğünce değerlendirilir. 
+• Piyasa yapıcının faaliyetlerinin Kurul onayıyla geçici ya da sürekli olarak durdurulması ya da

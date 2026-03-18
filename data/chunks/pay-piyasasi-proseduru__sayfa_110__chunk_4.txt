@@ -1,0 +1,14 @@
+Fiyat + miktar bulunmak zorunda 
+Takas (T = Dağıtım Günü) 
+T+2 
+T+2 
+Sorgular 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+Veri Yayın 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık 
+Emir Toplama Aşamasında. Kapalı 
+Dağıtım Sonrasında. Açık

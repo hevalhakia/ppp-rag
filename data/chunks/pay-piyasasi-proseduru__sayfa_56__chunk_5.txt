@@ -1,0 +1,6 @@
+ilişkin fiyat, miktar ve kalan miktar değerlerini ise fiyat bilgisi ekranından dinamik şekilde 
+görebilirler. Bunlar haricinde fiyat ve emir derinliğine ilişkin herhangi bir bilgi gösterilmez. Baş 
+Temsilci yetkisi olan işlem terminali kullanıcıları, bağlı bulunduğu üyenin tüm kullanıcılarına ait 
+emir bilgilerini sorgulayabilir, üzerinde her türlü değişikliği gerçekleştirebilir. 
+ 
+Emir toplama aşaması seansın açılış, gün ortası (tek fiyat yöntemi ile işlem gören kıymetlerde), tek

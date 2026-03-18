@@ -1,0 +1,7 @@
+tiplerine ilişkin örnekler düzenleme sonundaki Ek-18’de, seansın bölümlerine göre girilebilecek emir 
+tiplerine ilişkin toplu çizelge ise Ek-19’da yer almaktadır. 
+ 
+Aksi belirtilmedikçe girilen her emir, girildiği gün boyunca geçerlidir. Ancak emirler geçerli 
+oldukları süre veya son tarih belirtilerek verilebilir. 
+5.4.1 Limit Fiyatlı Emirler (LFE) 
+Fiyatın ve miktarın belirtildiği emirlerdir. Emrin gerçekleşmeyen bölümü işlem görmedikçe Sistemde

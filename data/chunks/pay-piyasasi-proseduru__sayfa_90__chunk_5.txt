@@ -1,0 +1,8 @@
+miktar azaltımına ilişkin ücretlendirme tarifesinden muaftır. Bu tarife yerine YFİ kullanıcıları için 
+emir/işlem oranı (OTR) uygulaması geçerlidir. Bu uygulamaya ilişkin hususlar “BISTECH 
+PTRM/İşlem Öncesi Risk Yönetimi Prosedürü”nde düzenlenmiştir. 
+ 
+5.6 EMİR GİRİŞ KURALLARI ve SINIRLAMALAR 
+5.6.1 Öncelik Kuralları 
+Sisteme kaydedilen emirler karşılanırken, önceliklerin belirlenmesinde aşağıdaki kurallar sırasıyla 
+uygulanır.

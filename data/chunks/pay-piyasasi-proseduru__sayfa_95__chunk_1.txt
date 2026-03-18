@@ -1,0 +1,9 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 95 ) 
+kendi kurumları nezdindeki hesap numaralarını, üç haneli “AFK” alanına ise emri iletilen 
+kurumun üye kodunu girer. 
+b) Üyenin kendisine ait fonlar dâhil olmak üzere, Sisteme fonlar veya yatırım ortaklıkları adına 
+iletilen tüm emirlerde, fon/yatırım ortaklıklarına verilmiş olan 3 haneli kodların “AFK” alanına 
+kaydedilmesi, “Hes. No.” alanına ise, fon/yatırım ortaklığının emri Sisteme giren üyedeki hesap

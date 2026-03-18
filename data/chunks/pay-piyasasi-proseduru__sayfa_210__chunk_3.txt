@@ -1,0 +1,49 @@
+20 
+50 
+ 
+50 
+40 
+Alış 
+105 
+15 
+19,90 
+30 
+30 
+ 
+30 
+75 
+Alış 
+115 
+10 
+19,80 
+ 
+ 
+ 
+ 
+115 
+Alış 
+120 
+5 
+19,70 
+ 
+ 
+ 
+ 
+120 
+Alış 
+ 
+50 
+IMB 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Yukarıdaki örnekte eşleştirme fiyat seviyesinde eşleşmeden kalan 5 lotluk satış emri 50 lotluk 
+dengeleyici (IMB) emirler ile eşleşir ve eşleşmeden kalan 45 lotluk dengeleyici emir ise iptal 
+edilir. 
+ 
+5- Koşullu emirler 
+Girilen emrin aktif hâle gelmesi veya işleme dönüşebilmesi için bazı koşulların

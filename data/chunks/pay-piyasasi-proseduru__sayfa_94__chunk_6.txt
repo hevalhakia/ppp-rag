@@ -1,0 +1,7 @@
+5.6.9 Emir Aracısı/Fon Kodu (AFK) 
+Sisteme iletilen emir bilgilerinde, üye işlem terminallerinde yer alan “Emir Gir” penceresinde kısaca 
+“AFK” olarak tanımlanmış “Emir Aracısı/Fon Kodu” (Önceki yapıda “Acente/Fon Kodu”) olarak 
+adlandırılan 3 karakterlik (alfasayısal) bir alan bulunmaktadır.54F55 
+AFK alanına ilişkin olarak; 
+ 
+a) İşlem aracılığı yetki belgesi olan (lehine faaliyet gösterilen) yatırım kuruluşları, emir iletimine

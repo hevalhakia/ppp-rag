@@ -1,0 +1,23 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 319 / 375 
+ 
+06.11.2023 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:39, Sürüm 3.19 ile yapılan değişiklikler 
+4.2.4.1.1 BYF Katılma Belgelerinin Borsada Alım Satımı ve İşlem Kuralları 
+(…) 
+ 
+ 
+Tablo-5: BYF Katılma Belgelerinde Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat Adımı
+(TL) 
+0,010 
+- 
+49,999 
+0,010

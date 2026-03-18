@@ -1,0 +1,13 @@
+ve 
+açıklamaları, 
+BİAŞ 
+internet 
+sayfasının 
+( 
+https://www.borsaistanbul.com/tr/sayfa/441/teknik-dokumanlar) adresinde bulunan “Borsa İstanbul 
+PP Veri Bildirim ve Kabul Formatları” dosyasında yer almaktadır.58F59 
+ 
+Bunlara ilave olarak “csv” formatındaki Bültenin önemli alanları ve toplu işlem bilgileri, BİAŞ 
+internet sitesinde ayrı bir sayfada “html” formatında kullanıma sunulmuştur. 
+ 
+5.11 PAY PİYASASI RAPORLARI

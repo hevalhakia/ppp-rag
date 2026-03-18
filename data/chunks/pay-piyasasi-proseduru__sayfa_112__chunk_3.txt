@@ -1,0 +1,11 @@
+ya da nakit uzlaşı ile kullanıldığı menkul kıymet niteliğindeki sermaye piyasası aracını ifade eder. 
+ 
+Dayanak Varlık 
+BIST 30 endeksinde yer alan paylar ve/veya BIST 30 endeksi kapsamında yer alan birden fazla 
+paydan oluşan sepeti ifade eder. 
+ 
+Dayanak Gösterge 
+Borsa tarafından oluşturulmuş pay endekslerini ifade eder. 
+ 
+Diğer Dayanaklar 
+Kurulca uygun görülmesi durumunda, yukarıda sayılan dayanak varlık ve göstergeler dışında

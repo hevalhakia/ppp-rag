@@ -1,0 +1,15 @@
+miktarları için verebileceği maksimum miktardır. Borsa Genel Müdürlüğünce varant bazında 
+farklı olarak belirlenebilir. 
+ 
+Minimum ve Maksimum Yayılma Aralığı  
+Kotasyon yayılma aralığı, piyasa yapıcı üye tarafından verilen alış satış kotasyon fiyatları 
+arasındaki farktır. Minimum yayılma aralığı 1 fiyat adımından oluşur. Piyasa yapıcı üyelerin 
+performans değerlendirmesinde dikkate alınacak maksimum yayılma aralığı tabloda gösterilmiştir.  
+ 
+ 
+ 
+ 
+ 
+ 
+Fiyat Seviyesi  
+(TL)

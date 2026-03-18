@@ -1,0 +1,5 @@
+fiyatı 3,58 ise ilgili payda kapanış seansında %3 marj kapsamında girilebilecek minimum emir 
+fiyatı 3,48, maksimum emir fiyatı ise 3,60 olabilecektir.  
+• Bir sermaye piyasası aracında kapanış seansının yapıldığı seansın ne açılış seansı bölümünde ne 
+de sürekli işlem bölümünde işlem gerçekleşmişse, bu sermaye piyasası aracına ilgili seans için 
+geçerli olan baz fiyata göre belirlenmiş fiyat marjı sınırları dâhilinde emir girilebilir. Eğer bu

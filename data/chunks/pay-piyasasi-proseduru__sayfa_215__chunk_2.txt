@@ -1,0 +1,17 @@
+• 
+Limit fiyatlı, piyasa, piyasadan limite ve dengeleyici emir olarak girilebilirler. 
+• 
+Kapanış seansı kurallarına tabidirler. 
+• 
+Kapanış emirleri, Seans Zamanına Kadar Geçerli (Good till Session Time) koşulu ile 
+girilirler. 
+• 
+Kapanış seansı başlayana kadar emir defterinde yer almazlar. Kapanış seansı başlangıcı 
+ile birlikte tetiklenerek kapanış seansına dâhil edilirler. 
+ 
+5.3.2 
+Açılış Emirleri (At Open Orders) 
+ 
+• 
+Açılış seansına katılmak üzere girilen emirlerdir. 
+•

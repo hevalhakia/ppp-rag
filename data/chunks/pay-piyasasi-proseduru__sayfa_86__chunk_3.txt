@@ -1,0 +1,6 @@
+üzerinden tüm gruplarda yer alan işlem sıralarına emir iletimi yapılabilir. FixAPI-DC (Drop Copy) 
+kullanımı için ise her dört gruba ayrı ayrı bağlantı kurulması gereklidir. Enstrümanların grup 
+(partition) bilgisi FixAPI-RD (Reference Data – Referans Veri) kanalındaki “SecurityDefinition 
+Report” mesajlarında yer almaktadır.  
+5.4 EMİR TİPLERİ 
+BISTECH Sistemi’nde Pay Piyasası’na iletilebilecek emir tiplerine aşağıda yer verilmektedir. Emir

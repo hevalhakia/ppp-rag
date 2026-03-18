@@ -1,0 +1,6 @@
+şirketi/şirketleri devralması durumunda; 
+Devralan şirketin paylarının son kapanış fiyatı teorik fiyat olarak alınır. 
+9.3. Payları Borsa’da işlem gören bir şirketin, payları Borsa’da işlem görmeyen bir 
+başka şirkete devrolması ve devir sonrası devralan şirket paylarının Borsa’da 
+işlem görmeye başlayacak olması durumunda; 
+Referans fiyat, devrolan şirket paylarının son kapanış fiyatının 1 TL nominal değerli

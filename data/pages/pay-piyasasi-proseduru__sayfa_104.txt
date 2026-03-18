@@ -1,0 +1,162 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 104 ) 
+1 – BİRİNCİL PİYASADA TALEP TOPLAMA VE SATIŞ YÖNTEMLERİNE 
+İLİŞKİN ÖRNEKLER 
+ 
+Sabit Fiyat Yöntemi: 
+ 
+Örnek 1:  
+Satılacak miktar  
+= 20 lot  
+Gelen toplam talep  = 20 lot 
+Fiyat 
+ 
+ 
+= 5,00 TL 
+Emir Sıra Numarası 
+(1) 
+(2) 
+(3) 
+(4) 
+(5) 
+Yatırımcı MKK Sicil Numarası 
+A 
+B 
+C 
+D 
+E 
+Lot Miktarı 
+2 
+3 
+5 
+6 
+4 
+ 
+Birinci Tur Sonunda Kalan 
+1 
+2 
+4 
+5 
+3 
+İkinci Tur Sonunda Kalan 
+0 
+1 
+3 
+4 
+2 
+Üçüncü Tur Sonunda Kalan 
+0 
+0 
+2 
+3 
+1 
+Dördüncü Tur Sonunda Kalan 
+0 
+0 
+1 
+2 
+0 
+Beşinci Tur Sonunda Kalan 
+0 
+0 
+0 
+1 
+0 
+Altıncı Tur Sonunda Kalan 
+0 
+0 
+0 
+0 
+0 
+İŞLEM MİKTARI 
+2 
+3 
+5 
+6 
+4 
+ 
+Gerçekleşen İşlemler: 
+MKK Sicil No (Alıcı) 
+İşlem Fiyatı 
+İşlem Miktarı 
+A 
+5,00 
+2 
+B 
+5,00 
+3 
+E 
+5,00 
+4 
+C 
+5,00 
+5 
+D 
+5,00 
+6 
+Toplam 
+20 
+ 
+ 
+Örnek 2:  
+Satılacak miktar  
+= 20 lot 
+Gelen toplam talep  = 15 lot 
+Kalan   
+ 
+=   5 lot 
+Fiyat 
+ 
+ 
+= 5,00 TL 
+Emir Sıra Numarası 
+(1) 
+(2) 
+(3) 
+(4) 
+(5) 
+Yatırımcı MKK Sicil Numarası 
+A 
+B 
+C 
+D 
+E 
+Lot Miktarı 
+4 
+2 
+1 
+5 
+3 
+ 
+Birinci Tur Sonunda Kalan 
+3 
+1 
+0 
+4 
+2 
+İkinci Tur Sonunda Kalan 
+2 
+0 
+0 
+3 
+1 
+Üçüncü Tur Sonunda Kalan 
+1 
+0 
+0 
+2 
+0 
+Dördüncü Tur Sonunda Kalan 
+0 
+0 
+0 
+1 
+0 
+Beşinci Tur Sonunda Kalan 
+0 
+0 
+0 
+0 
+0 

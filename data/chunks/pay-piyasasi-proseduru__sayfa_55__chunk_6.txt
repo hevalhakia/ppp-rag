@@ -1,0 +1,7 @@
+belirtilen tarihten itibaren yeniden piyasa yapıcılı olarak sürekli işlem yöntemi ile işlem görmeye 
+başlar. 
+Buna göre Tek Fiyat İşlem Yöntemi uygulanan sermaye piyasası araçları: 
+ 
+• Sürekli işlem yöntemiyle işlem görebilmesi için piyasa yapıcısı atanması zorunlu olan sermaye 
+piyasası araçlarından (varant ve sertifikalar hariç olmak üzere) piyasa yapıcısı bulunmayanlar 
+(mevcut durumda yalnızca BYF’ler),

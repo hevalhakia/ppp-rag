@@ -1,0 +1,6 @@
+ettirilir. Borsa payı ücretlerinde bu kullanıcılar için herhangi bir değişiklik söz konusu değildir. 
+Borsa eş yerleşim merkezinden OUCH  Protokolü ile emir ileten kullanıcılar YFİ kullanıcıları 
+olarak kabul edilirler ve YFİ kullanıcıları için geçerli olan ücret tarifesine tabi olurlar. 
+YFİ kullanıcılarının OTR yöntemi ile ücretlendirilmesine ilişkin hesaplama ekte (EK-1) yer 
+alan esaslara göre yapılır.  
+6. İşlem Öncesi Risk Yönetimi

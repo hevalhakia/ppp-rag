@@ -1,0 +1,11 @@
+görünme koşullu emirler girilebilir. 
+Kotasyon emirleri girilemez, üzerinde değişiklik yapılamaz ve iptal 
+edilemez. 
+Emirler üzerinde fiyat kötüleştirme ve miktar azaltma yapılamaz. 
+Fiyat iyileştirme ve miktar artırma yapılabilir; emirlerin geçerlilik 
+süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilemez. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış 
+emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından

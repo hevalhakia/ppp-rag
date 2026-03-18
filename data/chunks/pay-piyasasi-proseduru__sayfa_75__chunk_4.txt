@@ -1,0 +1,11 @@
+enstrüman için ayrı olarak; 
+• 
+Kotasyon asgari geçerlilik şartlarını taşımıyorsa durumun nedenine, 
+• 
+Seansın o aşamasına kadar geçen sürede mevcut yükümlülük karşılayıp karşılamadığı 
+bilgisine ulaşabilirler. 
+ 
+Kotasyon durum sorgulaması FixAPI protokolünde desteklenmemektedir. 
+ 
+ Piyasa Yapıcılık Faaliyetinin Sona Ermesi 
+Piyasa yapıcı olarak atanmış bir üyenin bu faaliyeti aşağıdaki durumlarda sona erer. Bu faaliyeti

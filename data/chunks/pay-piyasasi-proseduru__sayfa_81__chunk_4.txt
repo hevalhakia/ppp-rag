@@ -1,0 +1,6 @@
+Likidite sağlayıcısı bu kapsamda gerçekleştirdiği işlem miktarını, hacmini ve işlemleri sermaye 
+piyasası aracı bazında alış ve satış olarak, işlem yaptığı her fiyat kademesinde ayrı ayrı olmak üzere 
+iki haftada bir izleyen haftanın en geç ikinci işlem günü Likidite Sağlayıcılık İşlemlerini KAP’ta 
+Açıklama Formatı’na uygun olarak KAP’ta ilan eder.47F48 
+5.3.2.2.6 
+Likidite Sağlayıcılığın Sona Ermesi

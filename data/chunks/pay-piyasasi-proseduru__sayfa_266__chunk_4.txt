@@ -1,0 +1,10 @@
+kapanış fiyatına bakılır. Her ikisinin de olmadığı durumda manuel olarak Borsa 
+tarafından girilen bir fiyat varsa ona bakılır yoksa işlem olana kadar sistem tarafından 
+piyasa emri girilmesine izin verilmez. 
+ 
+ 
+5.4- EMİR TİPLERİ 
+(…) 
+5.4.2 Piyasa Emirleri 
+Piyasa emirleri (market order), fiyat olmaksızın sadece miktar belirtilerek girilen 
+emirlerdir. Karşı taraftaki en iyi fiyatlı emirlerle eşleşerek işleme dönüşürler. Bu emir

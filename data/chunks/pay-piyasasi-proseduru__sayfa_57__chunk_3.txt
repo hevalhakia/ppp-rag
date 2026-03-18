@@ -1,0 +1,8 @@
+açılış seansında piyasa ve piyasadan limite emir türleri ile emir girilemez. 
+• 
+Emir toplama aşamasında emir toplama süresi belli bir zaman aralığında rastlantısal bir anda 
+kesilmektedir.  Bu zaman aralığı 30 saniye olarak uygulanmaktadır. Emir toplama aşamasını 
+takip eden eşleştirme aşaması 30 saniye içinde herhangi bir anda başlayabilir ve eşleştirme 
+başlayıncaya kadar emir girişi devam eder.  
+ 
+Fiyat Belirleme Aşaması

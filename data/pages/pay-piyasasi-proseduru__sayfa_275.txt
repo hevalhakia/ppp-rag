@@ -1,0 +1,56 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 275 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:27, Sürüm 3.7 ile yapılan değişiklikler 
+Tablo-6: BISTECH Sisteminde Geçerli Özellik Kodları 
+(…) 
+ 
+Tablo-6: BISTECH Sisteminde Geçerli Özellik Kodları 
+(…) 
+.S1 
+Emtia sertifikası (EMS) 
+.BS1 Emtia sertifikalarında sürekli işlem yöntemi ile yapılan halka arzlar 
+.HS1 Emtia sertifikalarında talep toplama yöntemleri kullanılarak yapılan 
+halka arzlar  
+.TS1 Emtia sertifikaları için temerrüt 
+.MS1 Emtia sertifikaları için resmi müzayede 
+(…) 
+ 
+5.1.9 Fiyat Adımları 
+(…) 
+Varantlarda, sertifikalarda, ve Toptan Alış Satış (TAS) işlemlerinde her fiyat seviyesi 
+için fiyat adımı 1 kuruş olarak uygulanmaktadır. 
+(…) 
+5.1.9 Fiyat Adımları 
+(…) 
+Varantlarda, sertifikalarda, emtia sertifikalarında ve Toptan Alış Satış (TAS) 
+işlemlerinde her fiyat seviyesi için fiyat adımı 1 kuruş olarak uygulanmaktadır. 
+(…) 
+5.1.11 Fiyat Değişme Sınırları (Fiyat Marjı ve Fiyat Limitleri) 
+(…) 
+• 
+Gayrimenkul Sertifikalarında (GMS), Gayrimenkul Yatırım Fonlarında (GMF), 
+Girişim Sermayesi Yatırım Fonlarında ±%20’den, 
+farklı olamaz. 
+ 
+(…) 
+5.1.11 Fiyat Değişme Sınırları (Fiyat Marjı ve Fiyat Limitleri) 
+(…) 
+• 
+Gayrimenkul Sertifikalarında (GMS), Gayrimenkul Yatırım Fonlarında (GMF), 
+Girişim Sermayesi Yatırım Fonlarında ±%20’den, 
+• 
+Emtia sertifikalarında ±%5’ten 
+farklı olamaz. 
+ 
+(…) 
+Tablo-11: Piyasa Yapıcı Olabilme Kriterleri 
+(…) 
+Geçerli Pazarlar: 
+Tablo-11: Piyasa Yapıcı Olabilme Kriterleri 
+(…) 

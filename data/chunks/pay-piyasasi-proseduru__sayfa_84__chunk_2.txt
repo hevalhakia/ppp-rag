@@ -1,0 +1,8 @@
+gibi sıralardaki işlem yöntemi kesintiye uğramadan devam eder. Örneğin GARAN.E sırasında devre 
+kesici çalışıp bu sıra tek fiyat emir toplamaya alındığında GARAN.R ve GADAA.V sıralarında 
+sürekli işlem yöntemi kesintiye uğramadan devam eder.  
+ 
+ 
+Endekse Bağlı Devre Kesici Sistemi (EBDKS) 
+BIST 100 Endeksinin gün içerisinde önceki günün kapanışına göre %6 veya daha fazla düşmesi 
+halinde EBDKS devreye girer ve Pay Piyasası’nda işlemler geçici olarak durdurulur. EBDKS

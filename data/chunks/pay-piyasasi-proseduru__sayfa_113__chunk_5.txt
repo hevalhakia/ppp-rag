@@ -1,0 +1,9 @@
+durumlarında Borsa kotundan ve pazardan sürekli olarak çıkarılır. 
+ 
+3) Borsa Payı 
+Varant alım satımlarında PP’de uygulanan Borsa payı tarifesi uygulanır. Piyasa yapıcılarının 
+kotasyon emirleri vasıtasıyla gerçekleştirdikleri varant alım satımlarında, performans 
+değerlendirme koşullarını sağlamaları durumunda, PP’de uygulanan indirimli Borsa payı tarifesi 
+uygulanır. 
+ 
+4) İşlem Görmeye Başlama

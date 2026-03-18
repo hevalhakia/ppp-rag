@@ -1,0 +1,6 @@
+işlemlere ilişkin tescilli fiyatlar ilgili payın en düşük, en yüksek, ağırlıklı ortalama fiyat ve kapanış 
+fiyatları olarak Borsa Bültenleri’nde ilan edilir. 
+5.1.13 Halka Açıklık Oranları 
+BISTECH üzerinde yer alan halka açıklık oranları, SPK’nın 2010/30 sayılı Haftalık Bülteninde 
+belirtilen 23/07/2010 tarih ve 21/655 sayılı Kurul Kararı çerçevesinde MKK tarafından hesaplanarak 
+duyurulan “Fiili Dolaşımdaki Paylar Raporu”ndaki bilgiler dikkate alınarak aylık bazda güncellenir.

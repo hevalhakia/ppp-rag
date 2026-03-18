@@ -1,0 +1,90 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 372 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:53, Sürüm 3.33 ile yapılan değişiklikler 
+ 
+ 
+Fiyat Seviyesi 
+(TL) 
+Maksimum Yayılma 
+Aralığı Adım Sayısı / % 
+Fiyat Aralığı 
+0,01 – 0,29 
+4 
+0,30 – 0,59 
+5 
+0,60 – 1,49 
+6 
+1,50 – 1,99 
+7 
+2 ve üzeri 
+%5 
+ 
+ 
+Performans Değerlendirmesi  
+Piyasa yapıcı üyeler, minimum kotasyon miktarı ve maksimum yayılma aralığı 
+kriterlerine göre varant bazında ve günlük olarak değerlendirmeye tabi tutulur. Miktar 
+ve fiyat kriterlerini sürekli işlem saatlerinin %90’ında sağlayan üyeler, görevli 
+oldukları varantın emir defterinde piyasa yapıcı olarak başarılı sayılır ve kotasyon ile 
+gerçekleştirdikleri işlemler üzerinden %50 oranında indirimli borsa payı öderler. 
+Varantlarda piyasa yapıcılık performansı dayanak varlık bazında yılda 2 kez olmak 
+üzere ayrıca bir değerlendirmeye tabi tutulur. Aynı dayanak varlık üzerine ihraç 
+edilmiş olan varantlarda miktar ve fiyat kriterlerini iki değerlendirme dönemi üst üste 
+ortalama olarak %65’in altında sağlayan piyasa yapıcı üye Borsa Genel Müdürlüğü 
+tarafından uyarılabilir. Uyarıyı gerektiren durumun tekrarı hâlinde üyenin söz konusu 
+dayanağa bağlı varantlarda yürüttüğü piyasa yapıcılık faaliyeti vade sonunda Borsa 
+Genel Müdürlüğü tarafından sona erdirilebilir. Yetersiz performans nedeniyle piyasa 
+yapıcılık faaliyetine son verilen üye 6 aydan önce aynı dayanak varlığa dayalı 
+varantlarda yeniden piyasa yapıcı olarak atanmak üzere başvuruda bulunamaz. 
+ 
+ 
+ 
+ 
+(…) 
+13) Maddi Hata Nedeniyle İşlem İptali 
+yapıcı üyelerin performans değerlendirmesinde dikkate alınacak maksimum yayılma 
+aralığı tabloda gösterilmiştir.  
+ 
+ 
+Fiyat Seviyesi  
+(TL) 
+Maksimum Yayılma Aralığı Adım 
+Sayısı / % Fiyat Aralığı 
+0,01 – 0,10 
+2 
+0,11 – 0,30 
+3 
+0,31 – 0,60 
+4 
+0,61 – 1,50 
+5 
+1,51 – 2,00 
+6 
+2,01 – 10,00 
+%5 
+10,01 ve üzeri 
+%2 
+Performans Değerlendirmesi  
+Piyasa yapıcı üyeler, minimum kotasyon miktarı ve maksimum yayılma aralığı 
+kriterlerine göre varant bazında ve günlük olarak değerlendirmeye tabi tutulur. Miktar 
+ve fiyat kriterlerini sürekli işlem saatlerinin %90’ında sağlayan üyeler, görevli 
+oldukları varantın emir defterinde piyasa yapıcı olarak başarılı sayılır ve kotasyon ile 
+gerçekleştirdikleri işlemler üzerinden %50 oranında indirimli borsa payı öderler. 
+Varantlarda piyasa yapıcılık performansı dayanak varlık bazında yılda 2 kez olmak 
+üzere ayrıca bir değerlendirmeye tabi tutulur. Bu değerlendirmede varant emir 
+defterlerine ilk satış kotasyonunun iletilmesinden önceki günler dikkate 
+alınmaz. Aynı dayanak varlık üzerine ihraç edilmiş olan varantlarda miktar ve fiyat 
+kriterlerini iki değerlendirme dönemi üst üste ortalama olarak %65’in altında 
+sağlayan piyasa yapıcı üye Borsa Genel Müdürlüğü tarafından uyarılabilir. Uyarıyı 
+gerektiren durumun tekrarı hâlinde üyenin söz konusu dayanağa bağlı varantlarda 
+yürüttüğü piyasa yapıcılık faaliyeti vade sonunda Borsa Genel Müdürlüğü tarafından 
+sona erdirilebilir. Yetersiz performans nedeniyle piyasa yapıcılık faaliyetine son 
+verilen üye 6 aydan önce aynı dayanak varlığa dayalı varantlarda yeniden piyasa 
+yapıcı olarak atanmak üzere başvuruda bulunamaz. 
+ 
+(…) 

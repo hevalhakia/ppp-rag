@@ -1,0 +1,11 @@
+2.1 Piyasa Emri İşleyiş Esasları 
+ 
+• 
+Karşı taraftaki en iyi fiyattan başlayarak emir tamamen işlem görene kadar tüm fiyat 
+seviyelerinden emirlerle eşleşerek işleme dönüşürler.  
+• 
+Karşı tarafta eşleşecek hiçbir emir yoksa otomatik olarak iptal edilirler. 
+• 
+Piyasa emirleri; Kalanı İptal Et, Gerçekleşmezse İptal Et ve Gün koşulları ile 
+kullanılabilir (BISTECH Sisteminin ilk aşamasında sadece Kalanı İptal Et koşulu ile 
+kullanılmasına izin verilmiştir).

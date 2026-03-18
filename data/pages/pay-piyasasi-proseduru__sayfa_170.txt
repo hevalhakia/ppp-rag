@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 170 / 375 
+ 
+PAY (Sürekli İşlem) 
+P_STD_APE_YG 
+(Açılış seansında piyasa ve piyasadan limite emir kullanılmayan , açılışın son 5 dk.’sında 
+emir iptali yapılabilen işlem sıraları için) 
+SAAT  
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_ACS_EMR_TP_PY 
+09:40:00 
+4 
+P_ESLESTIRME 
+09:55:00 
+5 
+P_SUREKLI_ISLEM 
+10:00:00 
+6 
+P_MARJ_YAYIN_KAPANIS 
+12:30:00 
+7 
+P_KAPANIS_EMIR_TPL 
+12:31:00 
+8 
+P_ESLESTIRME 
+12:35:00 
+9 
+P_MARJ_YAYIN 
+12:37:00 
+10 
+P_KAPANIS_FIY_ISLEM 
+12:38:00 
+11 
+P_GUNSONU_ISLEMLERI 
+12:40:00 
+12 
+P_GUNSONU_ISTATISTIK 
+12:43:00 
+13 
+P_MARJ_YAYIN 
+12:45:00 
+14 
+P_GUNSONU 
+12:49:00 
+ 

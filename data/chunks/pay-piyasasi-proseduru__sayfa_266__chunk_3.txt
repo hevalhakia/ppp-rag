@@ -1,0 +1,5 @@
+emirleri seansın sürekli işlem veya takip eden tek fiyat bölümüne aktarılmaz, iptal 
+edilir. Piyasa emirlerinde sabit maksimum emir değeri sınırı uygulanmamaktadır, her 
+bir pay sırası için ilgili sırada geçerli olan maksimum emir değeri sınırı kullanılır 
+(detaylı bilgiye 5.6.4 Emirlerde Uygulanan Değer Sınırları bölümünden erişilebilir). 
+Bu tutar en son işlem fiyatı üzerinden hesaplanır. Son işlem fiyatı yoksa bir önceki

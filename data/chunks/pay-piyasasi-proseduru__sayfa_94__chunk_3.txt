@@ -1,0 +1,6 @@
+belirtecinin, “AFK” alanına ise ilgili yatırım ortaklığı adına tanımlanmış olan, üç karakterden oluşan 
+kodun girilmesi gereklidir. 
+ 
+Yeni Kurulan ya da Mevcut Bir Kodu Bulunmayan Yatırım Ortaklıkları 
+Yatırım ortaklığının yeni kuruluyor olması ya da mevcut bir kodu bulunmaması hâlinde yatırım 
+ortaklığının kurucusu ya da yatırım ortaklığı adına Borsa işlemlerine aracılık yapacak üye tarafından

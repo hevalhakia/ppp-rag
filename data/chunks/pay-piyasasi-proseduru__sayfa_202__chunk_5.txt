@@ -1,0 +1,26 @@
+250 M 
+---  (4) 
+Kısmi Görünme Koşullu 
+Evet 
+Evet 
+0,010 – 10 M (5) 
+1 – 10 M (5) 
+Kotasyon 
+Hayır 
+Hayır 
+ 0,010 – 10 M 
+1 – 10 M 
+Orta Nokta  
+Hayır 
+Evet 
+100.000 – 30 M 
+--- 
+AOF (TAR) 
+Hayır 
+Evet 
+--- 
+100.000 – 10 M 
+(1) Sadece yukarı adım (up-tick) kuralı uygulanmayanlarda açığa satış olarak verilebilir. 
+(2)Piyasa, piyasadan limite ve dengeleyici emirler yalnızca açığa satışa izin verilen seans 
+bölümlerinde “açığa satış” olarak girilebilir. 
+(3) Sadece KİE olabilir.

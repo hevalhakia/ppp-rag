@@ -1,0 +1,8 @@
+5.8.2 Açığa Satışta Fiyat Sınırı 
+(…) 
+ 
+Seansın tüm bölümlerinde ve devre kesici emir toplama aşamasında açığa satış emri 
+girilebilirken sadece açılış seanslarında açığa satış emri iletimi mümkün değildir. Bu 
+kapsamda seans içinde sermaye piyasası aracının ilk açığa satış emri açılış 
+seansından sonra verilebilecek olup, açılış fiyatının oluştuğu durumlarda açığa satış 
+fiyatı, açılış seansında oluşan fiyatın bir kademe üstünden verilebilir; açılış fiyatının

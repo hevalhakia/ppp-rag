@@ -1,0 +1,4 @@
+İhraççı sertifika ihracından önce sertifika işlem sırasının tali edim sonundan farklı bir tarihte 
+kapatılmasını talep edebilir. Söz konusu talep Borsa tarafından değerlendirilir ve ilgili sertifikalar 
+için farklı bir son işlem tarihi belirlenebilir. Borsa ihracın özelliklerine göre işlem sırasının 
+kapatılma tarihini ihraçcının talebinden bağımsız olarak belirleyebilir.

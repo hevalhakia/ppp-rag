@@ -1,0 +1,11 @@
+tarihinde ya da vadeye kadar istenilen herhangi bir tarihte işleme konulabilir. 
+ 
+Sepet Varant 
+Dayanağı BIST 30 Endeksi kapsamında yer alan birden fazla paydan oluşan varanttır. 
+ 
+Varantların Pazardan Çıkartılması 
+Borsada işlem gören varantlar; 
+ 
+a) Varantın vadesinin dolması, 
+b) Sepet varantlar ve endekse dayalı varantlar hariç olmak üzere, varantın dayanak varlığının 
+birleşme, devrolma veya diğer nedenlerle kottan çıkarılması

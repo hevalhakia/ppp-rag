@@ -1,0 +1,4 @@
+b) Emir Değiştirme: Varantlardaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+c) Emir İptali : Varantlardaki mevcut kurallar çerçevesinde gerçekleştirilir. 
+ç) Emirlerde Geçerlilik Süresi: Varantlardaki mevcut kurallar geçerlidir. 
+d) Müşteri/Portföy/Fon Ayrımı: Pay Piyasasındaki mevcut kurallar çerçevesinde gerçekleştirilir.

@@ -1,0 +1,6 @@
+yetkilendirmesinde “baş temsilci (şef broker)” olarak tanımlanmış en az bir üye temsilcisine sahip 
+olmalıdır. 
+ 
+Piyasa yapıcı olma temel kriterlerini taşıyan ve gerekliliklerini sağlayan üyelerin bir sermaye piyasası 
+aracında piyasa yapıcı olarak atanma talepleri PPD tarafından aşağıdaki öncelikler çerçevesinde 
+değerlendirilerek Genel Müdür onayına sunulur ve yapılan değerlendirme sonucunda piyasa yapıcı

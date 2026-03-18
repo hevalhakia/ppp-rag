@@ -1,0 +1,12 @@
+Takas İşlemleri 
+Varantların takas işlemleri, PP takas işlemleri düzenlemeleri ve işleyiş esasları çerçevesinde 
+gerçekleştirilir. 
+ 
+Varant Dönüşümü (Varanttan Kaynaklanan Hakkın Kullanılması) 
+Varantların dönüşümünde ve son bulmasında varantın; 
+ 
+− Dayanağının pay, sepet veya endeks oluşu, 
+− Tipi (Amerikan ya da Avrupa oluşu), 
+− Türü [alım (call) ya da satım (put) oluşu], 
+− Takas şekli (nakit uzlaşı-kaydi teslimat oluşu), 
+− Kârda, zararda veya başabaşta oluşu68F69

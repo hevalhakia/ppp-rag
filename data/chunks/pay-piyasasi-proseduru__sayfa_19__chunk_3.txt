@@ -1,0 +1,9 @@
+hesap) iletilen emirler dağıtıma konu edilmez. Emirlerin tek MKK sicil numarasına bağlı 
+yatırımcı hesabından girilmesi gerekmektedir. 
+ 
+GSP’de işlem görmek üzere halka arz edilmeksizin nitelikli yatırımcılara yapılacak pay 
+ihraçlarında, talep toplamanın sona erdiği an itibariyle MKK kayıtlarında nitelikli yatırımcı 
+olarak tanımlanmamış hesaplardan iletilen emirler dağıtıma konu edilmez. 
+   
+ 
+Talep Toplama Aşamasında Ortak Olan Noktalar:

@@ -1,0 +1,5 @@
+çalıştırılacağı sunucuların lokasyonu, yazılımın kime ait olduğu, emir iletiminde hangi 
+protokolün kullanılacağı (FIX, OUCH), yazılımın hangi tarihler arasında kimler tarafından test 
+edildiği, üyenin test sonuçları hakkındaki değerlendirmesi, yazılımın hangi tarihten itibaren 
+kullanılmaya başlanacağı bilgileri yer almalıdır. 
+Üye kendisine veya müşterilerine ait emirleri Borsaya iletmek için kullandığı algoritmik emir

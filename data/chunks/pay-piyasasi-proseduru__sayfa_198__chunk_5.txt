@@ -1,0 +1,2 @@
+seviyesi açılış fiyatı olarak belirlenecekti, ancak bu kural sayesinde piyasa emri korunarak işlemler 
+20,10 fiyat seviyesinden gerçekleşecektir.

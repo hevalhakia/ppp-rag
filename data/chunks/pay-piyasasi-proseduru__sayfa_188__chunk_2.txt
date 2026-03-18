@@ -1,0 +1,6 @@
+P_TEKTRF_IPMO_CAG_GZ 
+Emir derinliği/fiyat derinliğinin gizli olduğu Tek Taraflı Çağrıda üyeler tarafından emir girişinin olmadığı, 
+Borsa tarafından alış emrinin girildiği seans durumudur (HE sıraları). 
+Emir girilemez ve girilmiş olan emirler üzerinde iptal dâhil herhangi bir değişiklik yapılamaz. 
+P_TEKTRF_IPMO_HLA_AC 
+Emir derinliği/fiyat derinliğinin açık olduğu Halka Arz Birincil Piyasasının üyeler tarafından emir

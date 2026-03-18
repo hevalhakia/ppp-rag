@@ -1,0 +1,6 @@
+belirli bağımsız bölümlerini veya bağımsız bölümlerin belirli bir alan birimini temsil eden, nominal 
+değeri eşit sermaye piyasası aracını ifade eder. 
+ 
+Gayrimenkul sertifikalarının Borsada işlem görmesi ile inşa edilecek veya edilmekte olan 
+gayrimenkul projelerinin sermaye piyasasından elde edilecek kaynaklar ile finanse edilmeleri 
+sağlanarak organize konut ve işyeri üretiminin hızlandırılması ve bu çerçevede tasarruflarını sermaye

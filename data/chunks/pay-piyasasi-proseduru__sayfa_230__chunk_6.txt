@@ -1,0 +1,20 @@
+belirlenen eşik oranlar yukarıdaki çizelgede belirtilen kapsamda uygulanacaktır. 
+ 
+İ) EMİR İPTALİ, FİYAT KÖTÜLEŞTİRME, MİKTAR AZALTIMI (15 Şubat 2023 tarihinden itibaren geçerli) 
+Sıra 
+Emir/Piyasa/Pazar/ Seans Tipleri 
+Emir İptali/Miktar 
+Azaltımı/Fiyat 
+Kötüleştirme 
+(Baz Puan–bps) 
+Cari Fiyat Seviyesinde Emir İptali/Miktar 
+Azaltımı/Fiyat Kötüleştirme 
+0-5 Saniye 
+(Baz Puan–bps) 
+6-10 saniye 
+(Baz Puan–bps) 
+11. saniye ve 
+sonrası (Baz 
+Puan–bps) 
+1 
+Sürekli İşlem Yönteminde Limit

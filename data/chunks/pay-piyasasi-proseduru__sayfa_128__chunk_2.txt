@@ -1,0 +1,6 @@
+ilgili tüm varant sıraları da işleme kapatılır. 
+• Dayanağı birden fazla paydan, bir sepetten oluşan varantlarda söz konusu paydan herhangi 
+birisinin sırası kapatıldığında sepet varant sırası da işleme kapatılır. 
+• Dayanağı endeks olan varantlarda endekse dâhil paylardan işleme kapatılanlar olsa dahi varant 
+işleme kapatılmaz. Endeks hesaplanmaya devam ettiği sürece varant sırası da açık kalır. Ancak 
+endeks hesaplamasında bir kesinti yaşanması durumunda sıra işleme kapatılabilir.

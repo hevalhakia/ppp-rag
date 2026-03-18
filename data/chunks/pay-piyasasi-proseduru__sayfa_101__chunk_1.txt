@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 101 ) 
+7.1 OLFE VE OLDE TÜRÜ EMİRLER 
+Mevcut yapıda bu emir türlerinin çok az kullanılıyor olması ve BISTECH’te söz konusu emir 
+tiplerinin bulunmaması nedenleriyle Özel Limit Fiyatlı Emir (OLFE) ve Özel Limit Değerli Emir 
+(OLDE) kullanımdan kaldırılmıştır. 
+7.2 ÖZEL EMİRLER 
+Özel emirlerin piyasamızda çoğunlukla, aynı yatırım kuruluşunun müşterileri arasında anlaşması

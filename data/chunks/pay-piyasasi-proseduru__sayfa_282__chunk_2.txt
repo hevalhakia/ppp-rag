@@ -1,0 +1,12 @@
+kotasyonundan yüksek olamaz. 
+… 
+ 
+… 
+• Kotasyon fiyatları, herhangi bir fiyat değişim sınırına tabi değildir (serbest 
+marjlıdır). 
+• Alış ve satış fiyat kotasyonları birbirine eşit olamaz. Alış kotasyonu satış 
+kotasyonundan yüksek olamaz. 
+… 
+Minimum ve Maksimum Yayılma Aralığı 
+Piyasa yapıcı üye tarafından verilen alış satış kotasyon fiyatları arasındaki farktır. 
+Minimum yayılma aralığı bir fiyat adımından oluşur. Varantlarda yayılma

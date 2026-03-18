@@ -1,0 +1,5 @@
+doğru toplanması sonucu bulunmaktadır. Bu sütunların işlevi, açılış fiyatı olarak seçilen herhangi bir 
+fiyat seviyesinden kaç lot işlem olabileceğinin hesaplanabilmesini sağlamaktır. Alış tarafı için, 
+seçilen fiyat ve daha yüksek fiyatlardaki emirlerin miktarlarının, satış tarafı için ise seçilen fiyat ve 
+daha düşük fiyatlardaki emir miktarlarının toplanması suretiyle hesaplanır. MKT (Market Order) 
+“piyasa emri”ni ifade etmektedir 71F72.

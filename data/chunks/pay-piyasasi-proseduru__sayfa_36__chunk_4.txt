@@ -1,0 +1,6 @@
+müzayede işlem sırasında gerçekleştirilebilir. Sadece Pay  Piyasasında işlem gören sermaye piyasası 
+araçları için resmî müzayede işlemi yapılabilir. 
+ 
+Resmî müzayede için ayrı bir işlem sırası açılması durumunda satılacak sermaye piyasası araçlarına 
+ilişkin duyuru, satışın yapılacağı tarihten bir gün önce KAP’ta yapılır. Borsa Genel Müdürlüğü 
+tarafından ayrı bir resmî müzayede sırası açılmasına gerek görülmediği durumlarda, işlemler ilgili

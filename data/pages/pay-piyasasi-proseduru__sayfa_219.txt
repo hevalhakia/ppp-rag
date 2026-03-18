@@ -1,0 +1,64 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 219 / 375 
+ 
+• 
+Gerek MPM gerekse de MPL emirler, eşleşme anında normal emir defterinde oluşan Orta 
+Nokta fiyattan işleme dönüşür. MPL emirlerinin MPM emirlerinden farkı limit fiyat 
+seviyesinin belirtilmesidir. İşlem MPL emirde belirten fiyatın Orta Nokta fiyatına eşit 
+veya daha iyi olması durumunda gerçekleşir. MPL emirler, oluşacak Orta Nokta fiyatın 
+verilen limit fiyattan daha kötü olması hâlinde işleme dönüşmez. Emir defterinde yerini 
+alır. 
+• 
+Bu emirlerin girişi ve miktarlarının değiştirilmesi sırasında minimum ve maksimum tutar 
+kontrolü yapılır. Orta Nokta emirlerin değerinin minimum 100.000 TL, maksimum 30 
+milyon TL olması gerekir. Ancak kısmi işlem görme durumunda arta kalan miktarda 
+değişiklik yapılmadığı sürece bu kısıt aranmaz. 
+• 
+Orta Nokta emir defterine ilişkin bilgi yayını yapılmaz ve burada emirler sürekli işlem 
+esasıyla işleme tabi tutulur. 
+• 
+Emirler sadece zaman önceliğine göre sıralanır (MPM emirlerinin MPL emirlere karşı 
+fiyat önceliği yoktur). 
+• 
+Orta Nokta emirler sadece kendi aralarında eşleşir. 
+• 
+Orta Nokta işlemlerine ait herhangi bir işlem fiyatı bilgisi yayımlanmaz (En yüksek, en 
+düşük, son işlem fiyatı vb.). 
+• 
+Orta Nokta işlemleri, toplam işlem miktarı ve toplam işlem hacmi hesaplamalarına dâhil 
+edilir. 
+• 
+İlgili payın sırasında alış veya satış tarafında bekleyen bir emrin bulunmaması hâlinde 
+herhangi bir fiyat aralığı (spread) oluşmayacağından Orta Nokta emir girişine veya 
+eşleşmesine izin verilmez. 
+• 
+Orta Nokta emirler sadece seanslık olarak girilebilirler. 
+• 
+BIST 30 endeksine dâhil sıralarda girilebilir. 
+• 
+Açığa satış olarak verilemezler. 
+• 
+Seansın sadece sürekli işlem bölümünde girilebilirler. 
+• 
+Seansın sürekli işlem bölümünde girilen ancak işleme dönüşmeyen Orta Nokta emirleri, 
+seansın sürekli işlem haricinde bir bölüme geçmesi durumunda sistem tarafından iptal 
+edilirler. 
+• 
+İlgili payın sırasında alış ve satış tarafında bekleyen bir emrin bulunması hâlinde diğer 
+bir ifadeyle herhangi bir “fiyat aralığı”nın (“spread”in) varlığı hâlinde girilebilen Orta 
+Nokta emirler daha sonra “fiyat aralığı”nın ortadan kalkması ile iptal olmazlar ve emir 
+defterinde beklemeye devam ederler ancak bu sırada yeni bir Orta Nokta emir 
+girilemeyeceği için işleme dönüşemezler. 
+• 
+Fiyat aralığının olmadığı durumlarda, fiyat aralığı var iken girilmiş Orta Nokta emrin 
+değiştirilmesine de izin verilmez. 
+• 
+Normal bir emir Orta Nokta emre, Orta Nokta bir emir de normal emre dönüştürülemez. 
+• 
+Orta Nokta Piyasa (MPM) ve Orta Nokta Limit (MPL) emirler birbirine dönüştürülemez. 
+• 
+Sistem, Orta Nokta Limit (MPL) emirlerin fiyat limiti dışında girilmesine, ya da fiyat 
+limiti dışına değiştirilmesine engel olmaz. Ancak alış satış emirleri ve “fiyat aralığı” 

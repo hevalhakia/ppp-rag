@@ -1,0 +1,20 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 292 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:32, Sürüm 3.12 ile yapılan değişiklikler 
+PAY (Sürekli İşlem) 
+(EQUITIES – Continuous Trading) 
+ 
+P_STDNDRT_APY 
+(Açılış seansında piyasa ve piyasadan limite emir kullanılmayan ve açılış seansının son 5 dakikası 
+içerisinde emir iptali, miktar azaltması ve fiyat kötüleştirmesi yapılamayan işlem sıraları için) 
+  
+EN 
+TR 
+SAAT 
+1 PRICE INFORMATION DISSEMINATION

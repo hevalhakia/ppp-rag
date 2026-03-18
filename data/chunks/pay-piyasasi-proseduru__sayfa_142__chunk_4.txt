@@ -1,0 +1,44 @@
+Fiyat Adımı 
+Paylarda uygulanan ve fiyat seviyelerine göre belirlenen fiyat adımları sahipliğe dayalı kira 
+sertifikaları için de geçerlidir. 
+ 
+Sertifikalarda Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat 
+Adımı 
+(TL) 
+0,010 
+- 
+19,999 
+0,010 
+20,000 
+- 
+49,999 
+0,020 
+50,000 
+- 
+99,999 
+0,050 
+100,000 
+- 
+249,999 
+0,100 
+250,000 
+- 
+499,999 
+0,250 
+500,000 
+- 
+999,999 
+0,500 
+      1000,000 
+- 
+      2499,999 
+1,000 
+      2500,000 
+- 
+üzeri 
+2,500 
+ 
+İşlem Kodu

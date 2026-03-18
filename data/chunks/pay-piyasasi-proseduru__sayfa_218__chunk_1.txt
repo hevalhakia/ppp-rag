@@ -1,0 +1,28 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 218 / 375 
+ 
+Yukarıdaki sıraya girilen 10,50 TL limit fiyat ve 20 lotluk (Gizli miktar = 100 lot) Kısmi 
+Görünme Koşullu satış emri, alış tarafında 10,50 TL fiyatında bekleyen toplam 60 lotluk 
+emirlerle eşleşerek işleme dönüşür ve emir defterinin son görünümü aşağıdaki gibi olur: 
+ 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Gizli 
+Miktar 
+Miktar Fiyat Fiyat Miktar 
+Gizli  
+Miktar 
+ 
+10 
+10,40 10,50 
+20 
+20 
+ 
+ 
+ 
+11,00 
+10

@@ -1,0 +1,8 @@
+sahip ilk emirden başlanır. Dağıtım, zaman önceliğine göre sıralanmış her emre sırayla birer lot 
+dağıtılarak satılacak miktar tamamlanana kadar devam eder. İşlemler, dağıtım tamamen 
+bittikten sonra gerçekleşir. Dağıtımın yapıldığı her bir emir ne kadar karşılanmışsa, ona ilişkin 
+sözleşme büyüklüğü de o kadar olur. 
+  
+4.1.1.2.2 
+Değişken Fiyat Yöntemi (DFY) 
+Talep Toplama Aşaması: Sadece bu yönteme özgü olarak;

@@ -1,0 +1,13 @@
+Hesaplanan 
+risklerin 
+aşağıda 
+belirtilen 
+limitler ile karşılaştırılmasıyla pozisyon risk 
+limiti kontrolleri yapılır: 
+A: 
+Açık Alış Emirleri  
+ 
+B: 
+Açık Satış Emirleri 
+C: 
+Alış İşlemleri

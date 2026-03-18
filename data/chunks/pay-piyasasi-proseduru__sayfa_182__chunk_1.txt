@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 182 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emir ve kotasyonlarda herhangi bir değişiklik yapılamaz. 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaz. 
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DUR_EBDK_SI 
+EBDKS çalıştıktan sonra işlem sıraları durdurulduğu esnada "sürekli işlem" aşamasında olan rüçhan, AOF 
+ve temerrüt sıralarını durdurmak için kullanılan seans durumudur.

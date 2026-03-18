@@ -1,0 +1,57 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 145 ) 
+ 
+ÖZELLİK 
+KODU 
+AÇIKLAMA 
+.G 
+Gayrimenkul Sertifikası 
+.HG 
+Talep Toplama Yöntemleri Kullanılarak Yapılan Halka 
+Arzlar ve Gayrimenkul Sertifikaları Geri Alım Çağrıları  
+.BG 
+Sürekli İşlem Yöntemi ile Yapılan Halka Arzlar 
+.TG 
+Gayrimenkul Sertifikaları için Temerrüt 
+.MG 
+Gayrimenkul Sertifikaları için Resmi Müzayede 
+ 
+Kredili Alım ve Açığa Satış 
+Borsamızın 09/10/2017 tarihli ve 2017/71 sayılı Duyurusunda ilan edildiği üzere SPK’nın 
+29/09/2017 tarihli ve 35 sayılı toplantısında; Borsa Pay Piyasasında işlem gören gayrimenkul 
+sertifikalarının Seri: V, No:65 sayılı Tebliğ’in 6. maddesinin birinci fıkrası kapsamında açığa satış 
+işlemleri hariç olmak üzere sermaye piyasası araçlarının kredili alım işlemlerine konu edilmesine 
+onay verilmiştir. Dolayısıyla gayrimenkul sertifikalarında açığa satış yapılamaz ancak kredili alım 
+mümkündür. 
+ 
+Özkaynak Hesabına Konu Edilebilme 
+Borsamızın 09/10/2017 tarihli ve 2017/71 sayılı Duyuru’sunda yer aldığı üzere SPK’nın 29/09/2017 
+tarihli ve 35 sayılı toplantısında; Seri:V, No:65 sayılı “Özkaynak olarak olarak kabul edilebilecek 
+kıymetler” başlıklı 12. maddesi hükmü uyarınca, Borsa Pay Piyasasında işlem gören gayrimenkul 
+sertifikalarının açığa satış işlemleri hariç olmak üzere sermaye piyasası araçlarının kredili alım 
+işlemlerinde özkaynak olarak kabul edilmesine ve özkaynak oranının hesaplanmasında Kurulca 
+uygun görülecek diğer sermaye piyasası araçları gibi gayrimenkul sertifikalarının da %100’ünün 
+kabul edilmesine karar verilmiştir. 
+ 
+Takas İşlemlerine İlişkin Esaslar 
+Gayrimenkul sertifikası işlemlerinin takası, işlem gününü izleyen ikinci iş günü (T+2)’de 
+gerçekleştirilir.  
+ 
+Borsa Payı 
+Gayrimenkul sertifikalarında yapılan işlemlerden paylarda geçerli olan temel Borsa payı tahsil 
+edilir. Emir iptal, emir kötüleştirme ve miktar azaltım (İKA) ücretleri alınmaz. Sertifika işlem 
+sırasında piyasa yapıcılık faaliyeti yürütülmesi durumunda piyasa yapıcı işlemleri için paylarda 
+geçerli olan Borsa payı indirimi uygulanır. 
+ 
+İşlem Sırasının Kapatılma Zamanı 
+Sertifikaların işlemleri tali edimin bitiş tarihinden 2 gün (takas süresi kadar) önce durdurulur. İhraç 
+edilen sertifikaların tamamının asli edime konu edilmesi veya tali edim döneminde sertifikaların 
+temsil ettiği gayrimenkullerin tamamının satılması durumunda da sertifikaların işlem sırası tali edim 
+bitiş tarihini beklemeden kapatılır. Söz konusu bildirim ihraççı tarafından Borsaya yapılır. 
+ 
+İhraççı sertifika ihracından önce sertifika işlem sırasının tali edim sonundan farklı bir tarihte 
+kapatılmasını talep edebilir. Söz konusu talep Borsa tarafından değerlendirilir ve ilgili sertifikalar 
+için farklı bir son işlem tarihi belirlenebilir. Borsa ihracın özelliklerine göre işlem sırasının 
+kapatılma tarihini ihraçcının talebinden bağımsız olarak belirleyebilir. 

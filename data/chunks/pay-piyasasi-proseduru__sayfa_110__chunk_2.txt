@@ -1,0 +1,9 @@
+Emirler zaman önceliğine göre sıralanır. Zaman 
+önceliği dikkate alınarak satılacak miktar bitinceye 
+kadar bir lot şeklinde dağıtılır. Ancak işlemler dağıtım 
+bittikten sonra (her bir emrin ne kadar karşılandığı belli 
+olduktan sonra) kesinleşir.  
+Emirler fiyat ve zaman önceliğine göre sıralanır. Tüm 
+arzın bittiği fiyat seviyesi satış fiyatı olarak tespit edilir. 
+Bu fiyat seviyesinden ve üstünden gelen tüm alış 
+emirlerine dağıtım yapılır. Ancak işlemler dağıtım

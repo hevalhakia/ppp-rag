@@ -1,0 +1,20 @@
+EMTİA SERTİFİKASI (Sürekli İşlem) 
+(COMMODITY CERTIFICATES – Continuous Trading) 
+P_STD_APE 
+(Açılış seansında piyasa ve piyasadan limite emir kullanılmayan işlem sıraları için) 
+ 
+ENGLISH (EN) 
+TÜRKÇE (TR) 
+SAAT 
+1 
+PRICE INFORMATION DISSEMINATION 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+BREAK 
+P_ARA 
+07:30:00 
+3 
+OPENING AUCTION ORDER COLLECTION  
+P_ACS_EMR_TP_PY 
+09:40:00

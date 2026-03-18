@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 113 ) 
+İşleme Konulma63F64 Fiyatı 
+Varantın dayanak varlığının işleme koyma tarihindeki daha önceden belirlenmiş olan alım ya da 
+satım fiyatını ifade eder. 
+ 
+Dönüşüm Oranı 
+Bir adet varantın kaç adet dayanak varlığa denk geldiğini gösteren oranı ifade eder. 
+ 
+Piyasa Yapıcı Üye (Piyasa Yapıcı) 
+Piyasa yapıcı üye, sorumlu olduğu varantlarda piyasanın dürüst, düzenli ve etkin çalışmasını 
+sağlamak, likit ve sürekli bir piyasanın oluşmasına katkıda bulunmak amacıyla faaliyette 
+bulunmak üzere kotasyon vermekle yükümlü olan ve Borsa Yönetim Kurulu tarafından 
+yetkilendirilmiş bulunan Borsa üyesi yatırım kuruluşunu ifade eder. 
+ 
+Piyasa yapıcılık, yetkilendirilmiş üyeler tarafından sorumlu oldukları varantın piyasasının dürüst, 
+düzenli ve etkin çalışmasını sağlamak ve likiditeye katkıda bulunmak amacıyla yürütülen özellikli 
+bir alım satım faaliyetidir. 
+ 
+Kotasyon (Piyasa Yapıcının Alım Satım Kotasyonu) 
+Piyasa yapıcının likiditeyi sağlamak için Sisteme girdiği, almaya ve satmaya razı olduğu fiyat ile 
+bu fiyat seviyesinden ne kadar alacağını/satacağını gösteren miktar bilgisini içeren çift yönlü emir 
+çeşididir.  
+ 
+Varant Tipi (Avrupa-Amerikan) 
+Avrupa tipi varantlar sadece vade tarihinde işleme konulabilirken Amerikan tipi varantlar vade 
+tarihinde ya da vadeye kadar istenilen herhangi bir tarihte işleme konulabilir. 
+ 
+Sepet Varant 
+Dayanağı BIST 30 Endeksi kapsamında yer alan birden fazla paydan oluşan varanttır. 
+ 
+Varantların Pazardan Çıkartılması 
+Borsada işlem gören varantlar; 
+ 
+a) Varantın vadesinin dolması, 
+b) Sepet varantlar ve endekse dayalı varantlar hariç olmak üzere, varantın dayanak varlığının 
+birleşme, devrolma veya diğer nedenlerle kottan çıkarılması 
+durumlarında Borsa kotundan ve pazardan sürekli olarak çıkarılır. 
+ 
+3) Borsa Payı 
+Varant alım satımlarında PP’de uygulanan Borsa payı tarifesi uygulanır. Piyasa yapıcılarının 
+kotasyon emirleri vasıtasıyla gerçekleştirdikleri varant alım satımlarında, performans 
+değerlendirme koşullarını sağlamaları durumunda, PP’de uygulanan indirimli Borsa payı tarifesi 
+uygulanır. 
+ 
+4) İşlem Görmeye Başlama 
+İhraççı kuruluş/piyasa yapıcı, ihraç edilecek varantlara ilişkin bilgileri Borsa tarafından belirlenen 
+format ve yönteme uygun olarak Borsaya iletir. 
+ 
+64 “Varantın işleme konulması” ya da “Varant dönüşümü” ifadeleri ile varanttan kaynaklanan hakkın kullanılması ifade 
+edilmektedir. 

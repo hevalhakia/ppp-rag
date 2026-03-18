@@ -1,0 +1,9 @@
+kullanılmak 
+üzere 
+belirlenmiş 
+olan 
+hesap 
+numarasını/numaralarını kullanarak kotasyon girer. 
+ 
+65 Kotasyon emri değişikliği, sistemsel işleyiş açısından değiştirilmek istenen kotasyon emrinin iptal edilerek yeni bir kotasyon 
+emrinin girilmesini ifade eder.

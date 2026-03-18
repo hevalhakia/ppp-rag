@@ -1,0 +1,107 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 212 / 375 
+ 
+Bu durumda emir defteri: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,50 
+10,50 
+- 
+400 
+ 
+100 
+10,50 
+ 
+ 
+ 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+4. Adım: 200 lot, 10,50 TL fiyat seviyesinden “Hepsi ya da Hiçbiri” koşullu satış emri 
+girildiğinde ilgili emir alış tarafında 10,50 TL fiyat kademesinde bekleyen toplam 200 lotluk 
+emirlerle eşleşir ve emir defteri şu şekilde oluşur: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,40 
+10,50 
+- 
+400 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5. Adım: Alışa 500 lot piyasa (Kalanı İptal Et) emri girilmesi durumunda ilgili piyasa emir 
+miktarı satışta bekleyen 400 lotluk Hepsi ya da Hiçbiri koşullu emrin tamamını karşılamaya 
+yettiği için bu iki emir eşleşir, (Piyasa KİE emrinin kalan 100 lotu iptal edilir) emir defteri 
+aşağıdaki duruma gelir: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+(AON) 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+Miktar 
+(AON) 
+ 
+100 
+10,40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.1.2 
+Gerçekleşmezse İptal Et (Fill or Kill) 
+• 
+Girilen emir miktarının tamamının tek seferde karşılanması esastır. 
+• 
+Emrin kısmen gerçekleşmesi söz konusu değildir. 
+• 
+Emrin tamamının tek seferde karşılanmadığı durumda emrin tamamı iptal olur. 
+ 
+5.2 Fiyat Koşullu Emirler 
+Bir sermaye piyasası aracının cari fiyatının veya emir defterindeki en iyi alış veya satış 
+fiyatının, koşul olarak belirtilen fiyat seviyesine ulaşması durumunda ilgili (veya tanımlanmış 
+bir diğer) sermaye piyasası aracının emir defterinde aktif hâle gelen veya işleme dönüşen 
+emirlerdir (BISTECH Sistemine geçişte devreye alınmamıştır, devreye alınma tarihi ayrıca 
+duyurulacaktır). 

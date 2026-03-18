@@ -1,0 +1,5 @@
+fiyat belirlenememesi hâlinde ilgili işlem sırasında seansın önceki bölümlerinde gerçekleşen son 
+işlem fiyatı, kapanış fiyatı olarak tescil edilir. Kapanış seansında ve seansın önceki bölümlerinde 
+tescil edilmiş herhangi bir işlem olmaması (sadece açılışta işlem olması) hâlinde, Borsa Bülteninde 
+kapanış fiyatı ve tüm fiyat alanlarında açılış fiyatı bilgisi yer almaktadır. İlgili kıymette açılış fiyatı 
+da yoksa, Bültendeki tüm fiyat alanları sıfır olarak belirtilir.

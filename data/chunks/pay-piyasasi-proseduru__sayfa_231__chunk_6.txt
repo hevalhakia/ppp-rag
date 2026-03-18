@@ -1,0 +1,4 @@
+durumunda emir iptal ücreti hesaplanmaz ancak bu emir türlerinin seansın tek fiyatlı bölümlerinde kullanıcılar tarafından değiştirilmesi veya 
+iptal edilmesi hâlinde yukarıdaki tabloda 5. sırada yer alan tek fiyat yöntemi iptal ücreti hesaplanır. 
+• 
+Üyenin sistemle bağlantısının kopması hâlinde emirlerinin “inaktif” olmasını seçtiği durumda bağlantı kopukluğu neticesinde “inaktif” olan

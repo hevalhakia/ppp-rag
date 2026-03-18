@@ -1,0 +1,7 @@
+Sona Ermesi 
+Aracılık faaliyetleri durdurulan üyenin tüm sermaye piyasası araçlarındaki piyasa yapıcılık faaliyeti 
+doğal olarak sona erer. Bu durumdaki üyeler yedek piyasa yapıcı listesinden de çıkarılır. 
+ 
+Atanmış üyenin piyasa yapıcılık faaliyetinin sona ermiş olduğu PPD tarafından aynı gün duyurulur. 
+ 
+Yeniden aracılık faaliyetine başlamasına izin verilen üyeler, piyasa yapıcılık temel kriterlerine ve

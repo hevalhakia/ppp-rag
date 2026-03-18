@@ -1,0 +1,14 @@
+Kotasyon emirleri girilebilir, değiştirilebilir, 
+iptal edilebilir. 
+Alış kotasyonu girilmeden önce emir 
+girilemez. 
+Limit emir ve KİE emirler girilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği 
+yapılabilir, emirlerin geçerlilik süreleri 
+değiştirilebilir. 
+Emirler iptal edilebilir. 
+Özel işlem bildirimi yapılabilir. 
+ 
+EK 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+5.4 Kısmi Görünme Koşullu Emirler (Reserve/Iceberg Orders)

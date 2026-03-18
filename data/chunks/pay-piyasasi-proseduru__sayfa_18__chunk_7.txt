@@ -1,0 +1,6 @@
+Dağıtım yapılabileceği tespit edilen her bir emre, fiyat ve zaman önceliği kuralına göre sırayla 
+birer lot dağıtım yapılır. İşlemler dağıtım tamamen bittikten sonra gerçekleşir.  
+ 
+ 
+1 Söz konusu değişiklik çerçevesinde konuya ilişkin güncelleme, 16/07/2010 tarih ve 338 sayılı Genelge ile yapılmıştır. 
+2 28/06/2013 tarihli ve 28691 sayılı Resmî Gazete’de yayımlanan Sermaye Piyasası Araçlarının Satışı Tebliği (II-5.2).

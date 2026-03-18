@@ -1,0 +1,16 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 222 / 375 
+ 
+7.1 AOF Türünün İşleyiş Esasları 
+ 
+• 
+AOF’den emirler, pay sırasından farklı olarak merkezi emir defterinden ayrı bir sırada 
+(Örneğin GARAN.AOF sırasında) kapalı emir defteri ve sürekli işlem esasıyla işlem 
+görürler. 
+• 
+AOF emrinin sisteme iletilebilmesi için ilgili pay sırasında (.E) gün içinde işlem olması 
+gerekir. 
+•

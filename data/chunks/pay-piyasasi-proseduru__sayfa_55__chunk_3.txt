@@ -1,0 +1,7 @@
+gösterilmesine ilişkin uygulama aşağıdaki esaslar çerçevesinde yürütülür: 
+ 
+a) Alım satım emirleri belirlenmiş kurallar çerçevesinde Sisteme iletilir. 
+b) Emir girişlerinde, miktar veya tutar olarak Yönetim Kurulunca getirilen azami sınırlara uyulur. 
+c) Emir toplama süresi boyunca, işlem gerçekleşmez. 
+ç) Emir toplama süresi boyunca, Sisteme iletilen emirlerin iptal edilmesi ve değiştirilmesi 
+mümkündür.

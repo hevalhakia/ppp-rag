@@ -1,0 +1,5 @@
+nitelikli olan diğer işlem hesapları için de emir gönderiminde aynı kontrol yapılacak ve müşteri 
+ve portföy nitelikli olan bu işlem hesaplarından emir gönderiminde yine AFK alanı kullanılıyor 
+olacaktır. Söz konusu işlem hesapları her üye için tanımlı olmayabilir. Bu hesaplardan bazıları 
+aşağıdaki tabloya çıkartılmıştır. 
+Aşağıda yer alan 1, 2 ve 3 numaralı tablolarda Sistemde emir girişi sırasında doldurulan alanlara

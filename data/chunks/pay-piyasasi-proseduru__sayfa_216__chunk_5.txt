@@ -1,0 +1,9 @@
+fazla miktarı ya da emrin tamamı (emrin görünen + görünmeyen kısmı) tek seferde 
+işlem görebilir. 
+- Sürekli işlem bölümlerinde de karşı taraftaki emir miktarına bağlı olarak emrin 
+görünen kısımdan daha fazla miktarı ya da emrin tamamı (emrin görünen + 
+görünmeyen kısmı) tek seferde işlem görebilir. 
+• 
+Limit fiyatlı emirlere ilave olarak, piyasa ve piyasadan limite emirler de kısmen görünme 
+koşulu ile girilebilir. 
+•

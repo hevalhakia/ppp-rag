@@ -1,0 +1,38 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 179 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Özel işlem bildirimi yapılamaz. 
+Açığa satış yapılabilir. 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+P_DK_TEKFIY_EMR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_DK_TEKFIY_EMIR_TPL seans bölümü ile aynıdır. 
+P_ENDEKS_YAYIN 
+İşlem terminallerinde endeksin güncellendiği seans durumudur. 
+P_ENDEKS_YAYIN_YOK 
+İşlem terminallerinde endeks güncellenmesinin yapılmadığı seans durumunu gösterir. 
+P_ESLESTIRME 
+Emir toplama bölümünde toplanan emirlerin sistem tarafından eşleştirildiği seans durumudur. 
+Emir girilemez. 
+Emirler üzerinde değişiklik yapılamaz. 
+Emirler iptal edilemez. 
+Özel işlem bildirimi yapılamaz. 
+Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde rastgele bir 
+anda başlar. Devre kesicileri takip eden eşleştirme seansı rastlantısal olarak değil belirlenen saatinde 
+başlar. 
+Eşleştirme sonrası işlem fiyatları ve kalan emir bilgileri yayınlanır. 
+P_ESLESTIRME_TEKFIYAT 
+Emir toplama bölümünde toplanan emirlerin sistem tarafından eşleştirildiği seans durumudur. 
+Emir girilemez. 
+Emirler üzerinde değişiklik yapılamaz. 
+Emirler iptal edilemez. 
+Özel işlem bildirimi yapılamaz. 
+Eşleştirme, daha önceden tanımlanan eşleştirme zamanın başlangıcından ilk 30 saniye içinde rastgele bir 
+anda başlar. Devre kesicileri takip eden eşleştirme seansı rastlantısal olarak değil, belirlenen saatinde 
+başlar. 
+Eşleştirme sonrası işlem fiyatları ve en iyi fiyat kademesinde kalan emir bilgisi yayınlanır. 

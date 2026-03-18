@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 308 / 375 
+ 
+07.08.2023 tarihi itibarıyla düzenleme üzerinde yapılan değişiklikler aşağıdaki karşılaştırma cetvelinde yer almaktadır: 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:36, Sürüm 3.16 ile yapılan değişiklikler 
+5.3.6 Gruplama Uygulaması 
+ 
+BISTECH Alım Satım sistemi iki adet gruptan (partition) oluşmaktadır. Tüm 
+enstrümanlar bu iki gruba alfabetik olarak dağıtılmıştır. Alfabetik dağılım zaman

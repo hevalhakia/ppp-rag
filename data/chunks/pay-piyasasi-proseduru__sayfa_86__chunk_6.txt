@@ -1,0 +1,5 @@
+bölümü ve tek fiyat yönteminde emir toplama aşamasında girilen piyasa emirleri, eşleştirme 
+başlayana kadar emir defterinde bekletilir, eşleştirme başladığında ise işleme dönüşür51F52. İşleme 
+dönüşmeyen piyasa emirleri seansın sürekli işlem veya takip eden tek fiyat bölümüne aktarılmaz, 
+ 
+52 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana

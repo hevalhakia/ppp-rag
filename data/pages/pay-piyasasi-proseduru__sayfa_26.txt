@@ -1,0 +1,107 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 26 ) 
+İşlem Esasları 
+Yıldız 
+Pazar 
+Ana 
+Pazar 
+Alt Pazar 
+YİP 
+PÖİP 
+Fiyat Marjı 
+%20 
+%15 
+%10 
+%10 
+%10 
+Açığa Satış Yukarı Adım 
+Kuralı 
+YOK 
+VAR 
+- 
+- 
+- 
+Devre 
+Kesici 
+Tetikleme 
+Oranı 
+%10 
+%7,5 
+%5 
+- 
+- 
+Devre Kesici Sonrası Emir 
+Toplama Süresi 
+5 dakika 
+15 dakika 
+15 dakika 
+- 
+- 
+Devre 
+Kesici 
+Sonrası 
+Eşleştirme Süresi 
+2 dakika 
+2 dakika 
+2 dakika 
+- 
+- 
+Tek Fiyat Emir Toplama 
+Süresi 
+Boyunca 
+Bilgi 
+Yayınının Kısıtlanması12F13 
+YOK 
+YOK 
+VAR 
+VAR 
+VAR 
+Açılış 
+Seansında 
+Son 
+5 
+Dakikada Emir İptal, Emir 
+Kötüleştirme 
+ve 
+Miktar 
+Azaltım 
+YOK 
+YOK 
+YOK 
+YOK 
+YOK 
+Açılış Seansında Piyasa ve 
+Piyasadan Limite Emri13F14  
+VAR 
+VAR 
+YOK 
+YOK 
+YOK 
+ 
+T. İş Bankası A.Ş. (A), T. İş Bankası A.Ş. (B) ve T. İş Bankası A.Ş. (Kurucu) payları (ISATR, ISBTR, 
+ISKUR) tek fiyat işlem yöntemi ile (5 kez tek fiyat) işlem görmeye devam edecektir. Bu paylarda 
+kredili alım ve açığa satış işlemleri yapılamayacak, Açık Takas Pozisyonu Özkaynak oranı %100, 
+Özkaynak Oranı da %0 olarak uygulanacak ve açılış seansında piyasa ve piyasadan limite emir tipleri 
+kullanılamayacaktır. T. İş Bankası A.Ş. (Kurucu, ISKUR) paylarının işlem sırasında fiyat marjı %50 
+olarak uygulanmaya devam edecektir. 
+ 
+Kurul’un kredili alım ve açığa satışla ilgili düzenlemelerinde müşterinin malvarlığı ve ödeme gücü 
+dikkate alınarak belirlenmiş istisnalar kapsamında teminat almaksızın alım emri kabul edilebilmesine 
+yönelik hükümleri yalnızca Yıldız Pazar’da yer alan paylar için uygulanır. Kurul’un yatırımcı, pazar 
+ve pay bazında aldığı karar hükümleri saklıdır. 
+ 
+Sermaye Piyasası Kanunu’na tabi kollektif yatırım kuruluşları ile emeklilik fonlarına ilişkin 
+işlemlerde Kurul’un kredili alım ve açığa satışla ilgili düzenlemeleri uyarınca müşterinin malvarlığı 
+ve ödeme gücü dikkate alınarak belirlenmiş istisnalar kapsamında teminat almaksızın alım emri kabul 
+edilebilmesine yönelik hükümleri Ana Pazar’da yer alan paylar için de uygulanabilir. 
+4.2.1 Yıldız Pazar 
+Yıldız Pazar’da yer almak için şirketlerin sağlaması gereken kriterler Tablo-3 ile açıklanmıştır.  
+4.2.2 Ana Pazar 
+Ana Pazar’da yer almak için şirketlerin sağlaması gereken kriterler Tablo-3 ile açıklanmıştır. 
+ 
+13 Bkz. Pay Piyasasında Pazarlar ve Seans Saatleri Çizelgeleri [Ek-8]. 
+14 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana 
+Pazarda ve açılış seansına dahil olan pay dışındaki sermaye piyasası araçlarında açılış seansında piyasa ve piyasadan limite emir türleri 
+ile emir girilebilir. 

@@ -1,0 +1,10 @@
+müşteri bilgilerini ve karşı üyenin kim olduğunu sisteme iletmektedir. Karşı üye ise 
+kendisine gelen özel işlem bildirimini kendine ait müşteri bilgilerini girerek 
+eşlemektedir. 
+2. Çift taraflı özel işlem bildirimi: Aynı üyenin hem alıcı hem de satıcı olduğu 
+durumlarda işlemin alış ve satış tarafına ait miktar, fiyat, müşteri bilgilerinin girilerek 
+bildirilmesidir. 
+ 
+1.1. 
+Özel İşlem Bildirimi Esasları 
+a) Tüm pay, varant, sertifika, borsa yatırım fonu, sahipliğe dayalı kira sertifikası,

@@ -1,0 +1,8 @@
+P_MARJ_YAYIN_KAPANIS 
+Kapanış seansına dâhil olan işlem sıralarında geçerli olacak alt ve üst fiyat limitlerinin yayımlandığı seans 
+durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_MARJ_YAYIN_KAP_TF 
+Tef fiyat yöntemiyle işlem gören sıralar ve kapanış seansına dâhil olan işlem sıralarında geçerli olacak alt 
+ve üst fiyat limitlerinin yayımlandığı seans durumudur.

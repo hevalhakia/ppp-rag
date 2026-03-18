@@ -1,0 +1,7 @@
+gidilmiştir. Bu değişiklik kapsamında daha önceden BIST 30 Endeksine dayalı ihraç edilen 
+varantlar için özellik kodu hariç 5 karakterli işlem kodu “OZXXX.V” şeklinde belirlenirken söz 
+konusu değişiklik sonrasında bu kodlar “UZXXX. V” şeklinde verilmeye başlanmıştır. Bahse 
+konu değişiklik, SPK başvuruları 27/06/2016 tarihinden itibaren yapılan varantlarda uygulanmaya 
+başlanmıştır. 
+ 
+Kısa Kod-3 Formatı (III)

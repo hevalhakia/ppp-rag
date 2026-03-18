@@ -1,0 +1,6 @@
+kalınabileceği düşünülen risklerin kontrol edilmesine ve söz konusu risklerin izlenmesine 
+yönelik olarak BISTECH işlem platformuna bütünleşik olarak geliştirilmiş bir risk yönetimi 
+uygulamasıdır. 
+Doğrudan Piyasa Erişimi (Direct Market Access): Borsa üyesi aracı kurum müşterilerine ait 
+emirlerin elektronik kanallar üzerinden toplanıp, üye tarafında elektronik ortamda gerekli 
+pozisyon ve risk kontrolleri yapıldıktan sonra üye emir iletim sistemleri ile Borsaya iletilmesi

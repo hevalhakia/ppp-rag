@@ -1,0 +1,40 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 185 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Emirler iptal edilebilir. 
+P_KESIR_SUREK_ISLEM 
+Sürekli işlem yöntemi ile küsurat işlemleri yapılan seans durumudur. 
+Emirler bağlı sıradaki son işlem fiyatından sürekli işlem esasına göre eşleşerek işleme dönüşür. 
+Sadece piyasa emri girilebilir. 
+Emirler üzerinde miktar değişikliği yapılabilir. 
+Özel işlem bildirimi yapılamaz. 
+Açığa satış yapılamaz. 
+Emirler iptal edilebilir. 
+P_MAKBUZ_YAYINI_YOK 
+Bu seans durumu makbuzlara özel olup; makbuzların işlem görmemesinden hareketle sadece Borsa ve 
+Takas sistemlerinde gözlemlenebilir. 
+P_MARJ_YAYIN 
+İşlem sıralarında geçerli olacak alt ve üst fiyat limitlerinin yayımlandığı seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_MARJ_YAYIN_KAPANIS 
+Kapanış seansına dâhil olan işlem sıralarında geçerli olacak alt ve üst fiyat limitlerinin yayımlandığı seans 
+durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_MARJ_YAYIN_KAP_TF 
+Tef fiyat yöntemiyle işlem gören sıralar ve kapanış seansına dâhil olan işlem sıralarında geçerli olacak alt 
+ve üst fiyat limitlerinin yayımlandığı seans durumudur. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_MARJ_YAYIN_EBDK_BP 
+EBDKS’nin çalışıp tamamlanmasının ardından BE uzantılı birincil piyasa sıralarında (alım satım işlemleri 
+bittikten sonra) geçerli olacak alt ve üst fiyat limitlerinin yayımlandığı seans durumudur (Mevcut 
+uygulamada BE sıralarında fiyat limiti uygulanmamaktadır). 
+Bu aşamada emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. Üyeler 
+tarafından herhangi bir işlem yapılamaz. 

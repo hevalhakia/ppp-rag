@@ -1,0 +1,7 @@
+gösterilir. 
+Emir / İşlem Oranı Hesaplama Detayları: 
+Emre İlişkin Kurallar: 
+• YFİ kullanıcıları tarafından yapılan her yeni emir girişi hesaplamaya dahil edilir. 
+• Emrin girişinden veya üzerinde yapılan son değişiklikten sonra 10 saniyeden az süre 
+geçmiş olan emirler üzerinde yapılan iptal, fiyat kötüleştirme ve/veya miktar azaltma 
+işlemleri hesaplamaya dahil edilir (emir / işlem oranındaki emir sayısına katılır). 10

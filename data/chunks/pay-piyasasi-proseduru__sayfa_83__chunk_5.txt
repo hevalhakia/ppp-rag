@@ -1,0 +1,6 @@
+kesici çalışır. Söz konusu emir önceki fiyat seviyeleri ile işlem gerçekleştirmiş ise kalan kısmı 
+iptal edilir. 
+Yıldız Pazar, Ana Pazar, Alt Pazar ve Girişim Sermayesi Pazarında devre kesicinin çalışması ile 
+birlikte ilgili sırada 10 dakika emir toplama aşamasına geçilir.Bu aşamada açılış/kapanış ve tek 
+fiyat seanslarında olduğu gibi teorik fiyat ve işlem miktarı gösterilir. Bu emir toplama sürelerinin 
+ardından 2 dakikalık eşleşme süreci gelir.

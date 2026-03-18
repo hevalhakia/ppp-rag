@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 117 ) 
+• Varantlar için seans açılışında yalnızca piyasa yapıcı kotasyonlarının girilebileceği bir seans 
+bölümü bulunur. 
+• Bir varant sırasına piyasa yapıcı tarafından alış kotasyonu iletilmeden emir kabulüne 
+başlanamaz. 
+• Sisteme iletilen emirler, belirlenmiş kurallar çerçevesinde, Sistem tarafından fiyat ve zaman 
+önceliği kuralları çerçevesinde kotasyonlarla ya da kotasyon harici emirlerle eşleşir.

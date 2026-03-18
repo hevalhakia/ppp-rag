@@ -1,0 +1,23 @@
+P_GUNSONU_ISLEMLERI 
+12:40:00 
+7 COLLECT DATA SIGNAL READY FOR 
+BASE PRICE CALCULATION 
+P_GUNSONU_ISTATISTIK 12:41:00 
+8 PRICE INFORMATION DISSEMINATION P_MARJ_YAYIN 
+12:43:00 
+9 END OF DAY 
+P_GUNSONU 
+12:44:00 
+ 
+ 
+EK-11- SEANS BÖLÜMLERİ VE AÇIKLAMALARI 
+(…) 
+ 
+EK-11- SEANS BÖLÜMLERİ VE AÇIKLAMALARI 
+(…) 
+ 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz

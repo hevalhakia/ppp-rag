@@ -1,0 +1,8 @@
+yeterli olmadığı durumlarda iptal talebi Pay Piyasası Operasyon Direktörlüğü 
+tarafından reddedilebilir.  
+ 
+Hatalı İşlem İptal Talebinin Kabul Edileceği Fiyat Seviyeleri: İşlem iptal talebinin 
+değerlendirmeye alınması için işlem fiyatının referans fiyata göre minimum 
+uzaklıkları aşağıdaki gibi belirlenmiştir. Tabloda belirtilen oranlarla referans fiyat 
+üzerinden hesaplanacak fiyat aralıkları dışında kalan fiyatlardan gerçekleşmiş 
+işlemler, hatalı işlem iptali talebine konu olabilir.

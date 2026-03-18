@@ -1,0 +1,98 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 265 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:21, Sürüm 3.1 ile yapılan değişiklikler 
+• 
+Piyasa yapıcı üye, her bir ihraççı için ayrı ve sadece bu ihraççının ihraç ettiği 
+varant ve bu varantlara bağlı tüm işlemlerinde kullanılmak üzere belirlenmiş olan 
+hesap numarasını/numaralarını kullanarak kotasyon girer. 
+... 
+11) Piyasa Yapıcının Alım Satım Kotasyonları 
+Kotasyon Giriş Kuralları 
+• 
+Piyasa yapıcı normal piyasa koşulları altında, kotasyon vererek piyasa 
+yapıcılık faaliyetini yerine getirmek zorundadır. Kotasyon, sadece varantın piyasa 
+yapıcısının baş temsilcileri ve FixAPI kullanıcıları tarafından girilebilir. 
+• 
+Bir varantta seans içinde belirli bir anda birden fazla kotasyon bulunabilir. 
+• 
+Kotasyonlar Sisteme lot olarak girilir. KİE, açığa satış emri veya özel işlem 
+bildirimi şeklinde kotasyon verilemez. 
+• 
+Kotasyon, normal emirlerle birlikte fiyat ve zaman önceliği kuralına uygun 
+olarak emir defterinde yer alır. 
+• 
+Kotasyon girişlerinde bir seferde girilebilecek en fazla kotasyon miktarı 
+sınırına (maksimum kotasyon miktarı) uyulur. 
+... 
+Kotasyon Verme Zorunluluğunun Bulunmadığı Hâller 
+Yapılan düzenlemeler kapsamında piyasa yapıcının kotasyon vererek piyasa yapıcılık 
+faaliyetini sürdürmesi zorunludur. Ancak aşağıdaki durumların varlığı hâlinde 
+kotasyon verme zorunluluğu ortadan kalkmaktadır. 
+ 
+• 
+Dayanak varlığın sırasının kapalı olması, 
+• 
+Piyasa yapıcının kotasyon girişi için kullandığı FixAPI’de ya da bağlantıda 
+sorun olması, 
+• 
+Dayanak varlıkta fiyat oluşmaması, 
+• 
+İlgili Borsa düzenlemelerinde yer alan olağanüstü durumların ortaya çıkması 
+nedeniyle seansın durdurulması ya da açılamaması, 
+• 
+Dayanak varlığın o seans için marjının serbest olması durumunda fiyat 
+oluşuncaya kadar. 
+• 
+Borsa Genel Müdürlüğü tarafından kabul edilecek nitelikteki diğer durumlar. 
+• 
+Piyasa yapıcı üye, her bir ihraççı için ayrı ve sadece bu ihraççının ihraç ettiği 
+varant ve bu varantlara bağlı tüm işlemlerinde kullanılmak üzere belirlenmiş olan 
+hesap numarasını/numaralarını kullanarak kotasyon girer. 
+... 
+11) Piyasa Yapıcının Alım Satım Kotasyonları 
+Kotasyon Giriş Kuralları 
+• 
+Piyasa yapıcı normal piyasa koşulları altında, kotasyon vererek piyasa 
+yapıcılık faaliyetini yerine getirmek zorundadır. Kotasyon, sadece varantın piyasa 
+yapıcısının baş temsilcileri ve FixAPI ile OUCH kullanıcıları tarafından girilebilir. 
+• 
+Bir varantta seans içinde belirli bir anda birden fazla kotasyon bulunabilir. 
+• 
+Kotasyonlar Sisteme lot olarak girilir. KİE, açığa satış emri veya özel işlem 
+bildirimi şeklinde kotasyon verilemez. 
+• 
+Kotasyon, normal emirlerle birlikte fiyat ve zaman önceliği kuralına uygun 
+olarak emir defterinde yer alır. 
+• 
+Kotasyon girişlerinde bir seferde girilebilecek en fazla kotasyon miktarı 
+sınırına (maksimum kotasyon miktarı) uyulur. 
+... 
+Kotasyon Verme Zorunluluğunun Bulunmadığı Hâller 
+Yapılan düzenlemeler kapsamında piyasa yapıcının kotasyon vererek piyasa yapıcılık 
+faaliyetini sürdürmesi zorunludur. Ancak aşağıdaki durumların varlığı hâlinde 
+kotasyon verme zorunluluğu ortadan kalkmaktadır. 
+ 
+• 
+Dayanak varlığın sırasının kapalı olması, 
+• 
+Piyasa yapıcının kotasyon girişi için kullandığı FixAPI/OUCH’da ya da 
+bağlantıda sorun olması, 
+• 
+Dayanak varlıkta fiyat oluşmaması, 
+• 
+İlgili Borsa düzenlemelerinde yer alan olağanüstü durumların ortaya çıkması 
+nedeniyle seansın durdurulması ya da açılamaması, 
+• 
+Dayanak varlığın o seans için marjının serbest olması durumunda fiyat 
+oluşuncaya kadar. 
+• 
+Borsa Genel Müdürlüğü tarafından kabul edilecek nitelikteki diğer durumlar. 
+ 
+ 
+ 

@@ -1,0 +1,15 @@
+0,20 TL fiyat seviyesi için 0,03 TL olarak belirlenmiş olan sapma eşiğine 
+ulaşmadığından fiyat değişme sınırlarını değiştirmeyecektir. 0,23 TL 
+seviyesinden alış kotasyonu iletilmesi halinde sapma eşiğine ulaşılmış olacak ve 
+0,23 TL seviyesi üzerine uygulanacak 0,08 TL’lik fiyat marjıyla yeniden 
+hesaplanan fiyat değişme sınırları 0,15 TL ve 0,31 TL olacaktır. 
+ 
+ 
+Alış Kotasyonu Fiyatı 
+(TL) 
+Alt Fiyat Marjları Üst Fiyat Marjları Sapma Eşikleri 
+ 
+0,01 
+0,00 (TL) 
+0,03 (TL) 
+0,02 (TL)

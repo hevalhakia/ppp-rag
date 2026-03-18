@@ -1,0 +1,29 @@
+kutucuğunun 
+işaretlenmesi 
+durumunda, 
+ilgili risk grubuna bağlı kullanıcılar sadece 
+bağlı 
+oldukları 
+risk 
+grubuna 
+atanmış 
+pazar(lar)-enstrüman(lar) için sisteme emir 
+girip, 
+işlem 
+gerçekleştirebilirler. 
+Risk 
+grubuna atanmamış olan diğer Pazar ve/veya 
+İşlem Öncesi Risk Yönetimi  
+2. 
+Risk 
+Grubu 
+Kontrolleri 
+(Kullanıcı 
+Limitleri) 
+… 
+2.1.2 Kısıtlanmış Enstrüman 
+Risk grubuna ait kısıtlanmış enstrüman 
+seçeneğinin 
+“seçili 
+olanlar” 
+olarak

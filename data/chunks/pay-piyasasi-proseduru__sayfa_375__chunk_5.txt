@@ -1,0 +1,8 @@
+iletilmesi esastır. İptal talebi, iptali talep edilen işlemlere ait işlem zamanı, 
+işlem sırası, sözleşme numarası, işlem fiyatı, işlem miktarı, işlemi 
+gerçekleştiren yanlış emrin numarası, emri giren kullanıcı bilgisi ve müşteri 
+hesap numarası unsurlarını içerecek şekilde pay@borsaistanbul.com adresine 
+gönderilir. 
+ 
+b) Hatalı işlem/işlemlerin iptale konu olabilmesi için piyasa eğiliminin hatalı 
+işlem iptali talebinde bulunulan fiyat/fiyatlar yönünde olup olmaması ayrıca

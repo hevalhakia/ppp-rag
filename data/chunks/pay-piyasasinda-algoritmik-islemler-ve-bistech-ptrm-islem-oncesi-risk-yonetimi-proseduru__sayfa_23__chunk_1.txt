@@ -1,0 +1,12 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+23/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+8. Ekler 
+EK-1: YFİ Kullanıcılarının OTR Yöntemi ile Ücretlendirilmesi 
+OTR hesaplaması kullanıcı bazında yapılır. Bir aracı kuruma ait birden fazla bu tip kullanıcı 
+olması durumunda bu kullanıcılara ait detaylar üye borsa payı raporlarında da ayrı ayrı 
+gösterilir.

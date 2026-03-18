@@ -1,0 +1,11 @@
+Veri) 
+kanalındaki 
+“SecurityDefinition 
+Report” 
+mesajlarında yer almaktadır. Bir enstrüman hangi grupta ise o gruplardan emir 
+gönderilmekte ve yine bu gruplardan gönderilen emre cevap verilmektedir. Bir 
+enstrüman sadece ait olduğu grupta işlem görebilir. 
+5.3.6 Gruplama Uygulaması 
+ 
+BISTECH Alım Satım Sistemi altı adet gruptan (partition) oluşmaktadır. Pay 
+Piyasasında işlem gören enstrümanlar ilk dört gruba alfabetik olarak dağıtılmıştır.

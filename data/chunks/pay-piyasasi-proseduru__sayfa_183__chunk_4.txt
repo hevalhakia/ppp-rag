@@ -1,0 +1,9 @@
+P_GUNSN_ISTK_EBDK_BP 
+EBDKS’nin çalışıp tamamlanmasının ardından BE uzantılı birincil piyasa sıralarında (alım satım işlemleri 
+bittikten sonra) gün sonu istatistiklerinin oluşturulduğu seans aşamasıdır. 
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_KAPANIS_EMIR_TPL 
+Kapanış seansında emirlerin toplandığı seans durumudur. 
+Fiyat limitleri günlük fiyat limitlerinden farklı olarak belirlenir. 
+Açığa satış yapılabilir.

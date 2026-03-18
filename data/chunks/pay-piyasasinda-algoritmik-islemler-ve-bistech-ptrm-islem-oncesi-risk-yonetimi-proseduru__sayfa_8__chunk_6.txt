@@ -1,0 +1,6 @@
+kontrolleri gerçekleştirilir. Borsa veya Takasbank tarafından gerekli durumlarda üye ve/veya 
+hesap durdurma işlemleri yapılabilir, aynı zamanda durdurma işlemlerine ilişkin bilgiler takip 
+edilebilir.  
+Emir gönderen ve işlem yapan kullanıcıların neden olabileceği risklerin yönetimine imkân 
+sağlayan risk grubu kontrolleri üye tarafından tanımlanan limitler doğrultusunda; emirler 
+sisteme kabul edilmeden önce, kabul edildikten sonra ve işlem sonrasında olmak üzere farklı

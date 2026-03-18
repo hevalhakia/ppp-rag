@@ -1,0 +1,7 @@
+Bu kapsamda, uygulamanın aşağıdaki şekilde yürütülmesine karar verilmiştir. 
+ 
+• 01/03/2010 tarihinden itibaren üyeler sadece müşterilerinden gelecek 1 lottan daha küçük miktarlı 
+sermaye piyasası araçları aktaracakları bir “küsurat portföy hesabı” oluşturacaklardır. 
+• Hesabında 1 lottan daha küçük miktarlı sermaye piyasası aracı bulunan yatırımcılar bu miktarları 
+(virgülden sonra 3 basamak olabilir) üyenin vereceği küsurat portföy hesabına virman 
+yapacaklardır.

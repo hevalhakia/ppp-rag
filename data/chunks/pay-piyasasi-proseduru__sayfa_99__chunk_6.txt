@@ -1,0 +1,4 @@
+bakiyeye göre söz konusu pay üzerinden takasa borçlandırılmakta veya alacaklandırılmaktadır. Diğer 
+yandan, tüm paylardaki alış veya satışlarının bedelleri ise genel olarak netleştirilmekte ve yatırım 
+kuruluşunun alış tutarları fazla ise yatırım kuruluşu takasa nakit borçlu, satış tutarları fazla ise 
+takastan nakit alacaklı olmaktadır. Netleştirme uygulaması sayesinde bir payda gün içerisinde alım

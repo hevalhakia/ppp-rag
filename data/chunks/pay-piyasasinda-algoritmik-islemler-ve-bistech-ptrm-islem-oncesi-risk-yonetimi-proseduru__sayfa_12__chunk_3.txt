@@ -1,0 +1,7 @@
+esas alınır. Pay Piyasası’nda lot büyüklüğü 1 olduğu için adet ve miktar yöntemlerinde yapılan 
+hesaplamalar aynı sonucu vermektedir. 
+• Hacim (Value): Emir/İşlem Miktarı * Emir/İşlem Fiyatı * Lot büyüklüğü 
+Tanımlanan risk limitinin hesaplama yöntemi hacim olarak belirlenmiş ise: 
+o Girilen/eşleşen emrin limit fiyatlı olması durumunda:  
+Hacim hesaplanırken girilen/eşleşen emrin (işlemin) limit fiyatı kullanılır. 
+o Girilen/eşleşen emrin piyasa/orta nokta piyasa emri olması durumunda:

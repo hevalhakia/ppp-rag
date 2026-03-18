@@ -1,0 +1,13 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+18/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.3. 
+Uygulama Parametreleri 
+İşlem Öncesi Risk Uygulamasında yer alan terimler, parametreler ve açıklamaları aşağıda 
+belirtilmiştir: 
+Üye: BISTECH PTRM/İşlem Öncesi Risk Yönetimi Uygulamasını kullanan Borsa Üyesi 
+kurumdur.

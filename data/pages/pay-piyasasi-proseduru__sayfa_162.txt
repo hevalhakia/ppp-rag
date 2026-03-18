@@ -1,0 +1,97 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 162 / 375 
+ 
+ 
+AOF SERİLERİ 
+P_SALT_SI 
+SAAT 
+1 
+P_SUREKLI_ISLEM_AOF 
+10:00:00 
+2 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+3 
+P_GUNSONU_ISTATISTIK 
+18:13:00 
+4 
+P_GUNSONU 
+18:19:00 
+ 
+ 
+TEMERRÜT/RESMİ MÜZAYEDE 
+P_ISL_YOK 
+SAAT 
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ENDEKS_YAYIN_YOK 
+10:00:00 
+3 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+4 
+P_GUNSONU_ISTATISTIK 
+18:13:00 
+5 
+P_MARJ_YAYIN 
+18:15:00 
+6 
+P_GUNSONU 
+18:19:00 
+Not: Temerrüt işlem sıralarında işlem yapılması durumunda ilgili sıra, seansın P_SUREKLI_ISLEM 
+bölümüne alınacaktır. 
+ 
+ 
+PAY (Sürekli İşlem) 
+P_STD_APE 
+(Açılış seansında piyasa ve piyasadan limite emir kullanılmayan, açılışın son 5 
+dk.’sında emir iptali yapılabilen işlem sıraları için) 
+SAAT  
+1 
+P_MARJ_YAYIN 
+07:00:00 
+2 
+P_ARA 
+07:30:00 
+3 
+P_ACS_EMR_TP_PY 
+09:40:00 
+4 
+P_ESLESTIRME 
+09:55:00 
+5 
+P_SUREKLI_ISLEM 
+10:00:00 
+6 
+P_MARJ_YAYIN_KAPANIS 
+18:00:00 
+7 
+P_KAPANIS_EMIR_TPL 
+18:01:00 
+8 
+P_ESLESTIRME 
+18:05:00 
+9 
+P_MARJ_YAYIN 
+18:07:00 
+10 
+P_KAPANIS_FIY_ISLEM 
+18:08:00 
+11 
+P_GUNSONU_ISLEMLERI 
+18:10:00 
+12 
+P_GUNSONU_ISTATISTIK 
+18:13:00 
+13 
+P_MARJ_YAYIN 
+18:15:00 
+14 
+P_GUNSONU 
+18:19:00 
+ 

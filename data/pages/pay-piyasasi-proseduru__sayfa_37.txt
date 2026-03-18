@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 37 ) 
+ 
+Borsa Genel Müdürlüğü tarafından gerekli görülmesi hâlinde, resmî müzayede kapsamında bulunan 
+sermaye piyasası araçlarının satışı ayrı bir resmî müzayede sırasında ilgili sermaye piyasası aracının 
+türüne göre (ME, MF, MV, MC, MR şeklinde) farklı özellik kodlarıyla gerçekleştirilebilir. 
+ 
+Ayrı bir resmî müzayede sırası açılması durumunda satılacak sermaye piyasası araçlarına ilişkin 
+duyuru, satışın yapılacağı günden bir gün önce KAP’ta yapılır. Borsa Genel Müdürlüğü tarafından 
+ayrı bir resmî müzayede sırası açılmasına gerek görülmediği durumlarda, işlemler ilgili sermaye 
+piyasası aracının ikincil piyasadaki işlem sırasında gerçekleştirilir ve önceden bir duyuru yapılmaz. 
+ 
+Resmî müzayede satışı, BİAŞ (özel olarak bu işlemler için Sistemde tanımlanmış olan XRM kodu) 
+ya da hacizli sermaye piyasası araçlarını alt hesabında bulunduran üye tarafından yapılır. Satışın 
+yapılma şekli Borsa Genel Müdürlüğü tarafından belirlenir. 
+ 
+Satış bir üye aracılığı ile yapılmışsa, satış bilgileri ve varsa satışı tamamlanamayan/yapılamayan 
+sermaye piyasası araçlarına ait bilgiler satışı gerçekleştiren kurum tarafından, Borsaca belirlenen 
+şekilde, satışı talep eden resmî kuruma veya Borsaya iletilir. Borsa tarafından (XRM kodu 
+kullanılarak) yapılan satışlarda satışı talep eden resmî kurum Borsa tarafından bilgilendirilir. 
+ 
+Bununla birlikte, 06/12/2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanunu’nun 13. maddesinin 7. 
+fıkrasında, kayden izlenen sermaye piyasası araçlarına ilişkin tedbir, haciz ve benzeri her türlü idari 
+ve adli taleplerin münhasıran MKK üyeleri tarafından yerine getirileceği düzenlenmiştir. 25F26 
+ 
+Belirtilen kanun maddesine uygun olarak resmî müzayede satış yöntemi Borsa Genel Müdürlüğü 
+tarafından aşağıdaki şekilde düzenlenmiştir. 
+ 
+Buna göre; 
+ 
+• Mevcut uygulamada PPD tarafından gerçekleştirilen resmî müzayede dosyalarında bulunan 
+kıymetlerin ikincil piyasada satış işlemleri ile bu işlemler sonucunda elde edilen tutarın komisyon 
+kesintisi sonrasında resmî müzayede satışını talep eden resmî kuruma aktarılma işlemleri, 
+01/06/2011 tarihinden itibaren BİAŞ bünyesinde yapılmamaktadır. 
+• Resmî müzayede dosyalarında bulunan kıymetlerin ikincil piyasada satış işlemleri, 01/06/2011 
+tarihinden itibaren, borçluların hesaplarının bulunduğu ve ilgili Kanun gereği haciz ve benzeri 
+işlemleri yapmakla yükümlü kılınan yatırım kuruluşları tarafından yürütülür. 
+• Ancak, faaliyeti durdurulmuş yatırım kuruluşlarının alt hesaplarında bulunan kıymetlerde 
+uygulanacak hacizler sonrasında bu kıymetlerin resmî müzayede yoluyla satışına ilişkin olarak 
+Takasbank A.Ş., MKK ya da ilgili resmî kurum tarafından Borsamıza talep iletilmesi hâlinde 
+kıymetlerin satış işlemi PPD tarafından yapılmakta olup, elde edilecek satış tutarı komisyon 
+kesintisi sonrasında ilgili kurum hesabına aktarılmaktadır. 
+• Yeni uygulamaya ilişkin olarak Adalet Bakanlığına ve ayrıca resmî müzayede talebinde bulunmuş 
+olan tüm adli ve idari mercilere bir yazı ile bilgilendirme yapılmıştır. 
+• Adli ve idari merciler tarafından resmî müzayedeye ilişkin olarak Borsamıza iletilen taleplerin 
+karşılanmasına 01/06/2011 tarihinden itibaren son verilmiştir. Bu tarihten itibaren, talebi ileten 
+kuruma uygulama hakkında yazılı bilgilendirme yapılmaktadır. 
+ 
+26 Konuyla ilgili düzenleme, 26/02/2011 tarihli Resmî Gazete’de yayımlanan 6011 sayılı “Bazı Alacakların Yeniden Yapılandırılması 
+ile Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik 
+Yapılmasına Dair Kanun”un 151. maddesiyle Sermaye Piyasası Kanunu’nun 10/A maddesine eklenen 5. fıkraya uygun şekilde 
+yapılmış ve bu uygulama, söz konusu kanun maddesinin 01/06/2011 tarihinde yürürlüğe girmesi nedeniyle aynı tarihte başlamıştır. 

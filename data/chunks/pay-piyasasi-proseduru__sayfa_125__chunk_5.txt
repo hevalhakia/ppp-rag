@@ -1,0 +1,21 @@
+13-19 
+İŞLEME KOYMA 
+FİYATI 
+7 
+İşleme koyma fiyatı. İlk 4 karakter tam bölümü sonraki 
+2 karakter kuruş bölümünü ifade eder (Örneğin. 102 lira 
+15 kuruş için. 0102,15. 1 lira 2 kuruş için. 0001,02 - 
+Küsuratı göstermek için nokta kullanılır). 
+20-22 
+İHRAÇCI KURULUŞ 
+3 
+İhraçcı kuruluş. 
+23-29 
+DÖNÜŞÜM ORANI 
+7 
+Dönüşüm oranı. 1 birim kıymet almak ya da satmak için 
+ihtiyaç duyulan varant sayısını verir (yukarıda 1 pay için 
+10 adet varant olmalı). 
+30-32 
+REF 
+3

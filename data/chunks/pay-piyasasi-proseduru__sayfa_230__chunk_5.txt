@@ -1,0 +1,4 @@
+• Hatalı işlem düzeltmesi, (T+1) gününde gün sonuna kadar Takasbank sisteminde “Takas Terminali” kullanılarak gerçekleştirilecektir ve buna 
+ilişkin ücretlendirme Takasbank tarafından yapılacaktır. 
+• Takasbank (T+1)’de düzenlemeye aykırı olarak gerçekleştirilen hatalı işlem düzeltmelerini dönemsel olarak Borsamıza raporlayacaktır. 
+• Pay Piyasası’na ilişkin olarak Takasbank bünyesinde yapılan hatalı işlem düzeltme bildirimlerinde üyelerin Disiplin Komitesi’ne sevki için

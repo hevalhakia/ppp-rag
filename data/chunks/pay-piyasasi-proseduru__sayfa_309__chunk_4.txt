@@ -1,0 +1,19 @@
+devreye alınmıştır. 
+5.7.2 FixAPI 
+ 
+ 
+BISTECH sisteminde FixAPI protokolü 3 amaçla kullanılmaktadır: 
+ 
+•             Emir, kotasyon ve ilave olarak özel işlem bildirimi işleri için kullanılır. FixAPI 
+Emir İletimi bağlantısında gruplama (partitioning) yapısı söz konusu değildir. 
+Eşyerleşim (co-location) ve uzak erişim noktalarından kullanılabilir. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+•             Referans Veri (FixAPI Reference Data):  
+ 
+(…)

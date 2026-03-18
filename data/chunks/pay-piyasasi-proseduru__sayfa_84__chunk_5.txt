@@ -1,0 +1,6 @@
+duyurulur. 
+b) Tek fiyat işlem yöntemi ile işlem gören paylarda asgari 10 dakika sürecek tek fiyat emir 
+toplama seansı sonrasında seans akışı kaldığı yerden devam eder. 
+c) Emir toplama süresi eşleştirme seans durumu içerisinde 30 saniyelik zaman aralığında 
+rastlantısal bir anda kesilir. Emir toplama aşamasını takip eden eşleştirme aşaması 30 saniye 
+içinde herhangi bir anda başlayabilir ve eşleştirme başlayıncaya kadar emir girişi devam eder.

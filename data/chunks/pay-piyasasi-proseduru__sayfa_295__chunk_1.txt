@@ -1,0 +1,32 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 295 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:32, Sürüm 3.12 ile yapılan değişiklikler 
+Emir/Piyasa/Pazar/ 
+Seans Tipleri 
+Emir İptali/Miktar 
+Azaltımı/Fiyat 
+Kötüleştirme 
+Cari Fiyat Seviyesinde Emir İptali/Miktar 
+Azaltımı/Fiyat Kötüleştirme 
+(Baz Puan–bps) 
+0-5 Saniye 
+6-10 saniye 
+11. saniye ve 
+sonrası (Baz 
+Puan–bps) 
+  
+(Baz Puan–
+bps) 
+(Baz Puan–
+bps) 
+Sürekli İşlem Yönteminde 
+Limit 
+Fiyatlı 
+Normal 
+Emir

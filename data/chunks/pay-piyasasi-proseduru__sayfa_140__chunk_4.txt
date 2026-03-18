@@ -1,0 +1,6 @@
+alınmadığı sürece), sertifikanın işlem sırası vade sonuna kadar kapalı kalır. 
+• Sertifika ihraççısının herhangi bir sertifikada yükümlülüklerini yerine getirememesi, ihraççı ile 
+ilgili iflas, konkordato talebinde bulunulması durumunda, ihraççının tüm sertifikaları işleme 
+kapatılır. 
+• İhraççı tarafından izahname ve/veya sirkülerde belirtilmesi kaydıyla dayanak varlığın işlem 
+gördüğü piyasaların kapalı olması veya ihraççı kuruluşun faaliyetlerini sürdürdüğü ülkelerde

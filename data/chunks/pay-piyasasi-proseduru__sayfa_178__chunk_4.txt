@@ -1,0 +1,10 @@
+aşamasıdır. 
+Tek Taraflı Çağrı / Halka Arz Birincil Piyasasının Borsa tarafından bitirildiği aşamasıdır (HE sıraları 
+için). 
+Emir girilemez. 
+Emirlerde değişiklik yapılamaz. 
+P_DK_TEKFIY_EMIR_TPL 
+Fiyatın belirli limitleri aşması durumunda Devre Kesici (Circuit Breaker) çalıştıktan sonra aktif olan seans 
+durumudur. 
+Limit emir, piyasa emri, piyasadan limite, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir.

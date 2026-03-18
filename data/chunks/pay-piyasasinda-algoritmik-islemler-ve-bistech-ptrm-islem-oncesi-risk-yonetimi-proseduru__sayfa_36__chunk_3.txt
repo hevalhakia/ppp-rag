@@ -1,0 +1,22 @@
+gönderilmiş satış emirlerinin ve 
+bunlardan gerçekleşen işlemlerin 
+toplamıdır. 
+6.3. Uygulama Parametreleri 
+(…) 
+• Maksimum 
+Emir 
+Büyüklüğü: 
+Sisteme 
+gönderilebilecek 
+emrin 
+maksimum 
+büyüklüğüne 
+ilişkin 
+olarak tanımlanan bir limittir. 
+(…) 
+Kısıtlanmış Enstrüman: Risk grubuna ait 
+kısıtlanmış enstrüman kutucuğunun 
+işaretlenmesi durumunda, ilgili risk 
+grubuna bağlı kullanıcılar sadece bağlı 
+oldukları risk grubuna atanmış pazar 
+veya enstrüman için sisteme emir girip,

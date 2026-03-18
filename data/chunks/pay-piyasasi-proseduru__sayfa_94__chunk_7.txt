@@ -1,0 +1,5 @@
+aracılık yapan yatırım kuruluşları için ilettikleri emirlerde “Hesap No.” alanına müşterilerin 
+ 
+55 Önceki yapıda bankalar ile aracı kurumlar arasında acentelik sözleşmesiyle gelen bir ilişki söz konusuydu ve bir banka ile acentelik 
+sözleşmesi olan aracı kurumlar, aracı kurumda hesabı olmayan banka müşterileri için ilettiği emirlerde “Hesap No.” alanına 
+müşterilerin acente bankadaki hesap numaralarını, üç haneli “AFK” alanına ise hesabın ait olduğu acentenin üye kodunu girmekte idi.

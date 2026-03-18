@@ -1,0 +1,6 @@
+• Alış ve satış fiyat kotasyonları birbirine eşit olamaz. Alış kotasyonu satış kotasyonundan 
+yüksek olamaz. 
+• Kotasyonun alış tarafının fiyatı satış tarafının fiyatından en az 1 fiyat adımı (1 kuruş) düşük 
+olmalıdır (minimum yayılma aralığı limiti).  
+ 
+Minimum ve Maksimum Kotasyon Miktarı

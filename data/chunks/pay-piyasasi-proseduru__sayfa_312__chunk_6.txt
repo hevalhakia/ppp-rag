@@ -1,0 +1,10 @@
+Özkaynak oranı %100, Özkaynak Oranı da %0 olarak uygulanacak ve açılış seansında 
+piyasa ve piyasadan limite emir tipleri kullanılamayacaktır.  
+(…) 
+ 
+5.1.4 Fiyat Gösterimi 
+(…) 
+ 
+ 
+5.1.4 Fiyat Gösterimi 
+(…)

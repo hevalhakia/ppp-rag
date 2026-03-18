@@ -1,0 +1,5 @@
+zamanı ayrıca duyurulacaktır. 
+b) Fiyat Koşullu Emirler: Bir sermaye piyasası aracının cari fiyatının veya emir defterindeki en iyi 
+alış veya satış fiyatının, koşul olarak belirtilen fiyat seviyesine ulaşması durumunda ilgili veya 
+tanımlanmış bir diğer sermaye piyasası aracının emir defterinde aktif hâle gelen veya işleme 
+dönüşen emirlerdir. Devreye alınma zamanı ayrıca duyurulacaktır.

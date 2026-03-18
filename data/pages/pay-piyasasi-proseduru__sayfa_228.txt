@@ -1,0 +1,48 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 228 / 375 
+ 
+ 
+SEANSIN BÖLÜMLERİNE GÖRE GİRİLEBİLECEK EMİR TİPLERİ 
+ÇİZELGESİNE İLİŞKİN AÇIKLAMALAR 
+A 
+Limit 
+B 
+Piyasa 
+C 
+Piyasadan Limite 
+D 
+Kalanı İptal Et 
+E 
+Orta Nokta 
+F 
+Dengeleyici  
+G 
+Kısmi Görünme Koşullu 
+H 
+Kotasyon 
+I 
+Fiyat kötüleştirme 
+J 
+Fiyat iyileştirme 
+K 
+Miktar azaltma 
+L 
+Miktar artırma 
+M 
+Emir İptali 
+N 
+Özel işlem bildirimi 
+O 
+Açığa Satış 
+P 
+Emir derinlik bilgisi açık mı? 
+* 
+Sadece İptale Kadar Geçerli (İKG) limit fiyatlı emirler girilebilir. 
+1 
+Var 
+0 
+Yok 
+ 

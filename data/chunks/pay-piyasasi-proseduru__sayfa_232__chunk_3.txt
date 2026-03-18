@@ -1,0 +1,3 @@
+Büyüklük Kriteri: Aylık bazda Pay Piyasasındaki toplam işlem hacminin en az %5’ini yapan ve bu aya ilişkin işlem hacmi tutarı 20 milyar 
+TL’yi geçen üyelere [Özel İşlem Bildirimleri, Toptan Alış Satış İşlemleri (TAS), Halka Arz ve Borsa Birincil Piyasa (BP) işlemleri hariç 
+tutulmak suretiyle] ilgili aya ilişkin olarak yapılan borsa payı tahakkukunda %5 oranında borsa payı iadesi yapılır.

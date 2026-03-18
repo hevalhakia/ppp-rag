@@ -1,0 +1,15 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 181 / 375 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+Bu seans bölümü ile durdurulan sıralarda bekleyen emir ve fiyat derinliği bilgisi yayımlanmaya devam 
+eder. 
+Özel işlem bildirimi yapılamaz. 
+P_GECICI_DURDURMA_TF 
+İşlem sırası durdurulduğu esnada "emir toplama" aşamasında olan kıymetleri durdurmak için kullanılan 
+seans durumudur. 
+Emir girilemez.

@@ -1,0 +1,39 @@
+Emir/Piyasa/Pazar/ 
+Seans Tipleri 
+Emir İptali/Miktar 
+Azaltımı/Fiyat 
+Kötüleştirme 
+Cari Fiyat Seviyesinde Emir İptali/Miktar 
+Azaltımı/Fiyat Kötüleştirme 
+(Baz Puan–bps) 
+0-5 Saniye 
+6-10 saniye 
+11. saniye ve 
+sonrası (Baz 
+Puan–bps) 
+  
+(Baz Puan–
+bps) 
+(Baz Puan–
+bps) 
+Sürekli İşlem Yönteminde 
+Limit 
+Fiyatlı 
+Normal 
+Emir 
+0,120 
+0,750 
+0,450 
+0,300 
+KİE (Sistem tarafından 
+iptal edilen) 
+0 
+0 
+0 
+0 
+Birincil Piyasa (Sabit veya 
+Değişken Fiyattan Talep 
+Toplama) 
+0,150 
+0,150 
+0,150

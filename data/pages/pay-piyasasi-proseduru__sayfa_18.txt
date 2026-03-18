@@ -1,0 +1,53 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 18 ) 
+ 
+Payları Borsada ilk defa işlem görecek olan ortaklıkların birincil piyasasında özel işlem bildirimi 
+yapılamaz. 
+ 
+SPK’nın 08/07/2010 tarihli ve BİAŞ Yönetim Kurulunun 16/07/2010 tarihli kararı uyarınca, Borsada 
+satış yönteminin kullanıldığı halka arzların süresi 2 iş günü ile sınırlandırılmıştır.0F1 
+ 
+Talep Toplama Yöntemleri 
+BİAŞ Yönetim Kurulunun 08/07/2010 tarihli, 1349 sayılı ve 16/07/2010 tarihli, 1350 sayılı 
+toplantılarında birincil piyasada uygulanmakta olan sürekli işlem yöntemine ilave olarak iki yeni 
+yöntemin geliştirilmesi kararlaştırılmıştır. İlgili SPK Tebliği1F2 kapsamında düzenlenen ve Borsa dışı 
+halka arzlarda kullanılan “talep toplama yöntemi”nden uyarlanarak, Borsa emir-işlem esasları 
+çerçevesinde oluşturulan bu iki yöntem aşağıda belirtilmektedir. 
+ 
+• Sabit Fiyatla Talep Toplama ve Satış Yöntemi (Sabit Fiyat Yöntemi-SFY) 
+• Değişken Fiyatla Talep Toplama ve Satış Yöntemi (Değişken-Çoklu Fiyat Yöntemi-DFY) 
+ 
+Sabit fiyat ve değişken fiyatla talep toplama ve satış yöntemlerine ilişkin ayrıntılı örnekler ekte yer 
+almaktadır [Ek-1]. 
+ 
+Diğer taraftan, talep toplama yöntemlerinin işleyişi, düzenlemenin sonunda yer alan eklerde ayrı bir 
+çizelgede özetlenmiştir [Ek-2]. 
+ 
+İşlem Yöntemi: Borsa birincil piyasadaki talep toplama yöntemleri iki aşamadan oluşmaktadır. 
+ 
+• Talep Toplama Aşaması: Bu aşamada alım emirleri toplanır. Emir toplama süresi en az bir iş 
+günü, en fazla üç iş günüdür. Süre şirketin talebi üzerine BİAŞ Yönetim Kurulu tarafından 
+belirlenir. SPK’nın veya Borsanın aksi yönde alınmış bir kararının olmaması ve satıştan önce 
+şirket veya halka arza aracılık eden kurum tarafından duyurulmuş olması şartıyla, talep toplama 
+süresinin sonu beklenmeden (örneğin birinci gün seansın sonunda veya ikinci gün seansın 
+sonunda) dağıtım yapılabilir. 
+SFY ve DFY ile yapılan birincil piyasa talep toplama aşamalarında derinlik bilgileri kapalı 
+olacaktır ancak ilgili sıraya gelen talep hakkında ihraççının bilgilendirilmesi süreci ihraççı 
+üyeye yalnızca bu amaca (gelen talebi izlemeye) yönelik, geçici olarak verilecek bir işlem 
+terminali (TW) kullanıcısı veya iletişim kanalları aracılığı ile gerçekleştirilir. 
+ 
+25/09/2020 tarihli ve 2020/ 62 sayılı Duyuru uyarınca yatırım kuruluşları tarafından, birden 
+fazla hesabı bulunan yatırımcıların taleplerinin yatırımcı bazında konsolide edilerek tek 
+hesaptan iletilmesi gerekmektedir. 
+ 
+• Dağıtım Aşaması:  Talep toplama aşamasında iletilen tüm emirler Borsa tarafında MKK sicil 
+numarası kullanılarak yatırımcı bazında tekleştirilip dağıtıma konu edilir.  
+ 
+Dağıtım yapılabileceği tespit edilen her bir emre, fiyat ve zaman önceliği kuralına göre sırayla 
+birer lot dağıtım yapılır. İşlemler dağıtım tamamen bittikten sonra gerçekleşir.  
+ 
+ 
+1 Söz konusu değişiklik çerçevesinde konuya ilişkin güncelleme, 16/07/2010 tarih ve 338 sayılı Genelge ile yapılmıştır. 
+2 28/06/2013 tarihli ve 28691 sayılı Resmî Gazete’de yayımlanan Sermaye Piyasası Araçlarının Satışı Tebliği (II-5.2). 

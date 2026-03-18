@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 48 ) 
+yükümlülüğü olan yatırım kuruluşlarının kullanacakları yöntem, “Tezgâhüstü Türev İşlemlerinin 
+Bildirimi” başlıklı ekte yer almaktadır [Ek-15]. 
+ 
+5. 
+EMİR-İŞLEM ESASLARI ve İŞLEM YÖNTEMLERİ 
+5.1 İŞLEMLERİN YÜRÜTÜLMESİNDE ESAS ALINAN KAVRAM VE 
+KURALLAR 
+5.1.1 İşlem Birimi (Lot) 
+Lot olarak adlandırılan işlem birimi bir sermaye piyasası aracından, kendisi veya katları ile işlem 
+yapılabilecek asgari miktarı veya değeri ifade eder. Tüm pay ve yeni pay alma hakkı işlemlerinde 
+işlem birimi olarak “1,00 TL (nominal) = 1 adet = 1 lot” eşitliği uygulanır. Küsurat sıraları (.KE 
+özellik kodlu sıralar) haricinde işlem biriminden daha küçük miktarlı emir (küsurat emir) verilemez. 
+Nominal değere sahip olmayan T. İş Bankası A.Ş. Kurucu tipi paylarda, emirler adet olarak 
+iletilmektedir. BYF katılma belgelerinin lot büyüklüğü ise 1 adet katılım payı olarak uygulanır. 
+Yönetim Kurulu sermaye piyasası aracının niteliklerini göz önünde bulundurarak, işlem birimini 
+miktar veya değer olarak belirler ve KAP’ta ilan eder. 
+5.1.2 İşlem ve Özellik Kodu 
+BISTECH İşlem Platformu’nda mevcut sermaye piyasası aracı kodları ile özellik kodları 
+korunmuştur. BISTECH’te ilave olarak takası Takasbank dışında gerçekleşecek toptan alış satış 
+işlemlerinde özellik kodu “.NSE” kullanılacaktır. Ayrıca sabit fiyatla ve değişken fiyatla talep 
+toplama yöntemleri ile yapılan birincil piyasalarda “.HE” özellik kodu kullanılmaktadır. Yeni pay 
+alma (rüçhan) haklarının kullanımından sonra kalan payların sürekli işlem yöntemi ile birincil 
+piyasada satışında “.BE” özellik kodu kullanılmaya devam edilmiştir. 
+ 
+Örneğin; EREGL.E, GAIAA.V, ADANA.R, ADANA.TE, YKBNK.BE, ABCD.NSE, TEST.HE vb. 
+BISTECH işlem kodu alanında 32 karaktere kadar çıkılmasına izin vermektedir. İlerleyen aşamalarda 
+farklı uygulamalara gidilebileceği göz önünde bulundurularak geliştirme yapılmasında yarar olduğu 
+düşünülmektedir. Örneğin: EREGL.AOF, GARDBLECW001, GARDBLECW999.V vb. 
+Mevcut uygulamada özellik kodu hariç 5 karakterden oluşan işlem kodunun (örneğin AKDAA.V) 
+özellikle varantlarda geçerli olan kodlama sisteminin değişmesi durumunda 5 karakterin üzerine 
+(“.V” dâhil 32 karaktere kadar) çıkabilmesine ilişkin yeni uygulama, ayrıca duyurularak ileri bir 
+tarihte devreye alınacaktır. 
+ 
+BISTECH Sisteminde geçerli olan özellik kodlarını ve bunların açıklamalarını gösteren çizelge 
+aşağıda yer almaktadır. 
+ 
+ 
+ 
+Tablo-6: BISTECH Sisteminde Geçerli Özellik Kodları 
+ÖZELLİK 
+KODU 
+AÇIKLAMALAR 
+.E 
+Eski 
+.V 
+Varant 
+.C 
+Sertifika 
+.F 
+Byf 

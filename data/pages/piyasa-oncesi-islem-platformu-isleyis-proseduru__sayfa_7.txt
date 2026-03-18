@@ -1,0 +1,65 @@
+  
+PROSEDÜR  
+  
+ 
+ 
+7/8  
+4-İşlem Görme Esasları  
+  
+... işlem görecektir.  
+ 
+a) Platformda “tek fiyat işlem yöntemi” uygulanır. 
+İşlemler Pay Piyasası için belirlenen seans 
+saatleri içerisinde gerçekleşir.    
+b) .... Fiyat değişim sınırlarının hesaplanmasında 
+kullanılacak fiyat marjı % 20’dir.   
+c) Platformda paylar brüt takas uygulaması ile 
+işlem görürler ve ayrıca A-B-C-D gruplamasına 
+ilişkin SPK düzenlemesine tabidirler.    
+ç) Platformda  paylar açığa satış ve kredili   menkul 
+kıymet işlemlerine konu edilmezler.   
+d) Platformda işlem gören paylar otomatik sıra 
+durdurma uygulamasına tabi değildir.   
+e) Platformda gerçekleştirilen işlemlere ait veriler 
+Borsa Bülteni’nde ayrı bir Pay Piyasası bölümü 
+olarak PÖİP işlemleri altında gösterilir.   
+ 
+  
+ 
+4-İşlem Görme Esasları  
+  
+.... işlem görecektir.  
+  
+a) Platformda “tek fiyat yöntemi” uygulanır ve bir 
+gün içerisinde 5 kez fiyat belirlenir. İşlemler Pay 
+Piyasası pazarlarında uygulanan seans saatleri 
+içerisinde gerçekleşir.  
+b) .... Fiyat değişim sınırlarının hesaplanmasında 
+kullanılacak fiyat marjı % 10’dur.  
+c) Pay Piyasası için uygulanan “Özsermaye 
+Hâllerinde Payların Teorik/Referans Fiyatlarının 
+Belirlenmesi” hakkındaki düzenlemen hükümleri 
+Platformda işlem görecek paylar için de geçerlidir.  
+ç) Platformfaki paylar, brüt takas uygulamasına 
+tabidir.  
+d) Platformdaki paylar açığa satışa ve kredili 
+menkul kıymet işlemlerine konu edilmezler.  
+e) Payları Platformda işlem gören ortaklıkların, 
+sermaye artırımı, yeni pay alma hakkı kullanımı 
+ve temettü ödemesine (Ortaklık yönetim 
+kurulunun teklifiyle ilgili kararı dâhil) ilişkin 
+bilgiler ile genel kurul sonuçlarını KAP’a 
+zamanında, doğru ve eksiksiz olarak göndermeleri 
+durumunda, bu paylar için yeni pay alma hakkı 
+sırası açılır. Bu ortaklıklara ait yeni pay alma 
+hakkı, birincil piyasa, resmî müzayede, temerrüt 
+işlemlerinde sürekli işlem yöntemi uygulanır.  
+f) Platformda işlem gören paylarda yapılacak 
+toptan alış satış işlemlerinde BİAŞ’ın bu işlemlere 
+ilişkin düzenlemeleri geçerlidir.  
+g) Platformda gerçekleştirilen işlemlere ait veriler 
+Borsa Bülteninde gösterilir.  
+ 
+ 
+ 
+ 

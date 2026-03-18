@@ -1,0 +1,12 @@
+sırasındaki fiyat istatistiklerini etkilemeyeceği için 12,02 TL GARAN.E sırasındaki 
+maksimum fiyatı etkilemeyecektir. 
+• “.AOF” işlem sırasının bağlı olduğu payın işlemlerinin durdurulması durumunda, “.AOF” 
+sırasındaki işlemler de durdurulur. 
+• 
+Durdurulma hâlinin gün sonuna kadar devam etmesi durumunda; durdurma anında 
+paylarda oluşan AOF, “.AOF” sırasında meydana gelen işlemlerin fiyatını belirlemekte 
+kullanılır. 
+ 
+7.2 AOF Emirlerin Eşleşmesine İlişkin Örnekler 
+ 
+Örnek 1:

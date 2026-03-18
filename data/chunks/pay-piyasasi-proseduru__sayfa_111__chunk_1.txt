@@ -1,0 +1,18 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 111 ) 
+(Özet çizelgenin devamı) 
+KONU 
+SFY (Sabit Fiyat Yöntemi) 
+DFY (Değişken Fiyat Yöntemi) 
+Veri Yayını (Gerçekleşen İşlemler) 
+Yayımlanır 
+Yayımlanır 
+Emir Türleri 
+Alıcılar için sadece Limit Fiyatlı emirler (İKG - İptale 
+Kadar Geçerli şeklinde). 
+Satış emri Borsa tarafından girilir. 
+Alıcılar için sadece Limit Fiyatlı emirler (İKG - İptale 
+Kadar Geçerli şeklinde). 
+Satış emri Borsa tarafından girilir.

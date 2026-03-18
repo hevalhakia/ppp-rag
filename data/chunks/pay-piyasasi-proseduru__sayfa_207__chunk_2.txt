@@ -1,0 +1,26 @@
+durumunda, girilen 150 lotluk piyasa emrinin 80 adedi satış tarafındaki 11,00 TL fiyat 
+seviyesinden ve kalan 70 adedi ise satış tarafındaki 11,05 TL fiyat seviyesinden işleme 
+dönüşür. 
+ 
+Piyasa emri işleme dönüştükten sonra emirlerin durumu: 
+ 
+Alış Tarafı 
+Satış Tarafı 
+Miktar 
+Fiyat 
+Fiyat 
+Miktar 
+100 
+10,50 
+11,05 
+20 
+90 
+10,45 
+11,10 
+100 
+80 
+10,40 
+ 
+ 
+ 
+3- Piyasadan Limite Emirler (Market to Limit)

@@ -1,0 +1,36 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 175 / 375 
+ 
+11 – SEANS BÖLÜMLERİ VE AÇIKLAMALARI 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+P_ACILIS_EMIR_TPL 
+Açılış emir toplama seans durumudur. 
+Limit emir, piyasa emri, piyasadan limite, KİE, dengeleyici ve kısmi görünme koşullu emirler girilebilir. 
+Kotasyon emirleri girilebilir, değiştirilebilir, iptal edilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği yapılabilir, emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilebilir. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanır. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ACILIS_EMIR_TPL2 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları yayımlanmaz. 
+Diğer tüm kurallar P_ACILIS_EMIR_TPL seans bölümü ile aynıdır. 
+P_ACS_EMR_TP_ EIY 
+Limit emir, piyasa emri, piyasadan limite, KİE, dengeleyici ve kısmi görünme koşullu emirler 
+girilebilir. 
+Kotasyon emirleri girilemez, üzerinde değişiklik yapılamaz ve iptal edilemez. 
+Emirler üzerinde fiyat kötüleştirme ve miktar azaltma yapılamaz. Fiyat iyileştirme ve miktar 
+artırma yapılabilir; emirlerin geçerlilik süreleri değiştirilebilir. 
+Özel işlem bildirimi yapılamaz. 
+Emirler iptal edilemez. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları 
+yayımlanır. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ACS_EMR_TP_PY 
+Açılış emir toplama seans durumudur. 

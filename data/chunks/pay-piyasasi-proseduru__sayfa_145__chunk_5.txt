@@ -1,0 +1,9 @@
+gerçekleştirilir.  
+ 
+Borsa Payı 
+Gayrimenkul sertifikalarında yapılan işlemlerden paylarda geçerli olan temel Borsa payı tahsil 
+edilir. Emir iptal, emir kötüleştirme ve miktar azaltım (İKA) ücretleri alınmaz. Sertifika işlem 
+sırasında piyasa yapıcılık faaliyeti yürütülmesi durumunda piyasa yapıcı işlemleri için paylarda 
+geçerli olan Borsa payı indirimi uygulanır. 
+ 
+İşlem Sırasının Kapatılma Zamanı

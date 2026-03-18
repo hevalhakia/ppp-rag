@@ -1,0 +1,7 @@
+Emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. 
+Özel işlem bildirimi yapılamaz. 
+P_MARJ_YAYIN_EBDK_BP 
+EBDKS’nin çalışıp tamamlanmasının ardından BE uzantılı birincil piyasa sıralarında (alım satım işlemleri 
+bittikten sonra) geçerli olacak alt ve üst fiyat limitlerinin yayımlandığı seans durumudur (Mevcut 
+uygulamada BE sıralarında fiyat limiti uygulanmamaktadır). 
+Bu aşamada emir girilemez, iptal edilemez ve emirlerde herhangi bir değişiklik yapılamaz. Üyeler

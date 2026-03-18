@@ -1,0 +1,8 @@
+dağıtım yapılır. Aynı MKK sicil numarasına sahip mükerrer girilen diğer emirler dağıtıma 
+konu edilemez. 
+ 
+Talep toplamanın sona erdiği an itibarıyla MKK sicil numarası bulunmayan hesaplardan 
+iletilen emirler dağıtıma konu edilmez. Emirlerin MKK Sicil Numarası bulunan hesaplar 
+aracılığıyla iletilmesinin sorumluluğu emri ileten aracı kuruma aittir. 
+ 
+Birden fazla MKK sicil numarasına bağlı bulunan aracı kurum hesaplarından (müşterek

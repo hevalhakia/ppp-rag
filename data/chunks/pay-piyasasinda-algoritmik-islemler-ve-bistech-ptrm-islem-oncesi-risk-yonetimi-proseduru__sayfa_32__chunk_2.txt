@@ -1,0 +1,15 @@
+sayısına 
+katılmaz). 
+Örneğin 
+bir 
+emirden 
+hacimleri 40, 49, 50, 51, 200 ve 250 TL olmak 
+üzere 6 işlem oluştu ise işlem sayısı olarak 50 TL 
+ve üzerindeki 4 tane işlem, işlem sayısı olarak 
+kabul edilir. 
+• YFİ kullanıcısı emir girip değişiklik yapmasına 
+karşın hiç işlem yapmazsa (oran X/0 olursa) 
+oranın sağlanamadığı kabul edilir. Bunun 
+sonucunda tüm emir hareketleri 0,03 TL ile 
+ücretlendirilir. 
+• YFİ kullanıcısının bir işlemin hem alış hem satış

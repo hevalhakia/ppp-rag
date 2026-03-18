@@ -1,0 +1,7 @@
+talep edilmiş ise, bu durumda halka arz süresince her seans, baz fiyat olarak, halka arzın ilk günü 
+geçerli olan baz fiyat kullanılır ve alt ve üst fiyat sınırlarının tespitinde PP’de ikincil piyasa 
+işlemlerinde geçerli olan oranlar uygulanır. 
+ 
+Halka arz süresinin 2 gün olarak talep edilmiş olması hâlinde bu süre uzatılamaz. 
+ 
+Borsa birincil piyasada satış süresinin sona ermesini veya satışın tamamlanmasını takiben, halka arz

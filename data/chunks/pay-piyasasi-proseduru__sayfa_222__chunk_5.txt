@@ -1,0 +1,7 @@
+alanına bir adım için 0,01, iki adım için 0,02 girilir) gün sonu işlem fiyatı, pay sırasında 
+oluşan AOF’ye söz konusu fiyat adımlarının eklenmesiyle hesaplanır (işlemler, öncelik 
+kurallarına göre pasifteki emrin fiyatına bağlı olarak girilen emrin fiyatından daha iyi bir 
+fiyattan gerçekleşebilir). 
+• AOF sıralarında adım 0,01 TL’dir. Ancak işlemlerin fiyatının belirlenmesinde esas olacak 
+olan fiyat gün sonu AOF olduğundan fiyat virgülden sonra 3 basamak küsuratlı oluşur ve 
+yuvarlanmaz.

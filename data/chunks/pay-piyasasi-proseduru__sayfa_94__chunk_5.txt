@@ -1,0 +1,8 @@
+5.6.8 Hesap Numarası Giriş Zorunluluğu 
+Pay Piyasası’na iletilen tüm emirlerde, müşteri hesap numarası girilmesi zorunludur ve bu zorunluluk 
+seansın tüm aşamalarını kapsamaktadır. 
+ 
+Emir girişlerinde kullanılan hesap numarasının (kendi muhasebe sistemlerinde geçerli olan müşteri 
+hesap numarası), yatırım kuruluşlarının MKK’da müşterileri için açmış oldukları hesap numaralarıyla 
+aynı olması gerekmektedir. 
+5.6.9 Emir Aracısı/Fon Kodu (AFK)

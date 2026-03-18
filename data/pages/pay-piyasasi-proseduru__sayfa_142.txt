@@ -1,0 +1,78 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 142 ) 
+5 – SAHİPLİĞE DAYALI KİRA SERTİFİKALARININ BORSA İSTANBUL 
+PAY PİYASASI’NDA İŞLEM GÖRME ESASLARI 
+ 
+İşlem Göreceği Pazar 
+Sahipliğe dayalı kira sertifikaları Pay Piyasası bünyesinde Yapılandırılmış Ürünler ve Fon 
+Pazarı’nda (YÜFP) işlem görür. Nitelikli yatırımcıya ihraç edilmesi durumunda ise sertifikalar 
+GSP’de işlem görür. 
+ 
+İşlem Yöntemi 
+Sahipliğe dayalı kira sertifikaları sürekli işlem yöntemi ile işlem görür. Seansın açılış ve kapanış 
+bölümlerine dâhil edilir. İsteğe bağlı olarak piyasa yapıcılık veya likidite sağlayıcılık faaliyeti 
+yürütülebilir.  
+ 
+İşlem Birimi 
+Sahipliğe dayalı kira sertifikasının işlem birimi lottur. 1 lotun karşılığı olan sertifika sayısı halka 
+arzedilen tutar ve halka arz fiyatına göre PPD tarafından belirlenir ve ilan edilir. 
+  
+Baz/Referans Fiyat 
+Sertifikaların halka arz (nitelikli yatırımcıya ihraç) fiyatı Borsada ilk işlem gününde referans fiyat 
+olarak alınır. Sonraki günlerde baz fiyat hesaplanmaz ve Borsa tarafından referans fiyat ilan 
+edilmez. 
+Sertifikalarının referans değer olacak olan işlem fiyatları günlük olarak seans başlangıcı öncesinde 
+KAP’ta ihraççı Varlık Kiralama Şirketi (VKŞ) tarafından ilan edilir. 
+Fiyat Marjı 
+Sahipliğe dayali kira sertifikalarında serbest fiyat marjı uygulanır. 
+ 
+Fiyat Adımı 
+Paylarda uygulanan ve fiyat seviyelerine göre belirlenen fiyat adımları sahipliğe dayalı kira 
+sertifikaları için de geçerlidir. 
+ 
+Sertifikalarda Geçerli Fiyat Adımları 
+Fiyat Seviyesi 
+(TL) 
+Fiyat 
+Adımı 
+(TL) 
+0,010 
+- 
+19,999 
+0,010 
+20,000 
+- 
+49,999 
+0,020 
+50,000 
+- 
+99,999 
+0,050 
+100,000 
+- 
+249,999 
+0,100 
+250,000 
+- 
+499,999 
+0,250 
+500,000 
+- 
+999,999 
+0,500 
+      1000,000 
+- 
+      2499,999 
+1,000 
+      2500,000 
+- 
+üzeri 
+2,500 
+ 
+İşlem Kodu 
+Aynı VKŞ’nin her bir tertip kira sertifikası ihracına ilişkin farklı işlem sırası açılır ve farklı işlem 
+kodu verilir. İşlem kodu toplamda 5 karakterden oluşur. İlk üç harf VKŞ şirketini, sonraki iki sayı 
+ise ihraç sırasını ifade eder. 
+ 

@@ -1,0 +1,8 @@
+• 
+E (eski), F (borsa yatırım fonu), V (varant), C (sertifika) ve R (yeni pay alma hakkı) 
+özellik kodlu sıralarda girilebilirler. 
+• 
+Emrin görünen miktarı ile toplam miktarı arasındaki oran asgari %20 olabilir. Bu oran, 
+bir kısmi görünme koşullu emrin girişi ya da değiştirilmesi sırasında emrin görünen 
+miktarının emrin toplam miktarına oranının asgari seviyesidir. Örneğin: Toplam 200 
+lotluk kısmi görünme koşullu bir emrin girişinde (ya da değiştirilmesi sırasında) görünen

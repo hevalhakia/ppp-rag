@@ -1,0 +1,17 @@
+işlem fiyatı olması hâlinde bu fiyat 
+dikkate alınır (Emir gerçekleştiğinde 
+ise ilgili işlem fiyatı ile günceller) 
+ 
+(…) 
+Pozisyon risk limitleri ve maksimum alış 
+büyüklüğü ve maksimum satış büyüklüğü 
+kontrollerinde yapılan risk hesaplamasında 
+aşağıdaki farklı risk hesaplama yöntemleri 
+kullanılabilir: 
+(…) 
+• İlgili enstrümanda son işlem fiyatı 
+olması hâlinde bu fiyat dikkate alınır 
+(Emir gerçekleştiğinde ise ilgili 
+işlem fiyatı ile günceller). 
+ 
+İşlem Öncesi Risk Yönetimi Uygulama

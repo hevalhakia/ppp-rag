@@ -1,0 +1,46 @@
+Pazar 
+Alt 
+Pazar 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+(…) 
+Açılış Seansında Son 
+5 Dakikada Emir 
+İptal,  Emir 
+Kötüleştirme ve 
+Miktar Azaltım 
+YOK 
+YOK 
+YOK 
+(…) 
+Açılış Seansında 
+Piyasa ve Piyasadan 
+Limite Emri 
+YOK 
+YOK 
+YOK 
+(…) 
+ 
+5.2 İŞLEM YÖNTEMLERİ 
+Emir Toplama Aşaması 
+• 
+Emirler, istenildiği an iptal edilebilir. 
+ 
+ 
+ 
+ 
+ 
+• 
+(…) 
+• 
+Limit, Piyasa, Piyasadan Limite, Kalanı İptal Et ve 
+Dengeleyici 
+emirler, 
+emir 
+toplama 
+aşamasında 
+girilebilecek emir türleridir. 
+5.2 İŞLEM YÖNTEMLERİ

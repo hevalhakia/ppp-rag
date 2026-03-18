@@ -1,0 +1,28 @@
+ve 
+Maksimum 
+Miktar 
+Sınırı (*) 
+(…) 
+ 
+ 
+ 
+ 
+Özel İşlem Bildirimi 
+(1. Kademe) 
+Hayır 
+Hayır 
+10 M – 50 M 
+---  (4) 
+Özel İşlem Bildirimi 
+(2. Kademe) 
+Hayır 
+Hayır 
+50.000.001 – 
+250 M 
+---  (4) 
+(…) 
+ 
+ 
+ 
+ 
+(…)

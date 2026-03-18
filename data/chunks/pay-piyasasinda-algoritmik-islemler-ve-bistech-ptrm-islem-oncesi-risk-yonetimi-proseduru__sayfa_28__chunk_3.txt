@@ -1,0 +1,19 @@
+miktarlı, aynı fiyatlı ve aynı yönlü 
+(alış/satış) emirlerin sayısına sınırlama 
+getirilebilir. Sınırlama pazar ve/veya 
+enstrüman bazında tanımlanabilir. Bir 
+enstrümanda tekrar eden emir limitine 
+ulaşılması halinde ilgili risk grubu, limitin 
+tanımlı olduğu pazar ve/veya enstrüman 
+bazında engellenir ve risk grubunda 
+tanımlı kullanıcılar tarafından söz konusu 
+pazar ve/veya enstrümana yeni emir 
+girişine izin verilmez. 
+Tekrar 
+eden 
+emir 
+limiti 
+ihlalinden 
+kaynaklanan 
+engelleme 
+gün

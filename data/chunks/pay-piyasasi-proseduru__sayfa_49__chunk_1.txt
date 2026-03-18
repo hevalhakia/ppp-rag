@@ -1,0 +1,21 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 49 ) 
+.G 
+Gayrimenkul sertifikası 
+.F1 
+Gayrimenkul yatırım fonu (GMF) katılma payları 
+.F2 
+Girişim sermayesi yatırım fonu (GSF) katılma payları 
+.S 
+Sahipliğe dayalı kira sertifikası (SDKS) 
+.S1 
+Emtia sertifikası (EMS) 
+.BE 
+Birincil-yeni pay alma haklarından arta kalan 
+.BS 
+SDKS sürekli işlem yöntemi ile yapılan halka arzlar 
+.BS1 
+Emtia sertifikalarında sürekli işlem yöntemi ile yapılan halka arzlar 
+.HE

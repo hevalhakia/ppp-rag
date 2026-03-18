@@ -1,0 +1,4 @@
+öncesinde PPD ile iletişim kurulmalıdır. 
+ 
+• Sermaye Piyasası aracı ISIN Kodu (c): Sadece BİAŞ kaydında olan sermaye piyasası 
+araçlarının bildirimi olacağından ISIN kodunun belirtilmesi gerekmektedir.

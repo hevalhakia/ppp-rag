@@ -1,0 +1,18 @@
+ÜCRETLENDİRİLMESİ 
+(…) 
+Sisteme girilen, düzeltilen ve iptal edilen toplam emir sayısının gerçekleştirilen toplam 
+işlem sayısına oranının [5:1]’i aşması durumunda; bu oranın aşılmasına neden olan emir 
+girme/düzeltme/iptal operasyonlarının her birinden 0,25 TL maktu ücret alınmaktadır. 
+(…) 
+ 
+EK-20 – BORSA PAYI VE DİĞER ÜCRETLERE İLİŞKİN TARİFE 
+(…) 
+J) 
+YÜKSEK 
+FREKANSLI 
+İŞLEMLER 
+(YFİ) 
+KULLANICILARININ 
+EMİR/İŞLEM ORANI (OTR–ORDER TO TRADE RATIO) YÖNTEMİ İLE 
+ÜCRETLENDİRİLMESİ 
+(…)

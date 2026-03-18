@@ -1,0 +1,6 @@
+oluşturulması gerekir.   
+Ortaklık payları, MKK’da kaydileştirme işlemlerinin tamamlanması sonrasında, Borsa 
+Yönetim Kurulu kararı gerekmeksizin,  KAP’ta Borsa tarafından yapılacak duyuruyu takip eden 
+ikinci iş günü Platform’da işleme açılır.   
+Payları Platform’da işlem görecek ortaklıkların adi payları için işlem sırası açılır. Ancak Borsa, 
+ilgili ortaklığın talebi üzerine imtiyazlı pay gruplarına da ayrı işlem sırası açabilir. Bunun için

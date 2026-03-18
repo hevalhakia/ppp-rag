@@ -1,0 +1,8 @@
+tarihi ayrıca duyurulacaktır]. 
+ 
+Sırada fiyatları uyuşan emirler olmadığında ya da sadece piyasa emirleri bulunduğunda açılış fiyatı 
+hesaplanmaz. 
+ 
+Hiç emir olmayan, fiyat adımına uygun bir fiyat kademesi de açılış fiyatı olabilir. 
+ 
+71 15/09/2023 tarihli ve 2023/19885 sayılı Duyuru ile beraber 25/09/2023 tarihi itibarıyla geçerli olmak üzere, Yıldız Pazarda, Ana

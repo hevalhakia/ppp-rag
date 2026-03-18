@@ -1,0 +1,52 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 91 ) 
+sınırlarını oluşturur. Fiyat değişme sınırları hesaplanırken baz fiyata fiyat marjı uygulandıktan sonra 
+bulunan değerler alt sınır için en yakın yukarı fiyat adımına, üst sınır için en yakın aşağı fiyat adımına 
+yuvarlanır. 
+ 
+Yeni pay alma hakları ve T. İş Bankası Kurucu pay sıralarında, ±%50 oranında fiyat marjı 
+uygulanmaktadır. 
+ 
+Yatırım kuruluşu varant ve sertifikalarında piyasa yapıcının seans boyunca ilettiği alış kotasyonlarını 
+referans alan hareketli fiyat değişme sınırları uygulanır. Hareketli fiyat değişme sınırları uygulama 
+esasları EK-3’te yer almaktadır. 
+ 
+PPD Direktörü, piyasanın gerektirdiği durumlarda, resen fiyat değişme sınırlarını iki katına kadar 
+genişletebilir. Borsa Genel Müdürü, gereken durumlarda resen fiyat değişme sınırlarını kaldırabilir 
+veya değiştirebilir. Yönetim Kurulu, fiyat değişme sınırlarını pazar ve emir türü bazında farklı olarak 
+belirleyebilir. 
+ 
+Fiyat Marjlarının Serbest Bırakılması 
+Özsermaye hâllerinde paylar için referans fiyat belirlenmesi durumunda fiyat değişme sınırları 
+uygulanmaz. 
+ 
+Fiyatı serbest bırakılan paylarda, üyelerimizin emirlerini daha dikkatli girmesi ve daha önce oluşan 
+fiyatları göz önünde bulundurmaları yerinde olacaktır. 
+5.6.3 Maksimum Kotasyon Miktarı 
+Paylarda piyasa yapıcı üyenin bir kerede girebileceği maksimum kotasyon tutarı, ilgili sermaye 
+piyasası aracının maksimum emir değeri gruplandırmasındaki grubuna karşılık gelen miktarla 
+sınırlıdır 
+53F54. 
+5.6.4 Emirlerde Uygulanan Değer Sınırları 
+PP’de işlem görmekte olan sıralara gönderilen limit, piyasa, piyasadan limite, dengeleyici, kısmi 
+görünme koşullu emirlerde ve kotasyonlarda, maksimum emir değeri sınırı (maksimum TL kuralı) 
+uygulanmaktadır. Bu kurala göre bir sıraya bir seferde girilen emrin veya kotasyonun TL değeri 
+belirlenen sınırı geçememektedir. 
+ 
+3 milyon TL olarak uygulanmakta olan maksimum emir değeri sınırı pay bazında, payların likidite 
+durumlarına göre farklılaştırılarak yeniden belirlenmiş ve yeni belirlenen maksimum emir değeri 
+sınırları 01/06/2017 tarihinden itibaren uygulamaya konulmuştur. 
+ 
+Yeni uygulama çerçevesinde (Orta Nokta ve AOF hariç olmak üzere) piyasa genelinde emirlerde ve 
+kotasyonlarda daha önce 3 milyon TL olarak uygulanmakta olan maksimum emir değeri sınırı, 
+payların işlem hacmi, piyasa değeri gibi likidite durumunu ifade eden göstergeler kullanılarak 
+farklılaştırılmıştır. 
+ 
+Bu kapsamda tüm paylar temelde günlük ortalama işlem hacmi ve piyasa değeri ile yapılan 
+sıralamaya dayanarak 6 farklı gruba ayrılmış ve her grup için farklı bir maksimum emir değeri 
+belirlenmiştir. 
+ 
+ 
+54 Maksimum Emir Değeri Sınırları için bkz. [Tablo-14]. 

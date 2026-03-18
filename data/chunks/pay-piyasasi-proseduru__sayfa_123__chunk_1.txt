@@ -1,0 +1,14 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 123 ) 
+Dördüncü karakter için A-O arası harfler alım hakkı veren (call) varantlar için, P-Z arası harfler 
+ise satım hakkı veren (put) varantlar için kullanılır. 
+ 
+Alım varantları için son iki harf. AA ile başlar ve OZ ile biter. AB, AC, AD, BA, BB, BC, ..., OA, 
+OB, OC ... OZ. 
+ 
+Satım varantları için son iki harf. PA ile başlar ve ZZ ile biter. PA, PB, PC, ..., ZA, ZB, ZC ... ZZ. 
+ 
+Kısa Kod-1 Formatı (II) 
+VARANT KODU

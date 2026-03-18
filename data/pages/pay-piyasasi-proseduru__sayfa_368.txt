@@ -1,0 +1,81 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 368 / 375 
+ 
+ESKİ METİN 
+YENİ METİN 
+Revizyon No:52, Sürüm 3.32 ile yapılan değişiklikler 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+(…) 
+(…) 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans 
+bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, 
+iptal edilebilir. 
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EK 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+5.4 Kısmi Görünme Koşullu Emirler (Reserve/Iceberg Orders) 
+Emir defterinde görünen kısmın tamamı işlem gördüğünde, gizli bölümden, tamamı 
+işlem görmüş olan miktar kadar kısmın emir defterine yeni bir emir olarak yazıldığı 
+emirlerdir (BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 
+tarihinde uygulanmaya başlanmıştır). 
+(…) 
+• Seansın emir girilebilen tüm bölümlerinde girilebilirler. 
+ 
+SEANSIN BÖLÜMÜ 
+AÇIKLAMALAR 
+(…) 
+(…) 
+P_SALTKOTASYON 
+Yalnızca kotasyonların iletildiği seans 
+bölümüdür. 
+Kotasyon emirleri girilebilir, değiştirilebilir, 
+iptal edilebilir. 
+Emir girilemez. 
+Özel işlem bildirimi yapılamaz. 
+P_SUREKLI_ISLEM_HFL 
+Varant ve sertifikalarda uygulanan hareketli 
+fiyat değişme sınırlarının hesaplandığı ve 
+emirlerin girildiği anda sürekli işlem 
+yöntemiyle eşleşerek işleme dönüştüğü 
+seans durumudur. 
+Kotasyon emirleri girilebilir, değiştirilebilir, 
+iptal edilebilir. 
+Alış kotasyonu girilmeden önce emir 
+girilemez. 
+Limit emir ve KİE emirler girilebilir. 
+Emirler üzerinde miktar ve fiyat değişikliği 
+yapılabilir, emirlerin geçerlilik süreleri 
+değiştirilebilir. 
+Emirler iptal edilebilir. 
+Özel işlem bildirimi yapılabilir. 
+ 
+EK 18 – EMİR TİPLERİNE İLİŞKİN ÖRNEKLER 
+(…) 
+5.4 Kısmi Görünme Koşullu Emirler (Reserve/Iceberg Orders) 
+Emir defterinde görünen kısmın tamamı işlem gördüğünde, gizli bölümden, tamamı 
+işlem görmüş olan miktar kadar kısmın emir defterine yeni bir emir olarak yazıldığı 
+emirlerdir (BISTECH Sistemine geçişte devreye alınmamış, daha sonra 27/06/2016 
+tarihinde uygulanmaya başlanmıştır). 
+(…) 
+• Seansın emir girilebilen tüm bölümlerinde girilebilirler. 
+• E (eski), F (borsa yatırım fonu) ve R (yeni pay alma hakkı) özellik kodlu sıralarda 
+girilebilirler. 

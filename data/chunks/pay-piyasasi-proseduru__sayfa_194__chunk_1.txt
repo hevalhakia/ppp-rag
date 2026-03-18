@@ -1,0 +1,12 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+ 
+Sayfa 194 / 375 
+ 
+• İşlem Para Birimi (d): Sözleşmenin hangi para birimi üzerinden yapıldığı (TL, EUR, USD vb.) 
+belirtilmelidir. 
+• Miktar (e): Gerçekleşen sözleşmenin miktarı belirtilmelidir. 
+• Fiyat (f): Gerçekleşen sözleşmenin işlem fiyatı bildirilmelidir. 
+• Tutar (g): Gerçekleşen sözleşmenin tutarı bildirilmelidir. 
+• Müşteri Tipi (h): Müşteri (M) veya Portföy (P) olduğu belirtilmelidir.

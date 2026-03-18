@@ -1,0 +1,6 @@
+istenen işlemin fiyatı da ilgili kıymetin son işlem fiyatı, bekleyen emirlerin en iyi alış-
+satış fiyatı gibi bazı kriterlere bağlanabilir.  
+d) İlk kademe tutarı (fiyat x miktar) minimum 10 milyon TL, maksimum 50 milyon TL olan 
+işlemleri kapsar ve bu kademede özel işlem bildirimi, ilgili sermaye piyasası aracının son 
+işlem fiyatının ±%6 limitleri dâhilinde (ilgili sıradaki günlük fiyat limitlerinin aşılmaması 
+koşuluyla) gerçekleştirilebilir.

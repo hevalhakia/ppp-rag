@@ -1,0 +1,27 @@
+hesaplamalara sahip varantlara “exotic” adı verilmektedir. Bu alan ihtiyaca göre varantın tipini 
+(Amerikan-Avrupa) belirtmek üzere de kullanılabilir). 
+ 
+ 
+YERİ 
+ALAN ADI 
+KARAKTER 
+SAYISI 
+AÇIKLAMA 
+1-5 
+DAYANAK 
+5 
+Sepet 
+6 
+CALL - PUT 
+1 
+Varant Türü. Alım ya da satım varantı olduğunu 
+belirtmeye yönelik “C” (call) ya da “P” (put) harfi 
+kullanılır. 
+7-12 
+VADE 
+6 
+Vade. GGAAYY şeklinde ve rakamla yer alır. 
+13-19 
+İŞLEME KOYMA 
+FİYATI 
+7

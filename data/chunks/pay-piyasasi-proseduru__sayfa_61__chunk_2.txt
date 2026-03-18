@@ -1,0 +1,8 @@
+bunlara ilişkin bilgileri içermektedir. 
+ 
+Emir toplama seanslarının emir girişi aşamasında paylara ilişkin olarak gönderilen emirlere göre 
+oluşan denge fiyatı ve denge miktarı bilgisinin veri yayını yapılır. Eşleştirme işlemlerinin 
+başlamasıyla birlikte açılış fiyatları, gerçekleşen işlemler, işlemler sonrası kalan emirlere ilişkin 
+bilgiler veri yayın kuruluşlarına gönderilir. 
+ 
+Piyasa olarak yapılan emir toplama uygulamasına paralel olarak, pay bazında yapılan emir toplama

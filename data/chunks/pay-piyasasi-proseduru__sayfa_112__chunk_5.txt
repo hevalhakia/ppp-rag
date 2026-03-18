@@ -1,0 +1,4 @@
+Borsada işleme başlama tarihini ifade eder. 
+ 
+Vade Tarihi 
+Varantın işleme konulabileceği son tarihi ifade eder.

@@ -1,0 +1,7 @@
+Emirler iptal edilemez. 
+Açığa satış yapılamaz (ancak önceki günden gelen tarihli açığa satış emirleri olabilir). 
+Denge (teorik eşleşme) fiyatı, miktarı ve denge fiyatından karşılanmayan emir miktarları 
+yayımlanır. 
+Seansın başladığına dair mesaj gönderilir. 
+P_ACS_EMR_TP_PY 
+Açılış emir toplama seans durumudur.

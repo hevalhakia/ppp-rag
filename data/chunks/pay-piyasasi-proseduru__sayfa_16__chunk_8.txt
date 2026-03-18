@@ -1,0 +1,2 @@
+süre içerisinde dağıtım yapılır. Yarım iş günlerinde ise emirler 10:30-12:00 saatleri arasında toplanır 
+ve dağıtımın yarım iş gününe denk gelmesi durumunda 12:45’ten sonra dağıtım gerçekleştirilir.

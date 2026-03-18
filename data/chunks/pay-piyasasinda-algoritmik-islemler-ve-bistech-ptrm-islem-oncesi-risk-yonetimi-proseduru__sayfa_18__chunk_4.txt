@@ -1,0 +1,7 @@
+• Alış İşlemleri: Enstrüman tipi ve/veya enstrüman  için alış işlemlerinin toplamını 
+gerçek zamanlı gösteren risk limitidir. 
+• Satış İşlemleri: Enstrüman tipi ve/veya enstrüman  için satış işlemlerinin toplamını 
+gerçek zamanlı gösteren risk limitidir. 
+• Net İşlem: Enstrüman tipi ve/veya enstrüman için Alış İşlemleri - Satış İşlemleri 
+farkının mutlak değerini gösterir. 
+• Toplam Açık Emirler: Enstrüman tipi ve/veya enstrüman için Açık Alış Emirleri +

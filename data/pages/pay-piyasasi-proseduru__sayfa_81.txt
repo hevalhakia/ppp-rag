@@ -1,0 +1,54 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 81 ) 
+Ödünç Alma ve Verme İşlemleri Hakkında Tebliği”ne ve Borsamız açığa satış düzenlemelerine 
+uymak şartı ile “açığa satış emirleri”ni girebilir. 
+ 
+Likidite sağlayıcının bir sermaye piyasası aracında yaptığı likidite sağlamaya yönelik işlemler, 
+Haziran ve Aralık aylarının son işlem günü itibarıyla değerlendirilir. Likidite sağlayıcının ilgili 
+sermaye piyasası aracında yaptığı likidite sağlama işlemleri söz konusu sermaye piyasası aracının 6 
+aylık değerlendirme döneminde işlem hacminin %80’inden fazla olamaz. Bu işlemler için herhangi 
+bir alt sınır belirlenmemiştir. Seansın her aşamasında (açılış, sürekli işlem, kapanış ve kapanıştan 
+işlemler) gerçekleştirilen işlemler bu hesaplamaya dâhil edilir. Özel işlem bildirimleri ve toptan alış 
+satış işlemleri ise hesaplamaya dâhil edilmez. 
+ 
+Likidite sağlayıcılık işlemlerinin 6 aylık dönem içerisinde başlaması durumunda (6 aydan daha kısa 
+bir süreyi kapsaması hâlinde) hesaplamalarda kıstelyevm esası uygulanır. 
+ 
+Likidite sağlayıcının ilgili işlem sıralarında sürekli alım ve/veya satım emri verme zorunluluğu 
+bulunmamaktadır. Piyasa şartlarına göre ilgili işlem sırasında seans boyunca hiç emir girmeyebileceği 
+gibi yalnızca alım veya satım emirleri de girebilir. 
+ 
+Likidite sağlayıcısı bu kapsamda gerçekleştirdiği işlem miktarını, hacmini ve işlemleri sermaye 
+piyasası aracı bazında alış ve satış olarak, işlem yaptığı her fiyat kademesinde ayrı ayrı olmak üzere 
+iki haftada bir izleyen haftanın en geç ikinci işlem günü Likidite Sağlayıcılık İşlemlerini KAP’ta 
+Açıklama Formatı’na uygun olarak KAP’ta ilan eder.47F48 
+5.3.2.2.6 
+Likidite Sağlayıcılığın Sona Ermesi 
+Likidite sağlayıcı yatırım kuruluşu ile ilgili şirket arasında bu konuda yapılan anlaşmanın süresinin 
+dolması, taraflarından birinin anlaşmayı feshetmesi hâlinde ilgili şirketin veya likidite sağlayıcı 
+kurumun bu durumu KAP’ta ilan etmesi ve durumdan PPD’yi bilgilendirmesi ile likidite sağlayıcılık 
+sona erer. 
+ 
+İlgili şirkete ait payların, BIST 30 Endeksi  kapsamına girmesi hâlinde veya likidite sağlayıcılık 
+yapılamayan pazarlardan birine geçmesi halinde likidite sağlayıcılık sona erer. 
+ 
+Altı aylık dönemler itibarıyla yapılan değerlendirmelerde likidite sağlayıcının ilgili işlem sırasında 
+yaptığı likidite sağlama işlemlerinin, söz konusu sermaye piyasası aracının 6 aylık işlem hacminin 
+%80’inden fazla olması hâlinde likidite sağlayıcı yatırım kuruluşu PPD tarafından uyarılır. İzleyen 
+ilk 6 aylık dönemde de söz konusu kritere uyulmaması hâlinde yatırım kuruluşunun ilgili sermaye 
+piyasası aracında likidite sağlayıcılık görevine son verilir ve bu durum KAP’ta ilan edilir. 
+ 
+Belirtilen düzenlemelere aykırı davrandığı tespit edilen yatırım kuruluşunun likidite sağlayıcılığı sona 
+erdilir ve bu durum KAP’ta ilan edilir. Söz konusu yatırım kuruluşu, izleyen değerlendirme 
+döneminde (altı ay) aynı sermaye piyasası aracı için likidite sağlayıcılık yapmak üzere atanamaz. 
+ 
+Faaliyetleri SPK veya Borsa tarafından durdurulan veya yetki belgeleri iptal edilen yatırım 
+kuruluşlarının likidite sağlayıcılık faliyetleri otomatik olarak sona erer. 
+ 
+Likidite sağlayıcı yatırım kuruluşunun bir başka yatırım kuruluşu tarafından devralınması ya da 
+birleşme sonucu başka bir tüzel kişiye dönüşmesi durumunda SPK onay tarihinden itibaren en geç 10 
+işlem günü içerisinde devam etmek istediği likidite sağlayıcılık faaliyeti için başvuru formunu 
+ 
+48 Bkz. bir önceki dipnot. 

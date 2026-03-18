@@ -1,0 +1,10 @@
+Pay Piyasası Direktörlüğü 
+Prosedür 
+TANIMLAR ve KISALTMALAR LİSTESİ 
+( 96 ) 
+• 
+Emir İletimi (FixAPI Order Entry): Emir, kotasyon ve ilave olarak özel işlem bildirimi işleri 
+için kullanılır. FixAPI Emir İletimi bağlantısında gruplama (partitioning) yapısı söz konusu 
+değildir. Eşyerleşim (co-location) ve uzak erişim noktalarından kullanılabilir.  
+• 
+Referans Veri (FixAPI Reference Data): Enstrüman bazında referans bilgileri sağlayan FixAPI

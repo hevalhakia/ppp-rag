@@ -1,0 +1,9 @@
+yatırımcının hesabına aktarır. 
+ 
+Temerrüt İşlemleri 
+Vade sonuna kadar olan dönemde Borsada gerçekleştirilen varant işlemlerinden kaynaklanan 
+yükümlülüklerini takas günü belirlenen süreler içerisinde yerine getiremeyen Borsa üyesi, herhangi 
+bir ihbara gerek kalmaksızın temerrüde düşmüş sayılır ve PP için belirlenmiş temerrüt esasları 
+çerçevesinde işlem yapılır. 
+ 
+Borsada gerçekleştirilen temerrüt alış ve satış işlemlerinde “TV” özellik kodu kullanılır.

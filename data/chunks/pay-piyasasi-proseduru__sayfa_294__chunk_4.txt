@@ -1,0 +1,23 @@
+P_MARJ_YAYIN 
+07:00:00 
+2 BREAK 
+P_ARA 
+07:30:00 
+3 OPENING AUCTION ORDER COLLECTION  P_ACS_EMR_TP_PY 
+09:40:00 
+4 OPENING AUCTION ORDER COLLECTION 
+P_ACS_EMR_TP_PY_EIY 
+09:50:00 
+5 UNCROSSING 
+P_ESLESTIRME 
+09:55:00 
+4 UNCROSSING 
+P_ESLESTIRME 
+09:55:00 
+ 
+(…) 
+ 
+PAY (Tek Fiyat) 
+(EQUITIES – Continuous Trading) 
+ 
+P_TF2_APY_YG (Tek fiyat emir toplama süresi boyunca bilgi yayını kısıtlanan, açılış seansında

@@ -1,0 +1,6 @@
+(T+0) işlem yapmak üzere Pay Piyasasında temerrüt işlemi yapılmak istenmesi durumunda, bu talebin 
+Pay Piyasasına iletilmesini takiben ilgili sermaye piyasası aracının Pay Piyasasındaki işlem sırasının 
+işleme açık veya kapalı olmasına bağlı olmaksızın ayrı bir temerrüt sırası açılır. 
+ 
+Temerrüt işlem sırası Takasbank’ın talebi doğrultusunda, ilgili sermaye piyasası aracının cari baz 
+fiyatı ve fiyat marjları ile veya serbest marjlı olarak açılabilir. Baz fiyat ve fiyat marjları ile açılan

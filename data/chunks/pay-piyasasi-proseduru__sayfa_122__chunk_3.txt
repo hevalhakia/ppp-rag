@@ -1,0 +1,5 @@
+kanalları vb. araçlar yoluyla PPD’ye gönderilir. İşlem iptal taleplerinin işlem terminalleri 
+üzerinden iletilmesi esastır. İptal talebi, iptali talep edilen işlemlere ait işlem zamanı, işlem 
+sırası, sözleşme numarası, işlem fiyatı, işlem miktarı, işlemi gerçekleştiren yanlış emrin 
+numarası, emri giren kullanıcı bilgisi ve müşteri hesap numarası unsurlarını içerecek 
+şekilde pay@borsaistanbul.com adresine gönderilir.

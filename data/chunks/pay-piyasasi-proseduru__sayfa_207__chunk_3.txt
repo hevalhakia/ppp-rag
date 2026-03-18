@@ -1,0 +1,5 @@
+3- Piyasadan Limite Emirler (Market to Limit) 
+Piyasadan Limite emirler piyasa emirleri gibi fiyatsız olarak sadece miktar belirtilerek girilen 
+emirlerdir. Karşı taraftaki sadece en iyi fiyat kademesinde bekleyen emirlerle eşleşerek işleme 
+dönüşürler. Ancak işleme dönüşmeyen kısım, gerçekleşen son işlem fiyatını alarak limit 
+fiyatlı emre dönüşür ve emir defterinde beklemeye geçer. Sürekli işlem seansında girilen bir

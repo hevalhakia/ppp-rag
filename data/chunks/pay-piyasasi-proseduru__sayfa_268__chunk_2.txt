@@ -1,0 +1,37 @@
+closing 
+session 
+closing 
+auction phases 
+  … 
+Seans 
+kapanış 
+seansı 
+aşamaları ile devam eder 
+18:00:01 
+ 
+II) 
+EBDKS’nin 17:30 sonrasında tetiklenmesi halinde 
+ 
+  
+EN– only for information 
+TR 
+SAAT 
+1 TEMPORARILY HALT_ 
+MWCB 
+P_GECICI_DURDUR_EBDK 
+00:00:00 
+2 
+End 
+of 
+the 
+Session 
+(Trading will not restart. 
+End of the day phases 
+continue) 
+  … 
+Seans 
+sona 
+erdirilir 
+(günsonu aşamaları yaşanır) 
+18:10:01 
+9 – PAY PİYASASI’NDA SEANS AKIŞ ÇİZELGELERİ

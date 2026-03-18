@@ -1,0 +1,6 @@
+5.3.1.12 Kotasyon Fiyatı 
+… 
+• Piyasa yapıcı üyenin verebileceği alış ve satış kotasyon fiyatlarının birbirine olan 
+maksimum farkı (maksimum kotasyon yayılma aralığı) aşağıdaki tabloda yer alan 
+fiyat adımı sayısına göre belirlenir. Piyasa yapıcı üyelerin değerlendirilmesinde 
+dikkate alınacak olan geçerli kotasyonların maksimum kotasyon yayılma aralığına

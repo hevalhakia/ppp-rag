@@ -1,0 +1,10 @@
+5.11 PAY PİYASASI RAPORLARI 
+Üyelerin kullanımına sunulan Pay Piyasası emir ve işlem defterleri ve marj dosyalarında da 
+BISTECH Sistemiyle birlikte değişiklikler yapılmıştır. Söz konusu dosyalarda bulunan alanlar ve 
+açıklamaları 
+Borsanın 
+internet 
+sitesinin 
+(https://www.borsaistanbul.com/tr/sayfa/441/teknik-
+dokumanlar) adresinde bulunan “Borsa İstanbul PP Veri Bildirim ve Kabul Formatları” dosyasında 
+yer almaktadır.59F60

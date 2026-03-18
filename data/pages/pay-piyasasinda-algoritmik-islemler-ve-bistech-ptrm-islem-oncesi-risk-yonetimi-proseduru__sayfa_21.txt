@@ -1,0 +1,23 @@
+HALKA AÇIK/PUBLIC 
+ 
+ 
+ 
+21/42 
+Bu belge Borsa İstanbul A.Ş. mülkiyetindedir. Belgenin güncel versiyonu Borsa İstanbul A.Ş. kurumsal internet sitesinde 
+yer almaktadır. Kullanmadan önce doğru versiyon olduğunu kontrol ediniz. 
+6.6. 
+Durdurulan Üyeler ve Hesaplar 
+PTRM, Takasbank risk kontrol Sistemleri tarafından gerçekleştirilen üye ve/veya hesap 
+durdurma işlemleri kapsamında emir iletimini engelleyebilir. Ayrıca Borsa ve Takasbank 
+gerekli durumlarda doğrudan PTRM uygulaması üzerinden üye ve/veya hesap seviyesinde 
+durdurma işlemi gerçekleştirebilir. 
+Üyeler gerçekleşen durdurmanın, zamanına, hangi seviyede (üye ve/veya hesap seviyesinde) 
+yapıldığına, hangi kaynak (Takasbank risk kontrol Sistemleri veya PTRM) tarafından 
+gerçekleştirildiğine ve nedenine ilişkin bilgileri PTRM uygulaması üzerinden takip edebilir. 
+Durdurulan üyenin ve/veya hesabın bekleyen tüm emirleri, durdurma işleminin nedeni ve 
+kapsamı çerçevesinde iptal edilebilir. Durdurulan üye ve/veya hesapta hangi aksiyonların 
+alındığına ilişkin bilgiler uygulama üzerinden izlenebilir. An itibarıyla geçerli olan duruma ek 
+olarak gün boyunca meydana gelen durdurma hareketlerini içeren durdurma geçmişi de ilgili 
+gün için geriye dönük izlenebilir. 
+ 
+ 

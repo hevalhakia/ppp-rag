@@ -1,0 +1,4 @@
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır. 
+57 LSM, Likidite Sağlayıcı Müşteri hesabı; LSP ise Likidite Sağlayıcı Portföy hesabı tamlamalarının baş harflarinden oluşturulmuş 
+kısaltmalardır. Bu kısaltmalar emir girişinde sadece AFK alanında kullanılmaktadır. 
+58 veri yayında 5 kademe olan fiyat derinlik bilgileri, 01/02/2016 tarihinden itibaren 10 kademeye yükseltilmiştir.

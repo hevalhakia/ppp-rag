@@ -1,0 +1,6 @@
+5.5 EMİRLERDE DEĞİŞTİRME ve İPTAL 
+Sisteme girilmiş ve henüz işleme dönüşmemiş emirlerin üyeler tarafından değiştirilmesine ve iptal 
+edilmesine ilişkin usul ve esaslar Yönetim Kurulu tarafından belirlenir. 
+5.5.1 Emrin İyileştirilmesi veya Kötüleştirilmesi 
+Emir iptalinin koşulsuz olarak serbest bırakılması uygulamasıyla birlikte Sisteme girilmiş olan 
+emirlerin miktarları azaltılıp artırılabilir (miktar artırıldığında emir Sisteme yeni girilmiş bir emir

@@ -1,0 +1,16 @@
+• Açığa Satış İşlem Adedi 
+• Açığa Satış Sözleşme Sayısı 
+5.9 BORSA PAYI 
+Pay Piyasası işlemlerinde geçerli olan Borsa Payı ve Diğer Ücretlere İlişkin Tarife, ekteki toplu 
+çizelgede yer almaktadır [Ek-20]. 
+5.10 GÜNLÜK BÜLTEN 
+BISTECH Sistemine geçişle birlikte BİAŞ internet sayfasında “excel” formatında yayınlanan Pay 
+Piyasası Günlük Bültenine yeni alanlar eklenmiştir ve “csv” formatına dönüştürülmüştür. Söz konusu 
+Bültende 
+bulunan 
+alanlar 
+ve 
+açıklamaları, 
+BİAŞ 
+internet 
+sayfasının
