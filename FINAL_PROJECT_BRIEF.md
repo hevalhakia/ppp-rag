@@ -3,13 +3,13 @@
 **Proje Adı**: PPP-RAG (Pay Piyasası Prosedürleri RAG)  
 **Tür**: Türkçe Yapay Zeka RAG Chatbot Sistemi  
 **Tarih**: 18 Mart 2026  
-**Status**: Production Ready (Optimization Phase)
+**Durum**: Prototip
 
 ---
 
 ## 1. PROJE ÖZETI
 
-Türkiye Piyasalar Borsası (BvB) finansal prosedür belgelerini işlemek ile RAG (Retrieval-Augmented Generation) chatbot sistemi. 
+Borsa İstanbul pay piyasası prosedür belgelerini işleyen RAG (Retrieval-Augmented Generation) chatbot sistemi. 
 Kullanıcı soruları → Semantic search → Groq LLM → Türkçe cevaplar.
 
 ---
@@ -303,4 +303,4 @@ python eval/evaluate.py
 
 **Son Güncelleme**: 18 Mart 2026  
 **Proje Müdürü**: Computer Engineering Student  
-**Version**: 1.0 (MVP Production Ready)
+**Sürüm**: 1.0 (prototip)
